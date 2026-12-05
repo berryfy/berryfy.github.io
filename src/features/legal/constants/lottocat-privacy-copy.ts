@@ -126,7 +126,7 @@ export const lottocatPrivacyCopy = {
     security:
       "운영자는 번호와 메모 등 이용자 기록을 서버에 보관하지 않아 유출 범위를 최소화합니다. 오류 보고에는 오류 종류만 보내 기록 내용이 섞이지 않게 합니다. Firebase 콘솔과 문의 메일에는 업무에 필요한 범위에서만 접근하며, Google SDK의 데이터 전송에는 전송 구간 암호화가 적용됩니다. 기기 분실이나 기기 보안 설정으로 인한 기록 노출은 이용자의 기기 관리 범위에 속합니다.",
     children:
-      "로또 복권은 만 19세 미만에게 판매할 수 없습니다. 로또켓645는 만 19세 미만을 대상으로 하지 않으며 아동의 개인정보를 알면서 수집하지 않습니다. 아동의 정보가 운영자에게 전달된 사실을 알게 되면 지체 없이 삭제합니다.",
+      "로또켓645는 아동의 개인정보를 알면서 수집하지 않습니다. 아동의 정보가 운영자에게 전달된 사실을 알게 되면 지체 없이 삭제합니다.",
     notice: [
       "로또켓645는 동행복권 및 관계사와 제휴·후원 관계가 없는 비공식 정보 제공 앱입니다.",
       "당첨번호는 동행복권이 공개한 자료를 바탕으로 하며, 공식 발표와 지연·오차가 있으면 동행복권의 공식 발표를 기준으로 합니다.",
@@ -245,7 +245,7 @@ export const lottocatPrivacyCopy = {
     security:
       "We keep no user records such as numbers or memos on servers, which limits the scope of any breach. Crash reports carry only the error type so records do not leak into them. Access to the Firebase console and support emails is limited to what is needed, and data sent by Google’s SDKs is encrypted in transit. Exposure of records through a lost device or device security settings is within the user’s control of their device.",
     children:
-      "Lotto tickets cannot be sold to people under 19 in South Korea. Lottocat645 is not directed at people under 19, and we do not knowingly collect personal information from children. If we learn that a child’s information has been sent to us, we delete it without delay.",
+      "We do not knowingly collect personal information from children. If we learn that a child’s information has been sent to us, we delete it without delay.",
     notice: [
       "Lottocat645 is an unofficial information app with no affiliation with or sponsorship by dhlottery or its partners.",
       "Draw results are based on data published by dhlottery. If there is a delay or difference, dhlottery’s official announcement prevails.",
@@ -360,7 +360,7 @@ export const lottocatPrivacyCopy = {
     security:
       "運営者は番号やメモなどの記録をサーバーに保存しないため、漏えいの範囲を最小限に抑えています。クラッシュレポートにはエラーの種類だけを送り、記録の内容が混ざらないようにしています。Firebaseコンソールとお問い合わせメールへのアクセスは業務に必要な範囲に限り、GoogleのSDKによるデータ送信は通信経路で暗号化されます。端末の紛失や端末のセキュリティ設定による記録の露出は、利用者による端末管理の範囲に含まれます。",
     children:
-      "韓国では19歳未満の者にロトを販売できません。Lottocat645は19歳未満を対象としておらず、子どもの個人情報を故意に収集しません。子どもの情報が運営者に送られたことが判明した場合は、速やかに削除します。",
+      "Lottocat645は子どもの個人情報を故意に収集しません。子どもの情報が運営者に送られたことが判明した場合は、速やかに削除します。",
     notice: [
       "Lottocat645は、dhlotteryおよび関係会社と提携・後援関係のない非公式の情報提供アプリです。",
       "当選番号はdhlotteryが公開した資料に基づきます。遅延や相違がある場合は、dhlotteryの公式発表が優先されます。",
