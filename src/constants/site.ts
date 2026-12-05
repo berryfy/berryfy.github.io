@@ -142,6 +142,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/s2u-stan/privacy/",
     indexable: false,
   },
+  fanlogPrivacy: {
+    paths: {
+      en: "/apps/fanlog/privacy/",
+      ko: "/ko/apps/fanlog/privacy/",
+      ja: "/ja/apps/fanlog/privacy/",
+    },
+    englishAlias: "/en/apps/fanlog/privacy/",
+    indexable: false,
+  },
   zombieCarePrivacy: {
     paths: {
       en: "/apps/zombie-care/privacy/",
