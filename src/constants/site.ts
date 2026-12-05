@@ -142,6 +142,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/s2u-stan/privacy/",
     indexable: false,
   },
+  shiftPayPrivacy: {
+    paths: {
+      en: "/apps/shift-pay/privacy/",
+      ko: "/ko/apps/shift-pay/privacy/",
+      ja: "/ja/apps/shift-pay/privacy/",
+    },
+    englishAlias: "/en/apps/shift-pay/privacy/",
+    indexable: false,
+  },
   fanlogPrivacy: {
     paths: {
       en: "/apps/fanlog/privacy/",
