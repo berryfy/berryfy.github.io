@@ -142,6 +142,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/s2u-stan/privacy/",
     indexable: false,
   },
+  lottocatPrivacy: {
+    paths: {
+      en: "/apps/lottocat645/privacy/",
+      ko: "/ko/apps/lottocat645/privacy/",
+      ja: "/ja/apps/lottocat645/privacy/",
+    },
+    englishAlias: "/en/apps/lottocat645/privacy/",
+    indexable: false,
+  },
   shiftPayPrivacy: {
     paths: {
       en: "/apps/shift-pay/privacy/",
