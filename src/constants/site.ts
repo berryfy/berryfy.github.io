@@ -169,6 +169,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/fanlog/privacy/",
     indexable: false,
   },
+  otterLogicPrivacy: {
+    paths: {
+      en: "/apps/otter-logic/privacy/",
+      ko: "/ko/apps/otter-logic/privacy/",
+      ja: "/ja/apps/otter-logic/privacy/",
+    },
+    englishAlias: "/en/apps/otter-logic/privacy/",
+    indexable: false,
+  },
   zombieCarePrivacy: {
     paths: {
       en: "/apps/zombie-care/privacy/",
