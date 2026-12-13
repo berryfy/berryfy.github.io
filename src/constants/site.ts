@@ -169,6 +169,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/fanlog/privacy/",
     indexable: false,
   },
+  vtuberIdolPrivacy: {
+    paths: {
+      en: "/apps/vtuber-idol/privacy/",
+      ko: "/ko/apps/vtuber-idol/privacy/",
+      ja: "/ja/apps/vtuber-idol/privacy/",
+    },
+    englishAlias: "/en/apps/vtuber-idol/privacy/",
+    indexable: false,
+  },
   otterLogicPrivacy: {
     paths: {
       en: "/apps/otter-logic/privacy/",
