@@ -11,10 +11,23 @@ import {
 } from "@/features/legal/constants/vtuber-idol-privacy-copy";
 import { privacyLinks } from "@/features/legal/constants/privacy-links";
 import { privacyPolicyCopy } from "@/features/legal/constants/privacy-policy-copy";
+import {
+  type VtuberIdolExtraLocale,
+  vtuberIdolExtraCopy,
+  vtuberIdolExtraPageCopy,
+  vtuberIdolExtraSections,
+} from "@/features/legal/constants/vtuber-idol-privacy-extra";
+import {
+  vtuberIdolLanguageLinks,
+  type VtuberIdolLocale,
+} from "@/features/legal/constants/vtuber-idol-privacy-locales";
 import type { PrivacyLocale } from "@/features/legal/types/privacy-policy";
 
+const isExtra = (locale: VtuberIdolLocale): locale is VtuberIdolExtraLocale =>
+  locale === "zh-TW" || locale === "id";
+
 interface VtuberIdolPrivacyPageProps {
-  locale: PrivacyLocale;
+  locale: VtuberIdolLocale;
   fontClassName: string;
 }
 
@@ -22,9 +35,20 @@ const VtuberIdolPrivacyPage = ({
   locale,
   fontClassName,
 }: VtuberIdolPrivacyPageProps) => {
-  const copy = vtuberIdolPrivacyCopy[locale];
-  const policy = vtuberIdolPolicySections[locale];
-  const { pageTitle, labels } = privacyPolicyCopy[locale];
+  // Site chrome (header, footer) supports en·ko·ja; other languages use English chrome.
+  const chrome: PrivacyLocale = isExtra(locale) ? "en" : locale;
+  const copy = isExtra(locale)
+    ? vtuberIdolExtraCopy[locale]
+    : vtuberIdolPrivacyCopy[locale];
+  const policy = isExtra(locale)
+    ? vtuberIdolExtraSections[locale]
+    : vtuberIdolPolicySections[locale];
+  const { pageTitle, labels } = isExtra(locale)
+    ? vtuberIdolExtraPageCopy[locale]
+    : privacyPolicyCopy[locale];
+  const emailLabel = isExtra(locale)
+    ? vtuberIdolExtraPageCopy[locale].contactEmail
+    : privacyPolicyCopy[locale].contact.email;
   const contactLink = (
     <a href={`mailto:${businessInfo.contactEmail}`}>
       {businessInfo.contactEmail}
@@ -139,9 +163,7 @@ const VtuberIdolPrivacyPage = ({
             <dd>{businessInfo.name}</dd>
           </div>
           <div>
-            <dt className="font-semibold">
-              {privacyPolicyCopy[locale].contact.email}
-            </dt>
+            <dt className="font-semibold">{emailLabel}</dt>
             <dd>{contactLink}</dd>
           </div>
         </dl>
@@ -166,12 +188,30 @@ const VtuberIdolPrivacyPage = ({
 
   return (
     <PrivacyPolicyLayout
-      locale={locale}
+      locale={chrome}
+      contentLang={locale}
       fontClassName={fontClassName}
       localePaths={vtuberIdolPrivacyLocalePaths}
-      appName={vtuberIdolPrivacyPolicies[locale].appName}
+      headerExtra={
+        <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-1 text-small">
+          {vtuberIdolLanguageLinks.map((link) => (
+            <li key={link.locale}>
+              <a
+                href={link.path}
+                lang={link.locale}
+                hrefLang={link.locale}
+                aria-current={link.locale === locale ? "page" : undefined}
+                className="inline-flex min-h-11 items-center text-muted-foreground underline-offset-4 hover:text-foreground aria-[current=page]:font-semibold aria-[current=page]:text-foreground"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      }
+      appName={vtuberIdolPrivacyPolicies[chrome].appName}
       businessName={businessInfo.name}
-      effectiveDate={vtuberIdolPrivacyPolicies[locale].effectiveDate}
+      effectiveDate={vtuberIdolPrivacyPolicies[chrome].effectiveDate}
       pageTitle={pageTitle}
       intro={copy.intro}
       labels={labels}

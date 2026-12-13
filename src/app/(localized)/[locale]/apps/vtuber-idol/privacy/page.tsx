@@ -4,10 +4,10 @@ import { siteFontVariables } from "@/app/fonts";
 import { siteLocales } from "@/constants/site";
 import VtuberIdolPrivacyPage from "@/features/legal/components/VtuberIdolPrivacyPage";
 import {
-  vtuberIdolPrivacyLanguageAlternates,
   vtuberIdolPrivacyLocalePaths,
   vtuberIdolPrivacyPolicies,
 } from "@/features/legal/constants/vtuber-idol-privacy-copy";
+import { vtuberIdolAllAlternates } from "@/features/legal/constants/vtuber-idol-privacy-locales";
 import { createPrivacyMetadata } from "@/features/legal/utils/metadata";
 import { isSiteLocale } from "@/lib/locale";
 
@@ -32,7 +32,7 @@ export async function generateMetadata({
     locale,
     policies: vtuberIdolPrivacyPolicies,
     localePaths: vtuberIdolPrivacyLocalePaths,
-    languageAlternates: vtuberIdolPrivacyLanguageAlternates,
+    languageAlternates: vtuberIdolAllAlternates,
   });
 }
 

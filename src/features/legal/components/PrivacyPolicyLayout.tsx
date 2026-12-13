@@ -19,6 +19,9 @@ interface PrivacyPolicyLayoutProps
   locale: PrivacyLocale;
   fontClassName: string;
   localePaths: Record<PrivacyLocale, string>;
+  /** Content language when it differs from the site chrome locale. */
+  contentLang?: string;
+  headerExtra?: ReactNode;
   children: ReactNode;
 }
 
@@ -33,10 +36,12 @@ const PrivacyPolicyLayout = ({
   locale,
   fontClassName,
   localePaths,
+  contentLang,
+  headerExtra,
   children,
 }: PrivacyPolicyLayoutProps) => (
   <div
-    lang={locale}
+    lang={contentLang ?? locale}
     className={`${fontClassName} min-h-screen bg-background font-sans text-foreground`}
   >
     <SiteHeader
@@ -77,6 +82,7 @@ const PrivacyPolicyLayout = ({
             </dd>
           </div>
         </dl>
+        {headerExtra}
       </header>
 
       <nav
