@@ -8,16 +8,16 @@ import {
 } from "@/features/legal/constants/vtuber-idol-privacy-extra";
 import { vtuberIdolPrivacy } from "@/features/legal/constants/vtuber-idol-privacy";
 import { vtuberIdolPrivacyLocalePaths } from "@/features/legal/constants/vtuber-idol-privacy-copy";
-import type { SiteLocale } from "@/types/site";
+import type { LanguageOption, SiteLocale } from "@/types/site";
 
 export type VtuberIdolLocale = SiteLocale | VtuberIdolExtraLocale;
 
-const labels: Record<VtuberIdolLocale, string> = {
-  en: "English",
-  ko: "한국어",
-  ja: "日本語",
-  "zh-TW": "繁體中文",
-  id: "Bahasa Indonesia",
+const labels: Record<VtuberIdolLocale, [string, string]> = {
+  en: ["English", "EN"],
+  ko: ["한국어", "KO"],
+  ja: ["日本語", "JA"],
+  "zh-TW": ["繁體中文", "ZH"],
+  id: ["Bahasa Indonesia", "ID"],
 };
 
 export const vtuberIdolAllPaths: Record<VtuberIdolLocale, string> = {
@@ -25,12 +25,13 @@ export const vtuberIdolAllPaths: Record<VtuberIdolLocale, string> = {
   ...vtuberIdolExtraPaths,
 };
 
-export const vtuberIdolLanguageLinks = (
+export const vtuberIdolLanguageOptions: readonly LanguageOption[] = (
   Object.keys(labels) as VtuberIdolLocale[]
-).map((locale) => ({
-  locale,
-  label: labels[locale],
-  path: vtuberIdolAllPaths[locale],
+).map((code) => ({
+  code,
+  label: labels[code][0],
+  shortLabel: labels[code][1],
+  path: vtuberIdolAllPaths[code],
 }));
 
 export const vtuberIdolAllAlternates = {

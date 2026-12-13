@@ -5,12 +5,14 @@ import Wordmark from "@/components/atoms/Wordmark";
 import LanguageSwitcher from "@/components/widgets/LanguageSwitcher";
 import { businessInfo } from "@/constants/business";
 import { footerContactId, footerLabels, siteSlogan } from "@/constants/site";
-import type { SiteLocale } from "@/types/site";
+import type { LanguageOption, SiteLocale } from "@/types/site";
 
 interface SiteFooterProps {
   locale: SiteLocale;
   homeHref: string;
   languagePaths: Record<SiteLocale, string>;
+  languageOptions?: readonly LanguageOption[];
+  currentLanguage?: string;
 }
 
 // 저작권 문구는 언어와 관계없이 영어로 둔다.
@@ -21,7 +23,13 @@ const linkClassName =
   "inline-flex min-h-11 items-center text-small text-foreground transition-colors outline-none hover:text-link focus-visible:ring-3 focus-visible:ring-ring/60 rounded-xs";
 
 // 공용 푸터: 브랜드(글자 로고·슬로건)·문의 열 + 아래 줄에 언어 목록과 저작권. 구분선 없이 여백으로 나눈다. 빌드 연도를 표시한다.
-const SiteFooter = ({ locale, homeHref, languagePaths }: SiteFooterProps) => {
+const SiteFooter = ({
+  locale,
+  homeHref,
+  languagePaths,
+  languageOptions,
+  currentLanguage,
+}: SiteFooterProps) => {
   const labels = footerLabels[locale];
   const year = new Date().getFullYear();
 
@@ -81,6 +89,8 @@ const SiteFooter = ({ locale, homeHref, languagePaths }: SiteFooterProps) => {
               locale={locale}
               label={labels.language}
               paths={languagePaths}
+              options={languageOptions}
+              current={currentLanguage}
             />
           </div>
         </div>

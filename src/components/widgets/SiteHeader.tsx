@@ -13,7 +13,7 @@ import {
 } from "@/constants/site";
 import { cn } from "@/lib/utils";
 import type { NavigationItem } from "@/types/navigation";
-import type { SiteLocale } from "@/types/site";
+import type { LanguageOption, SiteLocale } from "@/types/site";
 
 interface SiteHeaderProps {
   homeHref: string;
@@ -21,6 +21,8 @@ interface SiteHeaderProps {
   languagePaths: Record<SiteLocale, string>;
   navigation?: readonly NavigationItem[];
   navigationLabel?: string;
+  languageOptions?: readonly LanguageOption[];
+  currentLanguage?: string;
 }
 
 // 메뉴가 있으면 좁은 화면에서 언어 전환을 MobileMenu 안의 목록으로 옮긴다.
@@ -30,6 +32,8 @@ const SiteHeader = ({
   languagePaths,
   navigation = [],
   navigationLabel = "",
+  languageOptions,
+  currentLanguage,
 }: SiteHeaderProps) => {
   const hasNavigation = navigation.length > 0;
 
@@ -47,6 +51,8 @@ const SiteHeader = ({
               locale={locale}
               label={languageSwitcherLabels[locale]}
               paths={languagePaths}
+              options={languageOptions}
+              current={currentLanguage}
             />
           </div>
           <ThemeToggle locale={locale} />

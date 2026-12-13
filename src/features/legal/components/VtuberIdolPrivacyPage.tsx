@@ -18,7 +18,7 @@ import {
   vtuberIdolExtraSections,
 } from "@/features/legal/constants/vtuber-idol-privacy-extra";
 import {
-  vtuberIdolLanguageLinks,
+  vtuberIdolLanguageOptions,
   type VtuberIdolLocale,
 } from "@/features/legal/constants/vtuber-idol-privacy-locales";
 import type { PrivacyLocale } from "@/features/legal/types/privacy-policy";
@@ -192,23 +192,7 @@ const VtuberIdolPrivacyPage = ({
       contentLang={locale}
       fontClassName={fontClassName}
       localePaths={vtuberIdolPrivacyLocalePaths}
-      headerExtra={
-        <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-1 text-small">
-          {vtuberIdolLanguageLinks.map((link) => (
-            <li key={link.locale}>
-              <a
-                href={link.path}
-                lang={link.locale}
-                hrefLang={link.locale}
-                aria-current={link.locale === locale ? "page" : undefined}
-                className="inline-flex min-h-11 items-center text-muted-foreground underline-offset-4 hover:text-foreground aria-[current=page]:font-semibold aria-[current=page]:text-foreground"
-              >
-                {link.label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      }
+      languageOptions={vtuberIdolLanguageOptions}
       appName={vtuberIdolPrivacyPolicies[chrome].appName}
       businessName={businessInfo.name}
       effectiveDate={vtuberIdolPrivacyPolicies[chrome].effectiveDate}

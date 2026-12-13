@@ -7,16 +7,35 @@ import { ChevronDown } from "lucide-react";
 import Button from "@/components/atoms/Button";
 import { localeDetails, siteLocales } from "@/constants/site";
 import { cn } from "@/lib/utils";
-import type { SiteLocale } from "@/types/site";
+import type { LanguageOption, SiteLocale } from "@/types/site";
 
 interface LanguageMenuProps {
   locale: SiteLocale;
   label: string;
   paths: Record<SiteLocale, string>;
+  /** Replaces the site languages, for a page offered in more languages. */
+  options?: readonly LanguageOption[];
+  current?: string;
 }
 
+const toOptions = (paths: Record<SiteLocale, string>): LanguageOption[] =>
+  siteLocales.map((code) => ({
+    code,
+    label: localeDetails[code].label,
+    shortLabel: localeDetails[code].shortLabel,
+    path: paths[code],
+  }));
+
 // 헤더용 언어 선택. 메뉴와 같은 글자 스타일로 현재 언어 이름을 보여 주고, 펼친 목록의 현재 언어는 굵고 밝은 글자로 표시한다.
-const LanguageMenu = ({ locale, label, paths }: LanguageMenuProps) => {
+const LanguageMenu = ({
+  locale,
+  label,
+  paths,
+  options,
+  current = locale,
+}: LanguageMenuProps) => {
+  const items = options ?? toOptions(paths);
+  const selected = items.find((item) => item.code === current) ?? items[0];
   const [isOpen, setIsOpen] = useState(false);
   const panelId = useId();
   const rootRef = useRef<HTMLDivElement>(null);
@@ -58,10 +77,10 @@ const LanguageMenu = ({ locale, label, paths }: LanguageMenuProps) => {
         className="h-11 gap-1 px-3 font-medium text-muted-foreground hover:bg-transparent hover:text-foreground aria-expanded:text-foreground"
         aria-expanded={isOpen}
         aria-controls={panelId}
-        aria-label={`${label}: ${localeDetails[locale].label}`}
+        aria-label={`${label}: ${selected.label}`}
         onClick={() => setIsOpen((open) => !open)}
       >
-        <span lang={locale}>{localeDetails[locale].label}</span>
+        <span lang={selected.code}>{selected.label}</span>
         <ChevronDown
           aria-hidden="true"
           className={cn(
@@ -74,18 +93,18 @@ const LanguageMenu = ({ locale, label, paths }: LanguageMenuProps) => {
       <div
         id={panelId}
         hidden={!isOpen}
-        className="absolute top-full right-0 z-10 mt-2 w-44 rounded-lg bg-popover p-1.5 text-popover-foreground shadow-overlay"
+        className="absolute top-full right-0 z-10 mt-2 w-max min-w-44 rounded-lg bg-popover p-1.5 text-popover-foreground shadow-overlay"
       >
         <ul>
-          {siteLocales.map((item) => {
-            const isActive = item === locale;
+          {items.map((item) => {
+            const isActive = item.code === selected.code;
 
             return (
-              <li key={item}>
+              <li key={item.code}>
                 <Link
-                  href={paths[item]}
-                  hrefLang={item}
-                  lang={item}
+                  href={item.path}
+                  hrefLang={item.code}
+                  lang={item.code}
                   aria-current={isActive ? "page" : undefined}
                   onClick={() => setIsOpen(false)}
                   className={cn(
@@ -95,12 +114,12 @@ const LanguageMenu = ({ locale, label, paths }: LanguageMenuProps) => {
                       : "text-muted-foreground hover:text-foreground",
                   )}
                 >
-                  <span className="flex-1">{localeDetails[item].label}</span>
+                  <span className="flex-1">{item.label}</span>
                   <span
                     aria-hidden="true"
                     className="font-mono text-caption text-muted-foreground"
                   >
-                    {localeDetails[item].shortLabel}
+                    {item.shortLabel}
                   </span>
                 </Link>
               </li>
