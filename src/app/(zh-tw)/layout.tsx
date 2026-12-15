@@ -6,7 +6,7 @@ import {
 import SiteDocument from "@/components/widgets/SiteDocument";
 import "../globals.css";
 
-export default function VtuberIdolPolicyLayout({
+export default function ExtraLocaleLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;

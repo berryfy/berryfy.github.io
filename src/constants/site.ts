@@ -178,6 +178,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/vtuber-idol/privacy/",
     indexable: false,
   },
+  myDemonQueenPrivacy: {
+    paths: {
+      en: "/apps/my-demon-queen/privacy/",
+      ko: "/ko/apps/my-demon-queen/privacy/",
+      ja: "/ja/apps/my-demon-queen/privacy/",
+    },
+    englishAlias: "/en/apps/my-demon-queen/privacy/",
+    indexable: false,
+  },
   otterLogicPrivacy: {
     paths: {
       en: "/apps/otter-logic/privacy/",
