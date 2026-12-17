@@ -5,6 +5,11 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..", "out");
 const read = (path) => readFileSync(resolve(root, path), "utf8");
 const sitemap = read("sitemap.xml");
+assert.equal(
+  read("berryfy-sitemap.xml"),
+  sitemap,
+  "Search Console sitemap alias",
+);
 const pages = [
   "",
   "more-apps/",
