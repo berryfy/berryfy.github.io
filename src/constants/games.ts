@@ -1,3 +1,4 @@
+import { otterApp } from "./apps";
 import type { PublicLocale } from "@/types/site";
 import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
@@ -162,7 +163,60 @@ export const vtuber = {
     },
   },
 } as const;
-export const featuredGames = [lulu, queen, vtuber] as const;
+export const otter = {
+  id: "otter-logic",
+  paths: localizedRoutes.otterLogic.paths,
+  name: otterApp.copy.en.name,
+  iconPath: otterApp.iconPath,
+  storeUrl: otterApp.storeUrl,
+  trailerId: null,
+  prefix: "otter",
+  width: 1024,
+  height: 500,
+  image: (locale: PublicLocale) =>
+    `/images/games/otter-feature-${locale === "ko" || locale === "ja" ? locale : "en"}.webp`,
+  copy: {
+    ko: {
+      category: "논리 퍼즐 · Android",
+      tagline: "수달은 어느 잎에 앉을까요?",
+      description:
+        "돌에 적힌 숫자가 힌트예요. 연잎을 톡 눌러 수달을 놓고, 연못에 있는 모든 돌의 숫자를 맞춰 보세요.",
+      imageAlt: "숫자 2가 적힌 돌을 안고 연꽃 사이에 떠 있는 수달",
+    },
+    en: {
+      category: "Logic puzzle · Android",
+      tagline: "Which leaf is just right?",
+      description:
+        "Each numbered stone is a clue. Tap the lily pads to give every otter a seat and make all the numbers add up.",
+      imageAlt: "An otter floating among water lilies with a stone marked 2",
+    },
+    ja: {
+      category: "ロジックパズル · Android",
+      tagline: "カワウソはどの葉っぱに座る？",
+      description:
+        "石に書かれた数字がヒント。葉っぱをタップしてカワウソを座らせ、すべての石の数字とカワウソの数を合わせよう。",
+      imageAlt: "「2」と書かれた石を抱えて池に浮かぶカワウソ",
+    },
+    "zh-TW": {
+      category: "邏輯解謎 · Android",
+      tagline: "小水獺該坐在哪片葉子上？",
+      description:
+        "石頭上的數字就是線索。點一下睡蓮葉，讓小水獺坐上去，看看每顆石頭旁的水獺數量對不對。",
+      imageAlt: "小水獺抱著寫有數字 2 的石頭，漂在開滿睡蓮的池塘裡",
+    },
+    id: {
+      category: "Teka-teki logika · Android",
+      tagline: "Di daun mana si berang-berang harus duduk?",
+      description:
+        "Angka di setiap batu adalah petunjuk. Ketuk daun teratai untuk menempatkan berang-berang sampai jumlahnya cocok dengan angka di tiap batu.",
+      imageAlt:
+        "Seekor berang-berang mengapung di antara bunga teratai sambil memeluk batu bertuliskan angka 2",
+    },
+  },
+} as const;
+export const gameName = (game: FeaturedGame, locale: PublicLocale) =>
+  game.id === otter.id ? otterApp.copy[locale].name : game.name;
+export const featuredGames = [lulu, queen, vtuber, otter] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
 export const comingSoon = {
   "zh-TW": "即將在 Google Play 上架",

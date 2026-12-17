@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import type { FeaturedGame } from "@/constants/games";
+import { gameName, type FeaturedGame } from "@/constants/games";
 import { siteConfig } from "@/constants/site";
 import { getGameCopy } from "@/features/game-detail/constants/content";
 import { createSocialMetadata } from "@/lib/social-metadata";
@@ -8,7 +8,7 @@ export const createGameMetadata = (
   game: FeaturedGame,
   locale: PublicLocale,
 ): Metadata => {
-  const title = `${game.name} | ${siteConfig.name}`;
+  const title = `${gameName(game, locale)} | ${siteConfig.name}`;
   const description = getGameCopy(game, locale).intro;
   return {
     metadataBase: new URL(siteConfig.url),

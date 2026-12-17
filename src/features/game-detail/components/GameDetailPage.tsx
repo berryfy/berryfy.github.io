@@ -4,7 +4,7 @@ import Button from "@/components/atoms/Button";
 import GooglePlayBadge from "@/components/widgets/GooglePlayBadge";
 import SiteHeader from "@/components/widgets/SiteHeader";
 import SiteFooter from "@/components/widgets/SiteFooter";
-import { comingSoon, type FeaturedGame } from "@/constants/games";
+import { gameName, comingSoon, type FeaturedGame } from "@/constants/games";
 import { homeLocalePaths, mainContentId } from "@/constants/site";
 import GameTrailer from "@/features/game-detail/components/GameTrailer";
 import GameImageMotion from "@/features/game-detail/components/GameImageMotion";
@@ -24,7 +24,8 @@ const GameDetailPage = ({
 }) => {
   const copy = getGameCopy(game, locale);
   const englishScreens =
-    game.id === "lulus-potion-shop" && (locale === "zh-TW" || locale === "id");
+    (game.id === "lulus-potion-shop" || game.id === "otter-logic") &&
+    (locale === "zh-TW" || locale === "id");
   const screenshotLocale = englishScreens ? "en" : locale.toLowerCase();
   const action = game.storeUrl ? (
     <GooglePlayBadge
@@ -56,10 +57,10 @@ const GameDetailPage = ({
             {copy.eyebrow}
           </p>
           <p
-            lang="en"
+            lang={game.id === "otter-logic" ? locale : "en"}
             className="mt-4 font-display text-title-md font-extrabold"
           >
-            {game.name}
+            {gameName(game, locale)}
           </p>
           <h1 className="mt-5 max-w-prose font-display text-display-lg font-extrabold tracking-[-0.04em] text-pretty">
             {copy.title}

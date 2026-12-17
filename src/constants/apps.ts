@@ -33,6 +33,45 @@ const googlePlayBaseUrl = "https://play.google.com/store/apps/details?id=";
 export const berryfyGooglePlayUrl =
   "https://play.google.com/store/apps/developer?id=berryfy";
 
+export const otterApp = {
+  packageName: "com.berryfy.otterlogic",
+  group: "game",
+  iconPath: "/images/apps/otter-logic-pond.webp",
+  storeUrl: `${googlePlayBaseUrl}com.berryfy.otterlogic`,
+  copy: {
+    en: {
+      name: "Otter Logic",
+      category: "Logic puzzle",
+      description:
+        "Use the clues on the numbered stones to find a leaf for each otter across 100 puzzles.",
+    },
+    ko: {
+      name: "수달 자리 퍼즐",
+      category: "논리 퍼즐",
+      description:
+        "돌에 적힌 숫자를 보고 수달이 앉을 잎을 찾아보세요. 총 100개의 퍼즐이 기다려요.",
+    },
+    ja: {
+      name: "カワウソロジック",
+      category: "ロジックパズル",
+      description:
+        "石に書かれた数字をヒントに、カワウソが座る葉っぱを見つけよう。全100問に挑戦！",
+    },
+    "zh-TW": {
+      name: "Otter Logic",
+      category: "邏輯解謎",
+      description:
+        "看石頭上的數字，找出每隻水獺該坐在哪片葉子上。一起挑戰 100 道謎題吧！",
+    },
+    id: {
+      name: "Otter Logic",
+      category: "Teka-teki logika",
+      description:
+        "Ikuti petunjuk angka di bebatuan untuk menemukan daun tempat duduk tiap berang-berang. Ada 100 teka-teki untuk dipecahkan!",
+    },
+  },
+} as const satisfies PublishedApp;
+
 // Google Play에 공개된 berryfy 앱 목록. 홈·다른 앱 페이지가 함께 쓰는 단일 출처다.
 export const publishedApps = [
   {
@@ -391,44 +430,7 @@ export const publishedApps = [
       },
     },
   },
-  {
-    packageName: "com.berryfy.otterlogic",
-    group: "game",
-    iconPath: "/images/apps/otter-logic-pond.webp",
-    storeUrl: `${googlePlayBaseUrl}com.berryfy.otterlogic`,
-    copy: {
-      en: {
-        name: "Otter Logic",
-        category: "Logic puzzle",
-        description:
-          "Use the clues on the numbered stones to find a leaf for each otter across 100 puzzles.",
-      },
-      ko: {
-        name: "수달 자리 퍼즐",
-        category: "논리 퍼즐",
-        description:
-          "돌에 적힌 숫자를 보고 수달이 앉을 잎을 찾아보세요. 총 100개의 퍼즐이 기다려요.",
-      },
-      ja: {
-        name: "カワウソロジック",
-        category: "ロジックパズル",
-        description:
-          "石に書かれた数字をヒントに、カワウソが座る葉っぱを見つけよう。全100問に挑戦！",
-      },
-      "zh-TW": {
-        name: "Otter Logic",
-        category: "邏輯解謎",
-        description:
-          "看石頭上的數字，找出每隻水獺該坐在哪片葉子上。一起挑戰 100 道謎題吧！",
-      },
-      id: {
-        name: "Otter Logic",
-        category: "Teka-teki logika",
-        description:
-          "Ikuti petunjuk angka di bebatuan untuk menemukan daun tempat duduk tiap berang-berang. Ada 100 teka-teki untuk dipecahkan!",
-      },
-    },
-  },
+  otterApp,
   {
     packageName: "com.berryfy.zombiecare",
     group: "game",

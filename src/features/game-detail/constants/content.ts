@@ -1,3 +1,4 @@
+import { otterCopy } from "./otter";
 import { vtuberCopy } from "./vtuber";
 import type { FeaturedGame } from "@/constants/games";
 import type { PublicLocale } from "@/types/site";
@@ -391,9 +392,11 @@ const queenCopy = {
     tryOn: "着せ替えてみる",
   },
 } as const;
+const details = {
+  "my-demon-queen": queenCopy,
+  "lulus-potion-shop": gameDetailCopy,
+  "vtuber-idol": vtuberCopy,
+  "otter-logic": otterCopy,
+} as const;
 export const getGameCopy = (game: FeaturedGame, locale: PublicLocale) =>
-  game.id === "vtuber-idol"
-    ? vtuberCopy[locale]
-    : game.id === "my-demon-queen"
-      ? queenCopy[locale]
-      : gameDetailCopy[locale];
+  details[game.id][locale];

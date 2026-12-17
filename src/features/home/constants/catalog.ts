@@ -1,5 +1,5 @@
 import { publishedApps } from "@/constants/apps";
-import { comingSoon, featuredGames } from "@/constants/games";
+import { gameName, comingSoon, featuredGames } from "@/constants/games";
 import { googlePlayUrlForLocale } from "@/lib/google-play-url";
 import type { AppGroup } from "@/types/app";
 import type { PublicLocale } from "@/types/site";
@@ -35,7 +35,7 @@ export function productsFor(group: AppGroup, locale: PublicLocale): Product[] {
   if (group !== "game") return apps;
   return [
     ...featuredGames.map((game) => ({
-      name: game.name,
+      name: gameName(game, locale),
       iconPath: game.iconPath,
       category: game.storeUrl ? game.copy[locale].category : comingSoon[locale],
       href: game.paths[locale],
