@@ -1,4 +1,4 @@
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 export type AppGroup = "game" | "tool" | "fandom";
 
@@ -14,5 +14,5 @@ export interface PublishedApp {
   group: AppGroup;
   iconPath: string;
   storeUrl: string;
-  copy: Record<SiteLocale, PublishedAppCopy>;
+  copy: Record<PublicLocale, PublishedAppCopy>;
 }

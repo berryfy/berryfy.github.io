@@ -1,5 +1,18 @@
 import type { PublishedApp } from "@/types/app";
 
+const fanTranslations = (name: string, artist: string) => ({
+  "zh-TW": {
+    name,
+    category: "K-POP 追星",
+    description: `看 ${artist} 的影片和照片，把最愛的片段收藏起來，隨時重溫。`,
+  },
+  id: {
+    name,
+    category: "Fandom K-pop",
+    description: `Nikmati video dan foto ${artist}, lalu simpan momen favoritmu agar mudah ditemukan lagi.`,
+  },
+});
+
 const googlePlayBaseUrl = "https://play.google.com/store/apps/details?id=";
 
 export const berryfyGooglePlayUrl =
@@ -13,6 +26,7 @@ export const publishedApps = [
     iconPath: "/images/apps/atiny-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.ateez_stan`,
     copy: {
+      ...fanTranslations("ATINY Stan", "ATEEZ"),
       en: {
         name: "ATINY Stan",
         category: "K-POP fandom",
@@ -39,6 +53,7 @@ export const publishedApps = [
     iconPath: "/images/apps/bawige-stan.webp",
     storeUrl: `${googlePlayBaseUrl}me.bluemib.qwer_hub`,
     copy: {
+      ...fanTranslations("BAWIGE Stan", "QWER"),
       en: {
         name: "BAWIGE Stan",
         category: "K-POP fandom",
@@ -65,6 +80,7 @@ export const publishedApps = [
     iconPath: "/images/apps/blink-stan.webp",
     storeUrl: `${googlePlayBaseUrl}me.bluemiv.blackpink_stan`,
     copy: {
+      ...fanTranslations("BLINK Stan", "BLACKPINK"),
       en: {
         name: "BLINK Stan",
         category: "K-POP fandom",
@@ -91,6 +107,7 @@ export const publishedApps = [
     iconPath: "/images/apps/carat-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.seventeen_stan`,
     copy: {
+      ...fanTranslations("CARAT Stan", "SEVENTEEN"),
       en: {
         name: "CARAT Stan",
         category: "K-POP fandom",
@@ -117,6 +134,7 @@ export const publishedApps = [
     iconPath: "/images/apps/engene-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.enhypen_stan`,
     copy: {
+      ...fanTranslations("ENGENE Stan", "ENHYPEN"),
       en: {
         name: "ENGENE Stan",
         category: "K-POP fandom",
@@ -143,6 +161,7 @@ export const publishedApps = [
     iconPath: "/images/apps/eyecons-stan.webp",
     storeUrl: `${googlePlayBaseUrl}me.bluemiv.katseye_stan`,
     copy: {
+      ...fanTranslations("EYECONS Stan", "KATSEYE"),
       en: {
         name: "EYECONS Stan",
         category: "K-POP fandom",
@@ -169,6 +188,7 @@ export const publishedApps = [
     iconPath: "/images/apps/fearnot-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.bluemiv.le_sserafim_stan`,
     copy: {
+      ...fanTranslations("FEARNOT Stan", "LE SSERAFIM"),
       en: {
         name: "FEARNOT Stan",
         category: "K-POP fandom",
@@ -195,6 +215,7 @@ export const publishedApps = [
     iconPath: "/images/apps/gllit-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.illit_tube`,
     copy: {
+      ...fanTranslations("GLLIT Stan", "ILLIT"),
       en: {
         name: "GLLIT Stan",
         category: "K-POP fandom",
@@ -221,6 +242,7 @@ export const publishedApps = [
     iconPath: "/images/apps/midzy-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.itzy_tube`,
     copy: {
+      ...fanTranslations("MIDZY Stan", "ITZY"),
       en: {
         name: "MIDZY Stan",
         category: "K-POP fandom",
@@ -247,6 +269,7 @@ export const publishedApps = [
     iconPath: "/images/apps/moa-stan.webp",
     storeUrl: `${googlePlayBaseUrl}me.bluemiv.txt_stan`,
     copy: {
+      ...fanTranslations("MOA Stan", "TXT"),
       en: {
         name: "MOA Stan",
         category: "K-POP fandom",
@@ -273,6 +296,7 @@ export const publishedApps = [
     iconPath: "/images/apps/monstiez-stan.webp",
     storeUrl: `${googlePlayBaseUrl}me.bluemiv.babymonster_stan`,
     copy: {
+      ...fanTranslations("MONSTIEZ Stan", "BABYMONSTER"),
       en: {
         name: "MONSTIEZ Stan",
         category: "K-POP fandom",
@@ -299,6 +323,7 @@ export const publishedApps = [
     iconPath: "/images/apps/my-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.aespa_stan`,
     copy: {
+      ...fanTranslations("MY Stan", "aespa"),
       en: {
         name: "MY Stan",
         category: "K-POP fandom",
@@ -325,6 +350,7 @@ export const publishedApps = [
     iconPath: "/images/apps/neverland-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.gidle_stan`,
     copy: {
+      ...fanTranslations("NEVERLAND Stan", "i-dle"),
       en: {
         name: "NEVERLAND Stan",
         category: "K-POP fandom",
@@ -351,6 +377,7 @@ export const publishedApps = [
     iconPath: "/images/apps/nswer-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.nmixx_tube`,
     copy: {
+      ...fanTranslations("NSWER Stan", "NMIXX"),
       en: {
         name: "NSWER Stan",
         category: "K-POP fandom",
@@ -377,6 +404,7 @@ export const publishedApps = [
     iconPath: "/images/apps/once-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.bluemiv.flutter_twice_stan`,
     copy: {
+      ...fanTranslations("ONCE Stan", "TWICE"),
       en: {
         name: "ONCE Stan",
         category: "K-POP fandom",
@@ -403,6 +431,7 @@ export const publishedApps = [
     iconPath: "/images/apps/ourii-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.artms_stan`,
     copy: {
+      ...fanTranslations("OURII Stan", "ARTMS"),
       en: {
         name: "OURII Stan",
         category: "K-POP fandom",
@@ -429,6 +458,7 @@ export const publishedApps = [
     iconPath: "/images/apps/s2u-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.hearts2hearts_stan`,
     copy: {
+      ...fanTranslations("S2U Stan", "Hearts2Hearts"),
       en: {
         name: "S2U Stan",
         category: "K-POP fandom",
@@ -455,6 +485,7 @@ export const publishedApps = [
     iconPath: "/images/apps/stay-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.stray_kids_stan`,
     copy: {
+      ...fanTranslations("STAY Stan", "Stray Kids"),
       en: {
         name: "STAY Stan",
         category: "K-POP fandom",
@@ -481,6 +512,7 @@ export const publishedApps = [
     iconPath: "/images/apps/swith-stan.webp",
     storeUrl: `${googlePlayBaseUrl}com.bluemiv.stayc_stan`,
     copy: {
+      ...fanTranslations("SWITH Stan", "STAYC"),
       en: {
         name: "SWITH Stan",
         category: "K-POP fandom",
@@ -507,6 +539,17 @@ export const publishedApps = [
     iconPath: "/images/apps/pomodoro-flow.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.pomodoro_flow`,
     copy: {
+      "zh-TW": {
+        name: "Pomodoro Flow",
+        category: "生產力",
+        description: "安排專注和休息時間，看看自己每天專心了多久。",
+      },
+      id: {
+        name: "Pomodoro Flow",
+        category: "Produktivitas",
+        description:
+          "Atur waktu fokus dan istirahat, lalu pantau perkembanganmu lewat statistik.",
+      },
       en: {
         name: "Pomodoro Flow",
         category: "Productivity",
@@ -533,6 +576,17 @@ export const publishedApps = [
     iconPath: "/images/apps/lottocat645.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.lottocat645`,
     copy: {
+      "zh-TW": {
+        name: "Lottocat645",
+        category: "樂透工具",
+        description: "產生樂透號碼、掃描 QR Code 對獎，還能查看歷期開獎統計。",
+      },
+      id: {
+        name: "Lottocat645",
+        category: "Alat bantu lotre",
+        description:
+          "Buat kombinasi angka, pindai kode QR untuk mengecek hasil, dan lihat statistik undian.",
+      },
       en: {
         name: "Lottocat645",
         category: "Lottery utility",
@@ -559,6 +613,17 @@ export const publishedApps = [
     iconPath: "/images/apps/potion-sort-quest.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.potion_sort_quest`,
     copy: {
+      "zh-TW": {
+        name: "Lulu’s Potion Shop",
+        category: "益智遊戲",
+        description: "把藥水按顏色分好，完成訂單，和露露店裡的熟客聊聊天。",
+      },
+      id: {
+        name: "Lulu’s Potion Shop",
+        category: "Teka-teki",
+        description:
+          "Kelompokkan ramuan berdasarkan warna, penuhi pesanan, dan kenali pelanggan tetap di toko Lulu.",
+      },
       en: {
         name: "Lulu’s Potion Shop",
         category: "Puzzle",
@@ -585,6 +650,18 @@ export const publishedApps = [
     iconPath: "/images/apps/pixel-blur.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.pixel_blur`,
     copy: {
+      "zh-TW": {
+        name: "Pixel Blur",
+        category: "相片編輯",
+        description:
+          "用馬賽克或模糊效果遮住人臉、車牌和私人資訊，離線也能編輯。",
+      },
+      id: {
+        name: "Pixel Blur",
+        category: "Edit foto",
+        description:
+          "Samarkan wajah, pelat nomor, dan informasi pribadi dengan efek mosaik atau buram tanpa koneksi internet.",
+      },
       en: {
         name: "Pixel Blur",
         category: "Photo editing",
@@ -611,6 +688,17 @@ export const publishedApps = [
     iconPath: "/images/apps/musepiece.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.musepiece`,
     copy: {
+      "zh-TW": {
+        name: "MusePiece: Anime Jigsaw",
+        category: "拼圖遊戲",
+        description: "離線也能玩動漫拼圖，把拼好的作品一張張收進藝廊。",
+      },
+      id: {
+        name: "MusePiece: Anime Jigsaw",
+        category: "Teka-teki",
+        description:
+          "Susun puzzle gambar anime tanpa koneksi internet dan kumpulkan hasilnya di galeri.",
+      },
       en: {
         name: "MusePiece: Anime Jigsaw",
         category: "Puzzle",
@@ -637,6 +725,17 @@ export const publishedApps = [
     iconPath: "/images/apps/easy-dots.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.easy_dots`,
     copy: {
+      "zh-TW": {
+        name: "Easy Dots",
+        category: "藝術與設計",
+        description: "用圖層、自訂色盤和簡單的繪圖工具，畫出自己的像素作品。",
+      },
+      id: {
+        name: "Easy Dots",
+        category: "Seni dan desain",
+        description:
+          "Buat karya seni piksel dengan alat gambar yang mudah dipakai, lapisan, dan palet warna buatanmu sendiri.",
+      },
       en: {
         name: "Easy Dots",
         category: "Art & design",
