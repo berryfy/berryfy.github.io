@@ -16,5 +16,17 @@
     "source": "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png",
     "source_sha256": "f72611e2df8e88204009fd896d05d5e8e83c77009c63943bbffa169559934849",
     "webp_sha256": "1fbbb0788e690a46ee0aab7f322645bc1119206c94421b2ca32296c7d7235405"
+  },
+  {
+    "file": "google-play-zh-tw.webp",
+    "source": "https://play.google.com/intl/en_us/badges/static/images/badges/zh-tw_badge_web_generic.png",
+    "source_sha256": "34685db3a09db09c58ba7d9018153c30cfba4e51f561026378090bf783394a55",
+    "webp_sha256": "26a169215e87ce2ce5c05cf6c165d3a3f6d08b1231c908d5d92adf44dea71791"
+  },
+  {
+    "file": "google-play-id.webp",
+    "source": "https://play.google.com/intl/en_us/badges/static/images/badges/id_badge_web_generic.png",
+    "source_sha256": "ba1ecee1a911f961527348a7dabd3a12a7cf2c2802c9898ba41fc77608c570dd",
+    "webp_sha256": "514437b2cb9bcc3cc06142abdcc20b8837af89505919cb43126fb6a089b30f35"
   }
 ]

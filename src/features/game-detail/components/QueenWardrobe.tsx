@@ -39,7 +39,7 @@ const QueenWardrobe = ({
             {outfits.map((item, i) => (
               <button
                 type="button"
-                key={item.id}
+                key={item.key}
                 aria-label={item[locale].name}
                 aria-pressed={i === selected}
                 title={item[locale].name}
@@ -47,7 +47,7 @@ const QueenWardrobe = ({
                 className="min-h-[44px] min-w-[44px] cursor-pointer rounded-md bg-popover transition-transform outline-none hover:bg-background focus-visible:ring-3 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-card aria-pressed:ring-2 aria-pressed:ring-foreground motion-safe:hover:-translate-y-1 motion-reduce:transition-none"
               >
                 <Image
-                  src={`/images/games/queen-${item.id}-thumb.webp`}
+                  src={`/images/games/queen-${item.key}-thumb.webp`}
                   width={180}
                   height={180}
                   alt=""
@@ -73,8 +73,8 @@ const QueenWardrobe = ({
           />
           {outfits.map((item, i) => (
             <Image
-              key={item.id}
-              src={`/images/games/queen-${item.id}.webp`}
+              key={item.key}
+              src={`/images/games/queen-${item.key}.webp`}
               fill
               sizes="(min-width: 768px) 448px, 95vw"
               alt={i === selected ? item[locale].name : ""}
