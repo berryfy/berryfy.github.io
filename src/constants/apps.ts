@@ -41,33 +41,33 @@ export const zombieApp = {
   copy: {
     en: {
       name: "Get Well Soon, Zombies!",
-      category: "Strategy defense",
+      category: "Tower defense",
       description:
-        "Place saints on a 4×4 grid and upgrade their powers to cure wave after wave of zombies.",
+        "Pick three saints and place them on a 4×4 board to cure the waves of zombies heading for your village.",
     },
     ko: {
       name: "좀비님 치료받으세요",
       category: "전략 디펜스",
       description:
-        "4×4 칸에 성녀를 배치하고 강화해 밀려오는 좀비들을 정화하세요.",
+        "성녀 세 명을 골라 4×4 전투판에 배치하고, 마을로 몰려오는 좀비를 정화하세요.",
     },
     ja: {
       name: "ゾンビさん、お大事に！",
       category: "戦略ディフェンス",
       description:
-        "4×4の盤面に聖女を配置して強化し、次々と押し寄せるゾンビを浄化しよう！",
+        "聖女3人でチームを組み、4×4マスの盤面に配置して、村に押し寄せるゾンビたちを浄化しよう！",
     },
     "zh-TW": {
       name: "Get Well Soon, Zombies!",
       category: "策略塔防",
       description:
-        "在 4×4 的棋盤上安排聖女站位，提升她們的能力，淨化一波波湧來的殭屍。",
+        "選出三位聖女，在 4×4 的棋盤上安排站位，淨化一波波湧向村莊的殭屍。",
     },
     id: {
       name: "Get Well Soon, Zombies!",
       category: "Strategi pertahanan",
       description:
-        "Atur posisi para santa di papan 4×4 dan tingkatkan kekuatan mereka untuk menyembuhkan zombi yang terus berdatangan.",
+        "Pilih tiga santa dan atur posisi mereka di papan 4×4 untuk menyembuhkan zombi yang berdatangan ke desa.",
     },
   },
 } as const satisfies PublishedApp;

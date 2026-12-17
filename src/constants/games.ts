@@ -229,38 +229,38 @@ export const zombie = {
   copy: {
     ko: {
       category: "전략 디펜스 · Android",
-      tagline: "좀비가 몰려와요. 성녀님, 치료 부탁해요!",
+      tagline: "오늘의 환자는 좀비예요!",
       description:
-        "성녀 세 명을 골라 4×4 전투판에 배치하세요. 길을 따라 몰려오는 좀비를 정화하며 여섯 지역의 90개 스테이지에 도전해 보세요.",
+        "성녀 세 명을 골라 마을을 지켜 주세요. 4×4 전투판에서 좀비들이 지나는 길목을 찾아 성녀를 배치하고, 밀려오는 좀비를 정화하세요.",
       imageAlt: "마을로 몰려오는 좀비에게 정화 마법을 쓰는 두 성녀",
     },
     en: {
       category: "Tower defense · Android",
-      tagline: "A wave of zombies is coming. Time to heal them!",
+      tagline: "The zombies need a cure. Your village needs a plan.",
       description:
-        "Pick three saints and place them on a 4×4 board. Cure waves of zombies across 90 stages in six regions.",
+        "Pick three saints to protect your village. Where you place them on the 4×4 board determines how many zombies they can reach as each wave rolls in.",
       imageAlt:
         "Two saints casting a spell on zombies at the edge of the village",
     },
     ja: {
       category: "タワーディフェンス · Android",
-      tagline: "ゾンビの行列？ 聖女の出番です！",
+      tagline: "今日の患者さんはゾンビです！",
       description:
-        "聖女を3人選んで、4×4マスの盤面に配置。道を進むゾンビたちを浄化しながら、6つの地域、全90ステージに挑もう。",
+        "聖女を3人選んだら、4×4マスの盤面のどこに配置する？　村に押し寄せるゾンビたちを道沿いで待ち構えて、次々と浄化しよう！",
       imageAlt: "村に迫るゾンビに浄化の魔法をかける2人の聖女",
     },
     "zh-TW": {
       category: "策略塔防 · Android",
-      tagline: "殭屍排好隊，輪到聖女看診了！",
+      tagline: "今天來看診的，竟然是殭屍！",
       description:
-        "選出三位聖女，在 4×4 的棋盤上安排站位，淨化一波波湧來的殭屍。六大區域、共 90 關等你挑戰！",
+        "挑三位聖女守護村莊。在 4×4 的棋盤上找好位置，趁殭屍沿著小路經過時，淨化牠們吧！",
       imageAlt: "兩位聖女施展魔法，淨化逼近村莊的殭屍",
     },
     id: {
       category: "Strategi pertahanan · Android",
-      tagline: "Zombi mengantre untuk disembuhkan!",
+      tagline: "Pasien hari ini? Para zombi!",
       description:
-        "Pilih tiga santa dan atur posisi mereka di papan 4×4. Sembuhkan zombi yang terus berdatangan di 90 level yang tersebar di enam wilayah.",
+        "Pilih tiga santa untuk menjaga desa. Atur posisi mereka di papan 4×4 agar bisa menyembuhkan sebanyak mungkin zombi yang lewat.",
       imageAlt:
         "Dua santa menggunakan sihir untuk menyembuhkan zombi di pinggir desa",
     },
