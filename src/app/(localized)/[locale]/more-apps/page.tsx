@@ -23,7 +23,11 @@ export async function generateMetadata({
     notFound();
   }
 
-  return createMoreAppsMetadata(locale);
+  const metadata = createMoreAppsMetadata(locale);
+  // Keep the English WebView alias usable without indexing a second copy.
+  return locale === "en"
+    ? { ...metadata, robots: { index: false, follow: true } }
+    : metadata;
 }
 
 export default async function Page({
