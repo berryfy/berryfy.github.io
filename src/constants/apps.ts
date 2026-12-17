@@ -43,31 +43,31 @@ export const otterApp = {
       name: "Otter Logic",
       category: "Logic puzzle",
       description:
-        "Use the clues on the numbered stones to find a leaf for each otter across 100 puzzles.",
+        "Find a lily pad for each otter in 100 logic puzzles you can play offline.",
     },
     ko: {
       name: "수달 자리 퍼즐",
       category: "논리 퍼즐",
       description:
-        "돌에 적힌 숫자를 보고 수달이 앉을 잎을 찾아보세요. 총 100개의 퍼즐이 기다려요.",
+        "돌에 적힌 숫자를 보고 수달이 앉을 연잎을 찾아보세요. 100개 스테이지를 오프라인에서도 즐길 수 있어요.",
     },
     ja: {
       name: "カワウソロジック",
       category: "ロジックパズル",
       description:
-        "石に書かれた数字をヒントに、カワウソが座る葉っぱを見つけよう。全100問に挑戦！",
+        "石に書かれた数字をヒントに、カワウソの居場所を見つけよう。オフラインで遊べる全100問のロジックパズル。",
     },
     "zh-TW": {
       name: "Otter Logic",
       category: "邏輯解謎",
       description:
-        "看石頭上的數字，找出每隻水獺該坐在哪片葉子上。一起挑戰 100 道謎題吧！",
+        "看石頭上的數字，幫每隻小水獺找個位子。共 100 關，離線也能玩！",
     },
     id: {
       name: "Otter Logic",
       category: "Teka-teki logika",
       description:
-        "Ikuti petunjuk angka di bebatuan untuk menemukan daun tempat duduk tiap berang-berang. Ada 100 teka-teki untuk dipecahkan!",
+        "Cari tempat duduk tiap berang-berang dengan mengikuti petunjuk angka pada batu. Mainkan 100 level tanpa internet.",
     },
   },
 } as const satisfies PublishedApp;

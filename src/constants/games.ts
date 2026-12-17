@@ -178,37 +178,37 @@ export const otter = {
   copy: {
     ko: {
       category: "논리 퍼즐 · Android",
-      tagline: "수달은 어느 잎에 앉을까요?",
+      tagline: "수달은 어느 연잎에 앉을까요?",
       description:
-        "돌에 적힌 숫자가 힌트예요. 연잎을 톡 눌러 수달을 놓고, 연못에 있는 모든 돌의 숫자를 맞춰 보세요.",
+        "돌에 적힌 숫자는 바로 옆에 앉을 수달의 수예요. 연잎을 톡 눌러 한 마리씩 앉혀 보세요.",
       imageAlt: "숫자 2가 적힌 돌을 안고 연꽃 사이에 떠 있는 수달",
     },
     en: {
       category: "Logic puzzle · Android",
-      tagline: "Which leaf is just right?",
+      tagline: "Where should the next otter sit?",
       description:
-        "Each numbered stone is a clue. Tap the lily pads to give every otter a seat and make all the numbers add up.",
+        "The number on each stone tells you how many otters belong next to it. Tap a lily pad to give an otter a seat.",
       imageAlt: "An otter floating among water lilies with a stone marked 2",
     },
     ja: {
       category: "ロジックパズル · Android",
-      tagline: "カワウソはどの葉っぱに座る？",
+      tagline: "カワウソをどの葉っぱに座らせる？",
       description:
-        "石に書かれた数字がヒント。葉っぱをタップしてカワウソを座らせ、すべての石の数字とカワウソの数を合わせよう。",
+        "石の上下左右に、数字と同じ数のカワウソを置こう。葉っぱをタップすると、そこにカワウソがちょこんと座るよ。",
       imageAlt: "「2」と書かれた石を抱えて池に浮かぶカワウソ",
     },
     "zh-TW": {
       category: "邏輯解謎 · Android",
       tagline: "小水獺該坐在哪片葉子上？",
       description:
-        "石頭上的數字就是線索。點一下睡蓮葉，讓小水獺坐上去，看看每顆石頭旁的水獺數量對不對。",
+        "石頭上的數字告訴你，旁邊要坐幾隻水獺。點一下葉子，讓小水獺坐上去吧！",
       imageAlt: "小水獺抱著寫有數字 2 的石頭，漂在開滿睡蓮的池塘裡",
     },
     id: {
       category: "Teka-teki logika · Android",
-      tagline: "Di daun mana si berang-berang harus duduk?",
+      tagline: "Si berang-berang duduk di mana, ya?",
       description:
-        "Angka di setiap batu adalah petunjuk. Ketuk daun teratai untuk menempatkan berang-berang sampai jumlahnya cocok dengan angka di tiap batu.",
+        "Angka pada batu menunjukkan berapa ekor berang-berang yang harus duduk di sekelilingnya. Ketuk daun teratai untuk memilih tempat duduk mereka.",
       imageAlt:
         "Seekor berang-berang mengapung di antara bunga teratai sambil memeluk batu bertuliskan angka 2",
     },
