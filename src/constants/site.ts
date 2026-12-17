@@ -205,6 +205,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/my-demon-queen/privacy/",
     indexable: false,
   },
+  musePiecePrivacy: {
+    paths: {
+      en: "/apps/musepiece/privacy/",
+      ko: "/ko/apps/musepiece/privacy/",
+      ja: "/ja/apps/musepiece/privacy/",
+    },
+    englishAlias: "/en/apps/musepiece/privacy/",
+    indexable: false,
+  },
   otterLogicPrivacy: {
     paths: {
       en: "/apps/otter-logic/privacy/",
