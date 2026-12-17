@@ -29,7 +29,7 @@ const GameTrailer = ({ videoId, locale, copy }: GameTrailerProps) => (
         <ArrowUpRight aria-hidden="true" />
       </Button>
     </div>
-    <div className="mt-10 aspect-video min-h-50 overflow-hidden rounded-xl bg-card">
+    <div className="mt-10 aspect-video min-h-50 w-full overflow-hidden rounded-xl bg-card">
       <iframe
         src={`https://www.youtube-nocookie.com/embed/${videoId}?playsinline=1&rel=0&hl=${locale}`}
         title={copy.playerTitle}

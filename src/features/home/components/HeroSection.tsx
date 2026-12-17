@@ -17,7 +17,7 @@ const HeroSection = ({ description }: HeroSectionProps) => (
       <h1
         id="hero-title"
         lang="en"
-        className="font-display text-display-xl font-extrabold tracking-[-0.05em]"
+        className="font-display text-display-lg font-extrabold tracking-[-0.05em] min-[350px]:text-display-xl"
       >
         <span className="block whitespace-nowrap">{sloganLead}</span>
         <span className="block whitespace-nowrap">{sloganTail}</span>
