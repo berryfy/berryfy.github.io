@@ -110,3 +110,48 @@ console.log(
   appCount,
   "apps per locale",
 );
+
+// The HTML verification token is not a page. Every other document outside
+// the sitemap must explicitly opt out of indexing.
+const urls = read("sitemap.txt").trim().split("\n");
+assert.deepEqual(
+  urls,
+  Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), (m) => m[1]),
+);
+const indexable = new Set(
+  urls.map((url) => new URL(url).pathname.slice(1) + "index.html"),
+);
+assert.equal(indexable.size, pages.length * codes.size);
+const titles = new Set();
+let excluded = 0;
+for (const path of readdirSync(root, { recursive: true })) {
+  if (!path.endsWith(".html") || /^google[a-f0-9]+\.html$/.test(path)) continue;
+  const head = read(path).split("</head>")[0];
+  const noindex = /<meta name="robots" content="[^"]*noindex/.test(head);
+  assert.equal(noindex, !indexable.has(path), path + " indexing");
+  if (noindex) {
+    excluded++;
+    continue;
+  }
+  const title = head.match(/<title>([^<]+)<\/title>/)?.[1];
+  assert(title && !titles.has(title), path + " unique title");
+  titles.add(title);
+  assert.match(head, /<meta name="description" content="[^"]+"/, path);
+  if (path.includes("games/")) {
+    const json = read(path).match(
+      /<script type="application\/ld\+json">([^<]+)<\/script>/,
+    );
+    assert(json, path + " JSON-LD");
+    const graph = JSON.parse(json[1])["@graph"];
+    assert.equal(
+      graph.find((x) => x["@type"] === "VideoGame").url,
+      origin + path.slice(0, -10),
+    );
+    assert.equal(
+      graph.find((x) => x["@type"] === "BreadcrumbList").itemListElement.length,
+      2,
+    );
+  }
+}
+assert.equal(titles.size, indexable.size);
+console.log("PASS", titles.size, "unique titles,", excluded, "noindex pages");
