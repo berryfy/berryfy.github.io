@@ -229,38 +229,38 @@ export const zombie = {
   copy: {
     ko: {
       category: "전략 디펜스 · Android",
-      tagline: "오늘의 환자는 좀비예요!",
+      tagline: "좀비가 된 이웃을 구해 주세요!",
       description:
-        "성녀 세 명을 골라 마을을 지켜 주세요. 4×4 전투판에서 좀비들이 지나는 길목을 찾아 성녀를 배치하고, 밀려오는 좀비를 정화하세요.",
+        "아바돈의 저주로 마을 사람들이 좀비가 됐어요. 세 명의 성녀와 함께 좀비를 정화하고 마을을 지키는 전략 디펜스 게임이에요.",
       imageAlt: "마을로 몰려오는 좀비에게 정화 마법을 쓰는 두 성녀",
     },
     en: {
       category: "Tower defense · Android",
-      tagline: "The zombies need a cure. Your village needs a plan.",
+      tagline: "The zombies are your neighbors.",
       description:
-        "Pick three saints to protect your village. Where you place them on the 4×4 board determines how many zombies they can reach as each wave rolls in.",
+        "A curse has turned the villagers into zombies. Lead a squad of three saints in a tower defense game where every zombie you cure is someone you came to save.",
       imageAlt:
         "Two saints casting a spell on zombies at the edge of the village",
     },
     ja: {
       category: "タワーディフェンス · Android",
-      tagline: "今日の患者さんはゾンビです！",
+      tagline: "ゾンビになった村人たちを救おう！",
       description:
-        "聖女を3人選んだら、4×4マスの盤面のどこに配置する？　村に押し寄せるゾンビたちを道沿いで待ち構えて、次々と浄化しよう！",
+        "魔王の呪いで、村のみんながゾンビに！ 聖女3人でチームを組み、4×4マスの盤面でゾンビを浄化するタワーディフェンスゲームです。",
       imageAlt: "村に迫るゾンビに浄化の魔法をかける2人の聖女",
     },
     "zh-TW": {
       category: "策略塔防 · Android",
-      tagline: "今天來看診的，竟然是殭屍！",
+      tagline: "變成殭屍的，竟然是熟悉的鄰居！",
       description:
-        "挑三位聖女守護村莊。在 4×4 的棋盤上找好位置，趁殭屍沿著小路經過時，淨化牠們吧！",
+        "村民中了詛咒，全都變成了殭屍。這是一款策略塔防遊戲，由你挑選三位聖女，在 4×4 的棋盤上施展淨化魔法，救回村民。",
       imageAlt: "兩位聖女施展魔法，淨化逼近村莊的殭屍",
     },
     id: {
       category: "Strategi pertahanan · Android",
-      tagline: "Pasien hari ini? Para zombi!",
+      tagline: "Para zombi itu ternyata tetanggamu!",
       description:
-        "Pilih tiga santa untuk menjaga desa. Atur posisi mereka di papan 4×4 agar bisa menyembuhkan sebanyak mungkin zombi yang lewat.",
+        "Kutukan telah mengubah penduduk desa menjadi zombi. Pimpin tiga santa untuk menyembuhkan mereka dalam game tower defense dengan papan 4×4.",
       imageAlt:
         "Dua santa menggunakan sihir untuk menyembuhkan zombi di pinggir desa",
     },
