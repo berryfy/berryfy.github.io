@@ -12,6 +12,14 @@ export const localizedRoutes = {
     paths: { en: "/", ko: "/ko/", ja: "/ja/" },
     indexable: true,
   },
+  myDemonQueen: {
+    paths: {
+      en: "/games/my-demon-queen/",
+      ko: "/ko/games/my-demon-queen/",
+      ja: "/ja/games/my-demon-queen/",
+    },
+    indexable: true,
+  },
   lulusPotionShop: {
     paths: {
       en: "/games/lulus-potion-shop/",
@@ -295,6 +303,9 @@ export const siteConfig = {
   defaultLocale: "en" satisfies SiteLocale,
   routes: {
     home: localizedRoutes.home.paths.en,
+    myDemonQueen: localizedRoutes.myDemonQueen.paths.en,
+    myDemonQueenKo: localizedRoutes.myDemonQueen.paths.ko,
+    myDemonQueenJa: localizedRoutes.myDemonQueen.paths.ja,
     lulusPotionShop: localizedRoutes.lulusPotionShop.paths.en,
     lulusPotionShopKo: localizedRoutes.lulusPotionShop.paths.ko,
     lulusPotionShopJa: localizedRoutes.lulusPotionShop.paths.ja,

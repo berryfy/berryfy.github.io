@@ -9,14 +9,15 @@ interface SocialMetadataOptions {
   path: string;
   title: string;
   description: string;
+  image?: { url: string; width: number; height: number; alt: string };
 }
 
-// 모든 페이지가 같은 공유 미리보기(OG·X 카드)를 갖도록 하는 공통 metadata 조각.
 export function createSocialMetadata({
   locale,
   path,
   title,
   description,
+  image,
 }: SocialMetadataOptions): Pick<Metadata, "openGraph" | "twitter"> {
   return {
     openGraph: {
@@ -27,7 +28,7 @@ export function createSocialMetadata({
       title,
       description,
       images: [
-        {
+        image ?? {
           url: siteAssets.socialPreview,
           width: 1200,
           height: 630,
@@ -39,7 +40,7 @@ export function createSocialMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [siteAssets.socialPreview],
+      images: [image?.url ?? siteAssets.socialPreview],
     },
   };
 }

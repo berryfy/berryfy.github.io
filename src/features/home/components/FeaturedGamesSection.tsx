@@ -4,7 +4,7 @@ import Link from "next/link";
 
 import Button from "@/components/atoms/Button";
 import GooglePlayBadge from "@/components/widgets/GooglePlayBadge";
-import { featuredGames } from "@/constants/games";
+import { featuredGames, comingSoon } from "@/constants/games";
 import { featuredGamesCopy } from "@/features/home/constants/featured-games";
 import type { SiteLocale } from "@/types/site";
 
@@ -12,7 +12,11 @@ const FeaturedGamesSection = ({ locale }: { locale: SiteLocale }) => {
   const copy = featuredGamesCopy[locale];
 
   return (
-    <section aria-labelledby="featured-games-title" className="pb-12 sm:pb-20">
+    <section
+      id="games"
+      aria-labelledby="featured-games-title"
+      className="scroll-mt-24 pb-12 sm:pb-20"
+    >
       <div className="mx-auto max-w-page px-4 sm:px-8">
         <p className="font-mono text-caption text-muted-foreground">
           {copy.label}
@@ -37,7 +41,7 @@ const FeaturedGamesSection = ({ locale }: { locale: SiteLocale }) => {
                   aria-label={`${game.name} — ${copy.action}`}
                 >
                   <Image
-                    src={game.image}
+                    src={game.image(locale)}
                     width={game.width}
                     height={game.height}
                     alt={content.imageAlt}
@@ -74,11 +78,17 @@ const FeaturedGamesSection = ({ locale }: { locale: SiteLocale }) => {
                         className="transition-transform duration-200 motion-safe:group-hover:translate-x-1 motion-reduce:transition-none"
                       />
                     </Button>
-                    <GooglePlayBadge
-                      href={game.storeUrl}
-                      locale={locale}
-                      label="Google Play"
-                    />
+                    {game.storeUrl ? (
+                      <GooglePlayBadge
+                        href={game.storeUrl}
+                        locale={locale}
+                        label="Google Play"
+                      />
+                    ) : (
+                      <span className="text-small text-muted-foreground">
+                        {comingSoon[locale]}
+                      </span>
+                    )}
                   </div>
                 </div>
               </article>

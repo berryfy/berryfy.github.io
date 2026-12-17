@@ -4,36 +4,50 @@ import Button from "@/components/atoms/Button";
 import GooglePlayBadge from "@/components/widgets/GooglePlayBadge";
 import SiteHeader from "@/components/widgets/SiteHeader";
 import SiteFooter from "@/components/widgets/SiteFooter";
-import { featuredGames } from "@/constants/games";
-import {
-  gameLocalePaths,
-  homeLocalePaths,
-  mainContentId,
-} from "@/constants/site";
+import { comingSoon, type FeaturedGame } from "@/constants/games";
+import { homeLocalePaths, mainContentId } from "@/constants/site";
 import GameTrailer from "@/features/game-detail/components/GameTrailer";
 import GameImageMotion from "@/features/game-detail/components/GameImageMotion";
-import { gameDetailCopy } from "@/features/game-detail/constants/content";
+import QueenWardrobe from "@/features/game-detail/components/QueenWardrobe";
+import {
+  backLabels,
+  getGameCopy,
+} from "@/features/game-detail/constants/content";
 import type { SiteLocale } from "@/types/site";
 
-const GameDetailPage = ({ locale }: { locale: SiteLocale }) => {
-  const game = featuredGames[0];
-  const copy = gameDetailCopy[locale];
+const GameDetailPage = ({
+  game,
+  locale,
+}: {
+  game: FeaturedGame;
+  locale: SiteLocale;
+}) => {
+  const copy = getGameCopy(game, locale);
+  const action = game.storeUrl ? (
+    <GooglePlayBadge
+      href={game.storeUrl}
+      locale={locale}
+      label={copy.download}
+    />
+  ) : (
+    <p className="text-body font-semibold">{comingSoon[locale]}</p>
+  );
   return (
     <>
       <SiteHeader
         locale={locale}
         homeHref={homeLocalePaths[locale]}
-        languagePaths={gameLocalePaths}
+        languagePaths={game.paths}
       />
       <main id={mainContentId}>
         <section className="mx-auto max-w-page px-4 pt-12 pb-20 sm:px-8 sm:pt-20 sm:pb-28">
           <Button
-            href={homeLocalePaths[locale] + "#products"}
+            href={homeLocalePaths[locale] + "#games"}
             variant="ghost"
             className="-ml-5"
           >
             <ArrowLeft aria-hidden="true" />
-            {copy.back}
+            {backLabels[locale]}
           </Button>
           <p className="mt-12 font-mono text-caption text-muted-foreground">
             {copy.eyebrow}
@@ -50,16 +64,13 @@ const GameDetailPage = ({ locale }: { locale: SiteLocale }) => {
           <p className="mt-6 max-w-prose text-body-lg text-pretty text-muted-foreground">
             {copy.intro}
           </p>
-          <div className="mt-6">
-            <GooglePlayBadge
-              href={game.storeUrl}
-              locale={locale}
-              label={copy.download}
-            />
+          <div className="mt-6 flex flex-wrap items-center gap-4">
+            {"tryOn" in copy && <Button href="#wardrobe">{copy.tryOn}</Button>}
+            {action}
           </div>
           <GameImageMotion variant="hero">
             <Image
-              src={game.image}
+              src={game.image(locale)}
               alt={game.copy[locale].imageAlt}
               width={game.width}
               height={game.height}
@@ -69,11 +80,20 @@ const GameDetailPage = ({ locale }: { locale: SiteLocale }) => {
             />
           </GameImageMotion>
         </section>
-        <GameTrailer
-          videoId={game.trailerId}
-          locale={locale}
-          copy={copy.trailer}
-        />
+        {game.trailerId && "trailer" in copy && (
+          <GameTrailer
+            videoId={game.trailerId}
+            locale={locale}
+            copy={copy.trailer}
+          />
+        )}
+        {"wardrobe" in copy && (
+          <QueenWardrobe
+            locale={locale}
+            title={copy.wardrobe}
+            hint={copy.hint}
+          />
+        )}
         <section
           className="mx-auto max-w-page px-4 py-12 sm:px-8 sm:py-20"
           aria-labelledby="game-features-title"
@@ -89,7 +109,7 @@ const GameDetailPage = ({ locale }: { locale: SiteLocale }) => {
               <article key={feature.image}>
                 <GameImageMotion variant="screenshot" delay={index * 100}>
                   <Image
-                    src={`/images/games/lulu-${feature.image}-${locale}.webp`}
+                    src={`/images/games/${game.prefix}-${feature.image}-${locale}.webp`}
                     width={640}
                     height={1138}
                     alt={feature.alt}
@@ -115,20 +135,14 @@ const GameDetailPage = ({ locale }: { locale: SiteLocale }) => {
             <p className="mt-4 text-body-lg text-muted-foreground">
               {copy.closingText}
             </p>
-            <div className="mt-6">
-              <GooglePlayBadge
-                href={game.storeUrl}
-                locale={locale}
-                label={copy.download}
-              />
-            </div>
+            <div className="mt-6">{action}</div>
           </div>
         </section>
       </main>
       <SiteFooter
         locale={locale}
         homeHref={homeLocalePaths[locale]}
-        languagePaths={gameLocalePaths}
+        languagePaths={game.paths}
       />
     </>
   );

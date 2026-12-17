@@ -1,6 +1,12 @@
-export const gameDetailCopy = {
+import type { FeaturedGame } from "@/constants/games";
+import type { SiteLocale } from "@/types/site";
+export const backLabels = {
+  en: "All apps and games",
+  ko: "앱과 게임 둘러보기",
+  ja: "アプリとゲームを見る",
+};
+const gameDetailCopy = {
   en: {
-    back: "All apps and games",
     trailer: {
       title: "Take a look inside the shop.",
       playerTitle: "Lulu’s Potion Shop trailer",
@@ -39,7 +45,6 @@ export const gameDetailCopy = {
     closingText: "Join Lulu and Mochi for a day at the shop.",
   },
   ko: {
-    back: "앱과 게임 둘러보기",
     trailer: {
       title: "영상으로 먼저 만나보세요.",
       playerTitle: "루루의 포션 가게 소개 영상",
@@ -78,7 +83,6 @@ export const gameDetailCopy = {
     closingText: "루루와 모치가 있는 작은 가게로 놀러 오세요.",
   },
   ja: {
-    back: "アプリとゲームを見る",
     trailer: {
       title: "まずは動画で、お店の様子を。",
       playerTitle: "Lulu’s Potion Shop 紹介動画",
@@ -92,9 +96,9 @@ export const gameDetailCopy = {
     galleryTitle: "今日はどんなお客さんが来るかな？",
     features: [
       {
-        title: "同じ色を集めて、注文を完成",
+        title: "色をそろえて注文に応えよう",
         description:
-          "瓶から瓶へポーションを移して、同じ色を集めましょう。新しいお客さんとともに、封印された瓶や隠された色、呪いの瓶も登場します。",
+          "ポーションを別の瓶に移して、色ごとに分けましょう。お客さんが増えると、封印された瓶や中身の色が見えない瓶、呪いの瓶も登場します。",
         image: "puzzle",
         alt: "ポーションの色をそろえるパズルのプレイ画面",
       },
@@ -117,3 +121,119 @@ export const gameDetailCopy = {
     closingText: "ルルとモチのいる、小さなお店に遊びに来ませんか。",
   },
 } as const;
+
+const queenCopy = {
+  ko: {
+    eyebrow: "펫과 함께하는 방치형 클리커",
+    title: "우리 집에 마왕님이 이사 왔어요.",
+    intro:
+      "“오늘 회의는 소파에서 한다!” 세상을 정복하겠다던 마왕님은 벌써 우리 집이 편한가 봐요. 세계 정복은 잠깐 미뤄 두고, 꼬마 슬라임부터 키워 볼까요?",
+    galleryTitle: "마왕님은 오늘 뭐 하세요?",
+    features: [
+      {
+        image: "04",
+        title: "마왕님을 톡 건드려 보세요",
+        description:
+          "장난을 치다가도 불쑥 손하트를 날려 줘요. 톡톡 두드려 피버 게이지를 채우면 한 번에 마력이 두 배씩 쌓여요.",
+        alt: "마력을 모으는 동안 손하트를 보내는 딸기 파티시에 차림의 마왕님",
+      },
+      {
+        image: "06",
+        title: "슬라임도 어엿한 마왕군",
+        description:
+          "10단계 보스를 쓰러뜨리면 슬라임에게도 동료가 생겨요. 임프부터 달고양이까지 펫은 모두 15종이에요. 잠시 자리를 비워도 펫들이 전투를 이어 가요.",
+        alt: "500단계 보스를 상대로 자동 전투 중인 펫들",
+      },
+      {
+        image: "08",
+        title: "오늘은 푸딩 카페 메이드",
+        description:
+          "30단계를 깨면 메이드복을 받아요. 의상 40벌과 배경 20종을 마음대로 조합해 보세요. 달빛 발코니엔 어떤 옷이 어울릴까요?",
+        alt: "보유한 의상을 골라 입을 수 있는 옷장 화면",
+      },
+    ],
+    download: "Google Play에서 우리 집 마왕님 받기",
+    closing: "마왕님과 함께할 준비 되셨나요?",
+    closingText:
+      "안드로이드에서 무료로 만나요. 게임에 광고가 나오며, 원하는 경우 아이템을 구매할 수 있어요.",
+    wardrobe: "오늘은 뭘 입을까?",
+    hint: "옷을 골라 보세요. 마왕님이 뭐라고 할까요?",
+    tryOn: "의상 입혀 보기",
+  },
+  en: {
+    eyebrow: "An idle clicker with a tiny army of pets",
+    title: "The Demon Queen has moved in.",
+    intro:
+      "“Court’s on the couch today.” She came to conquer the world, but she’s already made herself at home. Her army? One little slime. That’s where you come in.",
+    galleryTitle: "A day with the Demon Queen",
+    features: [
+      {
+        image: "04",
+        title: "Tap for a little magic",
+        description:
+          "Each tap gathers mana. The queen might tease you or send a heart your way. Fill the Fever gauge to earn twice as much mana per tap.",
+        alt: "The queen in her pastry chef outfit making a heart as you collect mana",
+      },
+      {
+        image: "06",
+        title: "Even a slime can be a hero",
+        description:
+          "Your slime gets its first teammate when you beat the boss on stage 10. Recruit all 15 pets and let them finish the fight while you’re away.",
+        alt: "Pets battling the boss on stage 500",
+      },
+      {
+        image: "08",
+        title: "Next stop, the pudding café",
+        description:
+          "Clear stage 30 to earn the Pudding Café Maid outfit. With 40 outfits and 20 backgrounds to mix and match, what will the queen wear for a night on the balcony?",
+        alt: "Choosing an outfit in the queen’s wardrobe",
+      },
+    ],
+    download: "Get My Demon Queen on Google Play",
+    closing: "Ready to meet your new roommate?",
+    closingText:
+      "My Demon Queen is free to play on Android with ads and optional in-app purchases.",
+    wardrobe: "What should I wear today?",
+    hint: "Pick an outfit and see what the queen has to say.",
+    tryOn: "Try on an outfit",
+  },
+  ja: {
+    eyebrow: "ペットを育てる放置系クリッカー",
+    title: "うちに魔王様がやってきた。",
+    intro:
+      "「今日はソファで会議だよ！」世界征服に来たはずの魔王様、すっかりくつろいでいるみたい。まずはスライムを一匹連れて、最初のボスに挑もう！",
+    galleryTitle: "魔王様の一日をのぞいてみよう。",
+    features: [
+      {
+        image: "04",
+        title: "魔王様をタップ！",
+        description:
+          "魔王様をタップすると、いたずらっぽく笑ったり、手でハートを作ってくれたり。フィーバー中はタップで手に入る魔力が2倍に！",
+        alt: "魔力を集めるとハートを作ってくれるパティシエ姿の魔王様",
+      },
+      {
+        image: "06",
+        title: "スライムだって魔王軍の一員",
+        description:
+          "ステージ10のボスを倒すと、インプが仲間に。ペットは全部で15種類。ゲームを閉じている間も、目の前の敵と戦い続けてくれるよ。",
+        alt: "ステージ500のボスに挑むペットたち",
+      },
+      {
+        image: "08",
+        title: "最初のごほうびはメイド服",
+        description:
+          "ステージ30をクリアすると、プリンカフェのメイド服が手に入るよ。衣装は40着、背景は20種類。月夜のバルコニーには何が似合うかな？",
+        alt: "クローゼットで魔王様の衣装を選ぶ画面",
+      },
+    ],
+    download: "Google Play でうちの魔王様をダウンロード",
+    closing: "魔王様との暮らし、始めてみる？",
+    closingText:
+      "うちの魔王様はAndroidで基本プレイ無料。広告と任意のアプリ内購入があります。",
+    wardrobe: "今日は何を着ようかな？",
+    hint: "衣装を選ぶと、魔王様のひとことが変わるよ。",
+    tryOn: "着せ替えてみる",
+  },
+} as const;
+export const getGameCopy = (game: FeaturedGame, locale: SiteLocale) =>
+  game.id === "my-demon-queen" ? queenCopy[locale] : gameDetailCopy[locale];

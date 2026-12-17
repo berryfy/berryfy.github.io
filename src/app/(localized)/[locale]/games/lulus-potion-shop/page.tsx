@@ -1,3 +1,4 @@
+import { lulu } from "@/constants/games";
 import { notFound } from "next/navigation";
 import GameDetailPage from "@/features/game-detail/components/GameDetailPage";
 import { createGameMetadata } from "@/features/game-detail/utils/metadata";
@@ -9,10 +10,10 @@ interface Props {
 }
 export async function generateMetadata({ params }: Props) {
   const { locale } = await params;
-  return isSiteLocale(locale) ? createGameMetadata(locale) : {};
+  return isSiteLocale(locale) ? createGameMetadata(lulu, locale) : {};
 }
 export default async function Page({ params }: Props) {
   const { locale } = await params;
   if (!isSiteLocale(locale) || locale === "en") notFound();
-  return <GameDetailPage locale={locale} />;
+  return <GameDetailPage game={lulu} locale={locale} />;
 }

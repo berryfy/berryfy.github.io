@@ -1,25 +1,34 @@
 import type { Metadata } from "next";
-import { featuredGames } from "@/constants/games";
-import { gameLocalePaths, siteConfig } from "@/constants/site";
-import { gameDetailCopy } from "@/features/game-detail/constants/content";
+import type { FeaturedGame } from "@/constants/games";
+import { siteConfig } from "@/constants/site";
+import { getGameCopy } from "@/features/game-detail/constants/content";
 import { createSocialMetadata } from "@/lib/social-metadata";
 import type { SiteLocale } from "@/types/site";
-export const createGameMetadata = (locale: SiteLocale): Metadata => {
-  const title = `${featuredGames[0].name} | ${siteConfig.name}`;
-  const description = gameDetailCopy[locale].intro;
+export const createGameMetadata = (
+  game: FeaturedGame,
+  locale: SiteLocale,
+): Metadata => {
+  const title = `${game.name} | ${siteConfig.name}`;
+  const description = getGameCopy(game, locale).intro;
   return {
     metadataBase: new URL(siteConfig.url),
     title: { absolute: title },
     description,
     alternates: {
-      canonical: gameLocalePaths[locale],
-      languages: { ...gameLocalePaths, "x-default": gameLocalePaths.en },
+      canonical: game.paths[locale],
+      languages: { ...game.paths, "x-default": game.paths.en },
     },
     ...createSocialMetadata({
       locale,
-      path: gameLocalePaths[locale],
+      path: game.paths[locale],
       title,
       description,
+      image: {
+        url: game.image(locale),
+        width: game.width,
+        height: game.height,
+        alt: game.copy[locale].imageAlt,
+      },
     }),
   };
 };
