@@ -1,6 +1,6 @@
 export const otterLogicPrivacy = {
   appName: "Otter Logic",
-  effectiveDate: "2026-12-09",
+  effectiveDate: "2026-12-17",
 } as const;
 
 export const otterLogicPrivacyKo = {

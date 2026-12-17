@@ -23,8 +23,8 @@ export const otterLogicPrivacyCopy = {
   ko: {
     intro: "이 방침은 게임과 게임 관련 이메일 문의에 적용됩니다.",
     local:
-      "회원가입 없이 플레이할 수 있습니다. 게임은 이어하기와 기록 표시를 위해 열린 스테이지, 완료한 스테이지, 풀던 보드의 표시, 받은 별과 최고 기록, 가이드 확인 여부, 남은 힌트 수, 선택한 언어를 기기의 앱 저장 공간에 보관합니다. 앱은 이 기록을 운영자 또는 Google에 전송하지 않으며, 카메라·위치·연락처·사진 등 기기 권한을 요청하지 않습니다. Android 설정에서 앱 저장공간의 데이터를 삭제하거나 앱을 삭제하면 기기에 저장된 기록이 지워집니다.",
-    ads: "Android 버전은 하단 배너 광고와 선택형 보상 광고를 제공하기 위해 Google AdMob과 광고 개인정보 선택을 관리하는 Google UMP를 사용합니다. Google의 광고 SDK는 설정과 이용 환경에 따라 IP 주소(IP 기반 대략적 위치 포함), 앱 실행·탭·영상 시청 등 상호작용, 성능·진단 정보, 광고 ID·앱 세트 ID 등 기기 또는 계정 관련 식별자를 자동으로 수집·공유할 수 있습니다. Google은 이 정보를 광고 제공·측정, 분석, 부정행위 방지에 사용합니다.",
+      "회원가입 없이 플레이할 수 있습니다. 게임은 이어하기와 기록 표시를 위해 열린 스테이지, 완료한 스테이지, 풀던 보드의 표시, 받은 별과 최고 기록, 가이드 확인 여부, 남은 힌트 수, 선택한 언어를 기기의 앱 저장 공간에 보관합니다. 저장 파일과 각 칸의 표시는 전송하지 않으며, 카메라·위치·연락처·사진 등 기기 권한을 요청하지 않습니다. Android 설정에서 앱 저장공간의 데이터를 삭제하거나 앱을 삭제하면 기기에 저장된 기록이 지워집니다.",
+    ads: "Android에서 게임 난이도와 사용 흐름을 분석하고 오류를 수정하기 위해 Google Analytics for Firebase 및 Firebase Crashlytics를 사용합니다. 스테이지 번호·소요 시간·별 개수·조작 횟수·힌트 및 광고 이용, 언어, 앱 인스턴스 및 설치 식별자, 기기·앱 버전, 오류와 비정상 종료 로그가 Google에 전송됩니다. Android 버전은 하단 배너 광고와 선택형 보상 광고를 제공하기 위해 Google AdMob과 광고 개인정보 선택을 관리하는 Google UMP를 사용합니다. Google의 광고 SDK는 설정과 이용 환경에 따라 IP 주소(IP 기반 대략적 위치 포함), 앱 실행·탭·영상 시청 등 상호작용, 성능·진단 정보, 광고 ID·앱 세트 ID 등 기기 또는 계정 관련 식별자를 자동으로 수집·공유할 수 있습니다. Google은 이 정보를 광고 제공·측정, 분석, 부정행위 방지에 사용합니다.",
     transfer:
       "SDK 초기화, 개인정보 선택 확인, 광고 요청 및 이용 과정에서 해당 정보가 암호화된 네트워크 연결로 Google에 전송될 수 있습니다. Google은 미국을 포함한 여러 국가의 서버에서 정보를 처리할 수 있으며, 보유기간은 정보의 종류와 처리 목적에 따라 달라집니다. 세부 처리 기준과 문의 방법은 아래 Google 자료에서 확인할 수 있습니다.",
     choices:
@@ -39,8 +39,8 @@ export const otterLogicPrivacyCopy = {
   en: {
     intro: "This policy applies to the game and support emails about it.",
     local:
-      "You can play without an account. So you can resume play and see your records, the game keeps unlocked and completed stages, marks on the board you were solving, stars and best times, whether you saw the guide, remaining hints, and your chosen language in the app’s storage on your device. The app does not send these records to the operator or Google, and it does not request device permissions such as camera, location, contacts or photos. Clearing the app’s storage in Android Settings or uninstalling the app deletes the records stored on that device.",
-    ads: "The Android version uses Google AdMob for bottom banner ads and optional rewarded ads and Google UMP to manage ad privacy choices. Depending on settings and usage, Google's ad SDK can automatically collect and share IP addresses (including approximate location inferred from an IP address), interactions such as app launches, taps and video views, performance and diagnostic data, and device or account identifiers such as advertising IDs and app set IDs. Google uses this information for ad delivery and measurement, analytics, and fraud prevention.",
+      "You can play without an account. So you can resume play and see your records, the game keeps unlocked and completed stages, marks on the board you were solving, stars and best times, whether you saw the guide, remaining hints, and your chosen language in the app’s storage on your device. The app does not transmit save files or individual board positions, and it does not request device permissions such as camera, location, contacts or photos. Clearing the app’s storage in Android Settings or uninstalling the app deletes the records stored on that device.",
+    ads: "On Android, we use Google Analytics for Firebase and Firebase Crashlytics to understand difficulty and play patterns and fix errors. Stage numbers, duration, stars, action counts, hint and ad interactions, language, app instance and installation identifiers, device and app versions, errors and crash logs are sent to Google. The Android version uses Google AdMob for bottom banner ads and optional rewarded ads and Google UMP to manage ad privacy choices. Depending on settings and usage, Google's ad SDK can automatically collect and share IP addresses (including approximate location inferred from an IP address), interactions such as app launches, taps and video views, performance and diagnostic data, and device or account identifiers such as advertising IDs and app set IDs. Google uses this information for ad delivery and measurement, analytics, and fraud prevention.",
     transfer:
       "Information may be sent to Google over an encrypted network connection during SDK initialization, privacy-choice checks, ad requests and ad interactions. Google may process it on servers in several countries, including the United States. Retention varies with the type of information and the purpose of processing. Google's documents below explain its practices and how to contact Google.",
     choices:
@@ -56,8 +56,8 @@ export const otterLogicPrivacyCopy = {
     intro:
       "本方針は、ゲームとゲームに関するメールでのお問い合わせに適用されます。",
     local:
-      "アカウント登録なしでプレイできます。続きから遊び、記録を表示するために、解放・クリアしたステージ、解いている途中の盤面の印、獲得した星とベストタイム、ガイドの確認状況、残りのヒント数、選択した言語を端末のアプリ用ストレージに保存します。アプリはこれらの記録を運営者やGoogleに送信せず、カメラ・位置情報・連絡先・写真などの端末の権限を求めません。Androidの設定でアプリのストレージを消去するか、アプリを削除すると、その端末に保存した記録が削除されます。",
-    ads: "Android版では、画面下部のバナー広告と任意のリワード広告の配信にGoogle AdMobを、広告のプライバシー設定の管理にGoogle UMPを使用します。Googleの広告SDKは、設定や利用環境に応じて、IPアドレス（IPアドレスから推定されるおおよその位置を含む）、アプリの起動・タップ・動画視聴などの操作、パフォーマンス・診断情報、広告ID・アプリセットIDなどの端末またはアカウント関連の識別子を自動で収集・共有する場合があります。Googleは、広告の配信・測定、分析、不正防止にこれらの情報を使用します。",
+      "アカウント登録なしでプレイできます。続きから遊び、記録を表示するために、解放・クリアしたステージ、解いている途中の盤面の印、獲得した星とベストタイム、ガイドの確認状況、残りのヒント数、選択した言語を端末のアプリ用ストレージに保存します。セーブファイルや各マスの位置は送信せず、カメラ・位置情報・連絡先・写真などの端末の権限を求めません。Androidの設定でアプリのストレージを消去するか、アプリを削除すると、その端末に保存した記録が削除されます。",
+    ads: "Android版では難易度やプレイ状況の分析と不具合の修正にGoogle Analytics for FirebaseとFirebase Crashlyticsを使用します。ステージ番号、プレイ時間、星の数、操作回数、ヒントや広告の利用、言語、アプリインスタンスとインストールの識別子、端末とアプリのバージョン、エラーやクラッシュの記録をGoogleに送信します。Android版では、画面下部のバナー広告と任意のリワード広告の配信にGoogle AdMobを、広告のプライバシー設定の管理にGoogle UMPを使用します。Googleの広告SDKは、設定や利用環境に応じて、IPアドレス（IPアドレスから推定されるおおよその位置を含む）、アプリの起動・タップ・動画視聴などの操作、パフォーマンス・診断情報、広告ID・アプリセットIDなどの端末またはアカウント関連の識別子を自動で収集・共有する場合があります。Googleは、広告の配信・測定、分析、不正防止にこれらの情報を使用します。",
     transfer:
       "SDKの初期化、プライバシー設定の確認、広告のリクエストや利用時に、暗号化されたネットワーク接続を通じて情報がGoogleに送信される場合があります。Googleは米国を含む複数の国にあるサーバーで情報を処理する場合があり、保存期間は情報の種類や処理目的によって異なります。詳しい取り扱いや問い合わせ方法は、以下のGoogleの資料に記載されています。",
     choices:
@@ -88,7 +88,7 @@ export const otterLogicPolicySections = {
     summary: [
       "회원가입 없이 플레이합니다. 진행 상황과 기록은 기기에만 저장됩니다.",
       "이메일로 문의할 때 답변에 필요한 정보를 처리합니다.",
-      "Android의 배너 광고와 선택형 보상 광고에는 Google AdMob과 UMP가 사용됩니다.",
+      "Android에서는 Firebase로 이용 흐름과 오류를 분석합니다. Android의 배너 광고와 선택형 보상 광고에는 Google AdMob과 UMP가 사용됩니다.",
     ],
     emailData: {
       category: "이메일 문의",
@@ -123,7 +123,7 @@ export const otterLogicPolicySections = {
     summary: [
       "You can play without an account. Progress is stored on your device.",
       "If you email us, we process information needed to respond.",
-      "Android uses Google AdMob and UMP for banner ads and optional rewarded ads.",
+      "Android uses Firebase for gameplay analytics and crash reporting. Android uses Google AdMob and UMP for banner ads and optional rewarded ads.",
     ],
     emailData: {
       category: "Email support",
@@ -158,7 +158,7 @@ export const otterLogicPolicySections = {
     summary: [
       "アカウント登録なしで遊べます。進行状況は端末に保存されます。",
       "メールでのお問い合わせには、回答に必要な情報を取り扱います。",
-      "Android版ではバナー広告と任意のリワード広告にGoogle AdMobとUMPを使用します。",
+      "Android版ではFirebaseで利用状況やエラーを分析します。Android版ではバナー広告と任意のリワード広告にGoogle AdMobとUMPを使用します。",
     ],
     emailData: {
       category: "メールでのお問い合わせ",
