@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 
 import { siteAssets } from "@/constants/assets";
 import { localeDetails, siteConfig } from "@/constants/site";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface SocialMetadataOptions {
-  locale: SiteLocale;
+  locale: PublicLocale;
   path: string;
   title: string;
   description: string;

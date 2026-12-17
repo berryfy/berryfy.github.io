@@ -8,7 +8,7 @@ import type {
   PrivacyLocale,
   PrivacyPageCopy,
 } from "@/features/legal/types/privacy-policy";
-import type { LanguageOption } from "@/types/site";
+import type { PublicLocale, LanguageOption } from "@/types/site";
 
 interface PrivacyPolicyLayoutProps
   extends
@@ -21,7 +21,7 @@ interface PrivacyPolicyLayoutProps
   fontClassName: string;
   localePaths: Record<PrivacyLocale, string>;
   /** Content language when it differs from the site chrome locale. */
-  contentLang?: string;
+  contentLang?: PublicLocale;
   /** Languages for the header and footer menus when the page has more than the site's. */
   languageOptions?: readonly LanguageOption[];
   children: ReactNode;
@@ -47,8 +47,8 @@ const PrivacyPolicyLayout = ({
     className={`${fontClassName} min-h-screen bg-background font-sans text-foreground`}
   >
     <SiteHeader
-      homeHref={localeDetails[locale].path}
-      locale={locale}
+      homeHref={localeDetails[contentLang ?? locale].path}
+      locale={contentLang ?? locale}
       languagePaths={localePaths}
       languageOptions={languageOptions}
       currentLanguage={contentLang}
@@ -113,8 +113,8 @@ const PrivacyPolicyLayout = ({
     </main>
 
     <SiteFooter
-      locale={locale}
-      homeHref={localeDetails[locale].path}
+      locale={contentLang ?? locale}
+      homeHref={localeDetails[contentLang ?? locale].path}
       languagePaths={localePaths}
       languageOptions={languageOptions}
       currentLanguage={contentLang}

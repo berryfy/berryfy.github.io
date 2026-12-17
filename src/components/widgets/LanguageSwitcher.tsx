@@ -1,25 +1,17 @@
 import Link from "next/link";
 
-import { localeDetails, siteLocales } from "@/constants/site";
+import { languageOptionsFor } from "@/constants/site";
 import { cn } from "@/lib/utils";
-import type { LanguageOption, SiteLocale } from "@/types/site";
+import type { LanguageOption, LanguagePaths, PublicLocale } from "@/types/site";
 
 interface LanguageSwitcherProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   label: string;
-  paths: Record<SiteLocale, string>;
+  paths: LanguagePaths;
   /** Replaces the site languages, for a page offered in more languages. */
   options?: readonly LanguageOption[];
   current?: string;
 }
-
-const toOptions = (paths: Record<SiteLocale, string>): LanguageOption[] =>
-  siteLocales.map((code) => ({
-    code,
-    label: localeDetails[code].label,
-    shortLabel: localeDetails[code].shortLabel,
-    path: paths[code],
-  }));
 
 // 펼침 없이 보이는 언어 목록. 모바일 메뉴·푸터에서 쓴다. 현재 언어는 굵고 밝은 글자로 표시한다.
 const LanguageSwitcher = ({
@@ -31,7 +23,7 @@ const LanguageSwitcher = ({
 }: LanguageSwitcherProps) => (
   <nav aria-label={label}>
     <ul className="flex flex-wrap items-center gap-1">
-      {(options ?? toOptions(paths)).map((item) => {
+      {(options ?? languageOptionsFor(paths)).map((item) => {
         const isActive = item.code === current;
 
         return (

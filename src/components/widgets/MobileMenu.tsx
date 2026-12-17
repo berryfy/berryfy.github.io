@@ -7,16 +7,16 @@ import { Menu, X } from "lucide-react";
 import Button from "@/components/atoms/Button";
 import LanguageSwitcher from "@/components/widgets/LanguageSwitcher";
 import type { NavigationItem } from "@/types/navigation";
-import type { SiteLocale } from "@/types/site";
+import type { LanguagePaths, PublicLocale } from "@/types/site";
 
 interface MobileMenuProps {
   items: readonly NavigationItem[];
   navigationLabel: string;
   openLabel: string;
   closeLabel: string;
-  locale: SiteLocale;
+  locale: PublicLocale;
   languageLabel: string;
-  languagePaths: Record<SiteLocale, string>;
+  languagePaths: LanguagePaths;
 }
 
 // 좁은 화면용 메뉴. 헤더 아래 화면 전체를 덮고, 구분선 없이 큰 글자와 여백으로 메뉴와 언어 목록을 나눈다.

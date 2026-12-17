@@ -7,7 +7,7 @@ import {
   Noto_Sans_TC,
 } from "next/font/google";
 
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 const figtree = Figtree({
   variable: "--font-site-sans",
@@ -38,7 +38,7 @@ const notoSansJp = Noto_Sans_JP({
   fallback: ["Hiragino Kaku Gothic ProN", "Yu Gothic", "sans-serif"],
 });
 
-// VTuber Idol 방침의 대만 번체 페이지 전용 본문 글꼴.
+// 대만 번체 본문 글꼴.
 const notoSansTc = Noto_Sans_TC({
   variable: "--font-site-sans",
   weight: "variable",
@@ -54,9 +54,11 @@ const geistMono = Geist_Mono({
 
 export const siteFontVariables = {
   en: figtree.variable,
+  id: figtree.variable,
+  "zh-TW": notoSansTc.variable,
   ko: notoSansKr.variable,
   ja: notoSansJp.variable,
-} as const satisfies Record<SiteLocale, string>;
+} as const satisfies Record<PublicLocale, string>;
 
 export const monoFontVariable = geistMono.variable;
 export const displayFontVariable = gabarito.variable;

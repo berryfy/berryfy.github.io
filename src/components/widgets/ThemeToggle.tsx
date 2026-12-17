@@ -5,10 +5,10 @@ import { useTheme } from "next-themes";
 
 import Button from "@/components/atoms/Button";
 import { themeToggleLabels } from "@/constants/theme";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface ThemeToggleProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
 }
 
 const ThemeToggle = ({ locale }: ThemeToggleProps) => {

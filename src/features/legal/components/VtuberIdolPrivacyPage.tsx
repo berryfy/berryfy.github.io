@@ -35,7 +35,7 @@ const VtuberIdolPrivacyPage = ({
   locale,
   fontClassName,
 }: VtuberIdolPrivacyPageProps) => {
-  // Site chrome (header, footer) supports en·ko·ja; other languages use English chrome.
+  // Shared policy data uses the base language for these editions.
   const chrome: PrivacyLocale = isExtra(locale) ? "en" : locale;
   const copy = isExtra(locale)
     ? vtuberIdolExtraCopy[locale]

@@ -1,8 +1,8 @@
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 export function googlePlayUrlForLocale(
   storeUrl: string,
-  locale: SiteLocale,
+  locale: PublicLocale,
 ): string {
   const url = new URL(storeUrl);
   url.searchParams.set("hl", locale);

@@ -5,26 +5,18 @@ import { useEffect, useId, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 
 import Button from "@/components/atoms/Button";
-import { localeDetails, siteLocales } from "@/constants/site";
+import { languageOptionsFor } from "@/constants/site";
 import { cn } from "@/lib/utils";
-import type { LanguageOption, SiteLocale } from "@/types/site";
+import type { LanguageOption, LanguagePaths, PublicLocale } from "@/types/site";
 
 interface LanguageMenuProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   label: string;
-  paths: Record<SiteLocale, string>;
+  paths: LanguagePaths;
   /** Replaces the site languages, for a page offered in more languages. */
   options?: readonly LanguageOption[];
   current?: string;
 }
-
-const toOptions = (paths: Record<SiteLocale, string>): LanguageOption[] =>
-  siteLocales.map((code) => ({
-    code,
-    label: localeDetails[code].label,
-    shortLabel: localeDetails[code].shortLabel,
-    path: paths[code],
-  }));
 
 // 헤더용 언어 선택. 메뉴와 같은 글자 스타일로 현재 언어 이름을 보여 주고, 펼친 목록의 현재 언어는 굵고 밝은 글자로 표시한다.
 const LanguageMenu = ({
@@ -34,7 +26,7 @@ const LanguageMenu = ({
   options,
   current = locale,
 }: LanguageMenuProps) => {
-  const items = options ?? toOptions(paths);
+  const items = options ?? languageOptionsFor(paths);
   const selected = items.find((item) => item.code === current) ?? items[0];
   const [isOpen, setIsOpen] = useState(false);
   const panelId = useId();
@@ -80,7 +72,10 @@ const LanguageMenu = ({
         aria-label={`${label}: ${selected.label}`}
         onClick={() => setIsOpen((open) => !open)}
       >
-        <span lang={selected.code}>{selected.label}</span>
+        <span lang={selected.code} className="hidden sm:inline">
+          {selected.label}
+        </span>
+        <span className="sm:hidden">{selected.shortLabel}</span>
         <ChevronDown
           aria-hidden="true"
           className={cn(

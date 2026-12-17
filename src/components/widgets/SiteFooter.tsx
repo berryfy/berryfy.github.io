@@ -5,12 +5,12 @@ import Wordmark from "@/components/atoms/Wordmark";
 import LanguageSwitcher from "@/components/widgets/LanguageSwitcher";
 import { businessInfo } from "@/constants/business";
 import { footerContactId, footerLabels, siteSlogan } from "@/constants/site";
-import type { LanguageOption, SiteLocale } from "@/types/site";
+import type { LanguageOption, LanguagePaths, PublicLocale } from "@/types/site";
 
 interface SiteFooterProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   homeHref: string;
-  languagePaths: Record<SiteLocale, string>;
+  languagePaths: LanguagePaths;
   languageOptions?: readonly LanguageOption[];
   currentLanguage?: string;
 }

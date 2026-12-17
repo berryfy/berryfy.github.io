@@ -13,12 +13,12 @@ import {
 } from "@/constants/site";
 import { cn } from "@/lib/utils";
 import type { NavigationItem } from "@/types/navigation";
-import type { LanguageOption, SiteLocale } from "@/types/site";
+import type { LanguageOption, LanguagePaths, PublicLocale } from "@/types/site";
 
 interface SiteHeaderProps {
   homeHref: string;
-  locale: SiteLocale;
-  languagePaths: Record<SiteLocale, string>;
+  locale: PublicLocale;
+  languagePaths: LanguagePaths;
   navigation?: readonly NavigationItem[];
   navigationLabel?: string;
   languageOptions?: readonly LanguageOption[];

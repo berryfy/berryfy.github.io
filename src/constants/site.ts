@@ -1,7 +1,12 @@
-import type { SiteLocale } from "@/types/site";
+import type {
+  LanguagePaths,
+  PublicLocale,
+  SiteLocale,
+  LanguageOption,
+} from "@/types/site";
 
 interface LocalizedRoute {
-  paths: Record<SiteLocale, string>;
+  paths: LanguagePaths;
   englishAlias?: string;
   indexable: boolean;
 }
@@ -410,8 +415,14 @@ export const siteLocales = [
   "ja",
 ] as const satisfies readonly SiteLocale[];
 
+export const publicLocales = [
+  ...siteLocales,
+  "zh-TW",
+  "id",
+] as const satisfies readonly PublicLocale[];
+
 export const localeDetails: Record<
-  SiteLocale,
+  PublicLocale,
   {
     label: string;
     shortLabel: string;
@@ -419,6 +430,18 @@ export const localeDetails: Record<
     openGraphLocale: string;
   }
 > = {
+  "zh-TW": {
+    label: "繁體中文",
+    shortLabel: "繁中",
+    path: "/zh-tw/",
+    openGraphLocale: "zh_TW",
+  },
+  id: {
+    label: "Bahasa Indonesia",
+    shortLabel: "ID",
+    path: "/id/",
+    openGraphLocale: "id_ID",
+  },
   en: {
     label: "English",
     shortLabel: "EN",
@@ -439,6 +462,13 @@ export const localeDetails: Record<
   },
 };
 
+export const languageOptionsFor = (paths: LanguagePaths): LanguageOption[] =>
+  publicLocales.flatMap((code) => {
+    const path = paths[code];
+    const { label, shortLabel } = localeDetails[code];
+    return path ? [{ code, label, shortLabel, path }] : [];
+  });
+
 export const languageAlternates = {
   en: localeDetails.en.path,
   ko: localeDetails.ko.path,
@@ -452,7 +482,9 @@ export const homeLocalePaths: Record<SiteLocale, string> = {
   ja: localeDetails.ja.path,
 };
 
-export const languageSwitcherLabels: Record<SiteLocale, string> = {
+export const languageSwitcherLabels: Record<PublicLocale, string> = {
+  "zh-TW": "選擇語言",
+  id: "Pilih bahasa",
   en: "Choose language",
   ko: "언어 선택",
   ja: "言語を選択",
@@ -461,17 +493,22 @@ export const languageSwitcherLabels: Record<SiteLocale, string> = {
 // 브랜드 슬로건. 모든 언어에서 영어 원문 그대로 쓰고, 슬로건 안에는 브랜드 이름을 넣지 않는다.
 export const siteSlogan = "New often. Better always.";
 
-export const skipLinkLabels: Record<SiteLocale, string> = {
+export const skipLinkLabels: Record<PublicLocale, string> = {
+  "zh-TW": "跳至主要內容",
+  id: "Langsung ke konten",
   en: "Skip to content",
   ko: "본문으로 건너뛰기",
   ja: "本文へスキップ",
 };
 
-export const menuLabels: Record<SiteLocale, { open: string; close: string }> = {
-  en: { open: "Open menu", close: "Close menu" },
-  ko: { open: "메뉴 열기", close: "메뉴 닫기" },
-  ja: { open: "メニューを開く", close: "メニューを閉じる" },
-};
+export const menuLabels: Record<PublicLocale, { open: string; close: string }> =
+  {
+    "zh-TW": { open: "開啟選單", close: "關閉選單" },
+    id: { open: "Buka menu", close: "Tutup menu" },
+    en: { open: "Open menu", close: "Close menu" },
+    ko: { open: "메뉴 열기", close: "메뉴 닫기" },
+    ja: { open: "メニューを開く", close: "メニューを閉じる" },
+  };
 
 // 푸터 문의 영역 id. 헤더의 "문의" 메뉴가 여기로 이동한다.
 export const footerContactId = "contact";
@@ -480,9 +517,11 @@ export const footerContactId = "contact";
 export const mainContentId = "main";
 
 export const footerLabels: Record<
-  SiteLocale,
+  PublicLocale,
   { contact: string; language: string }
 > = {
+  "zh-TW": { contact: "聯絡我們", language: "語言" },
+  id: { contact: "Hubungi kami", language: "Bahasa" },
   en: {
     contact: "Contact",
     language: "Language",
