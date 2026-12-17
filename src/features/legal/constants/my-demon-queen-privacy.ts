@@ -1,6 +1,6 @@
 export const myDemonQueenPrivacy = {
   appName: "My Demon Queen",
-  effectiveDate: "2026-12-16",
+  effectiveDate: "2026-12-17",
 } as const;
 
 export const myDemonQueenPrivacyKo = {

@@ -68,7 +68,7 @@ export const myDemonQueenExtraCopy = {
       "無需註冊或登入即可遊玩。遊戲進度與設定只儲存在您的裝置上。",
       "為改善遊戲與處理錯誤，我們透過 Google Firebase 接收遊玩統計與錯誤發生位置。",
       "橫幅廣告、插頁式廣告與自選獎勵廣告使用 Google AdMob，廣告隱私選擇由 Google UMP 管理。",
-      "目前版本的商店只預覽商品與價格，不會進行任何現金付款。",
+      "可透過 Google Play 購買星星糖及永久商品。",
     ],
     purposes: [
       "提供收集魔力、強化魔王大人與寵物、攻略關卡、收集服裝與背景、每日簽到、任務、回歸獎勵等遊戲功能",
@@ -80,7 +80,7 @@ export const myDemonQueenExtraCopy = {
     local:
       "持有的魔力與星星糖、目前關卡與敵人體力、魔王大人的能力與寵物等級、代表寵物、持有與穿著中的服裝和背景、狂熱量表、加成與廣告等待時間、簽到與任務進度、累計點擊與強化次數、遊戲教學進度、遊玩天數與上次評價請求日，以及語言・特效・音效・背景音樂・語音設定，只保存在裝置的應用程式儲存空間中。應用程式不會將這些紀錄傳送到營運者的伺服器，營運者也無法查看或復原這些紀錄。",
     localDeletion:
-      "刪除應用程式或清除應用程式資料後，裝置上保存的進度將被刪除。為更換裝置所做的備份依您開啟的 Android 備份功能進行，並由您的 Google 帳戶依 Google 政策處理。",
+      "移除應用程式或清除資料會刪除遊戲進度和星星糖餘額。本應用程式不使用 Android 自動備份。",
     data: [
       {
         category: "遊玩統計（Firebase Analytics）",
@@ -102,13 +102,13 @@ export const myDemonQueenExtraCopy = {
       },
     ],
     permissions:
-      "應用程式只使用網路與網路狀態權限，用於廣告、統計與當機報告。廣告 SDK 另外宣告 Android 廣告 ID 權限。應用程式不會要求存取聯絡人、位置、相機、麥克風或相片。",
+      "廣告、統計和當機回報需要網路與網路狀態權限，購買商品需要 Google Play 結帳權限。廣告 SDK 另外宣告 Android 廣告 ID 權限。應用程式不會要求存取聯絡人、位置、相機、麥克風或相片。",
     thirdParty:
       "營運者不會出售所持有的個人資料，未經您同意也不會提供給第三方。但依法令要求時，可能在必要範圍內提供。Google 處理的資訊請見下方委託處理與境外傳輸項目。",
     review:
       "遊玩一段時間後，可能會顯示 Google Play 的應用程式內評價視窗。評價撰寫與帳戶資訊由 Google Play 處理，營運者不會收到您是否撰寫評價或您的帳戶資訊。",
     purchases:
-      "目前版本沒有現金付款功能。商店只預覽星星糖與永久通行證的價格，服裝與背景以遊戲中獲得的星星糖兌換。日後開始販售付費商品時，將使用 Google Play 結帳，並先修訂本政策。",
+      "Google Play 負責處理付款，應用程式不會收到卡號。為了驗證購買並避免重複發放，應用程式會在裝置上儲存購買權杖的雜湊值及發放紀錄。可使用相同的 Google Play 帳戶還原永久商品，但已發放的星星糖無法還原。為分析購買流程，我們會將商品編號、結帳結果、發放數量及還原結果傳送至 Firebase Analytics。",
     externalIntro:
       "應用程式使用下列 Google 服務。資訊透過加密連線傳送，並可能在美國等 Google 設有伺服器的國家處理。我們依韓國《個人資料保護法》等相關法令，在本政策中公開境外傳輸事項。",
     providerControl:
@@ -165,7 +165,7 @@ export const myDemonQueenExtraCopy = {
       "Kamu bisa bermain tanpa akun atau login. Progres game dan pengaturan hanya disimpan di perangkatmu.",
       "Kami menggunakan Google Firebase untuk menerima statistik permainan dan lokasi error guna memperbaiki game dan mengatasi masalah.",
       "Kami menggunakan Google AdMob untuk iklan banner, interstisial, dan iklan reward opsional, serta Google UMP untuk mengelola pilihan privasi iklan.",
-      "Toko di versi saat ini hanya menampilkan pratinjau item dan harga. Tidak ada pembayaran dengan uang sungguhan.",
+      "Kamu bisa membeli Permen Bintang dan item permanen melalui Google Play.",
     ],
     purposes: [
       "Menyediakan fitur game seperti mengumpulkan mana, meningkatkan Ratu dan pet, menaklukkan stage, mengoleksi kostum dan latar, hadiah harian, misi, dan hadiah kembali bermain",
@@ -177,7 +177,7 @@ export const myDemonQueenExtraCopy = {
     local:
       "Mana dan Permen Bintang, stage saat ini dan HP musuh, statistik Ratu dan level pet, pet favorit, kostum dan latar yang dimiliki dan dipakai, bar fever, waktu boost dan iklan, progres hadiah harian dan misi, total ketukan dan upgrade, progres panduan, jumlah hari bermain dan tanggal permintaan ulasan terakhir, serta pengaturan bahasa, efek, suara, musik, dan suara karakter hanya disimpan di penyimpanan aplikasi pada perangkatmu. Aplikasi tidak mengirim catatan ini ke server kami, dan kami tidak dapat melihat atau memulihkannya.",
     localDeletion:
-      "Menghapus aplikasi atau menghapus data aplikasi akan menghapus progres yang tersimpan di perangkatmu. Cadangan untuk pindah ke perangkat baru mengikuti fitur cadangan Android yang kamu aktifkan, dan diproses di Akun Google-mu sesuai kebijakan Google.",
+      "Menghapus aplikasi atau datanya akan menghapus progres dan saldo Permen Bintang. Pencadangan otomatis Android dinonaktifkan.",
     data: [
       {
         category: "Statistik permainan (Firebase Analytics)",
@@ -203,13 +203,13 @@ export const myDemonQueenExtraCopy = {
       },
     ],
     permissions:
-      "Aplikasi hanya menggunakan izin internet dan status jaringan untuk iklan, statistik, dan laporan error. SDK iklan juga mendeklarasikan izin ID iklan Android. Aplikasi tidak meminta akses ke kontak, lokasi, kamera, mikrofon, atau foto.",
+      "Aplikasi menggunakan izin internet dan status jaringan untuk iklan, analisis dan laporan error, serta izin penagihan Google Play untuk pembelian. SDK iklan juga mendeklarasikan izin ID iklan Android. Aplikasi tidak meminta akses ke kontak, lokasi, kamera, mikrofon, atau foto.",
     thirdParty:
       "Kami tidak menjual data pribadi yang kami simpan dan tidak memberikannya kepada pihak ketiga tanpa persetujuanmu, kecuali sejauh diperlukan jika diwajibkan oleh hukum. Informasi yang diproses Google dijelaskan pada bagian pemroses dan transfer internasional di bawah.",
     review:
       "Setelah bermain beberapa waktu, jendela ulasan dalam aplikasi Google Play dapat muncul. Ulasan dan informasi akun ditangani oleh Google Play, dan kami tidak menerima informasi apakah kamu menulis ulasan atau detail akunmu.",
     purchases:
-      "Versi saat ini tidak memiliki pembayaran dengan uang sungguhan. Toko hanya menampilkan pratinjau harga Permen Bintang dan tiket permanen, dan kostum serta latar ditukar dengan Permen Bintang yang didapat di dalam game. Jika kami mulai menjual item berbayar, kami akan menggunakan Google Play Billing dan memperbarui kebijakan ini terlebih dahulu.",
+      "Google Play memproses pembayaran. Aplikasi tidak menerima nomor kartu. Untuk memverifikasi pembelian dan mencegah pemberian ganda, aplikasi menyimpan hash token pembelian dan catatan pemberian item di perangkat. Item permanen bisa dipulihkan dengan akun Google Play yang sama, tetapi Permen Bintang yang sudah diterima tidak bisa dipulihkan. Untuk menganalisis proses pembelian, kami mengirim nomor produk, hasil pembayaran, jumlah item yang diberikan dan hasil pemulihan ke Firebase Analytics.",
     externalIntro:
       "Aplikasi menggunakan layanan Google di bawah ini. Informasi dikirim melalui koneksi terenkripsi dan dapat diproses di Amerika Serikat dan negara lain tempat Google memiliki server. Kami mengungkapkan transfer internasional ini dalam kebijakan ini sesuai hukum yang berlaku, termasuk Undang-Undang Perlindungan Informasi Pribadi Korea.",
     providerControl:

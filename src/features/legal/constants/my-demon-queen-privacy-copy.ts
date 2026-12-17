@@ -28,7 +28,7 @@ export const myDemonQueenPrivacyCopy = {
       "회원가입이나 로그인 없이 플레이합니다. 게임 진행과 설정은 기기에만 저장됩니다.",
       "게임 개선과 오류 대응을 위해 Google Firebase로 플레이 통계와 오류 위치 정보를 받습니다.",
       "배너·전면·선택형 보상 광고에 Google AdMob을 사용하며, 광고 개인정보 선택은 Google UMP로 관리합니다.",
-      "현재 버전의 상점은 상품과 가격을 미리 보여주기만 하며, 현금 결제는 이루어지지 않습니다.",
+      "Google Play에서 별사탕과 영구 상품을 구매할 수 있습니다.",
     ],
     purposes: [
       "마력 모으기, 마왕님과 펫 강화, 스테이지 정복, 의상·배경 수집, 출석·미션, 복귀 보상 등 게임 기능 제공",
@@ -40,7 +40,7 @@ export const myDemonQueenPrivacyCopy = {
     local:
       "보유 마력과 별사탕, 현재 스테이지와 적 체력, 마왕님 능력치와 펫 레벨, 대표 펫, 보유·착용 의상과 배경, 피버 게이지, 부스트와 광고 대기 시간, 출석·미션 진행, 누적 탭·강화 횟수, 게임 안내 진행, 플레이한 날짜 수와 마지막 리뷰 요청일, 언어·효과·효과음·배경음·음성 설정은 기기의 앱 저장 공간에만 보관합니다. 앱은 이 기록을 운영자 서버로 보내지 않으며, 운영자는 이 기록을 열람하거나 복구할 수 없습니다.",
     localDeletion:
-      "앱 또는 앱 데이터를 삭제하면 기기에 저장된 진행 기록이 지워집니다. 기기 변경에 대비한 백업은 이용자가 켠 Android 백업 기능에 따르며, 이 백업은 이용자의 Google 계정에서 Google 정책에 따라 처리됩니다.",
+      "앱이나 앱 데이터를 삭제하면 진행 기록과 별사탕 잔액이 사라집니다. Android 자동 백업은 사용하지 않습니다.",
     data: [
       {
         category: "플레이 통계 (Firebase Analytics)",
@@ -64,13 +64,13 @@ export const myDemonQueenPrivacyCopy = {
       },
     ],
     permissions:
-      "앱은 인터넷과 네트워크 상태 확인 권한만 사용하며, 광고, 통계와 오류 보고에 씁니다. 광고 SDK는 Android 광고 ID 권한을 함께 선언합니다. 연락처, 위치, 카메라, 마이크, 사진 권한은 요청하지 않습니다.",
+      "앱은 광고와 분석, 오류 보고에 인터넷 및 네트워크 상태 확인 권한을, 결제에 Google Play 결제 권한을 사용합니다. 광고 SDK는 Android 광고 ID 권한을 함께 선언합니다. 연락처, 위치, 카메라, 마이크, 사진 권한은 요청하지 않습니다.",
     thirdParty:
       "운영자는 보유한 개인정보를 판매하지 않으며, 이용자의 동의 없이 제3자에게 제공하지 않습니다. 다만 법령에 근거한 요청이 있는 경우 필요한 범위에서 제공할 수 있습니다. Google이 처리하는 정보는 아래 처리위탁 및 국외 이전 항목에서 안내합니다.",
     review:
       "일정 시간 이상 플레이한 뒤 Google Play의 인앱 평가 창이 표시될 수 있습니다. 평가 작성과 계정 정보 처리는 Google Play가 담당하며, 운영자는 작성 여부나 계정 정보를 전달받지 않습니다.",
     purchases:
-      "현재 버전에는 현금 결제 기능이 없습니다. 상점은 별사탕과 영구 이용권의 가격을 미리 보여줄 뿐이며, 의상과 배경은 게임에서 얻은 별사탕으로 교환합니다. 유료 상품 판매를 시작하면 Google Play 결제를 사용하며, 이 방침을 먼저 개정합니다.",
+      "Google Play가 결제를 처리하며 앱은 카드 번호를 받지 않습니다. 앱은 구매를 확인하고 중복 지급을 막기 위해 기기에 구매 토큰의 해시값과 지급 기록을 저장합니다. 같은 Google Play 계정에서 영구 상품은 복원할 수 있지만 지급된 별사탕은 복원할 수 없습니다. 구매 흐름 분석을 위해 상품 번호, 결제 결과, 지급 수량과 복원 결과를 Firebase Analytics에 전송합니다.",
     externalIntro:
       "앱은 아래 Google 서비스를 사용하며, 정보는 암호화된 네트워크 연결로 전송되어 미국 등 Google 서버가 있는 국가에서 처리될 수 있습니다. 개인정보 보호법 등 관계 법령에 따라 처리방침에 공개하는 방식으로 국외 이전을 안내합니다.",
     providerControl:
@@ -130,7 +130,7 @@ export const myDemonQueenPrivacyCopy = {
       "You can play without an account or sign-in. Game progress and settings are stored only on your device.",
       "We use Google Firebase to receive play statistics and error locations to improve the game and fix problems.",
       "We use Google AdMob for banner, interstitial and optional rewarded ads, and Google UMP to manage ad privacy choices.",
-      "The shop in the current version only previews items and prices. No real-money payments are made.",
+      "You can buy Star Candies and permanent upgrades through Google Play.",
     ],
     purposes: [
       "Provide game features such as gathering mana, upgrading the Queen and pets, conquering stages, collecting outfits and backgrounds, daily rewards, missions and return rewards",
@@ -142,7 +142,7 @@ export const myDemonQueenPrivacyCopy = {
     local:
       "Mana and Star Candies, current stage and enemy HP, the Queen’s stats and pet levels, favorite pet, owned and equipped outfits and backgrounds, fever gauge, boost and ad timers, daily reward and mission progress, total taps and upgrades, tutorial progress, number of days played and last review request date, and language, effects, sound, music and voice settings are kept only in the app’s storage on your device. The app does not send these records to our servers, and we cannot view or recover them.",
     localDeletion:
-      "Uninstalling the app or clearing its data deletes the progress stored on your device. Backups for moving to a new device follow the Android backup feature you turn on, and are handled in your Google Account under Google’s policies.",
+      "Uninstalling the app or clearing its data removes your progress and Star Candy balance. Android Auto Backup is disabled.",
     data: [
       {
         category: "Play statistics (Firebase Analytics)",
@@ -166,13 +166,13 @@ export const myDemonQueenPrivacyCopy = {
       },
     ],
     permissions:
-      "The app uses only the internet and network state permissions, for ads, statistics and crash reports. The ad SDK also declares the Android advertising ID permission. The app does not request contacts, location, camera, microphone or photo access.",
+      "The app uses internet and network state permissions for ads, analytics and crash reports, and Google Play billing permission for purchases. The ad SDK also declares the Android advertising ID permission. The app does not request contacts, location, camera, microphone or photo access.",
     thirdParty:
       "We do not sell personal information we hold and do not disclose it to third parties without your consent, except to the extent necessary when required by law. Information processed by Google is described under processors and international transfers below.",
     review:
       "After you have played for a while, the Google Play in-app review prompt may appear. Google Play handles reviews and account information, and we do not receive whether you left a review or your account details.",
     purchases:
-      "The current version has no real-money payments. The shop only previews prices for Star Candies and permanent passes, and outfits and backgrounds are exchanged for Star Candies earned in the game. If we start selling paid items, we will use Google Play billing and update this policy first.",
+      "Google Play processes payments. The app does not receive your card number. It verifies purchases and stores hashed purchase tokens and delivery records on your device to prevent duplicate grants. You can restore permanent upgrades with the same Google Play account. Star Candies already delivered cannot be restored. To analyze the purchase flow, we send product indices, checkout results, quantities granted and restoration results to Firebase Analytics.",
     externalIntro:
       "The app uses the Google services below. Information is sent over encrypted connections and may be processed in the United States and other countries where Google has servers. We disclose these international transfers in this policy as required by applicable law, including Korea’s Personal Information Protection Act.",
     providerControl:
@@ -233,7 +233,7 @@ export const myDemonQueenPrivacyCopy = {
       "アカウント登録やログインなしで遊べます。ゲームの進行と設定は端末にのみ保存されます。",
       "ゲームの改善と不具合対応のため、Google Firebaseでプレイ統計とエラーの発生箇所を受け取ります。",
       "バナー広告、インタースティシャル広告、任意のリワード広告にGoogle AdMobを使用し、広告のプライバシー設定はGoogle UMPで管理します。",
-      "現在のバージョンのショップは商品と価格のプレビューのみで、現金での決済は行われません。",
+      "Google Playで星のキャンディや永久パスを購入できます。",
     ],
     purposes: [
       "魔力集め、魔王様とペットの強化、ステージ攻略、衣装・背景の収集、ログインボーナス、ミッション、復帰報酬などのゲーム機能の提供",
@@ -245,7 +245,7 @@ export const myDemonQueenPrivacyCopy = {
     local:
       "所持している魔力と星のキャンディ、現在のステージと敵の体力、魔王様の能力とペットのレベル、お気に入りのペット、所持・着用中の衣装と背景、フィーバーゲージ、ブーストと広告の待ち時間、ログインボーナス・ミッションの進行、累計タップ・強化回数、ゲーム案内の進行、プレイした日数と最後のレビュー依頼日、言語・演出・効果音・BGM・ボイスの設定は、端末のアプリ用ストレージにのみ保存します。アプリはこれらの記録を運営者のサーバーに送信せず、運営者はこれらを閲覧・復元できません。",
     localDeletion:
-      "アプリを削除するかアプリのデータを消去すると、端末に保存した進行状況が削除されます。機種変更に備えたバックアップは、利用者が有効にしたAndroidのバックアップ機能に従い、利用者のGoogleアカウントでGoogleのポリシーに基づいて取り扱われます。",
+      "アプリやアプリのデータを削除すると、進行状況と星のキャンディの残高が消えます。Androidの自動バックアップは使用しません。",
     data: [
       {
         category: "プレイ統計（Firebase Analytics）",
@@ -268,13 +268,13 @@ export const myDemonQueenPrivacyCopy = {
       },
     ],
     permissions:
-      "アプリはインターネットとネットワーク状態の権限のみを使用し、広告、統計、クラッシュレポートに使います。広告SDKはAndroidの広告IDの権限もあわせて宣言します。連絡先、位置情報、カメラ、マイク、写真へのアクセスは求めません。",
+      "広告、分析、エラー報告にはインターネットとネットワーク状態の確認権限を、購入にはGoogle Playの課金権限を使用します。広告SDKはAndroidの広告IDの権限もあわせて宣言します。連絡先、位置情報、カメラ、マイク、写真へのアクセスは求めません。",
     thirdParty:
       "運営者は保有する個人情報を販売せず、利用者の同意なく第三者に提供しません。ただし、法令に基づく要請がある場合は必要な範囲で提供することがあります。Googleが取り扱う情報は、以下の委託と国外移転の項目で説明します。",
     review:
       "一定時間プレイした後、Google Playのアプリ内レビュー画面が表示される場合があります。レビューの作成とアカウント情報の取り扱いはGoogle Playが行い、運営者はレビューの有無やアカウント情報を受け取りません。",
     purchases:
-      "現在のバージョンには現金での決済機能はありません。ショップは星のキャンディと永久パスの価格をプレビューするだけで、衣装と背景はゲームで手に入れた星のキャンディと交換します。有料アイテムの販売を始める場合はGoogle Playの決済を使用し、先に本方針を改定します。",
+      "決済はGoogle Playが処理し、アプリはカード番号を受け取りません。購入を確認し、重複付与を防ぐため、購入トークンのハッシュ値と付与記録を端末に保存します。同じGoogle Playアカウントで永久パスを復元できますが、付与済みの星のキャンディは復元できません。購入手続きの分析のため、商品番号、決済結果、付与数、復元結果をFirebase Analyticsに送信します。",
     externalIntro:
       "アプリは以下のGoogleサービスを使用します。情報は暗号化された通信で送信され、米国などGoogleのサーバーがある国で処理される場合があります。韓国の個人情報保護法などの関係法令に従い、本方針で国外移転を公表しています。",
     providerControl:
