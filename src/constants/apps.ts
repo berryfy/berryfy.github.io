@@ -391,4 +391,80 @@ export const publishedApps = [
       },
     },
   },
+  {
+    packageName: "com.berryfy.otterlogic",
+    group: "game",
+    iconPath: "/images/apps/otter-logic.webp",
+    storeUrl: `${googlePlayBaseUrl}com.berryfy.otterlogic`,
+    copy: {
+      en: {
+        name: "Otter Logic",
+        category: "Logic puzzle",
+        description:
+          "Use the clues on the numbered stones to find a leaf for each otter across 100 puzzles.",
+      },
+      ko: {
+        name: "수달 자리 퍼즐",
+        category: "논리 퍼즐",
+        description:
+          "돌에 적힌 숫자를 보고 수달이 앉을 잎을 찾아보세요. 총 100개의 퍼즐이 기다려요.",
+      },
+      ja: {
+        name: "カワウソロジック",
+        category: "ロジックパズル",
+        description:
+          "石に書かれた数字をヒントに、カワウソが座る葉っぱを見つけよう。全100問に挑戦！",
+      },
+      "zh-TW": {
+        name: "Otter Logic",
+        category: "邏輯解謎",
+        description:
+          "看石頭上的數字，找出每隻水獺該坐在哪片葉子上。一起挑戰 100 道謎題吧！",
+      },
+      id: {
+        name: "Otter Logic",
+        category: "Teka-teki logika",
+        description:
+          "Ikuti petunjuk angka di bebatuan untuk menemukan daun tempat duduk tiap berang-berang. Ada 100 teka-teki untuk dipecahkan!",
+      },
+    },
+  },
+  {
+    packageName: "com.berryfy.zombiecare",
+    group: "game",
+    iconPath: "/images/apps/zombiecare.webp",
+    storeUrl: `${googlePlayBaseUrl}com.berryfy.zombiecare`,
+    copy: {
+      en: {
+        name: "Get Well Soon, Zombies!",
+        category: "Strategy defense",
+        description:
+          "Place saints on a 4×4 grid and upgrade their powers to cure wave after wave of zombies.",
+      },
+      ko: {
+        name: "좀비님 치료받으세요",
+        category: "전략 디펜스",
+        description:
+          "4×4 칸에 성녀를 배치하고 강화해 밀려오는 좀비들을 정화하세요.",
+      },
+      ja: {
+        name: "ゾンビさん、お大事に！",
+        category: "戦略ディフェンス",
+        description:
+          "4×4の盤面に聖女を配置して強化し、次々と押し寄せるゾンビを浄化しよう！",
+      },
+      "zh-TW": {
+        name: "Get Well Soon, Zombies!",
+        category: "策略塔防",
+        description:
+          "在 4×4 的棋盤上安排聖女站位，提升她們的能力，淨化一波波湧來的殭屍。",
+      },
+      id: {
+        name: "Get Well Soon, Zombies!",
+        category: "Strategi pertahanan",
+        description:
+          "Atur posisi para santa di papan 4×4 dan tingkatkan kekuatan mereka untuk menyembuhkan zombi yang terus berdatangan.",
+      },
+    },
+  },
 ] as const satisfies readonly PublishedApp[];
