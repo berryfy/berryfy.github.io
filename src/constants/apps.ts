@@ -394,7 +394,7 @@ export const publishedApps = [
   {
     packageName: "com.berryfy.otterlogic",
     group: "game",
-    iconPath: "/images/apps/otter-logic.webp",
+    iconPath: "/images/apps/otter-logic-pond.webp",
     storeUrl: `${googlePlayBaseUrl}com.berryfy.otterlogic`,
     copy: {
       en: {
