@@ -1,3 +1,4 @@
+import { zombieCopy } from "./zombie";
 import { otterCopy } from "./otter";
 import { vtuberCopy } from "./vtuber";
 import type { FeaturedGame } from "@/constants/games";
@@ -397,6 +398,7 @@ const details = {
   "lulus-potion-shop": gameDetailCopy,
   "vtuber-idol": vtuberCopy,
   "otter-logic": otterCopy,
+  "zombie-care": zombieCopy,
 } as const;
 export const getGameCopy = (game: FeaturedGame, locale: PublicLocale) =>
   details[game.id][locale];

@@ -33,7 +33,7 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
             return (
               <article
                 key={game.id}
-                className="group flex flex-col overflow-hidden rounded-xl bg-card transition-[transform,background-color] duration-300 ease-standard focus-within:bg-popover hover:bg-popover motion-safe:focus-within:-translate-y-1 motion-safe:hover:-translate-y-1 motion-reduce:transition-none"
+                className="group flex flex-col overflow-hidden rounded-xl bg-card transition-[transform,background-color] duration-300 ease-standard focus-within:bg-popover hover:bg-popover motion-safe:focus-within:-translate-y-1 motion-safe:hover:-translate-y-1 motion-reduce:transition-none md:last:odd:col-span-2 md:last:odd:grid md:last:odd:grid-cols-2 md:last:odd:items-center"
               >
                 <Link
                   href={game.paths[locale]}
@@ -54,7 +54,11 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
                     {content.category}
                   </p>
                   <h3
-                    lang={game.id === "otter-logic" ? locale : "en"}
+                    lang={
+                      game.id === "otter-logic" || game.id === "zombie-care"
+                        ? locale
+                        : "en"
+                    }
                     className="mt-3 font-display text-title-lg font-extrabold tracking-[-0.03em]"
                   >
                     <Link

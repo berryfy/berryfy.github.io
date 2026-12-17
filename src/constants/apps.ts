@@ -33,6 +33,45 @@ const googlePlayBaseUrl = "https://play.google.com/store/apps/details?id=";
 export const berryfyGooglePlayUrl =
   "https://play.google.com/store/apps/developer?id=berryfy";
 
+export const zombieApp = {
+  packageName: "com.berryfy.zombiecare",
+  group: "game",
+  iconPath: "/images/apps/zombiecare.webp",
+  storeUrl: `${googlePlayBaseUrl}com.berryfy.zombiecare`,
+  copy: {
+    en: {
+      name: "Get Well Soon, Zombies!",
+      category: "Strategy defense",
+      description:
+        "Place saints on a 4×4 grid and upgrade their powers to cure wave after wave of zombies.",
+    },
+    ko: {
+      name: "좀비님 치료받으세요",
+      category: "전략 디펜스",
+      description:
+        "4×4 칸에 성녀를 배치하고 강화해 밀려오는 좀비들을 정화하세요.",
+    },
+    ja: {
+      name: "ゾンビさん、お大事に！",
+      category: "戦略ディフェンス",
+      description:
+        "4×4の盤面に聖女を配置して強化し、次々と押し寄せるゾンビを浄化しよう！",
+    },
+    "zh-TW": {
+      name: "Get Well Soon, Zombies!",
+      category: "策略塔防",
+      description:
+        "在 4×4 的棋盤上安排聖女站位，提升她們的能力，淨化一波波湧來的殭屍。",
+    },
+    id: {
+      name: "Get Well Soon, Zombies!",
+      category: "Strategi pertahanan",
+      description:
+        "Atur posisi para santa di papan 4×4 dan tingkatkan kekuatan mereka untuk menyembuhkan zombi yang terus berdatangan.",
+    },
+  },
+} as const satisfies PublishedApp;
+
 export const otterApp = {
   packageName: "com.berryfy.otterlogic",
   group: "game",
@@ -431,42 +470,5 @@ export const publishedApps = [
     },
   },
   otterApp,
-  {
-    packageName: "com.berryfy.zombiecare",
-    group: "game",
-    iconPath: "/images/apps/zombiecare.webp",
-    storeUrl: `${googlePlayBaseUrl}com.berryfy.zombiecare`,
-    copy: {
-      en: {
-        name: "Get Well Soon, Zombies!",
-        category: "Strategy defense",
-        description:
-          "Place saints on a 4×4 grid and upgrade their powers to cure wave after wave of zombies.",
-      },
-      ko: {
-        name: "좀비님 치료받으세요",
-        category: "전략 디펜스",
-        description:
-          "4×4 칸에 성녀를 배치하고 강화해 밀려오는 좀비들을 정화하세요.",
-      },
-      ja: {
-        name: "ゾンビさん、お大事に！",
-        category: "戦略ディフェンス",
-        description:
-          "4×4の盤面に聖女を配置して強化し、次々と押し寄せるゾンビを浄化しよう！",
-      },
-      "zh-TW": {
-        name: "Get Well Soon, Zombies!",
-        category: "策略塔防",
-        description:
-          "在 4×4 的棋盤上安排聖女站位，提升她們的能力，淨化一波波湧來的殭屍。",
-      },
-      id: {
-        name: "Get Well Soon, Zombies!",
-        category: "Strategi pertahanan",
-        description:
-          "Atur posisi para santa di papan 4×4 dan tingkatkan kekuatan mereka untuk menyembuhkan zombi yang terus berdatangan.",
-      },
-    },
-  },
+  zombieApp,
 ] as const satisfies readonly PublishedApp[];

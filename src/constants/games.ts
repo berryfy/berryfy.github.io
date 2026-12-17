@@ -1,4 +1,4 @@
-import { otterApp } from "./apps";
+import { otterApp, zombieApp } from "./apps";
 import type { PublicLocale } from "@/types/site";
 import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
@@ -214,9 +214,65 @@ export const otter = {
     },
   },
 } as const;
+export const zombie = {
+  id: "zombie-care",
+  paths: localizedRoutes.zombieCare.paths,
+  name: zombieApp.copy.en.name,
+  iconPath: zombieApp.iconPath,
+  storeUrl: zombieApp.storeUrl,
+  trailerId: null,
+  prefix: "zombie",
+  width: 1024,
+  height: 500,
+  image: (locale: PublicLocale) =>
+    `/images/games/zombie-feature-${locale === "ko" || locale === "ja" ? locale : "en"}.webp`,
+  copy: {
+    ko: {
+      category: "전략 디펜스 · Android",
+      tagline: "좀비가 몰려와요. 성녀님, 치료 부탁해요!",
+      description:
+        "성녀 세 명을 골라 4×4 전투판에 배치하세요. 길을 따라 몰려오는 좀비를 정화하며 여섯 지역의 90개 스테이지에 도전해 보세요.",
+      imageAlt: "마을로 몰려오는 좀비에게 정화 마법을 쓰는 두 성녀",
+    },
+    en: {
+      category: "Tower defense · Android",
+      tagline: "A wave of zombies is coming. Time to heal them!",
+      description:
+        "Pick three saints and place them on a 4×4 board. Cure waves of zombies across 90 stages in six regions.",
+      imageAlt:
+        "Two saints casting a spell on zombies at the edge of the village",
+    },
+    ja: {
+      category: "タワーディフェンス · Android",
+      tagline: "ゾンビの行列？ 聖女の出番です！",
+      description:
+        "聖女を3人選んで、4×4マスの盤面に配置。道を進むゾンビたちを浄化しながら、6つの地域、全90ステージに挑もう。",
+      imageAlt: "村に迫るゾンビに浄化の魔法をかける2人の聖女",
+    },
+    "zh-TW": {
+      category: "策略塔防 · Android",
+      tagline: "殭屍排好隊，輪到聖女看診了！",
+      description:
+        "選出三位聖女，在 4×4 的棋盤上安排站位，淨化一波波湧來的殭屍。六大區域、共 90 關等你挑戰！",
+      imageAlt: "兩位聖女施展魔法，淨化逼近村莊的殭屍",
+    },
+    id: {
+      category: "Strategi pertahanan · Android",
+      tagline: "Zombi mengantre untuk disembuhkan!",
+      description:
+        "Pilih tiga santa dan atur posisi mereka di papan 4×4. Sembuhkan zombi yang terus berdatangan di 90 level yang tersebar di enam wilayah.",
+      imageAlt:
+        "Dua santa menggunakan sihir untuk menyembuhkan zombi di pinggir desa",
+    },
+  },
+} as const;
 export const gameName = (game: FeaturedGame, locale: PublicLocale) =>
-  game.id === otter.id ? otterApp.copy[locale].name : game.name;
-export const featuredGames = [lulu, queen, vtuber, otter] as const;
+  game.id === otter.id
+    ? otterApp.copy[locale].name
+    : game.id === zombie.id
+      ? zombieApp.copy[locale].name
+      : game.name;
+export const featuredGames = [lulu, queen, vtuber, otter, zombie] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
 export const comingSoon = {
   "zh-TW": "即將在 Google Play 上架",

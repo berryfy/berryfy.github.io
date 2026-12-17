@@ -60,7 +60,9 @@ const GameDetailPage = ({
     ],
   };
   const englishScreens =
-    (game.id === "lulus-potion-shop" || game.id === "otter-logic") &&
+    (game.id === "lulus-potion-shop" ||
+      game.id === "otter-logic" ||
+      game.id === "zombie-care") &&
     (locale === "zh-TW" || locale === "id");
   const screenshotLocale = englishScreens ? "en" : locale.toLowerCase();
   const action = game.storeUrl ? (
@@ -99,7 +101,11 @@ const GameDetailPage = ({
             {copy.eyebrow}
           </p>
           <p
-            lang={game.id === "otter-logic" ? locale : "en"}
+            lang={
+              game.id === "otter-logic" || game.id === "zombie-care"
+                ? locale
+                : "en"
+            }
             className="mt-4 font-display text-title-md font-extrabold"
           >
             {gameName(game, locale)}
