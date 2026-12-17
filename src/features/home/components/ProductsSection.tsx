@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 
 import Button from "@/components/atoms/Button";
-import { publishedApps } from "@/constants/apps";
+import { productsFor } from "@/features/home/constants/catalog";
 import AppIconMarquee from "@/features/home/components/AppIconMarquee";
 import ProductGroup from "@/features/home/components/ProductGroup";
 import { productGroups } from "@/features/home/constants/products";
@@ -18,7 +18,7 @@ interface ProductsSectionProps {
   copy: SiteCopy["products"];
 }
 
-// 출시된 앱을 쓰임새별 세 열(Play · Tools · Fandom)로 정리한 목차.
+// 앱과 게임을 쓰임새별 세 열(Play · Tools · Fandom)로 정리한 목차.
 // 큰 영어 문장이 이어지는 첫 화면·소개 사이에서 리듬을 바꾸도록 제목은 페이지 언어로, 크기는 한 단계 낮게 둔다.
 const ProductsSection = ({ locale, label, copy }: ProductsSectionProps) => (
   <section
@@ -55,8 +55,7 @@ const ProductsSection = ({ locale, label, copy }: ProductsSectionProps) => (
             id={`${homeSections.products}-${group}`}
             title={title}
             description={copy[group]}
-            apps={publishedApps.filter((app) => app.group === group)}
-            locale={locale}
+            apps={productsFor(group, locale)}
             compact={group === "fandom"}
           />
         ))}

@@ -1,4 +1,5 @@
 import { berryfyGooglePlayUrl } from "@/constants/apps";
+import { productsFor } from "@/features/home/constants/catalog";
 import { businessInfo } from "@/constants/business";
 import { siteConfig, siteSlogan } from "@/constants/site";
 import type { PublicLocale } from "@/types/site";
@@ -13,6 +14,17 @@ const StructuredData = ({ locale, description }: StructuredDataProps) => {
   const data = {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "ItemList",
+        name: "Play",
+        itemListElement: productsFor("game", locale).map((game, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: game.name,
+          url: new URL(game.href!, siteConfig.url).href,
+          image: new URL(game.iconPath, siteConfig.url).href,
+        })),
+      },
       {
         "@type": "Organization",
         "@id": `${siteConfig.url}/#organization`,

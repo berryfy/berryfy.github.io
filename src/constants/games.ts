@@ -3,6 +3,7 @@ import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
 export const lulu = {
   id: "lulus-potion-shop",
+  iconPath: "/images/apps/potion-sort-quest.webp",
   trailerId: "GxLWM68EXWQ",
   paths: gameLocalePaths,
   name: "Lulu’s Potion Shop",
@@ -57,6 +58,7 @@ export const lulu = {
 
 export const queen = {
   id: "my-demon-queen",
+  iconPath: "/images/apps/my-demon-queen.webp",
   paths: localizedRoutes.myDemonQueen.paths,
   name: "My Demon Queen",
   prefix: "queen",
@@ -112,6 +114,7 @@ export const queen = {
 
 export const vtuber = {
   id: "vtuber-idol",
+  iconPath: "/images/apps/vtuber-idol.webp",
   paths: localizedRoutes.vtuberIdol.paths,
   name: "VTuber Idol",
   prefix: "vtuber",
