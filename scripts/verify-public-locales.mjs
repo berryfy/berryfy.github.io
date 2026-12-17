@@ -53,6 +53,41 @@ for (const page of pages) {
     for (const [, image] of html.matchAll(/<img [^>]*src="\/([^"]+)"/g)) {
       assert(existsSync(resolve(root, image)), path + " image " + image);
     }
+    if (page === "") {
+      const play = html
+        .split('aria-labelledby="products-game-title"')[1]
+        ?.split("</section>")[0];
+      assert(play, path + " Play section");
+      const links = Array.from(play.matchAll(/href="([^"]+)"/g), (match) =>
+        match[1].replaceAll("&amp;", "&"),
+      );
+      assert.equal(links.length, new Set(links).size, path + " unique games");
+      for (const detail of pages.filter((item) => item.startsWith("games/"))) {
+        assert(
+          links.includes("/" + pathFor(code, detail)),
+          path + " Play " + detail,
+        );
+      }
+      const data = JSON.parse(
+        html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1],
+      );
+      const games = data["@graph"].find(
+        (item) => item["@type"] === "ItemList",
+      ).itemListElement;
+      assert.deepEqual(
+        games.map((item) => item.url),
+        links.map((href) => new URL(href, origin).href),
+        path + " game metadata",
+      );
+      for (const game of games) {
+        const icon = new URL(game.image).pathname;
+        assert(
+          play.includes(icon) &&
+            html.split("animate-marquee")[1]?.split("</ul>")[0].includes(icon),
+          path + " game icon " + icon,
+        );
+      }
+    }
     if (page === "more-apps/") {
       assert.equal(
         (html.match(/<h2\b/g) ?? []).length,
