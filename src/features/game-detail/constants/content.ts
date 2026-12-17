@@ -1,11 +1,92 @@
 import type { FeaturedGame } from "@/constants/games";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 export const backLabels = {
+  "zh-TW": "瀏覽其他應用程式與遊戲",
+  id: "Lihat semua aplikasi dan game",
   en: "All apps and games",
   ko: "앱과 게임 둘러보기",
   ja: "アプリとゲームを見る",
 };
 const gameDetailCopy = {
+  "zh-TW": {
+    trailer: {
+      title: "先到店裡逛一圈吧！",
+      playerTitle: "露露的藥水店遊戲介紹",
+      watch: "在 YouTube 上觀看",
+    },
+    download: "到 Google Play 下載 Lulu’s Potion Shop",
+    eyebrow: "輕鬆玩，幫小魔女分裝藥水",
+    title: "歡迎光臨露露的藥水店！",
+    intro:
+      "見習魔女露露第一次代替師父顧店，還有點手忙腳亂。幸好有貓咪麻糬陪著她。分裝藥水、招呼客人，聊著聊著，一天就過去了。",
+    galleryTitle: "今天又有誰會上門呢？",
+    screenNote: "以下為英文版遊戲畫面。遊戲支援英文、韓文和日文。",
+    features: [
+      {
+        image: "puzzle",
+        title: "把同色的藥水裝在一起",
+        description:
+          "把藥水從一個瓶子倒進另一個瓶子，按顏色分好就能交貨了。碰上被封印的瓶子或看不見顏色的藥水，先倒哪一瓶可就有學問了。",
+        alt: "將不同顏色的藥水分裝到瓶子裡",
+      },
+      {
+        image: "story",
+        title: "來店裡坐坐的老朋友",
+        description:
+          "有抵擋不了蛋糕誘惑的騎士瑟拉、精打細算的狐狸商人可可，還有連做便當都傷透腦筋的莉莉絲。遊戲裡的 30 天，從一張張訂單開始，慢慢和大家熟悉起來。",
+        alt: "露露在櫃檯和客人聊天",
+      },
+      {
+        image: "workshop",
+        title: "打造自己的藥水店",
+        description:
+          "用賺來的金幣添購設備、提升露露的技能，收集配方和服裝。和熟客一起度過的難忘時刻，也能在相簿裡重溫。",
+        alt: "在工作坊升級設備和技能",
+      },
+    ],
+    closing: "下一位客人來囉！",
+    closingText: "今天就和露露、麻糬一起顧店吧。",
+  },
+  id: {
+    trailer: {
+      title: "Yuk, intip toko Lulu!",
+      playerTitle: "Cuplikan game Lulu’s Potion Shop",
+      watch: "Tonton di YouTube",
+    },
+    download: "Unduh Lulu’s Potion Shop di Google Play",
+    eyebrow: "Puzzle santai meracik ramuan",
+    title: "Selamat datang di toko ramuan Lulu!",
+    intro:
+      "Lulu masih belajar jadi penyihir, tapi gurunya sudah memercayakan toko kepadanya. Untung ada Mochi si kucing yang menemani. Asyik menyiapkan pesanan dan mengobrol dengan pelanggan, tahu-tahu hari sudah sore.",
+    galleryTitle: "Siapa yang mampir hari ini?",
+    screenNote:
+      "Cuplikan layar ini menggunakan bahasa Inggris. Game tersedia dalam bahasa Inggris, Korea, dan Jepang.",
+    features: [
+      {
+        image: "puzzle",
+        title: "Satu botol, satu warna",
+        description:
+          "Tuang ramuan dari botol ke botol sampai setiap warna terkumpul di botolnya sendiri. Kalau ada botol tersegel atau warna yang tersembunyi, mana yang kamu tuang dulu?",
+        alt: "Memilah ramuan berdasarkan warna",
+      },
+      {
+        image: "story",
+        title: "Kenalan dengan para pelanggan",
+        description:
+          "Ada Sera, kesatria yang tak bisa menolak kue, Koko si rubah yang jago berdagang, dan Lilith yang selalu kerepotan membuat bekal. Selama 30 hari di dalam game, kamu akan makin akrab dengan mereka.",
+        alt: "Lulu mengobrol dengan pelanggan di toko",
+      },
+      {
+        image: "workshop",
+        title: "Kembangkan toko sesukamu",
+        description:
+          "Gunakan koin untuk meningkatkan peralatan dan mengasah kemampuan Lulu. Kumpulkan resep dan kostum, lalu buka album untuk mengenang momen bersama para pelanggan.",
+        alt: "Peralatan dan keterampilan Lulu di ruang kerja",
+      },
+    ],
+    closing: "Ada pelanggan baru di depan pintu!",
+    closingText: "Temani Lulu dan Mochi menjaga toko hari ini.",
+  },
   en: {
     trailer: {
       title: "Take a look inside the shop.",
@@ -29,7 +110,7 @@ const gameDetailCopy = {
       {
         title: "Meet your regulars",
         description:
-          "Get to know Sera, a knight with a weakness for cake; Koko, a traveling fox merchant; and Lilith, a demon who struggles with the simplest chores. Their stories unfold over 30 in-game days, with plenty of comments from Mochi the cat.",
+          "Sera is a knight who can’t resist cake. Koko is a traveling fox merchant, and Lilith is a demon who needs a little help packing lunch. Their stories unfold over 30 in-game days, with plenty of comments from Mochi the cat.",
         image: "story",
         alt: "Lulu talking with a customer",
       },
@@ -123,18 +204,92 @@ const gameDetailCopy = {
 } as const;
 
 const queenCopy = {
+  "zh-TW": {
+    eyebrow: "和寵物一起冒險的放置點擊遊戲",
+    title: "魔王大人搬來我家了！",
+    intro:
+      "「本王宣布，今天在沙發上開會！」說好要征服世界的魔王大人，倒是先占了我家的沙發。至於魔王軍嘛⋯⋯目前只有一隻小史萊姆。",
+    galleryTitle: "魔王大人今天在忙什麼？",
+    features: [
+      {
+        image: "04",
+        title: "輕輕點一下魔王大人",
+        description:
+          "她有時會逗你幾句，有時還會對你比愛心。集滿能量進入狂熱模式後，每次點擊獲得的魔力都會加倍！",
+        alt: "穿著甜點師服裝的魔王大人對你比愛心",
+      },
+      {
+        image: "06",
+        title: "史萊姆也是魔王軍的一員",
+        description:
+          "打倒第 10 關的頭目，小惡魔就會加入隊伍。從史萊姆到月亮貓，共有 15 種寵物。就算你離線了，牠們也會繼續對付眼前的敵人。",
+        alt: "寵物們正在挑戰第 500 關的頭目",
+      },
+      {
+        image: "08",
+        title: "今天換上咖啡廳女僕裝",
+        description:
+          "通過第 30 關，就能拿到布丁咖啡廳的女僕裝。40 套服裝、20 種背景任你搭配。今晚要穿哪一套到陽台賞月呢？",
+        alt: "在衣櫃裡挑選魔王大人的服裝",
+      },
+    ],
+    download: "到 Google Play 下載我家的魔王大人",
+    closing: "準備好和魔王大人一起生活了嗎？",
+    closingText:
+      "《我家的魔王大人》可在 Android 裝置上免費遊玩。遊戲內含廣告。",
+    wardrobe: "今天穿什麼？",
+    hint: "挑套衣服，看看魔王大人怎麼說。",
+    tryOn: "幫魔王大人換裝",
+  },
+  id: {
+    eyebrow: "Game idle clicker dengan pasukan pet mungil",
+    title: "Ratu Iblis pindah ke rumahku!",
+    intro:
+      "“Hari ini rapatnya di sofa!” Katanya mau menaklukkan dunia, tapi sang Ratu malah betah di sofa. Pasukannya? Baru satu Slime kecil.",
+    galleryTitle: "Apa saja kesibukan sang Ratu?",
+    features: [
+      {
+        image: "04",
+        title: "Coba ketuk sang Ratu",
+        description:
+          "Kadang dia menggodamu, kadang dia membentuk tanda hati dengan kedua tangannya. Saat mode Fever aktif, kamu mendapat dua kali lipat mana untuk setiap ketukan.",
+        alt: "Ratu Iblis berkostum koki pastri membentuk tanda hati",
+      },
+      {
+        image: "06",
+        title: "Dari satu Slime jadi satu pasukan",
+        description:
+          "Kalahkan bos di stage 10 agar Imp bergabung. Ada 15 pet yang bisa kamu rekrut, termasuk Kucing Bulan. Meski kamu keluar dari game, mereka tetap bertarung melawan musuh yang sama.",
+        alt: "Pasukan pet melawan bos di stage 500",
+      },
+      {
+        image: "08",
+        title: "Hari ini jadi pelayan kafe",
+        description:
+          "Selesaikan stage 30 untuk mendapatkan kostum Pelayan Kafe Puding. Pilih dari 40 kostum dan 20 latar, lalu padukan sesukamu. Mana yang cocok buat menikmati bulan di balkon?",
+        alt: "Memilih kostum untuk sang Ratu di lemari pakaian",
+      },
+    ],
+    download: "Unduh Ratu Iblisku di Google Play",
+    closing: "Siap tinggal serumah dengan Ratu Iblis?",
+    closingText:
+      "Ratu Iblisku bisa dimainkan gratis di Android. Game ini berisi iklan.",
+    wardrobe: "Pakai apa hari ini?",
+    hint: "Pilih kostum dan lihat komentar sang Ratu.",
+    tryOn: "Coba kostum",
+  },
   ko: {
     eyebrow: "펫과 함께하는 방치형 클리커",
     title: "우리 집에 마왕님이 이사 왔어요.",
     intro:
-      "“오늘 회의는 소파에서 한다!” 세상을 정복하겠다던 마왕님은 벌써 우리 집이 편한가 봐요. 세계 정복은 잠깐 미뤄 두고, 꼬마 슬라임부터 키워 볼까요?",
+      "“오늘 회의는 소파에서 한다!” 세상을 정복하겠다던 마왕님이 우리 집 소파부터 차지했어요. 그런데 마왕군이라곤 꼬마 슬라임 한 마리가 전부래요.",
     galleryTitle: "마왕님은 오늘 뭐 하세요?",
     features: [
       {
         image: "04",
         title: "마왕님을 톡 건드려 보세요",
         description:
-          "장난을 치다가도 불쑥 손하트를 날려 줘요. 톡톡 두드려 피버 게이지를 채우면 한 번에 마력이 두 배씩 쌓여요.",
+          "장난을 치다가도 불쑥 손하트를 날려 줘요. 톡톡 두드려 피버 게이지를 채우면 한 번 누를 때마다 마력을 두 배로 얻어요.",
         alt: "마력을 모으는 동안 손하트를 보내는 딸기 파티시에 차림의 마왕님",
       },
       {
@@ -202,7 +357,7 @@ const queenCopy = {
     title: "うちに魔王様がやってきた。",
     intro:
       "「今日はソファで会議だよ！」世界征服に来たはずの魔王様、すっかりくつろいでいるみたい。まずはスライムを一匹連れて、最初のボスに挑もう！",
-    galleryTitle: "魔王様の一日をのぞいてみよう。",
+    galleryTitle: "魔王様の一日をのぞいてみよう！",
     features: [
       {
         image: "04",
@@ -229,11 +384,11 @@ const queenCopy = {
     download: "Google Play でうちの魔王様をダウンロード",
     closing: "魔王様との暮らし、始めてみる？",
     closingText:
-      "うちの魔王様はAndroidで基本プレイ無料。広告と任意のアプリ内購入があります。",
+      "『うちの魔王様』はAndroidで基本プレイ無料。広告の表示とアプリ内課金があります。",
     wardrobe: "今日は何を着ようかな？",
     hint: "衣装を選ぶと、魔王様のひとことが変わるよ。",
     tryOn: "着せ替えてみる",
   },
 } as const;
-export const getGameCopy = (game: FeaturedGame, locale: SiteLocale) =>
+export const getGameCopy = (game: FeaturedGame, locale: PublicLocale) =>
   game.id === "my-demon-queen" ? queenCopy[locale] : gameDetailCopy[locale];

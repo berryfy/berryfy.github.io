@@ -8,10 +8,10 @@ import {
 } from "@/constants/site";
 import type { SiteCopy } from "@/features/home/types/home";
 import { createSocialMetadata } from "@/lib/social-metadata";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 export function createHomeMetadata(
-  locale: SiteLocale,
+  locale: PublicLocale,
   copy: SiteCopy,
 ): Metadata {
   const title = `${siteConfig.name} — ${siteSlogan}`;

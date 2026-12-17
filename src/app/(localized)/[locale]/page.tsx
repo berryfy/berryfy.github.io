@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { siteConfig, siteLocales } from "@/constants/site";
+import { siteConfig } from "@/constants/site";
 import HomePage from "@/features/home/components/HomePage";
 import { siteCopy } from "@/features/home/constants/site-content";
 import { createHomeMetadata } from "@/features/home/utils/metadata";
-import { isSiteLocale } from "@/lib/locale";
+import { publicLocaleFromSlug, publicLocaleParams } from "@/lib/locale";
 
 interface LocalizedHomePageProps {
   params: Promise<{ locale: string }>;
@@ -14,17 +14,15 @@ interface LocalizedHomePageProps {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return siteLocales
-    .filter((locale) => locale !== siteConfig.defaultLocale)
-    .map((locale) => ({ locale }));
+  return publicLocaleParams();
 }
 
 export async function generateMetadata({
   params,
 }: LocalizedHomePageProps): Promise<Metadata> {
-  const { locale } = await params;
+  const locale = publicLocaleFromSlug((await params).locale);
 
-  if (!isSiteLocale(locale) || locale === siteConfig.defaultLocale) {
+  if (!locale || locale === siteConfig.defaultLocale) {
     return {};
   }
 
@@ -34,9 +32,9 @@ export async function generateMetadata({
 export default async function LocalizedHomePage({
   params,
 }: LocalizedHomePageProps) {
-  const { locale } = await params;
+  const locale = publicLocaleFromSlug((await params).locale);
 
-  if (!isSiteLocale(locale) || locale === siteConfig.defaultLocale) {
+  if (!locale || locale === siteConfig.defaultLocale) {
     notFound();
   }
 

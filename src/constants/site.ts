@@ -11,26 +11,28 @@ interface LocalizedRoute {
   indexable: boolean;
 }
 
+function publicPaths(suffix: string): Record<PublicLocale, string> {
+  return {
+    en: "/" + suffix,
+    ko: "/ko/" + suffix,
+    ja: "/ja/" + suffix,
+    "zh-TW": "/zh-tw/" + suffix,
+    id: "/id/" + suffix,
+  };
+}
+
 // 공개 URL과 언어별 경로의 단일 정의. 기존 flat 키는 호환용으로 유지한다.
 export const localizedRoutes = {
   home: {
-    paths: { en: "/", ko: "/ko/", ja: "/ja/" },
+    paths: publicPaths(""),
     indexable: true,
   },
   myDemonQueen: {
-    paths: {
-      en: "/games/my-demon-queen/",
-      ko: "/ko/games/my-demon-queen/",
-      ja: "/ja/games/my-demon-queen/",
-    },
+    paths: publicPaths("games/my-demon-queen/"),
     indexable: true,
   },
   lulusPotionShop: {
-    paths: {
-      en: "/games/lulus-potion-shop/",
-      ko: "/ko/games/lulus-potion-shop/",
-      ja: "/ja/games/lulus-potion-shop/",
-    },
+    paths: publicPaths("games/lulus-potion-shop/"),
     indexable: true,
   },
   potionPrivacy: {
@@ -43,7 +45,7 @@ export const localizedRoutes = {
     indexable: false,
   },
   moreApps: {
-    paths: { en: "/more-apps/", ko: "/ko/more-apps/", ja: "/ja/more-apps/" },
+    paths: publicPaths("more-apps/"),
     englishAlias: "/en/more-apps/",
     indexable: true,
   },
@@ -433,31 +435,31 @@ export const localeDetails: Record<
   "zh-TW": {
     label: "繁體中文",
     shortLabel: "繁中",
-    path: "/zh-tw/",
+    path: localizedRoutes.home.paths["zh-TW"],
     openGraphLocale: "zh_TW",
   },
   id: {
     label: "Bahasa Indonesia",
     shortLabel: "ID",
-    path: "/id/",
+    path: localizedRoutes.home.paths["id"],
     openGraphLocale: "id_ID",
   },
   en: {
     label: "English",
     shortLabel: "EN",
-    path: siteConfig.routes.home,
+    path: localizedRoutes.home.paths["en"],
     openGraphLocale: "en_US",
   },
   ko: {
     label: "한국어",
     shortLabel: "KO",
-    path: "/ko/",
+    path: localizedRoutes.home.paths["ko"],
     openGraphLocale: "ko_KR",
   },
   ja: {
     label: "日本語",
     shortLabel: "JA",
-    path: "/ja/",
+    path: localizedRoutes.home.paths["ja"],
     openGraphLocale: "ja_JP",
   },
 };
@@ -469,18 +471,11 @@ export const languageOptionsFor = (paths: LanguagePaths): LanguageOption[] =>
     return path ? [{ code, label, shortLabel, path }] : [];
   });
 
+export const homeLocalePaths = localizedRoutes.home.paths;
 export const languageAlternates = {
-  en: localeDetails.en.path,
-  ko: localeDetails.ko.path,
-  ja: localeDetails.ja.path,
-  "x-default": localeDetails[siteConfig.defaultLocale].path,
+  ...homeLocalePaths,
+  "x-default": homeLocalePaths.en,
 } as const;
-
-export const homeLocalePaths: Record<SiteLocale, string> = {
-  en: localeDetails.en.path,
-  ko: localeDetails.ko.path,
-  ja: localeDetails.ja.path,
-};
 
 export const languageSwitcherLabels: Record<PublicLocale, string> = {
   "zh-TW": "選擇語言",
@@ -536,11 +531,7 @@ export const footerLabels: Record<
   },
 };
 
-export const gameLocalePaths: Record<SiteLocale, string> = {
-  en: siteConfig.routes.lulusPotionShop,
-  ko: siteConfig.routes.lulusPotionShopKo,
-  ja: siteConfig.routes.lulusPotionShopJa,
-};
+export const gameLocalePaths = localizedRoutes.lulusPotionShop.paths;
 
 export const potionPrivacyPaths: Record<SiteLocale, string> = {
   en: siteConfig.routes.potionPrivacy,

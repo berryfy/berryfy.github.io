@@ -12,10 +12,10 @@ import ProductsSection from "@/features/home/components/ProductsSection";
 import StructuredData from "@/features/home/components/StructuredData";
 import { homeSections } from "@/features/home/constants/sections";
 import type { SiteCopy } from "@/features/home/types/home";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface HomePageProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   copy: SiteCopy;
 }
 

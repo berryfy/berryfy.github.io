@@ -7,9 +7,9 @@ import {
   moreAppsLocalePaths,
 } from "@/features/more-apps/constants/more-apps-copy";
 import { createSocialMetadata } from "@/lib/social-metadata";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
-export function createMoreAppsMetadata(locale: SiteLocale): Metadata {
+export function createMoreAppsMetadata(locale: PublicLocale): Metadata {
   const copy = moreAppsCopy[locale];
   const canonical =
     locale === siteConfig.defaultLocale

@@ -9,7 +9,7 @@ const fanTranslations = (name: string, artist: string) => ({
   id: {
     name,
     category: "Fandom K-pop",
-    description: `Nikmati video dan foto ${artist}, lalu simpan momen favoritmu agar mudah ditemukan lagi.`,
+    description: `Lihat foto dan video ${artist}, lalu simpan momen favoritmu.`,
   },
 });
 

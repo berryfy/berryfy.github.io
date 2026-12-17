@@ -13,16 +13,19 @@ import {
   backLabels,
   getGameCopy,
 } from "@/features/game-detail/constants/content";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 const GameDetailPage = ({
   game,
   locale,
 }: {
   game: FeaturedGame;
-  locale: SiteLocale;
+  locale: PublicLocale;
 }) => {
   const copy = getGameCopy(game, locale);
+  const englishScreens =
+    game.id === "lulus-potion-shop" && (locale === "zh-TW" || locale === "id");
+  const screenshotLocale = englishScreens ? "en" : locale.toLowerCase();
   const action = game.storeUrl ? (
     <GooglePlayBadge
       href={game.storeUrl}
@@ -104,12 +107,17 @@ const GameDetailPage = ({
           >
             {copy.galleryTitle}
           </h2>
+          {"screenNote" in copy && (
+            <p className="mt-4 text-small text-muted-foreground">
+              {copy.screenNote}
+            </p>
+          )}
           <div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-8">
             {copy.features.map((feature, index) => (
               <article key={feature.image}>
                 <GameImageMotion variant="screenshot" delay={index * 100}>
                   <Image
-                    src={`/images/games/${game.prefix}-${feature.image}-${locale}.webp`}
+                    src={`/images/games/${game.prefix}-${feature.image}-${screenshotLocale}.webp`}
                     width={640}
                     height={1138}
                     alt={feature.alt}

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 import { outfits } from "@/features/game-detail/constants/outfits";
 
 const QueenWardrobe = ({
@@ -10,7 +10,7 @@ const QueenWardrobe = ({
   title,
   hint,
 }: {
-  locale: SiteLocale;
+  locale: PublicLocale;
   title: string;
   hint: string;
 }) => {

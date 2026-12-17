@@ -1,6 +1,16 @@
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 export const featuredGamesCopy = {
+  "zh-TW": {
+    label: "精選遊戲",
+    title: "今天想玩哪一款？",
+    action: "認識這款遊戲",
+  },
+  id: {
+    label: "Game pilihan",
+    title: "Hari ini mau main apa?",
+    action: "Lihat detail game",
+  },
   en: {
     label: "Featured",
     title: "Find your next favorite.",
@@ -17,6 +27,6 @@ export const featuredGamesCopy = {
     action: "ゲームを詳しく見る",
   },
 } as const satisfies Record<
-  SiteLocale,
+  PublicLocale,
   { label: string; title: string; action: string }
 >;

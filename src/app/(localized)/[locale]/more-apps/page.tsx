@@ -1,15 +1,15 @@
 import { notFound } from "next/navigation";
 
 import { siteFontVariables } from "@/app/fonts";
-import { siteLocales } from "@/constants/site";
+
 import MoreAppsPage from "@/features/more-apps/components/more-apps-page";
 import { createMoreAppsMetadata } from "@/features/more-apps/utils/metadata";
-import { isSiteLocale } from "@/lib/locale";
+import { publicLocaleFromSlug, publicLocaleParams } from "@/lib/locale";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return siteLocales.map((locale) => ({ locale }));
+  return publicLocaleParams(true);
 }
 
 export async function generateMetadata({
@@ -17,9 +17,9 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
+  const locale = publicLocaleFromSlug((await params).locale);
 
-  if (!isSiteLocale(locale)) {
+  if (!locale) {
     notFound();
   }
 
@@ -31,9 +31,9 @@ export default async function Page({
 }: {
   params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
+  const locale = publicLocaleFromSlug((await params).locale);
 
-  if (!isSiteLocale(locale)) {
+  if (!locale) {
     notFound();
   }
 

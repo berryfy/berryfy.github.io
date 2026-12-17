@@ -1,10 +1,10 @@
 import { ArrowUpRight } from "lucide-react";
 import Button from "@/components/atoms/Button";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface GameTrailerProps {
   videoId: string;
-  locale: SiteLocale;
+  locale: PublicLocale;
   copy: { title: string; playerTitle: string; watch: string };
 }
 

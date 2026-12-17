@@ -6,7 +6,7 @@ import {
   siteFontVariables,
 } from "@/app/fonts";
 import SiteDocument from "@/components/widgets/SiteDocument";
-import { isSiteLocale } from "@/lib/locale";
+import { publicLocaleFromSlug } from "@/lib/locale";
 import "../../globals.css";
 
 interface LocalizedRootLayoutProps {
@@ -18,9 +18,9 @@ export default async function LocalizedRootLayout({
   children,
   params,
 }: LocalizedRootLayoutProps) {
-  const { locale } = await params;
+  const locale = publicLocaleFromSlug((await params).locale);
 
-  if (!isSiteLocale(locale)) {
+  if (!locale) {
     notFound();
   }
 

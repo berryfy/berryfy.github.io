@@ -10,10 +10,10 @@ import {
   moreAppsPaths,
 } from "@/features/home/constants/sections";
 import type { SiteCopy } from "@/features/home/types/home";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface ProductsSectionProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   label: string;
   copy: SiteCopy["products"];
 }

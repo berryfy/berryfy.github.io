@@ -1,14 +1,31 @@
-import { siteConfig } from "@/constants/site";
+import { localizedRoutes } from "@/constants/site";
 import type { MoreAppsPageCopy } from "@/features/more-apps/types/more-apps";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
-export const moreAppsLocalePaths: Record<SiteLocale, string> = {
-  en: siteConfig.routes.moreApps,
-  ko: siteConfig.routes.moreAppsKo,
-  ja: siteConfig.routes.moreAppsJa,
+export const moreAppsLocalePaths = localizedRoutes.moreApps.paths;
+export const moreAppsLanguageAlternates = {
+  ...moreAppsLocalePaths,
+  "x-default": moreAppsLocalePaths.en,
 };
 
-export const moreAppsCopy: Record<SiteLocale, MoreAppsPageCopy> = {
+export const moreAppsCopy: Record<PublicLocale, MoreAppsPageCopy> = {
+  "zh-TW": {
+    title: "看看我們的其他作品",
+    metaDescription:
+      "想找款小遊戲，或是日常用得上的工具？來看看 berryfy 的 Android 應用程式。",
+    appActionLabel: "前往 Google Play 查看",
+    storeActionLabel: "在 Google Play 查看所有應用程式",
+    availabilityNote: "可下載的應用程式會因所在地區和裝置而異。",
+  },
+  id: {
+    title: "Coba juga aplikasi lainnya",
+    metaDescription:
+      "Cari game untuk bersantai atau alat praktis sehari-hari? Jelajahi aplikasi Android dari berryfy.",
+    appActionLabel: "Lihat di Google Play",
+    storeActionLabel: "Lihat semua aplikasi di Google Play",
+    availabilityNote:
+      "Ketersediaan aplikasi bergantung pada negara dan perangkatmu.",
+  },
   en: {
     title: "More apps to enjoy",
     metaDescription:
@@ -34,10 +51,3 @@ export const moreAppsCopy: Record<SiteLocale, MoreAppsPageCopy> = {
     availabilityNote: "国や端末によって利用できないアプリがあります。",
   },
 };
-
-export const moreAppsLanguageAlternates = {
-  en: siteConfig.routes.moreApps,
-  ko: siteConfig.routes.moreAppsKo,
-  ja: siteConfig.routes.moreAppsJa,
-  "x-default": siteConfig.routes.moreApps,
-} as const;

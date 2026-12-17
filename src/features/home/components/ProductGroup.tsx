@@ -1,13 +1,13 @@
 import AccentPeriods from "@/components/atoms/AccentPeriods";
 import type { PublishedApp } from "@/types/app";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface ProductGroupProps {
   id: string;
   title: string;
   description: string;
   apps: readonly PublishedApp[];
-  locale: SiteLocale;
+  locale: PublicLocale;
   compact?: boolean;
 }
 

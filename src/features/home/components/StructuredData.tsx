@@ -1,10 +1,10 @@
 import { berryfyGooglePlayUrl } from "@/constants/apps";
 import { businessInfo } from "@/constants/business";
 import { siteConfig, siteSlogan } from "@/constants/site";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface StructuredDataProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   description: string;
 }
 

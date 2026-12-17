@@ -6,9 +6,9 @@ import Button from "@/components/atoms/Button";
 import GooglePlayBadge from "@/components/widgets/GooglePlayBadge";
 import { featuredGames, comingSoon } from "@/constants/games";
 import { featuredGamesCopy } from "@/features/home/constants/featured-games";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
-const FeaturedGamesSection = ({ locale }: { locale: SiteLocale }) => {
+const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
   const copy = featuredGamesCopy[locale];
 
   return (

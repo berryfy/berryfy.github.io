@@ -10,10 +10,10 @@ import {
 } from "@/features/more-apps/constants/more-apps-copy";
 import { berryfyGooglePlayUrl, publishedApps } from "@/constants/apps";
 import { googlePlayUrlForLocale } from "@/lib/google-play-url";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 
 interface MoreAppsPageProps {
-  locale: SiteLocale;
+  locale: PublicLocale;
   fontClassName: string;
 }
 

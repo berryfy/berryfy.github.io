@@ -3,10 +3,10 @@ import type { FeaturedGame } from "@/constants/games";
 import { siteConfig } from "@/constants/site";
 import { getGameCopy } from "@/features/game-detail/constants/content";
 import { createSocialMetadata } from "@/lib/social-metadata";
-import type { SiteLocale } from "@/types/site";
+import type { PublicLocale } from "@/types/site";
 export const createGameMetadata = (
   game: FeaturedGame,
-  locale: SiteLocale,
+  locale: PublicLocale,
 ): Metadata => {
   const title = `${game.name} | ${siteConfig.name}`;
   const description = getGameCopy(game, locale).intro;
