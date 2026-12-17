@@ -5,11 +5,9 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..", "out");
 const read = (path) => readFileSync(resolve(root, path), "utf8");
 const sitemap = read("sitemap.xml");
-assert.equal(
-  read("berryfy-sitemap.xml"),
-  sitemap,
-  "Search Console sitemap alias",
-);
+for (const alias of ["berryfy-sitemap.xml", "sitemap.txt"]) {
+  assert(!existsSync(resolve(root, alias)), "Unexpected sitemap: " + alias);
+}
 const pages = [
   "",
   "more-apps/",
@@ -113,11 +111,8 @@ console.log(
 
 // The HTML verification token is not a page. Every other document outside
 // the sitemap must explicitly opt out of indexing.
-const urls = read("sitemap.txt").trim().split("\n");
-assert.deepEqual(
-  urls,
-  Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), (m) => m[1]),
-);
+const urls = Array.from(sitemap.matchAll(/<loc>([^<]+)<\/loc>/g), (m) => m[1]);
+assert.equal(urls.length, new Set(urls).size, "Duplicate sitemap URL");
 const indexable = new Set(
   urls.map((url) => new URL(url).pathname.slice(1) + "index.html"),
 );
