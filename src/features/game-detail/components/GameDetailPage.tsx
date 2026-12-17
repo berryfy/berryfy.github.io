@@ -5,7 +5,8 @@ import GooglePlayBadge from "@/components/widgets/GooglePlayBadge";
 import SiteHeader from "@/components/widgets/SiteHeader";
 import SiteFooter from "@/components/widgets/SiteFooter";
 import { gameName, comingSoon, type FeaturedGame } from "@/constants/games";
-import { homeLocalePaths, mainContentId } from "@/constants/site";
+import { gameSearchInfo } from "@/features/game-detail/utils/metadata";
+import { homeLocalePaths, mainContentId, siteConfig } from "@/constants/site";
 import GameTrailer from "@/features/game-detail/components/GameTrailer";
 import GameImageMotion from "@/features/game-detail/components/GameImageMotion";
 import QueenWardrobe from "@/features/game-detail/components/QueenWardrobe";
@@ -23,6 +24,41 @@ const GameDetailPage = ({
   locale: PublicLocale;
 }) => {
   const copy = getGameCopy(game, locale);
+  const { name, description, genre } = gameSearchInfo(game, locale);
+  const url = new URL(game.paths[locale], siteConfig.url).href;
+  const data = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "VideoGame",
+        name,
+        alternateName: name !== game.name ? game.name : undefined,
+        description,
+        url,
+        genre,
+        gamePlatform: "Android",
+        image: new URL(game.image(locale), siteConfig.url).href,
+        publisher: {
+          "@id": siteConfig.url + "/#organization",
+          "@type": "Organization",
+          name: siteConfig.name,
+        },
+        sameAs: game.storeUrl ?? undefined,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: siteConfig.name,
+            item: new URL(homeLocalePaths[locale], siteConfig.url).href,
+          },
+          { "@type": "ListItem", position: 2, name, item: url },
+        ],
+      },
+    ],
+  };
   const englishScreens =
     (game.id === "lulus-potion-shop" || game.id === "otter-logic") &&
     (locale === "zh-TW" || locale === "id");
@@ -38,6 +74,12 @@ const GameDetailPage = ({
   );
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(data).replace(/</g, "\\u003c"),
+        }}
+      />
       <SiteHeader
         locale={locale}
         homeHref={homeLocalePaths[locale]}

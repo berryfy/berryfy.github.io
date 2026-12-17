@@ -16,7 +16,14 @@ export function createMoreAppsMetadata(locale: PublicLocale): Metadata {
       ? siteConfig.routes.moreApps
       : moreAppsLocalePaths[locale];
 
-  const title = `${copy.title} | ${siteConfig.name}`;
+  const subject = {
+    en: "Android apps and games on Google Play",
+    ko: "안드로이드 앱과 게임 전체 목록",
+    ja: "Androidアプリ・ゲーム一覧",
+    "zh-TW": "Android 應用程式與遊戲一覽",
+    id: "Daftar aplikasi dan game Android",
+  }[locale];
+  const title = `${subject} | ${siteConfig.name}`;
 
   return {
     metadataBase: new URL(siteConfig.url),
