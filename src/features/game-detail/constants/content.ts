@@ -1,3 +1,4 @@
+import { vtuberCopy } from "./vtuber";
 import type { FeaturedGame } from "@/constants/games";
 import type { PublicLocale } from "@/types/site";
 export const backLabels = {
@@ -391,4 +392,8 @@ const queenCopy = {
   },
 } as const;
 export const getGameCopy = (game: FeaturedGame, locale: PublicLocale) =>
-  game.id === "my-demon-queen" ? queenCopy[locale] : gameDetailCopy[locale];
+  game.id === "vtuber-idol"
+    ? vtuberCopy[locale]
+    : game.id === "my-demon-queen"
+      ? queenCopy[locale]
+      : gameDetailCopy[locale];

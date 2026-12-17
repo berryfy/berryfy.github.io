@@ -27,6 +27,7 @@ export const localizedRoutes = {
     paths: publicPaths(""),
     indexable: true,
   },
+  vtuberIdol: { paths: publicPaths("games/vtuber-idol/"), indexable: true },
   myDemonQueen: {
     paths: publicPaths("games/my-demon-queen/"),
     indexable: true,

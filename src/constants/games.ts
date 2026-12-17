@@ -110,7 +110,56 @@ export const queen = {
   },
 } as const;
 
-export const featuredGames = [lulu, queen] as const;
+export const vtuber = {
+  id: "vtuber-idol",
+  paths: localizedRoutes.vtuberIdol.paths,
+  name: "VTuber Idol",
+  prefix: "vtuber",
+  image: (locale: PublicLocale) =>
+    `/images/games/vtuber-feature-${locale.toLowerCase()}.webp`,
+  width: 1024,
+  height: 500,
+  storeUrl: null,
+  trailerId: null,
+  copy: {
+    ko: {
+      category: "버튜버 키우기 · Android",
+      tagline: "루나의 첫 방송에 놀러 오세요!",
+      description:
+        "화면을 톡톡 눌러 신인 버튜버 루나를 응원해요. 방송으로 번 코인으로 방을 꾸미고 무대 의상도 골라 주세요.",
+      imageAlt: "화려한 조명 아래 손하트를 보내는 루나",
+    },
+    en: {
+      category: "Idle clicker · Android",
+      tagline: "Catch Luna’s first stream!",
+      description:
+        "Cheer on a rookie VTuber with every tap. Spend the coins you earn on furniture, lights, and outfits for her next show.",
+      imageAlt: "Luna making a finger heart under the stage lights",
+    },
+    ja: {
+      category: "VTuber育成ゲーム · Android",
+      tagline: "ルナの初配信へようこそ！",
+      description:
+        "タップで新人VTuberのルナを応援しよう。配信で稼いだコインでお部屋を飾ったり、衣装を選んだりできるよ。",
+      imageAlt: "ステージの照明を浴びて指ハートを作るルナ",
+    },
+    "zh-TW": {
+      category: "VTuber 養成遊戲 · Android",
+      tagline: "快來看露娜的初配信！",
+      description:
+        "點一下螢幕，替新人 VTuber 露娜加油。用直播賺來的金幣布置房間，再幫她挑一套新衣服吧！",
+      imageAlt: "露娜在舞台燈光下比出指尖愛心",
+    },
+    id: {
+      category: "Simulasi VTuber · Android",
+      tagline: "Yuk, mampir ke live perdana Luna!",
+      description:
+        "Ketuk layar untuk menyemangati Luna, VTuber pendatang baru. Pakai koin hasil live untuk menghias kamar dan memilih kostum panggungnya.",
+      imageAlt: "Luna berpose finger heart di bawah lampu panggung",
+    },
+  },
+} as const;
+export const featuredGames = [lulu, queen, vtuber] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
 export const comingSoon = {
   "zh-TW": "即將在 Google Play 上架",

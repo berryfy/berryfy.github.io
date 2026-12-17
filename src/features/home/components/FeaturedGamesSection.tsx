@@ -27,13 +27,13 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
         >
           {copy.title}
         </h2>
-        <div className="mt-10 grid gap-8 md:grid-cols-2">
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
           {featuredGames.map((game) => {
             const content = game.copy[locale];
             return (
               <article
                 key={game.id}
-                className="group overflow-hidden rounded-xl bg-card transition-[transform,background-color] duration-300 ease-standard focus-within:bg-popover hover:bg-popover motion-safe:focus-within:-translate-y-1 motion-safe:hover:-translate-y-1 motion-reduce:transition-none"
+                className="group flex flex-col overflow-hidden rounded-xl bg-card transition-[transform,background-color] duration-300 ease-standard focus-within:bg-popover hover:bg-popover motion-safe:focus-within:-translate-y-1 motion-safe:hover:-translate-y-1 motion-reduce:transition-none"
               >
                 <Link
                   href={game.paths[locale]}
@@ -45,11 +45,11 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
                     width={game.width}
                     height={game.height}
                     alt={content.imageAlt}
-                    sizes="(min-width: 768px) 568px, 100vw"
+                    sizes="(min-width: 1200px) 363px, (min-width: 768px) 33vw, 100vw"
                     className="h-auto w-full transition-transform duration-500 ease-standard motion-safe:group-focus-within:scale-105 motion-safe:group-hover:scale-105 motion-reduce:transition-none"
                   />
                 </Link>
-                <div className="p-6 sm:p-8">
+                <div className="flex flex-1 flex-col p-6 md:p-4 lg:p-6">
                   <p className="font-mono text-caption text-muted-foreground">
                     {content.category}
                   </p>
@@ -70,7 +70,7 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
                   <p className="mt-2 text-small text-pretty text-muted-foreground">
                     {content.description}
                   </p>
-                  <div className="mt-5 flex flex-wrap items-center gap-3">
+                  <div className="mt-auto flex flex-wrap items-center gap-3 pt-5 md:grid md:grid-rows-[auto_60px] md:justify-items-start">
                     <Button href={game.paths[locale]}>
                       {copy.action}
                       <ArrowRight
