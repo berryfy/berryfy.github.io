@@ -57,6 +57,7 @@ jobs:
           pnpm typecheck
           pnpm verify:legacy-routes
           pnpm verify:potion-privacy
+          pnpm verify:public-locales
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

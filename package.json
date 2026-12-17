@@ -12,7 +12,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "verify:potion-privacy": "node scripts/verify-potion-privacy.mjs",
-    "verify:legacy-routes": "node scripts/verify-legacy-routes.mjs"
+    "verify:legacy-routes": "node scripts/verify-legacy-routes.mjs",
+    "verify:public-locales": "node scripts/verify-public-locales.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
