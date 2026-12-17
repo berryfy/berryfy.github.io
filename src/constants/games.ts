@@ -19,14 +19,14 @@ export const lulu = {
       category: "療癒系顏色分類遊戲 · Android",
       tagline: "歡迎光臨露露的藥水店！",
       description:
-        "把同色的藥水倒進同一個瓶子，完成客人的訂單。忙完了，別忘了和熟客聊聊天。",
+        "和見習魔女露露、貓咪麻糬一起顧店。每張訂單都是一道藥水分類謎題，每位熟客也都有自己的故事。",
       imageAlt: "露露和朋友們在藥水店裡和貓咪麻糬一起度過午後時光",
     },
     id: {
       category: "Puzzle santai · Android",
       tagline: "Selamat datang di toko ramuan Lulu!",
       description:
-        "Tuang ramuan yang warnanya sama ke dalam satu botol. Setelah pesanan siap, yuk, ngobrol dengan pelanggan tetap Lulu!",
+        "Temani Lulu si penyihir magang dan Mochi si kucing mengurus toko ramuan. Setiap pesanan punya teka-teki warna, dan setiap pelanggan punya cerita.",
       imageAlt: "Lulu, teman-temannya, dan Mochi si kucing di toko ramuan",
     },
 
@@ -34,7 +34,7 @@ export const lulu = {
       category: "Cozy puzzle · Android",
       tagline: "Sort potions. Make friends.",
       description:
-        "Help Lulu, a witch in training, fill orders and get to know the regulars at her potion shop.",
+        "Run a cozy potion shop with Lulu the apprentice witch and Mochi the cat. Each order is a color-sorting puzzle, and every regular has a story.",
       imageAlt:
         "Lulu, her friends and Mochi the cat sharing a lively afternoon in the potion shop",
     },
@@ -42,7 +42,7 @@ export const lulu = {
       category: "포션 색깔 맞추기 퍼즐 · Android",
       tagline: "어서 오세요, 루루의 포션 가게예요.",
       description:
-        "같은 색 포션을 한 병에 담아 손님에게 건네주세요. 손님들과 수다도 떨고, 작은 가게도 조금씩 키워 보세요.",
+        "견습 마녀 루루와 고양이 모치가 작은 포션 가게를 맡았어요. 색깔 퍼즐로 주문을 완성하고 단골들과 이야기를 나누며 가게를 키워 가요.",
       imageAlt:
         "포션 가게에서 루루와 친구들, 고양이 모치가 함께 보내는 활기찬 오후",
     },
@@ -50,7 +50,7 @@ export const lulu = {
       category: "色分けパズル · Android",
       tagline: "ルルのポーション屋さんへようこそ。",
       description:
-        "ポーションを色ごとに分けて、注文に応えよう。常連さんとおしゃべりしながら、お店を少しずつ大きくしていこう。",
+        "見習い魔女のルルと猫のモチが、小さなお店を任されました。色分けパズルで注文のポーションを作りながら、常連さんとの物語を楽しめます。",
       imageAlt:
         "ポーション屋さんでルルと仲間たち、猫のモチが過ごすにぎやかな午後",
     },
@@ -74,14 +74,14 @@ export const queen = {
       category: "放置點擊遊戲 · Android",
       tagline: "魔王大人搬來我家了！",
       description:
-        "點一下螢幕就能累積魔力。組成一支寵物大軍，再幫魔王大人挑套新衣服吧！",
+        "說好要征服世界的魔王大人，先占領了我家的沙發！這款放置點擊遊戲讓你陪她壯大寵物軍團，也能享受每天換裝的樂趣。",
       imageAlt: "魔王大人和紫色史萊姆、小龍站在月光下的陽台上",
     },
     id: {
       category: "Idle clicker · Android",
       tagline: "Ratu Iblis pindah ke rumahku!",
       description:
-        "Ketuk layar untuk mengumpulkan mana, latih pet kecilmu, lalu pilih kostum untuk sang Ratu.",
+        "Ratu Iblis datang untuk menaklukkan dunia, tapi malah menguasai sofamu. Di game idle clicker ini, kamu bisa membesarkan pasukan pet dan mendandani sang Ratu.",
       imageAlt:
         "Ratu Iblis bersama Slime ungu dan bayi naga di balkon bermandikan cahaya bulan",
     },
@@ -90,7 +90,7 @@ export const queen = {
       category: "Idle clicker · Android",
       tagline: "The Demon Queen has moved in.",
       description:
-        "Tap for mana, raise a tiny army of pets and help the queen pick out an outfit for the day.",
+        "The Demon Queen came to conquer the world and claimed your couch instead. Raise her tiny army of pets and dress her for the occasion in this idle clicker.",
       imageAlt:
         "The Demon Queen with a purple slime and a baby dragon on a moonlit balcony",
     },
@@ -98,7 +98,7 @@ export const queen = {
       category: "방치형 클리커 · Android",
       tagline: "우리 집에 마왕님이 이사 왔어요.",
       description:
-        "톡톡 눌러 마력을 모으고, 꼬마 펫들을 키워 보세요. 오늘 마왕님이 입을 옷도 골라 주세요.",
+        "세계를 정복하러 왔다가 우리 집 소파에 눌러앉은 마왕님. 꼬마 슬라임과 함께 마왕군을 키우고 마왕님의 일상을 꾸미는 방치형 클리커예요.",
       imageAlt:
         "달빛이 비치는 발코니에서 보라색 슬라임, 아기 용과 함께 있는 마왕님",
     },
@@ -106,7 +106,7 @@ export const queen = {
       category: "放置系クリッカー · Android",
       tagline: "うちに魔王様がやってきた。",
       description:
-        "タップで魔力を集めて、小さなペットたちを育てよう。魔王様の今日のコーデも決めてあげてね。",
+        "世界征服の前に、わが家のソファを占領した魔王様。小さなペットたちと魔王軍を育てながら、着せ替えも楽しめる放置系クリッカーです。",
       imageAlt:
         "月明かりのバルコニーで紫のスライムと小さなドラゴンに囲まれた魔王様",
     },
@@ -130,35 +130,35 @@ export const vtuber = {
       category: "버튜버 키우기 · Android",
       tagline: "루나의 첫 방송에 놀러 오세요!",
       description:
-        "화면을 톡톡 눌러 신인 버튜버 루나를 응원해 주세요. 방송 수익으로 방을 꾸미고 루나에게 어울리는 의상도 골라 보세요.",
+        "다락방에서 첫 방송을 시작한 버튜버 루나의 팬이 되어 주세요. 채팅창에 응원이 쌓이고 작은 방이 무대로 변해 가는 방치형 클리커예요.",
       imageAlt: "화려한 조명 아래 손하트를 보내는 루나",
     },
     en: {
       category: "Idle clicker · Android",
       tagline: "Join Luna for her debut stream!",
       description:
-        "Tap to cheer on Luna, a rookie VTuber. Use the coins you earn to deck out her streaming setup and pick her next stage outfit.",
+        "Be there for Luna’s first stream. In this idle clicker, a quiet chat fills with hearts and a tiny attic grows into a studio of her own.",
       imageAlt: "Luna making a finger heart under the stage lights",
     },
     ja: {
       category: "VTuber育成ゲーム · Android",
       tagline: "ルナの初配信へようこそ！",
       description:
-        "タップで新人VTuberのルナを応援しよう！ 配信で稼いだコインで、お部屋の模様替えや着せ替えも楽しめるよ。",
+        "屋根裏部屋から初配信に挑む新人VTuberのルナ。いちばん最初のファンになって、ルナの成長を見守る放置系クリッカーです。",
       imageAlt: "ステージの照明を浴びて指ハートを作るルナ",
     },
     "zh-TW": {
       category: "VTuber 養成遊戲 · Android",
       tagline: "快來看露娜的初配信！",
       description:
-        "輕點螢幕，幫新人 VTuber 露娜加油！用開台賺的金幣布置房間，再替她挑一套新衣服吧。",
+        "新人 VTuber 露娜在小閣樓開台了！在這款放置點擊遊戲裡，陪她從第一次直播開始，把小房間變成專屬舞台。",
       imageAlt: "露娜在舞台燈光下比出指尖愛心",
     },
     id: {
       category: "Simulasi VTuber · Android",
       tagline: "Yuk, nonton debut Luna!",
       description:
-        "Ketuk layar untuk menyemangati Luna, VTuber pendatang baru. Pakai koin dari hasil streaming untuk menghias kamar dan memilih kostum panggungnya.",
+        "Jadilah penggemar pertama Luna dalam game idle clicker ini. Temani debutnya sebagai VTuber dan lihat loteng mungilnya berubah menjadi studio.",
       imageAlt: "Luna berpose finger heart di bawah lampu panggung",
     },
   },
@@ -180,35 +180,35 @@ export const otter = {
       category: "논리 퍼즐 · Android",
       tagline: "수달은 어느 연잎에 앉을까요?",
       description:
-        "돌에 적힌 숫자는 바로 옆에 앉을 수달의 수예요. 연잎을 톡 눌러 한 마리씩 앉혀 보세요.",
+        "숫자가 적힌 돌과 연잎이 가득한 연못에서 수달의 자리를 찾는 논리 퍼즐이에요. 인터넷 없이도 100개 스테이지를 즐길 수 있어요.",
       imageAlt: "숫자 2가 적힌 돌을 안고 연꽃 사이에 떠 있는 수달",
     },
     en: {
       category: "Logic puzzle · Android",
       tagline: "Where should the next otter sit?",
       description:
-        "The number on each stone tells you how many otters belong next to it. Tap a lily pad to give an otter a seat.",
+        "Find a lily pad for each otter in 100 offline logic puzzles. Every numbered stone is a clue, and sometimes one otter is the key to two clues at once.",
       imageAlt: "An otter floating among water lilies with a stone marked 2",
     },
     ja: {
       category: "ロジックパズル · Android",
       tagline: "カワウソをどの葉っぱに座らせる？",
       description:
-        "石の上下左右に、数字と同じ数のカワウソを置こう。葉っぱをタップすると、そこにカワウソがちょこんと座るよ。",
+        "数字の石を手がかりに、カワウソの座る場所を探すロジックパズル。全100問、オフラインで遊べます。",
       imageAlt: "「2」と書かれた石を抱えて池に浮かぶカワウソ",
     },
     "zh-TW": {
       category: "邏輯解謎 · Android",
       tagline: "小水獺該坐在哪片葉子上？",
       description:
-        "石頭上的數字告訴你，旁邊要坐幾隻水獺。點一下葉子，讓小水獺坐上去吧！",
+        "池塘裡的石頭藏著數字線索，等你幫小水獺找到合適的座位。100 關邏輯解謎，離線也能玩。",
       imageAlt: "小水獺抱著寫有數字 2 的石頭，漂在開滿睡蓮的池塘裡",
     },
     id: {
       category: "Teka-teki logika · Android",
       tagline: "Si berang-berang duduk di mana, ya?",
       description:
-        "Angka pada batu menunjukkan berapa ekor berang-berang yang harus duduk di sekelilingnya. Ketuk daun teratai untuk memilih tempat duduk mereka.",
+        "Temukan tempat duduk berang-berang di antara daun teratai dengan petunjuk angka pada batu. Ada 100 teka-teki logika yang bisa dimainkan tanpa internet.",
       imageAlt:
         "Seekor berang-berang mengapung di antara bunga teratai sambil memeluk batu bertuliskan angka 2",
     },

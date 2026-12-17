@@ -27,9 +27,9 @@ const gameDetailCopy = {
     features: [
       {
         image: "puzzle",
-        title: "把同色的藥水裝在一起",
+        title: "每張訂單都是一道謎題",
         description:
-          "把藥水從一個瓶子倒進另一個瓶子，按顏色分好就能交貨了。碰上被封印的瓶子或看不見顏色的藥水，先倒哪一瓶可就有學問了。",
+          "五顏六色的藥水按顏色分裝好，客人的訂單就完成了。碰上封印的瓶子或看不見顏色的藥水，熟悉的配方也有新挑戰。",
         alt: "將不同顏色的藥水分裝到瓶子裡",
       },
       {
@@ -41,9 +41,9 @@ const gameDetailCopy = {
       },
       {
         image: "workshop",
-        title: "打造自己的藥水店",
+        title: "和露露一起成長的小店",
         description:
-          "用賺來的金幣添購設備、提升露露的技能，收集配方和服裝。和熟客一起度過的難忘時刻，也能在相簿裡重溫。",
+          "店裡的設備越來越齊全，露露的手藝也越來越好。除了收集配方和服裝，還能在相簿裡重溫和熟客一起度過的時光。",
         alt: "在工作坊升級設備和技能",
       },
     ],
@@ -67,9 +67,9 @@ const gameDetailCopy = {
     features: [
       {
         image: "puzzle",
-        title: "Satu botol, satu warna",
+        title: "Satu pesanan, satu teka-teki",
         description:
-          "Tuang ramuan dari botol ke botol sampai setiap warna terkumpul di botolnya sendiri. Kalau ada botol tersegel atau warna yang tersembunyi, mana yang kamu tuang dulu?",
+          "Lulu harus memisahkan ramuan berdasarkan warna untuk memenuhi pesanan. Botol yang tersegel dan warna yang tersembunyi membuat resep yang sudah dikenal pun terasa menantang.",
         alt: "Memilah ramuan berdasarkan warna",
       },
       {
@@ -81,9 +81,9 @@ const gameDetailCopy = {
       },
       {
         image: "workshop",
-        title: "Kembangkan toko sesukamu",
+        title: "Toko kecil penuh kenangan",
         description:
-          "Gunakan koin untuk meningkatkan peralatan dan mengasah kemampuan Lulu. Kumpulkan resep dan kostum, lalu buka album untuk mengenang momen bersama para pelanggan.",
+          "Seiring bertambahnya keterampilan Lulu, koleksi resep dan kostumnya pun makin beragam. Momen spesial bersama pelanggan tetap tersimpan dalam album ilustrasi.",
         alt: "Peralatan dan keterampilan Lulu di ruang kerja",
       },
     ],
@@ -104,9 +104,9 @@ const gameDetailCopy = {
     galleryTitle: "There’s more to the shop than potions.",
     features: [
       {
-        title: "Sort potions, fill orders",
+        title: "A puzzle in every order",
         description:
-          "Pour potions from one bottle to another until each bottle holds just one color. Sealed bottles, hidden colors and curses add a new twist as you meet new customers.",
+          "Each order is a color puzzle that falls into place as the potions flow from bottle to bottle. A sealed bottle or a hidden color can turn a familiar recipe into a very different puzzle.",
         image: "puzzle",
         alt: "Potion-sorting puzzle gameplay",
       },
@@ -118,9 +118,9 @@ const gameDetailCopy = {
         alt: "Lulu talking with a customer",
       },
       {
-        title: "Make the shop your own",
+        title: "A little shop with a lot of memories",
         description:
-          "Improve your equipment and Lulu’s skills, collect potion recipes and outfits, and unlock illustrated memories to revisit in the album.",
+          "As Lulu’s skills grow, so do her collection of recipes and her wardrobe. The moments she shares with her regulars become illustrations in an album you can revisit anytime.",
         image: "workshop",
         alt: "Upgrading equipment and skills in Lulu’s workshop",
       },
@@ -142,9 +142,9 @@ const gameDetailCopy = {
     galleryTitle: "오늘도 가게 문을 열어 볼까요?",
     features: [
       {
-        title: "같은 색끼리 모으면 주문 완성",
+        title: "주문마다 새로운 색깔 퍼즐",
         description:
-          "병마다 한 가지 색만 남도록 포션을 옮겨 담아 보세요. 손님이 늘어나면 봉인된 병이나 안에 든 포션의 색이 보이지 않는 병도 등장해요. 어떤 병부터 비울지 생각하는 재미가 있죠.",
+          "알록달록 섞인 포션을 색깔별로 나누면 손님이 주문한 포션이 완성돼요. 봉인된 병과 색이 숨겨진 포션이 등장하면서 익숙한 주문도 새로운 퍼즐이 돼요.",
         image: "puzzle",
         alt: "같은 색 포션을 한 병에 모으는 퍼즐 화면",
       },
@@ -156,9 +156,9 @@ const gameDetailCopy = {
         alt: "루루와 손님이 이야기를 나누는 실제 게임 화면",
       },
       {
-        title: "내 손으로 키우는 가게",
+        title: "루루와 함께 자라는 가게",
         description:
-          "포션을 팔아 모은 골드로 설비를 바꾸고 루루의 실력을 키워 주세요. 새 포션으로 도감을 채우고 의상도 모아 보세요. 손님과 친해지면 열리는 추억 그림은 앨범에 차곡차곡 쌓여요.",
+          "공방에는 새 설비가 들어오고 포션 도감도 한 장씩 채워져요. 단골들과 가까워지며 쌓인 추억은 앨범에 그림으로 남아요.",
         image: "workshop",
         alt: "가게 설비와 루루의 기술을 업그레이드하는 공방 화면",
       },
@@ -180,9 +180,9 @@ const gameDetailCopy = {
     galleryTitle: "今日はどんなお客さんが来るかな？",
     features: [
       {
-        title: "色をそろえて注文に応えよう",
+        title: "注文ごとに楽しめる色分けパズル",
         description:
-          "ポーションを別の瓶に移して、色ごとに分けましょう。お客さんが増えると、封印された瓶や中身の色が見えない瓶、呪いの瓶も登場します。",
+          "瓶に入ったポーションを色ごとに分けると、注文の品が完成。封印された瓶や色が隠れたポーションが登場すると、いつもの注文にもひと工夫が必要になります。",
         image: "puzzle",
         alt: "ポーションの色をそろえるパズルのプレイ画面",
       },
@@ -194,9 +194,9 @@ const gameDetailCopy = {
         alt: "ルルとお客さんの会話画面",
       },
       {
-        title: "自分だけのお店を育てよう",
+        title: "ルルと一緒に育つお店",
         description:
-          "稼いだゴールドで設備を整え、ルルの腕も磨きましょう。ポーション図鑑を埋めたり、衣装を集めたりする楽しみも。常連さんと仲よくなると、思い出のイラストがアルバムに増えていきます。",
+          "お店の設備が整い、ルルの腕が上がるにつれて、ポーション図鑑もにぎやかに。常連さんと過ごした大切なひとときは、アルバムのイラストで振り返れます。",
         image: "workshop",
         alt: "設備やスキルを強化する工房の画面",
       },
@@ -212,27 +212,27 @@ const queenCopy = {
     title: "魔王大人搬來我家了！",
     intro:
       "「本王宣布，今天在沙發上開會！」說好要征服世界的魔王大人，倒是先占了我家的沙發。至於魔王軍嘛⋯⋯目前只有一隻小史萊姆。",
-    galleryTitle: "魔王大人今天在忙什麼？",
+    galleryTitle: "從沙發開始征服世界",
     features: [
       {
         image: "04",
-        title: "輕輕點一下魔王大人",
+        title: "愛捉弄人的魔王大人",
         description:
-          "她有時會逗你幾句，有時還會對你比愛心。集滿能量進入狂熱模式後，每次點擊獲得的魔力都會加倍！",
+          "點一下就能收集魔力，至於魔王大人會有什麼反應可就難說了。有時她會逗你幾句，有時又冷不防對你比個愛心。",
         alt: "穿著甜點師服裝的魔王大人對你比愛心",
       },
       {
         image: "06",
-        title: "史萊姆也是魔王軍的一員",
+        title: "魔王軍從一隻小史萊姆起家",
         description:
-          "打倒第 10 關的頭目，小惡魔就會加入隊伍。從史萊姆到月亮貓，共有 15 種寵物。就算你離線了，牠們也會繼續對付眼前的敵人。",
+          "小惡魔、月亮貓陸續加入，孤單的小史萊姆也有了戰友。15 種寵物各有拿手絕活，還會自動迎戰頭目。",
         alt: "寵物們正在挑戰第 500 關的頭目",
       },
       {
         image: "08",
-        title: "今天就穿咖啡廳女僕裝吧！",
+        title: "魔王大人的衣櫃",
         description:
-          "通過第 30 關，就能拿到布丁咖啡廳的女僕裝。40 套服裝、20 種背景任你搭配。今晚要穿哪一套到陽台賞月呢？",
+          "今天是布丁咖啡廳的女僕，明天又會以什麼造型出現在月光下的陽台呢？40 套服裝和 20 種背景，隨你搭配。",
         alt: "在衣櫃裡挑選魔王大人的服裝",
       },
     ],
@@ -249,27 +249,27 @@ const queenCopy = {
     title: "Ratu Iblis pindah ke rumahku!",
     intro:
       "“Hari ini rapatnya di sofa!” Katanya mau menaklukkan dunia, tapi sang Ratu malah betah di sofa. Pasukannya? Baru satu Slime kecil.",
-    galleryTitle: "Hari ini sang Ratu lagi apa?",
+    galleryTitle: "Menaklukkan dunia dari sofa",
     features: [
       {
         image: "04",
-        title: "Coba ketuk sang Ratu",
+        title: "Sang Ratu yang suka usil",
         description:
-          "Kadang dia menggodamu, kadang dia bikin pose hati dengan kedua tangan. Saat mode Fever aktif, tiap ketukan menghasilkan mana dua kali lipat.",
+          "Saat kamu mengetuk layar untuk mengumpulkan mana, sang Ratu kadang menggodamu. Di lain waktu, dia malah membentuk tanda hati dengan kedua tangannya.",
         alt: "Ratu Iblis berkostum koki pastri membentuk tanda hati",
       },
       {
         image: "06",
-        title: "Dari satu Slime jadi satu pasukan",
+        title: "Pasukan yang berawal dari satu Slime",
         description:
-          "Kalahkan bos di stage 10 agar Imp bergabung. Ada 15 pet yang bisa kamu rekrut, termasuk Kucing Bulan. Meski kamu keluar dari game, mereka tetap bertarung melawan musuh yang sama.",
+          "Slime kecil kini punya teman, dari Imp sampai Kucing Bulan. Ada 15 pet dengan keahlian masing-masing yang bisa bertarung otomatis melawan bos.",
         alt: "Pasukan pet melawan bos di stage 500",
       },
       {
         image: "08",
-        title: "Hari ini jadi pelayan kafe",
+        title: "Koleksi busana sang Ratu",
         description:
-          "Selesaikan stage 30 untuk mendapatkan kostum Pelayan Kafe Puding. Pilih dari 40 kostum dan 20 latar, lalu padukan sesukamu. Kostum mana yang cocok buat melihat bulan dari balkon?",
+          "Hari ini sang Ratu mengenakan seragam pelayan kafe puding. Besok, apa yang cocok untuk bersantai di balkon bermandikan cahaya bulan? Ada 40 kostum dan 20 latar yang bisa kamu padukan.",
         alt: "Memilih kostum untuk sang Ratu di lemari pakaian",
       },
     ],
@@ -286,27 +286,27 @@ const queenCopy = {
     title: "우리 집에 마왕님이 이사 왔어요.",
     intro:
       "“오늘 회의는 소파에서 한다!” 세상을 정복하겠다던 마왕님이 우리 집 소파부터 차지했어요. 그런데 마왕군이라곤 꼬마 슬라임 한 마리가 전부래요.",
-    galleryTitle: "오늘 마왕님은 뭘 하고 있을까요?",
+    galleryTitle: "소파에서 시작하는 세계 정복",
     features: [
       {
         image: "04",
-        title: "마왕님을 톡 건드려 보세요",
+        title: "장난기 가득한 마왕님",
         description:
-          "장난을 치다가도 불쑥 손하트를 날려 줘요. 톡톡 두드려 피버 게이지를 채우면 한 번 누를 때마다 마력을 두 배로 얻어요.",
+          "마력을 모으려고 마왕님을 톡 건드리면 짓궂은 농담이 돌아와요. 가끔은 아무렇지도 않은 척 손하트를 보내기도 해요.",
         alt: "마력을 모으는 동안 손하트를 보내는 딸기 파티시에 차림의 마왕님",
       },
       {
         image: "06",
-        title: "슬라임도 어엿한 마왕군의 일원",
+        title: "슬라임 한 마리로 시작한 마왕군",
         description:
-          "10단계 보스를 쓰러뜨리면 슬라임에게도 동료가 생겨요. 임프부터 달고양이까지 펫은 모두 15종이에요. 잠시 자리를 비워도 펫들이 전투를 이어 가요.",
+          "꼬마 슬라임에 임프와 달고양이까지 합류하면 제법 든든한 마왕군이 돼요. 저마다 다른 능력을 가진 펫 15종이 알아서 보스와 싸워요.",
         alt: "500단계 보스를 상대로 자동 전투 중인 펫들",
       },
       {
         image: "08",
-        title: "오늘은 푸딩 카페 메이드",
+        title: "마왕님의 옷장",
         description:
-          "30단계를 깨면 메이드복을 받아요. 의상 40벌과 배경 20종을 마음대로 조합해 보세요. 달빛 발코니엔 어떤 옷이 어울릴까요?",
+          "오늘은 푸딩 카페의 메이드, 내일은 달빛 발코니의 주인공. 의상 40벌과 배경 20종을 조합하면 매일 다른 분위기를 연출할 수 있어요.",
         alt: "보유한 의상을 골라 입을 수 있는 옷장 화면",
       },
     ],
@@ -323,27 +323,27 @@ const queenCopy = {
     title: "The Demon Queen has moved in.",
     intro:
       "“We’re holding court on the couch today!” She came to conquer the world, but she’s already made herself at home. Her army? One little slime. That’s where you come in.",
-    galleryTitle: "A day with the Demon Queen",
+    galleryTitle: "World domination starts on the couch",
     features: [
       {
         image: "04",
-        title: "Tap for a little magic",
+        title: "A queen with a playful streak",
         description:
-          "Tap the queen to collect mana. The queen might tease you or send a heart your way. Fill the Fever gauge to earn twice as much mana per tap.",
+          "A tap earns you mana and sometimes a little more. The queen might tease you, flash you a grin or surprise you with a heart.",
         alt: "The queen in her pastry chef outfit making a heart as you collect mana",
       },
       {
         image: "06",
-        title: "Even a slime can be a hero",
+        title: "An army of one little slime",
         description:
-          "Your slime gets its first teammate when you beat the boss on stage 10. Recruit all 15 pets and let them keep fighting while you’re away.",
+          "That lone slime soon has company. From a mischievous imp to Luna the cat, 15 pets fight bosses for you, each with a special ability.",
         alt: "Pets battling the boss on stage 500",
       },
       {
         image: "08",
-        title: "Next stop, the pudding café",
+        title: "A wardrobe fit for a queen",
         description:
-          "Clear stage 30 to earn the Pudding Café Maid outfit. With 40 outfits and 20 backgrounds to mix and match, what will the queen wear for a night on the balcony?",
+          "One day she’s dressed for a shift at the pudding café. The next she’s posing on a moonlit balcony. Mix and match 40 outfits and 20 backgrounds to find your favorite side of the queen.",
         alt: "Choosing an outfit in the queen’s wardrobe",
       },
     ],
@@ -359,28 +359,28 @@ const queenCopy = {
     eyebrow: "ペットを育てる放置系クリッカー",
     title: "うちに魔王様がやってきた。",
     intro:
-      "「今日はソファで会議だよ！」世界征服に来たはずの魔王様、すっかりくつろいでいるみたい。まずはスライムを一匹連れて、最初のボスに挑もう！",
-    galleryTitle: "魔王様の一日をのぞいてみよう！",
+      "「今日はソファで会議だよ！」世界征服にやってきた魔王様は、すっかりわが家でくつろいでいるみたい。ところで、魔王軍ってこのスライム1匹だけ？",
+    galleryTitle: "世界征服はソファから",
     features: [
       {
         image: "04",
-        title: "魔王様をタップ！",
+        title: "おちゃめな魔王様",
         description:
-          "魔王様をタップすると、いたずらっぽく笑ったり、手でハートを作ってくれたり。フィーバー中はタップで手に入る魔力が2倍に！",
+          "タップで魔力を集めていると、いたずらっぽく笑ったり、ふいに手でハートを作ってくれたり。今日はどんな顔を見せてくれるかな？",
         alt: "魔力を集めるとハートを作ってくれるパティシエ姿の魔王様",
       },
       {
         image: "06",
-        title: "スライムだって魔王軍の一員",
+        title: "スライム1匹から始まる魔王軍",
         description:
-          "ステージ10のボスを倒すと、インプが仲間に。ペットは全部で15種類。ゲームを閉じている間も、目の前の敵と戦い続けてくれるよ。",
+          "インプや月ネコなど、仲間になるペットは全15種類。それぞれの得意技を生かして、自動でボスと戦ってくれるよ。",
         alt: "ステージ500のボスに挑むペットたち",
       },
       {
         image: "08",
-        title: "今日はプリンカフェのメイドさん",
+        title: "魔王様のクローゼット",
         description:
-          "ステージ30をクリアすると、プリンカフェのメイド服が手に入るよ。衣装は40着、背景は20種類。月夜のバルコニーには何が似合うかな？",
+          "今日はプリンカフェのメイドさん、明日は月夜のバルコニーでおめかし。40着の衣装と20種類の背景で、魔王様のいろんな一面が楽しめるよ。",
         alt: "クローゼットで魔王様の衣装を選ぶ画面",
       },
     ],
