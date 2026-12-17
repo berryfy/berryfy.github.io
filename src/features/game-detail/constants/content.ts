@@ -15,7 +15,7 @@ const gameDetailCopy = {
       watch: "在 YouTube 上觀看",
     },
     download: "到 Google Play 下載 Lulu’s Potion Shop",
-    eyebrow: "輕鬆玩，幫小魔女分裝藥水",
+    eyebrow: "幫小魔女把藥水按顏色分好",
     title: "歡迎光臨露露的藥水店！",
     intro:
       "見習魔女露露第一次代替師父顧店，還有點手忙腳亂。幸好有貓咪麻糬陪著她。分裝藥水、招呼客人，聊著聊著，一天就過去了。",
@@ -33,7 +33,7 @@ const gameDetailCopy = {
         image: "story",
         title: "來店裡坐坐的老朋友",
         description:
-          "有抵擋不了蛋糕誘惑的騎士瑟拉、精打細算的狐狸商人可可，還有連做便當都傷透腦筋的莉莉絲。遊戲裡的 30 天，從一張張訂單開始，慢慢和大家熟悉起來。",
+          "有抵擋不了蛋糕誘惑的騎士瑟拉、精打細算的狐狸商人可可，還有連做便當都傷透腦筋的莉莉絲。和他們一起度過 30 天，邊接單邊聊天，慢慢就成了朋友。",
         alt: "露露在櫃檯和客人聊天",
       },
       {
@@ -54,13 +54,13 @@ const gameDetailCopy = {
       watch: "Tonton di YouTube",
     },
     download: "Unduh Lulu’s Potion Shop di Google Play",
-    eyebrow: "Puzzle santai meracik ramuan",
+    eyebrow: "Puzzle santai menyortir ramuan",
     title: "Selamat datang di toko ramuan Lulu!",
     intro:
-      "Lulu masih belajar jadi penyihir, tapi gurunya sudah memercayakan toko kepadanya. Untung ada Mochi si kucing yang menemani. Asyik menyiapkan pesanan dan mengobrol dengan pelanggan, tahu-tahu hari sudah sore.",
+      "Lulu masih belajar jadi penyihir, tapi gurunya sudah memercayakan toko kepadanya. Untung ada Mochi si kucing yang menemani. Saking asyiknya menyiapkan pesanan dan mengobrol dengan pelanggan, tak terasa hari sudah sore.",
     galleryTitle: "Siapa yang mampir hari ini?",
     screenNote:
-      "Cuplikan layar ini menggunakan bahasa Inggris. Game tersedia dalam bahasa Inggris, Korea, dan Jepang.",
+      "Gambar di bawah ini diambil dari versi bahasa Inggris. Game tersedia dalam bahasa Inggris, Korea, dan Jepang.",
     features: [
       {
         image: "puzzle",
@@ -97,13 +97,13 @@ const gameDetailCopy = {
     eyebrow: "A cozy potion-sorting puzzle",
     title: "Welcome to Lulu’s potion shop.",
     intro:
-      "Lulu is an apprentice witch with a shop to run and plenty to learn. Help her fill potion orders, chat with customers and turn a little shop into a favorite local stop.",
+      "Lulu is an apprentice witch with a shop to run and plenty to learn. Help her fill potion orders, chat with customers and make the shop a neighborhood favorite.",
     galleryTitle: "There’s more to the shop than potions.",
     features: [
       {
         title: "Sort potions, fill orders",
         description:
-          "Pour potions between bottles and bring matching colors together. Sealed bottles, hidden colors and curses add a new twist as you meet new customers.",
+          "Pour potions from one bottle to another until each bottle holds just one color. Sealed bottles, hidden colors and curses add a new twist as you meet new customers.",
         image: "puzzle",
         alt: "Potion-sorting puzzle gameplay",
       },
@@ -119,7 +119,7 @@ const gameDetailCopy = {
         description:
           "Improve your equipment and Lulu’s skills, collect potion recipes and outfits, and unlock illustrated memories to revisit in the album.",
         image: "workshop",
-        alt: "Shop upgrades and progression",
+        alt: "Upgrading equipment and skills in Lulu’s workshop",
       },
     ],
     closing: "Your next customer is waiting.",
@@ -132,7 +132,7 @@ const gameDetailCopy = {
       watch: "YouTube에서 보기",
     },
     download: "Google Play에서 Lulu’s Potion Shop 받기",
-    eyebrow: "작은 마녀의 포션 정렬 퍼즐",
+    eyebrow: "견습 마녀와 함께하는 색깔 맞추기 퍼즐",
     title: "루루의 포션 가게에 어서 오세요.",
     intro:
       "스승님 대신 가게를 맡게 된 견습 마녀 루루. 아직 서툴지만 고양이 모치가 있으니 든든해요. 포션을 만들고 손님들과 수다를 떨다 보면 어느새 하루가 지나가요.",
@@ -141,23 +141,23 @@ const gameDetailCopy = {
       {
         title: "같은 색끼리 모으면 주문 완성",
         description:
-          "포션을 다른 병에 옮겨 담아 같은 색으로 채워 주세요. 손님이 늘어나면 봉인된 병이나 색이 숨겨진 병도 등장해요. 어떤 병부터 비울지 생각하는 재미가 있죠.",
+          "병마다 한 가지 색만 남도록 포션을 옮겨 담아 보세요. 손님이 늘어나면 봉인된 병이나 안에 든 포션의 색이 보이지 않는 병도 등장해요. 어떤 병부터 비울지 생각하는 재미가 있죠.",
         image: "puzzle",
-        alt: "포션의 색을 정렬하는 실제 퍼즐 화면",
+        alt: "같은 색 포션을 한 병에 모으는 퍼즐 화면",
       },
       {
         title: "다시 만나고 싶은 단골들",
         description:
-          "케이크 앞에서 약해지는 기사 세라, 흥정에 능숙한 여우 상인 코코, 도시락 하나 만들기도 버거운 마족 릴리스. 게임 속 30일 동안 주문을 받고 이야기를 나누며 조금씩 친해져요.",
+          "케이크라면 사족을 못 쓰는 기사 세라, 흥정에 능숙한 여우 상인 코코, 도시락 하나 만들기도 버거운 마족 릴리스. 게임 속 30일 동안 주문을 받고 이야기를 나누며 조금씩 친해져요.",
         image: "story",
         alt: "루루와 손님이 이야기를 나누는 실제 게임 화면",
       },
       {
         title: "내 손으로 키우는 가게",
         description:
-          "주문으로 번 골드로 설비를 바꾸고 루루의 실력을 키워 주세요. 새 포션으로 도감을 채우고 의상도 모아 보세요. 손님과 친해지면 열리는 추억 그림은 앨범에 차곡차곡 쌓여요.",
+          "포션을 팔아 모은 골드로 설비를 바꾸고 루루의 실력을 키워 주세요. 새 포션으로 도감을 채우고 의상도 모아 보세요. 손님과 친해지면 열리는 추억 그림은 앨범에 차곡차곡 쌓여요.",
         image: "workshop",
-        alt: "가게 설비와 능력을 키우는 실제 공방 화면",
+        alt: "가게 설비와 루루의 기술을 업그레이드하는 공방 화면",
       },
     ],
     closing: "다음 손님이 기다리고 있어요.",
@@ -165,7 +165,7 @@ const gameDetailCopy = {
   },
   ja: {
     trailer: {
-      title: "まずは動画で、お店の様子を。",
+      title: "動画でお店をのぞいてみよう",
       playerTitle: "Lulu’s Potion Shop 紹介動画",
       watch: "YouTubeで見る",
     },
@@ -173,7 +173,7 @@ const gameDetailCopy = {
     eyebrow: "小さな魔女の色分けパズル",
     title: "ルルのポーション屋さんへようこそ。",
     intro:
-      "師匠に代わってお店を任された見習い魔女のルル。まだ慣れないことばかりですが、猫のモチがそばで支えてくれます。ポーションを作って、お客さんとおしゃべりして。今日もお店の一日が始まります。",
+      "師匠にお店を任された見習い魔女のルル。まだ慣れないことばかりですが、猫のモチがそばで支えてくれます。ポーションを作って、お客さんとおしゃべりして。今日もお店の一日が始まります。",
     galleryTitle: "今日はどんなお客さんが来るかな？",
     features: [
       {
@@ -195,7 +195,7 @@ const gameDetailCopy = {
         description:
           "稼いだゴールドで設備を整え、ルルの腕も磨きましょう。ポーション図鑑を埋めたり、衣装を集めたりする楽しみも。常連さんと仲よくなると、思い出のイラストがアルバムに増えていきます。",
         image: "workshop",
-        alt: "設備と能力を育てる工房画面",
+        alt: "設備やスキルを強化する工房の画面",
       },
     ],
     closing: "次のお客さんが待っています。",
@@ -227,7 +227,7 @@ const queenCopy = {
       },
       {
         image: "08",
-        title: "今天換上咖啡廳女僕裝",
+        title: "今天就穿咖啡廳女僕裝吧！",
         description:
           "通過第 30 關，就能拿到布丁咖啡廳的女僕裝。40 套服裝、20 種背景任你搭配。今晚要穿哪一套到陽台賞月呢？",
         alt: "在衣櫃裡挑選魔王大人的服裝",
@@ -236,23 +236,23 @@ const queenCopy = {
     download: "到 Google Play 下載我家的魔王大人",
     closing: "準備好和魔王大人一起生活了嗎？",
     closingText:
-      "《我家的魔王大人》可在 Android 裝置上免費遊玩。遊戲內含廣告。",
+      "《我家的魔王大人》可在 Android 裝置上免費遊玩，內含廣告並提供應用程式內購買。",
     wardrobe: "今天穿什麼？",
     hint: "挑套衣服，看看魔王大人怎麼說。",
     tryOn: "幫魔王大人換裝",
   },
   id: {
-    eyebrow: "Game idle clicker dengan pasukan pet mungil",
+    eyebrow: "Game idle clicker bareng pet mungil",
     title: "Ratu Iblis pindah ke rumahku!",
     intro:
       "“Hari ini rapatnya di sofa!” Katanya mau menaklukkan dunia, tapi sang Ratu malah betah di sofa. Pasukannya? Baru satu Slime kecil.",
-    galleryTitle: "Apa saja kesibukan sang Ratu?",
+    galleryTitle: "Hari ini sang Ratu lagi apa?",
     features: [
       {
         image: "04",
         title: "Coba ketuk sang Ratu",
         description:
-          "Kadang dia menggodamu, kadang dia membentuk tanda hati dengan kedua tangannya. Saat mode Fever aktif, kamu mendapat dua kali lipat mana untuk setiap ketukan.",
+          "Kadang dia menggodamu, kadang dia bikin pose hati dengan kedua tangan. Saat mode Fever aktif, tiap ketukan menghasilkan mana dua kali lipat.",
         alt: "Ratu Iblis berkostum koki pastri membentuk tanda hati",
       },
       {
@@ -266,14 +266,14 @@ const queenCopy = {
         image: "08",
         title: "Hari ini jadi pelayan kafe",
         description:
-          "Selesaikan stage 30 untuk mendapatkan kostum Pelayan Kafe Puding. Pilih dari 40 kostum dan 20 latar, lalu padukan sesukamu. Mana yang cocok buat menikmati bulan di balkon?",
+          "Selesaikan stage 30 untuk mendapatkan kostum Pelayan Kafe Puding. Pilih dari 40 kostum dan 20 latar, lalu padukan sesukamu. Kostum mana yang cocok buat melihat bulan dari balkon?",
         alt: "Memilih kostum untuk sang Ratu di lemari pakaian",
       },
     ],
     download: "Unduh Ratu Iblisku di Google Play",
     closing: "Siap tinggal serumah dengan Ratu Iblis?",
     closingText:
-      "Ratu Iblisku bisa dimainkan gratis di Android. Game ini berisi iklan.",
+      "Ratu Iblisku bisa dimainkan gratis di Android. Game ini berisi iklan dan menawarkan pembelian dalam aplikasi.",
     wardrobe: "Pakai apa hari ini?",
     hint: "Pilih kostum dan lihat komentar sang Ratu.",
     tryOn: "Coba kostum",
@@ -283,7 +283,7 @@ const queenCopy = {
     title: "우리 집에 마왕님이 이사 왔어요.",
     intro:
       "“오늘 회의는 소파에서 한다!” 세상을 정복하겠다던 마왕님이 우리 집 소파부터 차지했어요. 그런데 마왕군이라곤 꼬마 슬라임 한 마리가 전부래요.",
-    galleryTitle: "마왕님은 오늘 뭐 하세요?",
+    galleryTitle: "오늘 마왕님은 뭘 하고 있을까요?",
     features: [
       {
         image: "04",
@@ -294,7 +294,7 @@ const queenCopy = {
       },
       {
         image: "06",
-        title: "슬라임도 어엿한 마왕군",
+        title: "슬라임도 어엿한 마왕군의 일원",
         description:
           "10단계 보스를 쓰러뜨리면 슬라임에게도 동료가 생겨요. 임프부터 달고양이까지 펫은 모두 15종이에요. 잠시 자리를 비워도 펫들이 전투를 이어 가요.",
         alt: "500단계 보스를 상대로 자동 전투 중인 펫들",
@@ -308,9 +308,9 @@ const queenCopy = {
       },
     ],
     download: "Google Play에서 우리 집 마왕님 받기",
-    closing: "마왕님과 함께할 준비 되셨나요?",
+    closing: "마왕님과 한집에서 살아 볼까요?",
     closingText:
-      "안드로이드에서 무료로 만나요. 게임에 광고가 나오며, 원하는 경우 아이템을 구매할 수 있어요.",
+      "안드로이드에서 무료로 플레이할 수 있어요. 게임 내 광고와 유료 아이템이 있어요.",
     wardrobe: "오늘은 뭘 입을까?",
     hint: "옷을 골라 보세요. 마왕님이 뭐라고 할까요?",
     tryOn: "의상 입혀 보기",
@@ -319,21 +319,21 @@ const queenCopy = {
     eyebrow: "An idle clicker with a tiny army of pets",
     title: "The Demon Queen has moved in.",
     intro:
-      "“Court’s on the couch today.” She came to conquer the world, but she’s already made herself at home. Her army? One little slime. That’s where you come in.",
+      "“We’re holding court on the couch today!” She came to conquer the world, but she’s already made herself at home. Her army? One little slime. That’s where you come in.",
     galleryTitle: "A day with the Demon Queen",
     features: [
       {
         image: "04",
         title: "Tap for a little magic",
         description:
-          "Each tap gathers mana. The queen might tease you or send a heart your way. Fill the Fever gauge to earn twice as much mana per tap.",
+          "Tap the queen to collect mana. The queen might tease you or send a heart your way. Fill the Fever gauge to earn twice as much mana per tap.",
         alt: "The queen in her pastry chef outfit making a heart as you collect mana",
       },
       {
         image: "06",
         title: "Even a slime can be a hero",
         description:
-          "Your slime gets its first teammate when you beat the boss on stage 10. Recruit all 15 pets and let them finish the fight while you’re away.",
+          "Your slime gets its first teammate when you beat the boss on stage 10. Recruit all 15 pets and let them keep fighting while you’re away.",
         alt: "Pets battling the boss on stage 500",
       },
       {
@@ -375,13 +375,13 @@ const queenCopy = {
       },
       {
         image: "08",
-        title: "最初のごほうびはメイド服",
+        title: "今日はプリンカフェのメイドさん",
         description:
           "ステージ30をクリアすると、プリンカフェのメイド服が手に入るよ。衣装は40着、背景は20種類。月夜のバルコニーには何が似合うかな？",
         alt: "クローゼットで魔王様の衣装を選ぶ画面",
       },
     ],
-    download: "Google Play でうちの魔王様をダウンロード",
+    download: "Google Playで『うちの魔王様』をダウンロード",
     closing: "魔王様との暮らし、始めてみる？",
     closingText:
       "『うちの魔王様』はAndroidで基本プレイ無料。広告の表示とアプリ内課金があります。",

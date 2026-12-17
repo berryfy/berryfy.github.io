@@ -14,33 +14,33 @@ export const lulu = {
     "https://play.google.com/store/apps/details?id=com.berryfy.potion_sort_quest",
   copy: {
     "zh-TW": {
-      category: "療癒系分類益智遊戲 · Android",
+      category: "療癒系顏色分類遊戲 · Android",
       tagline: "歡迎光臨露露的藥水店！",
       description:
         "把同色的藥水倒進同一個瓶子，完成客人的訂單。忙完了，別忘了和熟客聊聊天。",
-      imageAlt: "露露和朋友們、貓咪麻糬在藥水店裡度過熱鬧的午後",
+      imageAlt: "露露和朋友們在藥水店裡和貓咪麻糬一起度過午後時光",
     },
     id: {
       category: "Puzzle santai · Android",
       tagline: "Selamat datang di toko ramuan Lulu!",
       description:
-        "Satukan ramuan berwarna sama dalam satu botol untuk memenuhi pesanan. Sempatkan juga mengobrol dengan pelanggan tetap Lulu.",
+        "Tuang ramuan yang warnanya sama ke dalam satu botol. Setelah pesanan siap, yuk, ngobrol dengan pelanggan tetap Lulu!",
       imageAlt: "Lulu, teman-temannya, dan Mochi si kucing di toko ramuan",
     },
 
     en: {
       category: "Cozy puzzle · Android",
-      tagline: "Mix potions. Make friends. Settle in.",
+      tagline: "Sort potions. Make friends.",
       description:
-        "Help apprentice witch Lulu fill potion orders and get to know the customers who keep coming back.",
+        "Help Lulu, a witch in training, fill orders and get to know the regulars at her potion shop.",
       imageAlt:
         "Lulu, her friends and Mochi the cat sharing a lively afternoon in the potion shop",
     },
     ko: {
-      category: "포션 정렬 퍼즐 · Android",
+      category: "포션 색깔 맞추기 퍼즐 · Android",
       tagline: "어서 오세요, 루루의 포션 가게예요.",
       description:
-        "같은 색 포션을 모아 주문을 완성해요. 손님들과 수다도 떨고, 작은 가게도 조금씩 키워 보세요.",
+        "같은 색 포션을 한 병에 담아 손님에게 건네주세요. 손님들과 수다도 떨고, 작은 가게도 조금씩 키워 보세요.",
       imageAlt:
         "포션 가게에서 루루와 친구들, 고양이 모치가 함께 보내는 활기찬 오후",
     },
@@ -48,7 +48,7 @@ export const lulu = {
       category: "色分けパズル · Android",
       tagline: "ルルのポーション屋さんへようこそ。",
       description:
-        "ポーションを色ごとに分けて、注文に応えよう。常連さんとのおしゃべりを楽しみながら、お店を少しずつ育てましょう。",
+        "ポーションを色ごとに分けて、注文に応えよう。常連さんとおしゃべりしながら、お店を少しずつ大きくしていこう。",
       imageAlt:
         "ポーション屋さんでルルと仲間たち、猫のモチが過ごすにぎやかな午後",
     },
@@ -71,14 +71,14 @@ export const queen = {
       category: "放置點擊遊戲 · Android",
       tagline: "魔王大人搬來我家了！",
       description:
-        "點一下螢幕就能累積魔力。養成一支寵物大軍，再幫魔王大人挑套新衣服吧！",
+        "點一下螢幕就能累積魔力。組成一支寵物大軍，再幫魔王大人挑套新衣服吧！",
       imageAlt: "魔王大人和紫色史萊姆、小龍站在月光下的陽台上",
     },
     id: {
       category: "Idle clicker · Android",
       tagline: "Ratu Iblis pindah ke rumahku!",
       description:
-        "Ketuk layar untuk mengumpulkan mana, latih pasukan pet mungilmu, lalu pilih kostum untuk sang Ratu.",
+        "Ketuk layar untuk mengumpulkan mana, latih pet kecilmu, lalu pilih kostum untuk sang Ratu.",
       imageAlt:
         "Ratu Iblis bersama Slime ungu dan bayi naga di balkon bermandikan cahaya bulan",
     },
@@ -96,7 +96,8 @@ export const queen = {
       tagline: "우리 집에 마왕님이 이사 왔어요.",
       description:
         "톡톡 눌러 마력을 모으고, 꼬마 펫들을 키워 보세요. 오늘 마왕님이 입을 옷도 골라 주세요.",
-      imageAlt: "달빛 발코니에서 보라색 슬라임, 아기 용과 함께 있는 마왕님",
+      imageAlt:
+        "달빛이 비치는 발코니에서 보라색 슬라임, 아기 용과 함께 있는 마왕님",
     },
     ja: {
       category: "放置系クリッカー · Android",
