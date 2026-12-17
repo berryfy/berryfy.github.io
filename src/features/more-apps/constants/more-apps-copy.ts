@@ -12,13 +12,13 @@ export const moreAppsCopy: Record<PublicLocale, MoreAppsPageCopy> = {
   "zh-TW": {
     title: "看看我們的其他作品",
     metaDescription:
-      "想找款小遊戲，或是日常用得上的工具？來看看 berryfy 的 Android 應用程式。",
+      "想找個小遊戲放鬆一下，還是需要實用的小工具？來看看 berryfy 推出的 Android App。",
     appActionLabel: "前往 Google Play 查看",
     storeActionLabel: "在 Google Play 查看所有應用程式",
     availabilityNote: "可下載的應用程式會因所在地區和裝置而異。",
   },
   id: {
-    title: "Coba juga aplikasi lainnya",
+    title: "Aplikasi lain dari berryfy",
     metaDescription:
       "Cari game untuk bersantai atau alat praktis sehari-hari? Jelajahi aplikasi Android dari berryfy.",
     appActionLabel: "Lihat di Google Play",
@@ -27,25 +27,25 @@ export const moreAppsCopy: Record<PublicLocale, MoreAppsPageCopy> = {
       "Ketersediaan aplikasi bergantung pada negara dan perangkatmu.",
   },
   en: {
-    title: "More apps to enjoy",
+    title: "More apps from berryfy",
     metaDescription:
-      "Simple tools and games made for everyday moments. Find something new for your Android device.",
+      "Browse berryfy’s Android games, everyday tools, and K-pop fan apps.",
     appActionLabel: "View on Google Play",
-    storeActionLabel: "See every app on Google Play",
+    storeActionLabel: "See all our apps on Google Play",
     availabilityNote: "Availability may vary by country or device.",
   },
   ko: {
     title: "다른 앱도 만나보세요",
     metaDescription:
-      "일상의 작은 순간을 위한 도구와 게임을 만듭니다. Android에서 새로운 앱을 찾아보세요.",
+      "가볍게 즐기는 게임부터 생활에 유용한 도구와 K팝 팬 앱까지, berryfy의 안드로이드 앱을 둘러보세요.",
     appActionLabel: "Google Play에서 보기",
     storeActionLabel: "Google Play에서 모든 앱 보기",
     availabilityNote: "국가나 기기에 따라 일부 앱이 표시되지 않을 수 있습니다.",
   },
   ja: {
-    title: "ほかのアプリもどうぞ",
+    title: "ほかのアプリもチェック",
     metaDescription:
-      "毎日の小さな時間に寄り添うツールとゲーム。Androidで新しいアプリを見つけてください。",
+      "気軽に遊べるゲームから便利なツール、推し活アプリまで、berryfyのAndroidアプリをご紹介します。",
     appActionLabel: "Google Playで見る",
     storeActionLabel: "Google Playですべてのアプリを見る",
     availabilityNote: "国や端末によって利用できないアプリがあります。",

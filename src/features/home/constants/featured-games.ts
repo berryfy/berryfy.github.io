@@ -4,7 +4,7 @@ export const featuredGamesCopy = {
   "zh-TW": {
     label: "精選遊戲",
     title: "今天想玩哪一款？",
-    action: "認識這款遊戲",
+    action: "查看遊戲介紹",
   },
   id: {
     label: "Game pilihan",
@@ -17,13 +17,13 @@ export const featuredGamesCopy = {
     action: "Explore the game",
   },
   ko: {
-    label: "추천 작품",
+    label: "추천 게임",
     title: "오늘은 이 게임 어때요?",
     action: "게임 알아보기",
   },
   ja: {
     label: "おすすめ",
-    title: "次は、こんなゲームはいかが？",
+    title: "今日はどのゲームで遊ぶ？",
     action: "ゲームを詳しく見る",
   },
 } as const satisfies Record<
