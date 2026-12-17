@@ -23,6 +23,7 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "No registration or account is required. Game progress is saved on your device; berryfy does not run a game account server or upload your save file to one.",
         "Google AdMob and its consent tools may process device identifiers, IP addresses, ad interactions and diagnostics. Local-only game saves do not mean that advertising services collect no data.",
         "Rewarded ads are optional. Banners appear in the workshop and album. The current game does not use interstitial ads.",
+        "Google Analytics for Firebase measures gameplay. Firebase Crashlytics reports crashes and script errors. Neither receives the save file.",
       ],
     },
     purposes: {
@@ -31,6 +32,7 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "Save puzzle and story progress, rewards, collections, settings and ad reward limits.",
         "Provide ads and optional rewards, manage consent, measure ad performance and prevent fraud.",
         "Respond to privacy and support enquiries.",
+        "Measure puzzle difficulty and improve stability.",
       ],
     },
     data: {
@@ -46,9 +48,10 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "When you play, change settings or use a reward, the app updates its local save.",
         "When ad or consent services run, their SDKs process the information needed for those services.",
         "When you send a support email, we receive your email address and message.",
+        "Firebase SDKs automatically send gameplay events and diagnostic information to Google.",
       ],
       permissions:
-        "The game does not request access to contacts, camera, microphone or precise location, and has no feature for uploading your photos or payment details. Network access is used for advertising and consent services.",
+        "The game does not request access to contacts, camera, microphone or precise location, and has no feature for uploading your photos or payment details. Network access is used for ads, consent, analytics and crash reporting.",
       publicContent:
         "The game has no public posting, chat or user profile feature. Please do not send passwords, payment details or other unnecessary sensitive information in a support email.",
     },
@@ -117,6 +120,7 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "회원가입이나 로그인이 필요하지 않습니다. 게임 진행은 기기에 저장하며, berryfy는 게임 계정 서버를 운영하거나 저장 파일을 별도 서버로 전송하지 않습니다.",
         "Google AdMob과 동의 관리 도구는 기기 식별자, IP 주소, 광고 이용 기록, 진단 정보 등을 처리할 수 있습니다. 게임 저장이 기기 안에서 이루어진다고 해서 광고 서비스까지 정보를 수집하지 않는 것은 아닙니다.",
         "보상형 광고는 선택해서 이용합니다. 배너는 공방과 앨범에 표시하며, 현재 게임에서는 전면 광고를 사용하지 않습니다.",
+        "Google Analytics for Firebase로 게임 이용 흐름을 분석하고 Firebase Crashlytics로 앱 종료 오류와 스크립트 오류를 확인합니다. 저장 파일 자체는 전송하지 않습니다.",
       ],
     },
     purposes: {
@@ -125,6 +129,7 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "퍼즐·이야기 진행, 보상, 수집품, 설정과 광고 보상 이용 한도를 저장합니다.",
         "광고와 선택형 보상을 제공하고 동의 관리, 광고 성과 측정, 부정 이용 방지에 필요한 정보를 처리합니다.",
         "개인정보 문의와 앱 이용 문의에 답변합니다.",
+        "퍼즐 난이도를 파악하고 게임의 안정성을 개선합니다.",
       ],
     },
     data: {
@@ -140,9 +145,10 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "게임을 플레이하거나 설정을 바꾸고 보상을 받으면 기기 내 저장 파일을 갱신합니다.",
         "광고·동의 관리 기능이 실행되면 해당 SDK가 서비스에 필요한 정보를 처리합니다.",
         "문의 이메일을 보내면 이메일 주소와 문의 내용을 받습니다.",
+        "Firebase SDK가 플레이 이벤트와 진단 정보를 Google에 자동으로 전송합니다.",
       ],
       permissions:
-        "게임은 연락처·카메라·마이크·정확한 위치에 대한 접근 권한을 요청하지 않으며, 사진이나 결제 정보를 업로드하는 기능도 없습니다. 광고와 동의 관리에는 네트워크 통신을 사용합니다.",
+        "게임은 연락처·카메라·마이크·정확한 위치에 대한 접근 권한을 요청하지 않으며, 사진이나 결제 정보를 업로드하는 기능도 없습니다. 광고, 동의 관리, 이용 분석 및 오류 보고에는 네트워크 통신을 사용합니다.",
       publicContent:
         "게임에는 공개 게시물, 채팅, 이용자 프로필 기능이 없습니다. 문의 이메일에는 비밀번호·결제 정보 등 불필요한 민감 정보를 보내지 마세요.",
     },
@@ -211,6 +217,7 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "会員登録やログインは不要です。ゲームの進行は端末に保存します。berryfyはゲーム用のアカウントサーバーを運営せず、セーブデータを別のサーバーへ送信しません。",
         "Google AdMobと同意管理ツールは、端末の識別子、IPアドレス、広告の利用記録、診断情報などを処理する場合があります。セーブデータが端末内にあることは、広告サービスも情報を収集しないという意味ではありません。",
         "リワード広告の視聴は任意です。バナー広告は工房とアルバムに表示します。現在のゲームではインタースティシャル広告を使用していません。",
+        "Google Analytics for Firebase でプレイ状況を分析し、Firebase Crashlytics でクラッシュやスクリプトのエラーを調べます。セーブファイル自体は送信しません。",
       ],
     },
     purposes: {
@@ -219,6 +226,7 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "パズルと物語の進行、報酬、コレクション、設定、広告報酬の利用上限を保存します。",
         "広告と任意の報酬を提供し、同意管理、広告効果の測定、不正利用の防止に必要な情報を処理します。",
         "個人情報やアプリの利用に関するお問い合わせに対応します。",
+        "パズルの難易度を把握し、ゲームの安定性を高めます。",
       ],
     },
     data: {
@@ -234,9 +242,10 @@ export const potionPrivacyPageCopy: Record<PrivacyLocale, PrivacyPageCopy> = {
         "プレイ、設定の変更、報酬の受け取りに応じて、端末内のセーブデータを更新します。",
         "広告や同意管理の機能が動作する際、各SDKがサービスに必要な情報を処理します。",
         "メールでお問い合わせいただくと、メールアドレスとお問い合わせ内容を受け取ります。",
+        "Firebase SDK がプレイ中のイベントと診断情報を Google に自動送信します。",
       ],
       permissions:
-        "連絡先、カメラ、マイク、正確な位置情報へのアクセス権限を要求しません。写真や決済情報をアップロードする機能もありません。広告と同意管理にはネットワーク通信を使用します。",
+        "連絡先、カメラ、マイク、正確な位置情報へのアクセス権限を要求しません。写真や決済情報をアップロードする機能もありません。広告、同意管理、利用状況の分析、エラー報告にはネットワーク通信を使用します。",
       publicContent:
         "公開投稿、チャット、利用者プロフィールの機能はありません。お問い合わせには、パスワードや決済情報など不要な機密情報を記載しないでください。",
     },

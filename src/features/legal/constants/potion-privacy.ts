@@ -8,7 +8,7 @@ import type {
 
 const facts = {
   en: {
-    date: "November 2, 2026",
+    date: "December 18, 2026",
     local: [
       [
         "Game progress",
@@ -51,6 +51,20 @@ const facts = {
       refusalAndEffect:
         "Use available in-app consent controls and Android ad privacy settings. You can skip rewarded ads; the corresponding optional reward is then unavailable. Changing identifiers does not disable all processing.",
     },
+    metrics: {
+      transferBasis:
+        "Overseas processing by Google on our behalf for analytics and crash reporting, as disclosed in this policy. Contact Google through Firebase Support.",
+      relationship: "Analytics and crash reporting services",
+      data: "App instance and installation IDs, advertising ID when available, approximate location derived from IP, device and app details, language, screens, puzzle moves and outcomes, ad events, crash traces and diagnostic logs",
+      purpose:
+        "Understand gameplay, identify difficult puzzles and diagnose crashes",
+      timingAndMethod:
+        "The SDKs automatically send events and diagnostics over the network during use or when the app next opens",
+      retention:
+        "Analytics data follows the property’s retention settings. Crash reports follow Google’s Firebase retention policy.",
+      refusalAndEffect:
+        "Android advertising settings affect ad identifiers only. Skipping ads does not stop analytics or crash reports. Contact us about your data or stop using the app to stop new gameplay events.",
+    },
     mail: {
       service: "Gmail (only if you email support)",
       relationship: "Email service used to receive and reply to enquiries",
@@ -69,7 +83,7 @@ const facts = {
     },
   },
   ko: {
-    date: "2026년 11월 2일",
+    date: "2026년 12월 18일",
     local: [
       [
         "게임 진행",
@@ -110,6 +124,20 @@ const facts = {
       refusalAndEffect:
         "제공되는 앱 내 동의 옵션과 Android 광고 개인정보 설정을 이용할 수 있습니다. 보상형 광고를 보지 않으면 해당 선택형 보상은 제공되지 않습니다. 식별자 변경으로 모든 처리가 중단되지는 않습니다.",
     },
+    metrics: {
+      transferBasis:
+        "이 방침에 공개한 이용 분석 및 오류 진단 목적의 국외 처리위탁입니다. Google 문의처는 Firebase 지원 페이지입니다.",
+      relationship: "이용 분석 및 오류 진단 서비스",
+      data: "앱 인스턴스 및 설치 ID, 사용 가능한 경우 광고 ID, IP로 추정한 대략적 위치, 기기·앱 정보, 언어, 이용 화면, 퍼즐 이동 횟수와 결과, 광고 이벤트, 오류 발생 위치 및 진단 로그",
+      purpose:
+        "게임 이용 흐름과 퍼즐 난이도 파악, 오류 원인 분석 및 안정성 개선",
+      timingAndMethod:
+        "이용 중 또는 다음 실행 시 SDK가 네트워크로 이벤트와 진단 정보를 자동 전송",
+      retention:
+        "분석 정보는 Google Analytics 속성의 보관 설정에 따르고 오류 보고서는 Google의 Firebase 보관 정책에 따릅니다.",
+      refusalAndEffect:
+        "Android 광고 설정은 광고 식별자에 적용됩니다. 광고를 건너뛰어도 이용 분석과 오류 보고는 계속됩니다. 관련 문의는 아래 연락처로 보내 주세요. 앱 사용을 중단하면 새로운 플레이 기록이 발생하지 않습니다.",
+    },
     mail: {
       service: "Gmail(문의 이메일을 보낸 경우)",
       relationship: "문의 수신·답변을 위한 이메일 서비스",
@@ -127,7 +155,7 @@ const facts = {
     },
   },
   ja: {
-    date: "2026年11月2日",
+    date: "2026年12月18日",
     local: [
       [
         "ゲームの進行",
@@ -167,6 +195,19 @@ const facts = {
         "Googleのサービス設定とプライバシーポリシーに従います。Googleが保有する情報についてberryfyが別途保管期間を定めるものではありません。",
       refusalAndEffect:
         "提供されるアプリ内の同意設定やAndroidの広告プライバシー設定を利用できます。リワード広告を見ない場合、その任意の報酬は受け取れません。識別子の変更により、すべての処理が停止するわけではありません。",
+    },
+    metrics: {
+      transferBasis:
+        "本方針に記載した利用状況の分析と障害診断のため、国外の Google に処理を委託します。お問い合わせ先は Firebase サポートです。",
+      relationship: "利用状況の分析と障害の診断",
+      data: "アプリのインスタンス ID、インストール ID、利用可能な場合は広告 ID、IP アドレスから推定したおおよその位置、端末とアプリの情報、言語、画面、パズルの手数と結果、広告イベント、エラーの発生箇所と診断ログ",
+      purpose: "プレイ状況とパズルの難易度の把握、不具合の調査と安定性の向上",
+      timingAndMethod:
+        "利用中または次回起動時に SDK がネットワーク経由でイベントと診断情報を自動送信",
+      retention:
+        "分析データは Google Analytics のプロパティの保持設定に、クラッシュレポートは Google の Firebase の保持方針に従います。",
+      refusalAndEffect:
+        "Android の広告設定は広告識別子に適用されます。広告を見なくても利用状況の分析とエラー報告は続きます。ご質問は下記の窓口にお寄せください。アプリの利用を停止すると新たなプレイ記録は発生しません。",
     },
     mail: {
       service: "Gmail（お問い合わせメールを送った場合）",
@@ -242,6 +283,13 @@ const makePolicy = (locale: PrivacyLocale): AppPrivacyPolicy => {
         provider: "Google LLC",
         ...fact.ads,
         policyUrl: privacyLinks.googleAdsPrivacy,
+      },
+      {
+        provider: "Google LLC",
+        service: "Google Analytics for Firebase · Firebase Crashlytics",
+        location: fact.ads.location,
+        ...fact.metrics,
+        policyUrl: privacyLinks.firebasePrivacy,
       },
       {
         provider: "Google LLC",

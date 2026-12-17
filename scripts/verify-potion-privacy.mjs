@@ -31,12 +31,14 @@ for (const locale of ["default", "en", "ko", "ja"]) {
   for (const term of [
     "Lulu",
     "AdMob",
+    "Google Analytics for Firebase",
+    "Firebase Crashlytics",
     "UMP",
     "TLS",
     "public.berryfy@gmail.com",
   ])
     assert(text.includes(term), `${path}: missing ${term}`);
-  for (const term of ["Supabase", "Firebase", "YouTube"])
+  for (const term of ["Supabase", "YouTube"])
     assert(!text.includes(term), `${path}: unrelated service ${term}`);
   for (const lang of ["ko", "ja"])
     assert(
