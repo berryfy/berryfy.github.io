@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { siteConfig } from "@/constants/site";
+import { localizedRoutes, siteConfig } from "@/constants/site";
 import { blogCopy, blogEyebrow } from "@/features/blog/constants/copy";
 import { blogCategories } from "@/features/blog/constants/taxonomy";
 import type { CategoryId } from "@/features/blog/types/blog";
@@ -22,7 +22,8 @@ interface PageMetadataOptions {
   image?: { url: string; width: number; height: number; alt: string };
 }
 
-// 공개 전까지 블로그는 검색에 노출하지 않는다.
+// `localizedRoutes.blog.indexable`이 false인 동안(공개 전) 블로그 페이지는 noindex다.
+// true로 바꾸면 noindex가 빠지고 사이트맵에도 글과 카테고리가 들어간다.
 const createPageMetadata = ({
   locale,
   paths,
@@ -37,7 +38,9 @@ const createPageMetadata = ({
     canonical: paths[locale],
     languages: { ...paths, "x-default": paths.en },
   },
-  robots: { index: false, follow: false },
+  ...(localizedRoutes.blog.indexable
+    ? {}
+    : { robots: { index: false, follow: false } }),
   ...createSocialMetadata({
     locale,
     path: paths[locale],
@@ -56,7 +59,7 @@ export const createBlogIndexMetadata = (
     paths: category ? categoryPaths(category) : blogIndexPaths,
     title: category
       ? `${blogCategories[category][locale]} | ${blogEyebrow} | ${siteConfig.name}`
-      : `${blogEyebrow} | ${siteConfig.name}`,
+      : `${blogCopy[locale].title} | ${blogEyebrow} | ${siteConfig.name}`,
     description: blogCopy[locale].description,
   });
 
