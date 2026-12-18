@@ -13,13 +13,13 @@ export const meta = {
 
 We are a small studio, and we are still learning game design ourselves. So we are starting a ten-part series, _Game design theory for game developers_, to study the ideas that come up again and again in design talks and books, and to try them on our own games. The first stop is a framework that gives "fun" a vocabulary: MDA.
 
-<AiImage locale="en" src="/images/blog/mda-sketch.webp" caption="What makes a puzzle fun when it moves from a sketchbook to your phone?" width={1774} height={887} alt="A potion puzzle sketched in a notebook and the same move on a smartphone screen" />
+<AiImage locale="en" src="/images/blog/mda-sketch.webp" lightSrc="/images/blog/mda-sketch-light.webp" caption="What makes a puzzle fun when it moves from a sketchbook to your phone?" width={1440} height={720} alt="A potion puzzle sketched in a notebook and the same move on a smartphone screen" />
 
 ## MDA in one sentence
 
 MDA stands for **Mechanics, Dynamics and Aesthetics**. It was described by Robin Hunicke, Marc LeBlanc and Robert Zubek in a short 2004 paper, _MDA: A Formal Approach to Game Design and Game Research_, after being taught for several years at the Game Design and Tuning Workshop at the Game Developers Conference.
 
-<AiImage locale="en" src="/images/blog/mda-authors.webp" width={1983} height={793} alt="Portraits of the three authors of the MDA paper" caption="Illustration of the MDA coauthors, from left to right: Robin Hunicke, Marc LeBlanc and Robert Zubek." />
+<AiImage locale="en" src="/images/blog/mda-authors.webp" lightSrc="/images/blog/mda-authors-light.webp" width={1440} height={576} alt="Portraits of the three authors of the MDA paper" caption="Illustration of the MDA coauthors, from left to right: Robin Hunicke, Marc LeBlanc and Robert Zubek." />
 
 The paper splits a game into three layers that are separate but causally linked:
 
@@ -27,7 +27,7 @@ The paper splits a game into three layers that are separate but causally linked:
 - **Dynamics** are what happens when those mechanics run, reacting to player input and to each other over time.
 - **Aesthetics** are the emotional responses the game evokes in the player. This is the "fun" part, described more precisely.
 
-<AiImage locale="en" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1983} height={793} alt="A player pours a potion, considers the next move, then cheers as the colors fall into place." caption="If you can only pour onto a matching color, which bottle do you pick first? Planning ahead makes that last match feel especially satisfying." />
+<AiImage locale="en" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1440} height={576} alt="A player pours a potion, considers the next move, then cheers as the colors fall into place." caption="If you can only pour onto a matching color, which bottle do you pick first? Planning ahead makes that last match feel especially satisfying." />
 
 One idea from the paper sticks with us: a game is more like an artifact than a piece of media. Its content is its _behavior_, not just the art and sound it shows. You can't write "fun" directly into code.
 
@@ -35,13 +35,22 @@ One idea from the paper sticks with us: a game is more like an artifact than a p
 
 ## Two directions: designer and player
 
-The most useful part of MDA is that it reads in two directions.
+The three layers of MDA come in opposite order depending on who is looking.
 
-The **designer** works from left to right. We build mechanics, they produce dynamics, and we hope those dynamics lead to the aesthetics we wanted.
+**Designers start from the rules.** Say you add a 30-second time limit to a puzzle (mechanics). Players start to rush, their hands get busy, and they win by a hair (dynamics). At the end of that chain, you hope they feel a thrilling tension (aesthetics).
 
-The **player** experiences it from right to left. They feel the aesthetics first (tense, cozy, curious), then they notice the dynamics (what tends to happen), and only later, if ever, do they think about the mechanics underneath.
+**Players start from the feeling.** The first thing they notice is something like "this is intense." After a few rounds they spot the pattern: "I always run out of time at the end." The rule itself, like exactly how many seconds they get, comes last, or never crosses their mind at all.
 
-This gap explains a lot of design mistakes. It is easy to add a feature because it sounds good as a mechanic, without asking which feeling it serves. The paper argues that keeping the player's side in mind pushes you toward <mark>experience-driven rather than feature-driven design</mark>. It also reminds you that a small change in one layer can ripple into the others.
+<AiImage locale="en" src="/images/blog/mda-views.webp" lightSrc="/images/blog/mda-views-light.webp" width={1440} height={576} alt="Opposing arrows link the designer and player across a gear, a potion bottle and a heart." caption="Designers start with rules and imagine how play will feel. Players feel it first and discover the rules as they go." />
+
+| Who is looking | First → last |
+| --- | --- |
+| Designer | Rules → what happens in play → feelings |
+| Player | Feelings → what happens in play → rules |
+
+Missing this gap leads to a common mistake: adding a feature because it sounds good as a rule, like "a time limit will make it exciting." But in a relaxing puzzle game, a time limit brings stress, not thrills. That is why the paper asks you to think about what the player will feel before you add anything. This is <mark>experience-driven rather than feature-driven design</mark>.
+
+Because the layers are connected, a small change to one rule shifts the play and the feelings too. Cutting the time limit from 30 seconds to 20 can be enough to turn tension into frustration.
 
 ## The eight kinds of fun
 

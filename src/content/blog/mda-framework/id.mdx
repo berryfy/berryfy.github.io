@@ -13,13 +13,13 @@ export const meta = {
 
 Kami studio kecil, dan kami sendiri masih belajar desain game. Karena itu kami memulai seri sepuluh tulisan, _Belajar teori desain game untuk developer_, untuk mempelajari konsep yang sering muncul di talk dan buku desain, lalu mencobanya di game kami sendiri. Tulisan pertama membahas kerangka yang memberi kita kosakata untuk "seru": MDA.
 
-<AiImage locale="id" src="/images/blog/mda-sketch.webp" caption="Apa yang membuat teka-teki di buku sketsa ini seru saat dimainkan di ponsel?" width={1774} height={887} alt="Sketsa teka-teki ramuan di buku catatan dan langkah yang sama di layar ponsel" />
+<AiImage locale="id" src="/images/blog/mda-sketch.webp" lightSrc="/images/blog/mda-sketch-light.webp" caption="Apa yang membuat teka-teki di buku sketsa ini seru saat dimainkan di ponsel?" width={1440} height={720} alt="Sketsa teka-teki ramuan di buku catatan dan langkah yang sama di layar ponsel" />
 
 ## MDA dalam satu kalimat
 
 MDA adalah singkatan dari **Mechanics, Dynamics, Aesthetics** (mekanik, dinamika, estetika). Kerangka ini dijelaskan oleh Robin Hunicke, Marc LeBlanc, dan Robert Zubek dalam makalah pendek tahun 2004, _MDA: A Formal Approach to Game Design and Game Research_. Sebelum ditulis menjadi makalah, materi ini sudah diajarkan selama beberapa tahun di workshop desain game di Game Developers Conference (GDC).
 
-<AiImage locale="id" src="/images/blog/mda-authors.webp" width={1983} height={793} alt="Potret ketiga penulis makalah MDA" caption="Ilustrasi para penulis makalah MDA, dari kiri ke kanan: Robin Hunicke, Marc LeBlanc, dan Robert Zubek." />
+<AiImage locale="id" src="/images/blog/mda-authors.webp" lightSrc="/images/blog/mda-authors-light.webp" width={1440} height={576} alt="Potret ketiga penulis makalah MDA" caption="Ilustrasi para penulis makalah MDA, dari kiri ke kanan: Robin Hunicke, Marc LeBlanc, dan Robert Zubek." />
 
 Makalah itu membagi game menjadi tiga lapisan yang terpisah, tapi saling terhubung sebagai sebab dan akibat:
 
@@ -27,7 +27,7 @@ Makalah itu membagi game menjadi tiga lapisan yang terpisah, tapi saling terhubu
 - **Dinamika** adalah apa yang terjadi ketika mekanik itu berjalan, bereaksi terhadap input pemain dan terhadap satu sama lain dari waktu ke waktu.
 - **Estetika** adalah respons emosional yang muncul pada pemain. Inilah "keseruan", tapi dijelaskan dengan lebih tepat.
 
-<AiImage locale="id" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1983} height={793} alt="Pemain menuang ramuan, memikirkan langkah berikutnya, lalu bersorak saat semua warna tersusun." caption="Jika ramuan hanya boleh dituang di atas warna yang sama, botol mana yang kamu pilih dulu? Setelah memikirkan urutannya, rasanya puas sekali saat warna terakhir cocok." />
+<AiImage locale="id" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1440} height={576} alt="Pemain menuang ramuan, memikirkan langkah berikutnya, lalu bersorak saat semua warna tersusun." caption="Jika ramuan hanya boleh dituang di atas warna yang sama, botol mana yang kamu pilih dulu? Setelah memikirkan urutannya, rasanya puas sekali saat warna terakhir cocok." />
 
 Ada satu gagasan dari makalah itu yang terus kami ingat: game lebih mirip artefak daripada media. Isi sebuah game adalah _perilakunya_, bukan hanya gambar dan suara yang tampil di layar. Kita tidak bisa menulis "seru" langsung ke dalam kode.
 
@@ -35,13 +35,22 @@ Ada satu gagasan dari makalah itu yang terus kami ingat: game lebih mirip artefa
 
 ## Dua arah: desainer dan pemain
 
-Bagian paling berguna dari MDA adalah kerangka ini bisa dibaca dari dua arah.
+Tiga lapisan MDA punya urutan yang berkebalikan, tergantung siapa yang melihat.
 
-**Desainer** bergerak dari kiri ke kanan. Kita membuat mekanik, mekanik melahirkan dinamika, lalu kita berharap dinamika itu membawa estetika yang kita inginkan.
+**Desainer mulai dari aturan.** Misalnya kamu menambahkan batas waktu 30 detik pada sebuah puzzle (mekanik). Pemain jadi terburu-buru, tangannya sibuk, dan akhirnya menang tipis (dinamika). Di ujung rangkaian itu, kamu berharap pemain merasakan ketegangan yang seru (estetika).
 
-**Pemain** merasakannya dari kanan ke kiri. Mereka lebih dulu merasakan estetikanya, entah tegang, santai, atau penasaran. Lalu mereka menyadari dinamikanya, yaitu hal-hal yang sering terjadi. Baru belakangan, kalau pun sempat, mereka memikirkan mekanik di baliknya.
+**Pemain mulai dari perasaan.** Yang pertama mereka rasakan adalah sesuatu seperti "wah, tegang banget". Setelah beberapa ronde, mereka menangkap polanya: "Selalu kehabisan waktu di akhir." Aturannya sendiri, misalnya berapa detik tepatnya batas waktu itu, baru terpikir paling akhir, atau malah tidak pernah dipikirkan sama sekali.
 
-Perbedaan ini menjelaskan banyak kesalahan desain. Gampang sekali menambahkan fitur karena kedengarannya bagus sebagai mekanik, tanpa bertanya perasaan apa yang ingin dilayani. Menurut makalah itu, memikirkan sudut pandang pemain mendorong kita ke <mark>desain yang berpusat pada pengalaman, bukan pada fitur</mark>. Kita juga jadi ingat bahwa perubahan kecil di satu lapisan bisa merembet ke lapisan lain.
+<AiImage locale="id" src="/images/blog/mda-views.webp" lightSrc="/images/blog/mda-views-light.webp" width={1440} height={576} alt="Dua panah berlawanan arah mengapit roda gigi, botol ramuan, dan hati di antara desainer dan pemain." caption="Desainer memulai dari aturan dan membayangkan keseruan bermain. Pemain merasakan keseruannya dulu, lalu menemukan aturannya." />
+
+| Siapa yang melihat | Yang dilihat duluan → belakangan |
+| --- | --- |
+| Desainer | Aturan → yang terjadi saat bermain → perasaan |
+| Pemain | Perasaan → yang terjadi saat bermain → aturan |
+
+Kalau perbedaan ini terlewat, kesalahan umum pun terjadi: menambahkan fitur hanya karena kedengarannya bagus sebagai aturan, seperti "batas waktu pasti bikin seru". Padahal di game puzzle yang santai, batas waktu justru membawa stres, bukan keseruan. Karena itu makalah tersebut mengajak kita memikirkan apa yang akan dirasakan pemain sebelum menambahkan apa pun. Inilah <mark>desain yang berpusat pada pengalaman, bukan pada fitur</mark>.
+
+Karena ketiga lapisan saling terhubung, mengubah satu aturan sedikit saja ikut mengubah jalannya permainan dan perasaan pemain. Memangkas batas waktu dari 30 detik menjadi 20 detik saja bisa mengubah ketegangan menjadi rasa kesal.
 
 ## Delapan jenis keseruan
 

@@ -13,13 +13,13 @@ export const meta = {
 
 我們是一間小工作室，自己也還在學習遊戲設計。所以我們開了一個十篇的系列「給遊戲開發者的遊戲學入門」，把設計演講和書裡反覆出現的概念整理起來，再拿自己的遊戲來試試看。第一篇要介紹的，是一套讓「好玩」可以被說清楚的框架：MDA。
 
-<AiImage locale="zh-tw" src="/images/blog/mda-sketch.webp" caption="把筆記本上的益智遊戲搬到手機上玩，會有什麼樂趣呢？" width={1774} height={887} alt="筆記本上的藥水拼圖草圖，以及手機螢幕上呈現的同一個倒藥水動作" />
+<AiImage locale="zh-tw" src="/images/blog/mda-sketch.webp" lightSrc="/images/blog/mda-sketch-light.webp" caption="把筆記本上的益智遊戲搬到手機上玩，會有什麼樂趣呢？" width={1440} height={720} alt="筆記本上的藥水拼圖草圖，以及手機螢幕上呈現的同一個倒藥水動作" />
 
 ## 一句話認識 MDA
 
 MDA 是 **Mechanics（機制）、Dynamics（動態）、Aesthetics（美感）** 的縮寫。它出自 Robin Hunicke、Marc LeBlanc 和 Robert Zubek 在 2004 年發表的短篇論文《MDA: A Formal Approach to Game Design and Game Research》。在寫成論文之前，這套方法已經在遊戲開發者大會（GDC）的遊戲設計工作坊教了好幾年。
 
-<AiImage locale="zh-tw" src="/images/blog/mda-authors.webp" width={1983} height={793} alt="MDA 論文三位作者的肖像畫" caption="MDA 論文作者肖像插畫，由左至右為 Robin Hunicke、Marc LeBlanc 和 Robert Zubek。" />
+<AiImage locale="zh-tw" src="/images/blog/mda-authors.webp" lightSrc="/images/blog/mda-authors-light.webp" width={1440} height={576} alt="MDA 論文三位作者的肖像畫" caption="MDA 論文作者肖像插畫，由左至右為 Robin Hunicke、Marc LeBlanc 和 Robert Zubek。" />
 
 論文把遊戲分成三層，彼此獨立，卻又環環相扣：
 
@@ -27,7 +27,7 @@ MDA 是 **Mechanics（機制）、Dynamics（動態）、Aesthetics（美感）*
 - **動態**是機制實際運作時發生的事。它會隨著玩家的操作和其他規則的互動，隨時間不斷變化。
 - **美感**是遊戲在玩家心中喚起的情緒，也就是把「好玩」說得更精確的方式。
 
-<AiImage locale="zh-tw" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1983} height={793} alt="玩家倒入藥水、思考下一步，最後因為顏色全部配對成功而歡呼" caption="如果只能倒在相同顏色的藥水上，你會先拿哪一瓶？費心想好順序後，配對最後一個顏色的瞬間格外痛快。" />
+<AiImage locale="zh-tw" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1440} height={576} alt="玩家倒入藥水、思考下一步，最後因為顏色全部配對成功而歡呼" caption="如果只能倒在相同顏色的藥水上，你會先拿哪一瓶？費心想好順序後，配對最後一個顏色的瞬間格外痛快。" />
 
 論文裡有個想法讓我們印象很深：遊戲比較像「人造物」，而不只是媒體。遊戲的內容不只是畫面和聲音，而是它的*行為*。你沒辦法直接在程式裡寫下「好玩」。
 
@@ -35,13 +35,22 @@ MDA 是 **Mechanics（機制）、Dynamics（動態）、Aesthetics（美感）*
 
 ## 設計者和玩家站在兩端
 
-MDA 最好用的地方，在於它可以從兩個方向來讀。
+MDA 的三層，換個人來看，順序就完全相反。
 
-**設計者**從左往右走：先做出機制，機制產生動態，再期待這些動態帶來我們想要的美感。
+**設計者從規則開始。** 例如在拼圖裡加上「必須在 30 秒內解開」的時間限制（機制）。玩家就會開始趕時間、手忙腳亂，最後驚險過關（動態）。設計者希望這一連串的結果，是讓玩家感受到刺激的緊張感（美感）。
 
-**玩家**則從右往左體驗：先感受到緊張、放鬆或好奇，接著注意到常常發生的狀況，最後才可能意識到底下的規則。很多玩家甚至從頭到尾都不會去想規則。
+**玩家從感受開始。** 玩家最先感受到的是「哇，好刺激」這樣的情緒。玩了幾局後，才發現「每次到最後時間都不夠」這個規律。至於時間限制到底是幾秒這種規則，要到最後才會想到，甚至從頭到尾都不在意。
 
-明白這個落差，就能看懂很多常見的錯誤。例如只因為某個機制聽起來不錯就加進遊戲，卻沒問過它是為了哪種感受而存在。論文認為，把玩家的角度放在心上，才能做出<mark>以體驗為主、而不是以功能為主的設計</mark>。也會更容易記得：某一層的小改動，可能一路影響到其他層。
+<AiImage locale="zh-tw" src="/images/blog/mda-views.webp" lightSrc="/images/blog/mda-views-light.webp" width={1440} height={576} alt="設計師和玩家之間排列著齒輪、藥水瓶與愛心，上下兩支箭頭指向相反方向。" caption="設計師從規則出發，構思遊戲的樂趣。玩家先感受樂趣，再慢慢發現規則。" />
+
+| 誰在看 | 先看到 → 後看到 |
+| --- | --- |
+| 設計者 | 規則 → 遊玩過程 → 感受 |
+| 玩家 | 感受 → 遊玩過程 → 規則 |
+
+忽略這個差異，就容易犯常見的錯：只看規則就加功能，心想「加個時間限制應該會更好玩」。但如果是一款讓人放鬆的拼圖遊戲，時間限制帶來的不是刺激而是壓力。所以論文提醒我們，加功能之前先想想玩家會有什麼感受。這就是<mark>以體驗為主、而不是以功能為主的設計</mark>。
+
+三層彼此相連，只要稍微改動一條規則，遊玩過程和感受也會跟著改變。光是把時間限制從 30 秒縮短到 20 秒，緊張感就可能變成煩躁。
 
 ## 八種樂趣
 
