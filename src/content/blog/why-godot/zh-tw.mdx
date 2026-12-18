@@ -39,13 +39,13 @@ export const meta = {
 
 Godot 採用 MIT 授權。借用官方的說法，可以「為任何目的自由使用」，用它做出的遊戲也不受引擎授權約束。不管賺多少，都沒有權利金或付費方案。要做的大概只有在製作名單等地方放上引擎的版權聲明。
 
-對獨立開發者來說，這比想像中重要。2023 年 Unity 宣布要依安裝次數收費時，很多開發者都在煩惱要不要中途換引擎。開發《殺戮尖塔 2》的 Mega Crit 就真的把開發了兩年多的遊戲移到 Godot。Unity 最後撤回了這項收費，但<mark>能把政策改變的風險整個拿掉</mark>，才是我們最大的理由。
+對獨立開發者來說，這比想像中重要。2023 年 Unity 宣布要依安裝次數收費時，很多開發者都在煩惱要不要中途換引擎。開發《殺戮尖塔 2》的 Mega Crit 就真的把開發了兩年多的遊戲移到 Godot。Unity 最後撤回了這項收費，但對我們來說，最大的理由是<mark>從此不必擔心政策改變</mark>。
 
 <AiImage locale="zh-tw" src="/images/blog/godot-license.webp" lightSrc="/images/blog/godot-license-light.webp" width={1200} height={600} alt="印有 Godot 標誌的鎖與 MIT 授權卷軸" caption="Godot 採用 MIT 授權，遊戲營收增加也無需支付引擎使用費。" />
 
 ### 輕巧，馬上就能試
 
-幾乎不用安裝，下載後直接執行，編輯器很快就打開了。它還有專門的 2D 引擎，可以直接以螢幕像素為單位作業，做 2D 遊戲很方便。改完一個場景就能立刻執行，這段過程很短，所以像手感這種「要玩過才知道」的地方，很方便反覆調整。調整手感的方法我們在[為什麼按個按鈕也這麼爽？](/zh-tw/blog/game-feel/)談過。
+幾乎不用安裝，下載後直接執行，編輯器很快就打開了。它還有專門的 2D 引擎，可以直接以螢幕像素為單位作業，做 2D 遊戲很方便。改完場景就能立刻執行，所以像手感這種「要玩過才知道」的地方，很適合反覆調整。調整手感的方法我們在[為什麼按個按鈕也這麼爽？](/zh-tw/blog/game-feel/)談過。
 
 <AiImage locale="zh-tw" src="/images/blog/godot-speed.webp" lightSrc="/images/blog/godot-speed-light.webp" width={1200} height={600} alt="按下按鍵後躍出螢幕的像素狐狸" caption="稍微調整跳躍高度，馬上就能試跳。" />
 
@@ -112,7 +112,7 @@ func _input_event(_viewport, event, _shape_idx):
 
 七款遊戲全都用 Godot 4.7 和 GDScript 開發，其中五款考量到舊機型，使用繪製畫面方式中最輕量的「Compatibility」算繪器。從 [Otter Logic](/zh-tw/games/otter-logic/) 這類解謎遊戲，到 [Get Well Soon, Zombies!](/zh-tw/games/zombie-care/) 這類策略遊戲，類型雖然不同，都建立在同一套共用外掛上。
 
-<AiImage locale="zh-tw" src="/images/blog/godot-games.webp" lightSrc="/images/blog/godot-games-light.webp" width={1200} height={600} alt="池裡的水獺與岸邊的治療師和小殭屍" caption="把《Otter Logic》和《Get Well Soon, Zombies!》畫在一起。兩款遊戲都用 Godot 開發。" />
+<AiImage locale="zh-tw" src="/images/blog/godot-games.webp" lightSrc="/images/blog/godot-games-light.webp" width={1200} height={600} alt="池裡的水獺與岸邊的治療師和小殭屍" caption="這張圖把《Otter Logic》和《Get Well Soon, Zombies!》的世界畫在一起，兩款遊戲都用 Godot 開發。" />
 
 把引擎統一之後，還多了一個好處：<mark>在一款遊戲裡修好的零件，可以直接搬到其他遊戲。</mark> 對同時做好幾款遊戲的我們來說，這比任何單一引擎功能都重要。
 

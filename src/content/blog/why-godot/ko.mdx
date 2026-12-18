@@ -39,13 +39,13 @@ export const meta = {
 
 Godot은 MIT 라이선스입니다. 공식 페이지의 표현으로는 "어떤 목적으로든 자유롭게" 쓸 수 있고, 만든 게임에는 엔진의 라이선스가 적용되지 않습니다. 매출이 얼마가 되든 로열티도, 요금제도 없습니다. 지켜야 할 것은 엔진 저작권 고지를 크레딧 등에 넣는 것 정도입니다.
 
-1인 개발자에게 이건 생각보다 큽니다. 2023년 Unity가 설치 수에 따라 요금을 매기겠다고 발표했을 때, 많은 개발자가 이미 만들고 있던 게임의 엔진을 바꿀지 고민했습니다. 「슬레이 더 스파이어 2」를 만드는 Mega Crit은 실제로 2년 넘게 개발하던 게임을 Godot으로 옮겼습니다. Unity는 결국 이 요금을 철회했지만, <mark>정책이 바뀔 수 있다는 위험 자체를 지울 수 있다는 점</mark>이 저희에게는 가장 큰 이유였습니다.
+1인 개발자에게는 이 점이 생각보다 중요합니다. 2023년 Unity가 설치 수에 따라 요금을 매기겠다고 발표했을 때, 많은 개발자가 이미 만들고 있던 게임의 엔진을 바꿀지 고민했습니다. 「슬레이 더 스파이어 2」를 만드는 Mega Crit은 실제로 2년 넘게 개발하던 게임을 Godot으로 옮겼습니다. Unity는 결국 이 요금을 철회했지만, 저희가 Godot을 고른 가장 큰 이유는 <mark>정책이 바뀔 걱정을 아예 하지 않아도 된다는 점</mark>이었습니다.
 
-<AiImage locale="ko" src="/images/blog/godot-license.webp" lightSrc="/images/blog/godot-license-light.webp" width={1200} height={600} alt="Godot 로고가 달린 자물쇠와 MIT 라이선스 열쇠" caption="Godot의 MIT 라이선스는 게임 매출에 따라 이용료가 달라지지 않습니다." />
+<AiImage locale="ko" src="/images/blog/godot-license.webp" lightSrc="/images/blog/godot-license-light.webp" width={1200} height={600} alt="Godot 로고가 달린 자물쇠와 MIT 라이선스 열쇠" caption="Godot은 MIT 라이선스라서 게임 매출이 늘어도 엔진 이용료가 붙지 않습니다." />
 
 ### 가볍고, 빨리 돌려 볼 수 있다
 
-따로 설치할 것 없이 내려받은 프로그램을 바로 실행하면 되고, 에디터도 금방 열립니다. 2D 전용 엔진이 따로 있어서 화면의 픽셀 단위로 바로 작업할 수 있다는 점도 2D 게임에는 편합니다. 장면 하나를 고치고 바로 실행해 보는 과정이 짧아서, 손맛처럼 "직접 해 봐야 아는" 부분을 여러 번 고쳐 보기 좋습니다. 게임 필을 다듬는 과정은 [버튼 하나 누르는 게 왜 기분 좋을까](/ko/blog/game-feel/)에서 다뤘습니다.
+따로 설치할 것 없이 내려받은 프로그램을 바로 실행하면 되고, 에디터도 금방 열립니다. 2D 전용 엔진이 따로 있어서 화면의 픽셀 단위로 바로 작업할 수 있다는 점도 2D 게임에는 편합니다. 장면 하나를 고치고 곧바로 실행해 볼 수 있어서, 손맛처럼 "직접 해 봐야 아는" 부분을 여러 번 고쳐 보기 좋습니다. 게임 필을 다듬는 과정은 [버튼 하나 누르는 게 왜 기분 좋을까](/ko/blog/game-feel/)에서 다뤘습니다.
 
 <AiImage locale="ko" src="/images/blog/godot-speed.webp" lightSrc="/images/blog/godot-speed-light.webp" width={1200} height={600} alt="실행 키를 누르자 화면 밖으로 뛰어나오는 픽셀 여우" caption="점프 높이를 조금 바꾸고 바로 뛰어 봅니다." />
 
@@ -67,7 +67,7 @@ func _input_event(_viewport, event, _shape_idx):
         tapped.emit()
 ```
 
-병은 누가 자기를 기다리는지 몰라도 되고, 화면은 병 안이 어떻게 생겼는지 몰라도 됩니다. 이렇게 조각끼리 느슨하게 이어져 있어서, 한 조각을 고쳐도 다른 곳이 잘 깨지지 않습니다.
+병은 누가 자기를 기다리는지 몰라도 되고, 화면은 병 안이 어떻게 생겼는지 몰라도 됩니다. 이렇게 조각끼리 느슨하게 이어져 있어서, 한 조각을 고쳐도 다른 곳이 잘 망가지지 않습니다.
 
 <AiImage locale="ko" src="/images/blog/godot-signal.webp" lightSrc="/images/blog/godot-signal-light.webp" width={1200} height={600} alt="포션 병을 누른 자리에서 종으로 퍼지는 빛" caption="병은 눌렸다는 신호를 보내고, 그다음 동작은 신호를 받은 화면이 정합니다." />
 
@@ -86,7 +86,7 @@ func _input_event(_viewport, event, _shape_idx):
 | C#은 아직 제약이 있다 | C# 프로젝트는 웹으로 내보낼 수 없고, Android·iOS 지원은 실험 단계다 | GDScript로 통일했다 |
 | 콘솔 출시가 번거롭다 | 공식 콘솔 지원이 없어 외부 업체를 거쳐야 한다 | 모바일에 집중한다 |
 
-콘솔 쪽은 바뀌고 있습니다. 2026년 12월 4일, Godot 재단은 W4 Games에게서 콘솔 이식 기술을 기증받았다고 발표했습니다. 2027년 중에 콘솔 제조사의 승인을 받은 개발자에게 이식 도구를 무료로 제공할 계획입니다. 다만 아직 전환 단계라, 지금 당장 콘솔 출시가 목표라면 일정을 잘 확인해야 합니다.
+콘솔 쪽은 바뀌고 있습니다. 2026년 12월 4일, Godot 재단은 W4 Games에서 콘솔 이식 기술을 기증받았다고 발표했습니다. 재단은 2027년 중에 콘솔 제조사의 승인을 받은 개발자에게 이식 도구를 무료로 제공할 계획입니다. 다만 아직 전환 단계라, 지금 당장 콘솔 출시가 목표라면 일정을 잘 확인해야 합니다.
 
 <mark>단점의 대부분은 "작은 생태계"에서 나옵니다.</mark> 엔진이 못해서라기보다, 남이 이미 만들어 둔 것을 가져다 쓰기 어려운 경우가 많습니다.
 
@@ -110,7 +110,7 @@ func _input_event(_viewport, event, _shape_idx):
 
 ## 저희 게임에서는
 
-지금 7개 게임이 모두 Godot 4.7과 GDScript로 만들어져 있습니다. 그중 5개는 오래된 기기까지 고려해 그래픽을 그리는 방식 중 가장 가벼운 'Compatibility' 렌더러를 씁니다. [수달 자리 퍼즐](/ko/games/otter-logic/) 같은 퍼즐 게임부터 [좀비님 치료받으세요](/ko/games/zombie-care/) 같은 전략 게임까지, 장르는 달라도 같은 공통 애드온 위에서 만듭니다.
+지금 만드는 7개 게임은 모두 Godot 4.7과 GDScript를 씁니다. 그중 5개는 오래된 기기까지 고려해 그래픽을 그리는 방식 중 가장 가벼운 'Compatibility' 렌더러를 씁니다. [수달 자리 퍼즐](/ko/games/otter-logic/) 같은 퍼즐 게임부터 [좀비님 치료받으세요](/ko/games/zombie-care/) 같은 전략 게임까지, 장르는 달라도 같은 공통 애드온 위에서 만듭니다.
 
 <AiImage locale="ko" src="/images/blog/godot-games.webp" lightSrc="/images/blog/godot-games-light.webp" width={1200} height={600} alt="연못에 뜬 수달과 물가의 치유사, 꼬마 좀비" caption="수달 자리 퍼즐과 좀비님 치료받으세요의 세계를 한 장면에 모았습니다. 두 게임 모두 Godot으로 만들었습니다." />
 
