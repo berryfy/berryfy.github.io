@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import EconomyChart from "@/features/blog/components/EconomyChart";
+
 export const meta = {
   title: "遊戲經濟入門：別讓金幣多到滿出來",
   description:
     "水龍頭與排水孔、通貨膨脹、軟貨幣與硬貨幣，再加上用試算表做的簡單模型。從頭整理金幣在遊戲裡是怎麼流動的。",
+  coverAlt: "ECONOMY 字樣旁，金色水龍頭把金幣注入錢袋。",
 };
 
 想像一款每過一關就發金幣的遊戲。一開始，每一枚金幣都很珍貴：存起來、煩惱要買什麼，真的買下去的那一刻就像一件小小的大事。可是幾週後，持有數停在 99,999，已經沒有什麼值得買的東西，結算畫面跳出再多金幣也毫無感覺。問題不在哪一個數字設錯了，<mark>而是金幣在整個遊戲裡的流動方式出了狀況</mark>。這篇就來聊這件事。
+
+<AiImage locale="zh-tw" src="/images/blog/econ-intro.webp" lightSrc="/images/blog/econ-intro-light.webp" width={1200} height={600} alt="被金幣包圍的玩家望著手機" caption="再拿一枚也不開心時，先看看金幣能花在哪裡。" />
 
 這是「給遊戲開發者的遊戲學入門」系列的第 9 篇。我們是一間邊做邊學的小工作室，請把這篇當成我們分享出來的讀書筆記。
 
@@ -12,9 +18,13 @@ export const meta = {
 
 遊戲經濟指的是遊戲產生、累積、轉換、移除的各種資源，以及推動這些資源流動的規則。Ernest Adams 和 Joris Dormans 在《Game Mechanics: Advanced Game Design》一書中，把它稱為 _內部經濟_ 。這裡的「經濟」不只是錢：生命數、彈藥、體力、經驗值、建材，甚至時間，都可能像貨幣一樣運作。
 
+<AiImage locale="zh-tw" src="/images/blog/econ-authors.webp" lightSrc="/images/blog/econ-authors-light.webp" width={1200} height={600} alt="資源流程圖前的兩位作者" caption="《Game Mechanics: Advanced Game Design》作者 Ernest Adams（左）與 Joris Dormans（右）的肖像畫。" />
+
 用這個角度看遊戲，很多平衡問題都能濃縮成一句話：
 
 > **每種資源進來得多快、出去得又有多快？**
+
+<AiImage locale="zh-tw" src="/images/blog/econ-flow.webp" lightSrc="/images/blog/econ-flow-light.webp" width={1200} height={600} alt="金幣串起礦場、金庫和鐵匠鋪" caption="在礦場賺錢，存進金庫，再拿去鐵匠鋪強化裝備。" />
 
 ## 水龍頭與排水孔
 
@@ -32,13 +42,21 @@ export const meta = {
 
 > **水龍頭**（流進來）→ **存量**（積起來）→ **排水孔**（流出去）
 
+<AiImage locale="zh-tw" src="/images/blog/econ-bath.webp" lightSrc="/images/blog/econ-bath-light.webp" width={1200} height={600} alt="看得見水龍頭與排水管的透明浴缸" caption="水位的變化取決於流入與流出的差額。" />
+
 ### 進來的比出去的多
 
 如果進來的一直比出去的多，存量就會不斷膨脹。原本覺得昂貴的價格變得便宜，獎勵也失去吸引力。這就是遊戲裡的通貨膨脹。與其說像現實那樣物價上漲，不如說是<mark>每一枚金幣在玩家心中的價值變低了</mark>。
 
+<AiImage locale="zh-tw" src="/images/blog/econ-flood.webp" lightSrc="/images/blog/econ-flood-light.webp" width={1200} height={600} alt="冒險者被金庫湧出的金幣淹沒" caption="能花錢的地方太少，多拿一枚金幣也沒什麼感覺。" />
+
 反過來的情況也一樣麻煩。排水孔比水龍頭強太多，玩家就會撞牆：每個目標都貴到在合理時間內賺不到，遊戲玩起來像在「肝」。
 
+<AiImage locale="zh-tw" src="/images/blog/econ-scarce.webp" lightSrc="/images/blog/econ-scarce-light.webp" width={1200} height={600} alt="冒險者在店前查看錢袋裡最後一枚金幣" caption="還得重玩幾次，才買得起那把劍？" />
+
 健康的經濟不需要每一刻都剛好平衡。為了一筆大消費先存一陣子金幣很正常。重要的是長期來看，還有沒有值得存錢的目標。
+
+<AiImage locale="zh-tw" src="/images/blog/econ-save.webp" lightSrc="/images/blog/econ-save-light.webp" width={1200} height={600} alt="冒險者拿積蓄買下一把藍色的劍" caption="終於買到想要的劍，餘額大減也開心。" />
 
 把三種情況放在一起看：
 
@@ -58,17 +76,27 @@ export const meta = {
 | 用在哪裡 | 小強化、重新挑戰這類日常用途 | 稀有又令人期待的東西 |
 | 發放的量 | 大方 | 節制 |
 
+<AiImage locale="zh-tw" src="/images/blog/econ-dual.webp" lightSrc="/images/blog/econ-dual-light.webp" width={1200} height={600} alt="堆疊的金幣和盒中的紫色寶石" caption="日常使用的金幣和稀有寶石，可以分別設定累積速度。" />
+
 分成兩種，是為了讓每種貨幣有自己的節奏。軟貨幣可以大方發放而不破壞長期目標，硬貨幣則守住那些稀有又令人期待的東西。要小心的是混亂：玩家如果搞不清楚哪種該存、哪種該花，兩種貨幣本身就成了沒人想解的謎題。我們給自己的原則是：<mark>每種貨幣只給一個能用一句話說清楚的用途</mark>。
+
+<AiImage locale="zh-tw" src="/images/blog/econ-confuse.webp" lightSrc="/images/blog/econ-confuse-light.webp" width={1200} height={600} alt="玩家被各種代幣包圍，一臉困惑" caption="新增一種貨幣之前，先想想玩家能否一眼看出它的用途。" />
 
 ## 知名例子：EVE Online
 
 EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月經濟報告（Monthly Economic Report），裡面有圖表呈現遊戲貨幣 ISK 從水龍頭流入多少、從排水孔流出多少。遊戲內的獎勵會產生 ISK，交易手續費和稅金等項目則會把 ISK 移除。
 
+<AiImage locale="zh-tw" src="/images/blog/econ-space.webp" lightSrc="/images/blog/econ-space-light.webp" width={1200} height={600} alt="貨船進出太空站" caption="以 EVE Online 玩家經濟為靈感的虛構貿易站。" />
+
 我們大概不會做出那麼大的宇宙，但這個習慣很值得學。CCP 不只看玩家有多富有，<mark>而是看**流向**：什麼在進來、什麼在出去、哪一邊在變大</mark>。只有一種貨幣的小型益智遊戲，也能用同樣的眼光檢視。
+
+<AiImage locale="zh-tw" src="/images/blog/econ-report.webp" lightSrc="/images/blog/econ-report-light.webp" width={1200} height={600} alt="太空站的控制室追蹤兩股流量" caption="同時觀察 ISK 從哪裡產生、在哪裡消失。曲線僅供示意。" />
 
 ## 解鎖價格靠推算，不靠感覺
 
 常見的錯誤是先用 100、500、1,000 這種好看的數字定價，之後才去看要存多久。我們發現反過來做比較輕鬆。
+
+<AiImage locale="zh-tw" src="/images/blog/econ-pace.webp" lightSrc="/images/blog/econ-pace-light.webp" width={1200} height={600} alt="金幣踏腳石通往上鎖的大門" caption="先決定玩幾局能抵達，再決定價格。" />
 
 1. 先決定解鎖一樣東西要花多少遊玩時間，例如「大約一個晚上」或「十關左右」。
 2. 估算每一關或每一場的平均獲得量。
@@ -78,9 +106,13 @@ EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月�
 
 如果一關平均拿到 50 枚金幣左右，而你希望解鎖大約要玩十關，價格就落在 500 附近。這樣數字就有了理由，之後調整獲得量時，也馬上知道哪些價格要跟著改。
 
+<EconomyChart kind="unlock" labels={["每局金幣", "局數", "解鎖價格"]} caption="每局平均拿到 50 枚金幣，玩 10 局就能存到 500 枚。" />
+
 ## 用試算表建立模型
 
 在找專用工具之前，一般的試算表就能看出很多事。每一天一列，四個欄位就夠了：
+
+<AiImage locale="zh-tw" src="/images/blog/econ-sheet.webp" lightSrc="/images/blog/econ-sheet-light.webp" width={1200} height={600} alt="開發者在放著金幣的桌前查看試算表" caption="一天一列，就能看出哪天買了東西，哪天開始重新存錢。" />
 
 ```text
 天數  獲得  花費  持有
@@ -99,13 +131,19 @@ EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月�
 
 有增有減、反覆起伏，正是前面說的「長期來看差不多」的狀態。
 
+<EconomyChart kind="balance" labels={["第 1 天", "第 2 天", "第 3 天", "第 4 天"]} caption="每天結束時剩下的金幣。第 2 天和第 4 天各花了 500 枚。" />
+
 持有欄就是前一天的持有加上獲得、減去花費，公式大概像 `=D2+B3-C3`。填入每天的獲得量和玩家會買的東西，就能一眼看出金幣是一直累積、很快見底，還是在舒服的範圍內上下起伏。試著把輕度玩家和重度玩家分成兩張工作表。如果第二週重度玩家的持有量暴增卻沒地方花，你就比玩家更早發現了通膨問題。
 
 欄位多到變複雜時，Machinations 這類視覺化工具就派得上用場，可以畫出 source、pool、drain 並跑模擬。不過對小型遊戲來說，試算表通常就很夠用了。
 
+<AiImage locale="zh-tw" src="/images/blog/econ-network.webp" lightSrc="/images/blog/econ-network-light.webp" width={1200} height={600} alt="金幣經過漏斗和玻璃容器進入熔爐" caption="用機械模型比喻 Machinations 的資源生成、儲存與消耗。" />
+
 ## 套用到我們的遊戲
 
 我們的塔防遊戲 [Get Well Soon, Zombies!](/zh-tw/games/zombie-care/) 裡有三種資源：淨化殭屍得到的淨化石，能讓聖女在這場戰鬥中變強；過關後可以用金幣永久提升能力；寶石則用來招募新夥伴。用水龍頭和排水孔來看，就更容易理解為什麼要這樣分。淨化石在戰鬥結束後就會消失，戰鬥本身就扮演排水孔，所以可以發得大方一點。金幣會一直留著，價格就必須跟得上玩家跨越許多關卡累積的數量。我們一直反問自己：玩到很後面的關卡時，這三種資源是不是仍然各有明確的用途？
+
+<AiImage locale="zh-tw" src="/images/blog/econ-battle.webp" lightSrc="/images/blog/econ-battle-light.webp" width={1200} height={600} alt="聖女淨化殭屍，戰場上出現淨化石" caption="這場戰鬥拿到的淨化石，就在這場戰鬥中使用。" />
 
 | 資源 | 用途 | 用水龍頭和排水孔來看 |
 | --- | --- | --- |
@@ -113,7 +151,11 @@ EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月�
 | **金幣** | 過關後永久提升能力 | 會一直留著，價格必須跟得上玩家跨越許多關卡累積的數量 |
 | **寶石** | 招募新夥伴 | 「新夥伴」這個明確目標，就是它的去處 |
 
+<AiImage locale="zh-tw" src="/images/blog/econ-team.webp" lightSrc="/images/blog/econ-team-light.webp" width={1200} height={600} alt="聖女前方的淨化石、金幣與寶石" caption="由左至右用於戰鬥中強化、永久強化和招募新夥伴。" />
+
 MusePiece 裡也有類似的問題，只是比較安靜：一開始有 4 幅插畫可以玩，其餘的要用拼圖賺到的金幣解鎖。要拼幾幅，才會讓人覺得下一幅解鎖得「剛剛好」？
+
+<AiImage locale="zh-tw" src="/images/blog/econ-gallery.webp" lightSrc="/images/blog/econ-gallery-light.webp" width={1200} height={600} alt="手持金色拼圖片的角色與 MusePiece 畫廊" caption="玩完最初開放的四幅畫，能存夠解鎖下一幅的金幣嗎？" />
 
 ## 遊戲經濟檢查清單
 
@@ -124,11 +166,15 @@ MusePiece 裡也有類似的問題，只是比較安靜：一開始有 4 幅插�
 - **用試算表模擬前兩週。** 輕度和重度玩家分開來看。
 - **確認還有存錢的理由。** 就算完成了前幾次大消費也一樣。
 
+<AiImage locale="zh-tw" src="/images/blog/econ-audit.webp" lightSrc="/images/blog/econ-audit-light.webp" width={1200} height={600} alt="桌上有放大鏡與各種遊戲資源" caption="清單上如果只有金幣，再看看鑰匙、消耗品與時間。" />
+
 系列的最後一篇，我們會談怎麼確認這些理論真的有效：[遊戲測試與數據指標](/zh-tw/blog/playtesting-and-metrics/)。
 
 <LinkCard url="/zh-tw/blog/playtesting-and-metrics/" />
 
 ## 參考資料
+
+<AiImage locale="zh-tw" src="/images/blog/econ-virtual.webp" lightSrc="/images/blog/econ-virtual-light.webp" width={1200} height={600} alt="虛擬城市前的兩位作者" caption="《Virtual Economies: Design and Analysis》作者 Vili Lehdonvirta（左）與 Edward Castronova（右）的肖像畫。" />
 
 - Ernest Adams、Joris Dormans，《[Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704)》（New Riders，2012）。可參考內部經濟與 Machinations 的章節。
 - [Machinations](https://machinations.io/)：用來建立遊戲經濟模型、跑模擬的工具。

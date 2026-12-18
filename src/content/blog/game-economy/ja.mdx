@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import EconomyChart from "@/features/blog/components/EconomyChart";
+
 export const meta = {
   title: "ゲーム経済の基本：コインをあふれさせないために",
   description:
     "蛇口と排水口、インフレ、ソフト通貨とハード通貨、スプレッドシートでの簡単なモデル化まで。ゲームの中でコインがどう流れるのかを基礎から整理します。",
+  coverAlt: "ECONOMYの文字の横で、金色の蛇口から財布にコインが流れ込みます。",
 };
 
 ステージをクリアするたびにコインがもらえるゲームを思い浮かべてみてください。最初はコイン1枚1枚が貴重です。貯めて、何を買うか悩んで、買う瞬間がちょっとしたイベントになります。ところが数週間たつと所持数は99,999で止まり、もう欲しいものは残っていません。リザルト画面にコインがどれだけ並んでも、何も感じなくなります。どこか1つの数字が間違っていたわけではありません。<mark>問題はゲーム全体でのコインの流れ方にあり</mark>、今回はその話です。
+
+<AiImage locale="ja" src="/images/blog/econ-intro.webp" lightSrc="/images/blog/econ-intro-light.webp" width={1200} height={600} alt="大量の金貨に囲まれてスマホを眺めるプレイヤー" caption="コインをもらってもうれしくないなら、まず使い道を確かめます。" />
 
 「ゲーム開発者のためのゲーム学入門」シリーズの第9回です。私たちも学びながら作っている小さなスタジオなので、勉強ノートを共有するような気持ちで読んでいただければうれしいです。
 
@@ -12,9 +18,13 @@ export const meta = {
 
 ゲーム経済とは、ゲームが生み出し、ため込み、変換し、消していく資源と、それを動かすルールのまとまりのことです。アーネスト・アダムスとヨリス・ドルマンスは著書『Game Mechanics: Advanced Game Design』で、これを _内部経済_ と呼んでいます。ここでいう経済はお金だけではありません。残機、弾薬、スタミナ、経験値、建築素材、そして時間でさえ、通貨のようにふるまいます。
 
+<AiImage locale="ja" src="/images/blog/econ-authors.webp" lightSrc="/images/blog/econ-authors-light.webp" width={1200} height={600} alt="資源の流れを描いた図を背にした二人" caption="『Game Mechanics: Advanced Game Design』の共著者、アーネスト・アダムス（左）とヨリス・ドルマンス（右）の肖像画です。" />
+
 この見方に慣れると、バランス調整の悩みの多くが1つの問いにまとまります。
 
 > **それぞれの資源は、どれくらいの速さで入ってきて、どれくらいの速さで出ていくのか?**
+
+<AiImage locale="ja" src="/images/blog/econ-flow.webp" lightSrc="/images/blog/econ-flow-light.webp" width={1200} height={600} alt="鉱山、金庫、鍛冶屋をつなぐ金貨の道" caption="鉱山で稼ぎ、金庫にため、鍛冶屋で強化に使う例です。" />
 
 ## 蛇口と排水口
 
@@ -32,13 +42,21 @@ export const meta = {
 
 > **蛇口**（入る）→ **ストック**（たまる）→ **排水口**（出ていく）
 
+<AiImage locale="ja" src="/images/blog/econ-bath.webp" lightSrc="/images/blog/econ-bath-light.webp" width={1200} height={600} alt="蛇口と排水管の見える透明な浴槽" caption="入る水と出る水の差だけ、水位が変わります。" />
+
 ### 入る量が出る量を上回ると
 
 入ってくる量のほうが多い状態が続けば、ストックは増え続けます。高く感じていた値段が安く見え、報酬のありがたみも薄れていきます。これがゲームの中のインフレです。現実のように物価が上がるというより、<mark>プレイヤーにとってのコイン1枚の価値が下がる現象</mark>だと考えるとわかりやすいと思います。
 
+<AiImage locale="ja" src="/images/blog/econ-flood.webp" lightSrc="/images/blog/econ-flood-light.webp" width={1200} height={600} alt="金庫からあふれる金貨に埋もれた冒険者" caption="使い道が少ないと、もう一枚もらっても気づかないほどです。" />
+
 逆の状態も同じくらい問題です。排水口が蛇口よりずっと強いと、プレイヤーは壁にぶつかります。どの目標も、現実的な時間で稼げる量より高くつき、ゲームが作業のように感じられてしまいます。
 
+<AiImage locale="ja" src="/images/blog/econ-scarce.webp" lightSrc="/images/blog/econ-scarce-light.webp" width={1200} height={600} alt="店の前で財布に残った一枚を確かめる冒険者" caption="欲しい剣を買うには、あと何回同じステージを遊ぶのでしょう。" />
+
 健全な経済だからといって、いつでもぴったり釣り合っている必要はありません。大きな買い物の前にコインがしばらくたまるのは自然なことです。大切なのは、長い目で見たときに、まだ貯める理由が残っているかどうかです。
+
+<AiImage locale="ja" src="/images/blog/econ-save.webp" lightSrc="/images/blog/econ-save-light.webp" width={1200} height={600} alt="ためた金貨を渡して青い剣を買う冒険者" caption="欲しかった剣を買えた日は、残高が一気に減ってもうれしいものです。" />
 
 3つの場合を並べると、こうなります。
 
@@ -58,17 +76,27 @@ export const meta = {
 | 使い道 | ちょっとした強化やリトライなど日常的な用途 | 珍しくてわくわくするもの |
 | 流す量 | 気前よく | 控えめに |
 
+<AiImage locale="ja" src="/images/blog/econ-dual.webp" lightSrc="/images/blog/econ-dual-light.webp" width={1200} height={600} alt="積み上げた金貨と箱の中の紫の宝石" caption="よく使うコインと珍しい宝石は、たまる速さを別々に決められます。" />
+
 分けるのは、通貨ごとにペースを決められるからです。ソフト通貨は気前よく流しても長期の目標が崩れず、ハード通貨は珍しくてわくわくするものの価値を守れます。気をつけたいのは、わかりにくさです。どちらを貯めてどちらを使えばいいのか迷うと、通貨が2つあること自体が、誰も望んでいない余計なパズルになってしまいます。私たちが目安にしているのは、<mark>通貨ごとに一文で説明できる役割を1つずつ持たせることです</mark>。
+
+<AiImage locale="ja" src="/images/blog/econ-confuse.webp" lightSrc="/images/blog/econ-confuse-light.webp" width={1200} height={600} alt="多くの通貨に囲まれて戸惑う人" caption="通貨を増やす前に、何に使うかすぐわかるか考えます。" />
 
 ## よく知られた例：EVE Online
 
 EVE Onlineは、プレイヤーが動かす経済で有名なゲームです。開発元のCCP Gamesは月次の経済レポート(Monthly Economic Report)を公開していて、その中にはゲーム内通貨ISKが蛇口からどれだけ入り、排水口からどれだけ出ていったかを示すグラフがあります。ゲーム内の報酬がISKを生み出し、取引手数料や税金などがISKを取り除きます。
 
+<AiImage locale="ja" src="/images/blog/econ-space.webp" lightSrc="/images/blog/econ-space-light.webp" width={1200} height={600} alt="宇宙ステーションを行き交う貨物船" caption="EVE Onlineのプレイヤー経済をイメージした架空の交易所です。" />
+
 私たちがあれほどの宇宙を作ることはまずありませんが、この習慣はまねする価値があります。CCPはプレイヤーがどれだけお金持ちかだけを見ているわけではありません。<mark>何が入り、何が出て、どちらが大きくなっているかという**流れ**を見ています</mark>。通貨が1つしかない小さなパズルゲームでも、同じ視点が使えます。
+
+<AiImage locale="ja" src="/images/blog/econ-report.webp" lightSrc="/images/blog/econ-report-light.webp" width={1200} height={600} alt="二つの流れを追う管制室の画面" caption="ISKが生まれる場所と消える場所を一緒に見ます。曲線は説明用です。" />
 
 ## アンロック価格は勘ではなく逆算で
 
 よくある失敗は、100、500、1,000のような切りのいい数字で先に価格を決め、あとからそれを貯めるのにどれだけかかるかを確かめることです。私たちは順番を逆にしたほうが楽でした。
+
+<AiImage locale="ja" src="/images/blog/econ-pace.webp" lightSrc="/images/blog/econ-pace-light.webp" width={1200} height={600} alt="鍵のかかった門へ続くコインの足場" caption="値段を決める前に、何回遊べば門に届くかを決めます。" />
 
 1. アンロック1つに、どれくらいのプレイを費やしてほしいかを決めます。たとえば「ひと晩くらい」「10ステージほど」。
 2. 1ステージ、または1セッションあたりの平均獲得量を見積もります。
@@ -78,9 +106,13 @@ EVE Onlineは、プレイヤーが動かす経済で有名なゲームです。�
 
 1ステージで平均50コインほどもらえて、アンロックまで10ステージくらいにしたいなら、価格は500前後になります。これで数字に根拠ができました。あとで獲得量を変えたときも、どの価格を一緒に動かすべきかがすぐにわかります。
 
+<EconomyChart kind="unlock" labels={["1回の獲得量", "回数", "解放価格"]} caption="1回平均50コインなら、10回で500コインがたまります。" />
+
 ## スプレッドシートでモデル化する
 
 専用ツールを探す前に、普通のスプレッドシートでもかなりのことがわかります。1日を1行にして、列は4つで十分です。
+
+<AiImage locale="ja" src="/images/blog/econ-sheet.webp" lightSrc="/images/blog/econ-sheet-light.webp" width={1200} height={600} alt="表計算シートを確認する開発者と机の上の金貨" caption="一日を一行にすると、買った日と再びためる日を追えます。" />
 
 ```text
 日目  獲得  消費  所持
@@ -99,13 +131,19 @@ EVE Onlineは、プレイヤーが動かす経済で有名なゲームです。�
 
 増えたり減ったりを繰り返しているので、先ほどの「長い目で見るとほぼ同じ」状態です。
 
+<EconomyChart kind="balance" labels={["1日目", "2日目", "3日目", "4日目"]} caption="各日の終わりの所持コインです。2日目と4日目に500コインずつ使いました。" />
+
 所持の欄は、前日の所持に獲得を足して消費を引くだけです。たとえば `=D2+B3-C3` のような式になります。1日の獲得量と買いたいものを入れていくと、コインがたまる一方なのか、底をつくのか、ほどよい範囲で上下しているのかがひと目でわかります。ライトなプレイヤーとやり込むプレイヤーを、別々のシートで試してみてください。2週目でやり込み派の所持数が跳ね上がり、使い道がないなら、プレイヤーより先にインフレを見つけられたことになります。
 
 列が増えて複雑になってきたら、Machinationsのような視覚的なツールが役立ちます。source、pool、drainを描いて、シミュレーションを回せます。ただ、小さなゲームならたいていスプレッドシートで十分です。
 
+<AiImage locale="ja" src="/images/blog/econ-network.webp" lightSrc="/images/blog/econ-network-light.webp" width={1200} height={600} alt="金貨が投入口からガラスの容器を経て炉へ進む模型" caption="Machinationsの生成、貯蔵、消費を機械にたとえました。" />
+
 ## 私たちのゲームに当てはめると
 
 私たちのタワーディフェンスゲーム[ゾンビさん、お大事に！](/ja/games/zombie-care/)には、3つの資源があります。ゾンビを浄化して手に入る浄化石はその戦闘中だけ聖女を強化するのに使い、ゴールドは戦いの合間に能力を伸ばすのに、宝石は新しい仲間を迎えるのに使います。蛇口と排水口で考えると、なぜこう分けているのかが見えやすくなります。浄化石は戦闘が終わるとなくなるので、戦闘そのものが排水口の役目を果たし、気前よく配っても大丈夫です。ゴールドは残り続けるので、何ステージにもわたって集まる量に価格が追いついていなければなりません。私たちが何度も自問しているのは、ステージをかなり進めたあとでも、3つの資源がそれぞれはっきりした役割を持っているか、ということです。
+
+<AiImage locale="ja" src="/images/blog/econ-battle.webp" lightSrc="/images/blog/econ-battle-light.webp" width={1200} height={600} alt="聖女たちがゾンビを浄化し、盤面に浄化石が現れる様子" caption="浄化石はその戦闘中に手に入れ、その戦闘中に使います。" />
 
 | 資源 | 使い道 | 蛇口と排水口で見ると |
 | --- | --- | --- |
@@ -113,7 +151,11 @@ EVE Onlineは、プレイヤーが動かす経済で有名なゲームです。�
 | **ゴールド** | 戦いの合間に能力を伸ばす | 残り続ける。何ステージにもわたって集まる量に、価格が追いつく必要がある |
 | **宝石** | 新しい仲間を迎える | 仲間というはっきりした目標が使い道になる |
 
+<AiImage locale="ja" src="/images/blog/econ-team.webp" lightSrc="/images/blog/econ-team-light.webp" width={1200} height={600} alt="聖女たちの前に並ぶ浄化石、ゴールド、宝石" caption="左から戦闘中の強化、永続的な強化、新しい仲間の勧誘に使います。" />
+
 MusePieceにも、もう少し控えめな形で似た問いがあります。最初に遊べる絵は4枚で、残りはパズルで集めたコインでアンロックします。次の1枚が開くまでに何回パズルを解くと「ちょうどいい」と感じてもらえるでしょうか。
+
+<AiImage locale="ja" src="/images/blog/econ-gallery.webp" lightSrc="/images/blog/econ-gallery-light.webp" width={1200} height={600} alt="金色のピースを持つ人物とMusePieceのギャラリー" caption="最初の4枚を楽しむ間に、次の絵を開くコインはたまるでしょうか。" />
 
 ## ゲーム経済のチェックリスト
 
@@ -124,11 +166,15 @@ MusePieceにも、もう少し控えめな形で似た問いがあります。�
 - **最初の2週間をスプレッドシートで追う。** ライトなプレイヤーとやり込むプレイヤーを分けて。
 - **貯める理由が残っているか確かめる。** 最初の大きな買い物をいくつか済ませたあとも。
 
+<AiImage locale="ja" src="/images/blog/econ-audit.webp" lightSrc="/images/blog/econ-audit-light.webp" width={1200} height={600} alt="机の上の虫眼鏡とさまざまな資源" caption="コインしか書いていなければ、鍵や消耗品、時間にも目を向けます。" />
+
 シリーズ最終回では、ここまでの理論が本当に機能しているかを確かめる方法として、[プレイテストと指標](/ja/blog/playtesting-and-metrics/)を取り上げます。
 
 <LinkCard url="/ja/blog/playtesting-and-metrics/" />
 
 ## 参考資料
+
+<AiImage locale="ja" src="/images/blog/econ-virtual.webp" lightSrc="/images/blog/econ-virtual-light.webp" width={1200} height={600} alt="仮想都市を背にした二人の著者" caption="『Virtual Economies: Design and Analysis』の著者、Vili Lehdonvirta（左）とEdward Castronova（右）の肖像画です。" />
 
 - Ernest Adams、Joris Dormans『[Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704)』(New Riders、2012年)。内部経済とMachinationsの章を参照。
 - [Machinations](https://machinations.io/)：ゲーム経済をモデル化し、シミュレーションするツール。

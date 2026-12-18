@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import EconomyChart from "@/features/blog/components/EconomyChart";
+
 export const meta = {
   title: "Dasar Ekonomi Game: Agar Koin Tidak Meluap",
   description:
     "Keran dan saluran buang, inflasi, mata uang lunak dan keras, sampai model sederhana di spreadsheet. Panduan ramah pemula soal aliran koin dalam game.",
+  coverAlt: "Keran emas mengalirkan koin ke kantong di samping tulisan ECONOMY.",
 };
 
 Bayangkan sebuah game yang memberi koin setiap kali kamu menamatkan level. Awalnya, setiap koin terasa berharga. Kamu menabung, menimbang mau beli apa, dan saat akhirnya membeli, rasanya seperti momen kecil yang spesial. Beberapa minggu kemudian, saldo mentok di 99.999, tidak ada lagi yang layak dibeli, dan tumpukan koin di layar hasil tidak terasa apa-apa. Tidak ada satu angka pun yang salah. <mark>Masalahnya ada pada cara koin mengalir di seluruh game</mark>, dan itulah topik tulisan ini.
+
+<AiImage locale="id" src="/images/blog/econ-intro.webp" lightSrc="/images/blog/econ-intro-light.webp" width={1200} height={600} alt="Pemain menatap ponsel di balik tumpukan koin" caption="Kalau tambahan koin tak lagi terasa istimewa, periksa dulu apa yang bisa dibeli." />
 
 Ini bagian ke-9 dari seri pengantar teori desain game kami. Kami studio kecil yang juga masih belajar, jadi anggap saja ini catatan belajar yang kami bagikan.
 
@@ -12,9 +18,13 @@ Ini bagian ke-9 dari seri pengantar teori desain game kami. Kami studio kecil ya
 
 Ekonomi game adalah kumpulan sumber daya yang dibuat, disimpan, diubah, dan dihapus oleh game, beserta aturan yang menggerakkannya. Ernest Adams dan Joris Dormans menyebutnya _ekonomi internal_ dalam buku mereka, _Game Mechanics: Advanced Game Design_. Yang mereka tekankan, "ekonomi" bukan cuma soal uang. Nyawa, amunisi, energi, poin pengalaman, bahan bangunan, bahkan waktu bisa berperilaku seperti mata uang.
 
+<AiImage locale="id" src="/images/blog/econ-authors.webp" lightSrc="/images/blog/econ-authors-light.webp" width={1200} height={600} alt="Dua penulis berlatar diagram aliran sumber daya" caption="Potret Ernest Adams (kiri) dan Joris Dormans (kanan), penulis Game Mechanics: Advanced Game Design." />
+
 Begitu kamu melihat game dengan cara ini, banyak pertanyaan soal keseimbangan menyatu menjadi satu:
 
 > **seberapa cepat setiap sumber daya masuk, dan seberapa cepat ia keluar?**
+
+<AiImage locale="id" src="/images/blog/econ-flow.webp" lightSrc="/images/blog/econ-flow-light.webp" width={1200} height={600} alt="Jalur koin menghubungkan tambang, brankas, dan pandai besi" caption="Emas dari tambang disimpan di brankas lalu dibelanjakan untuk meningkatkan perlengkapan." />
 
 ## Keran dan saluran buang
 
@@ -32,13 +42,21 @@ Bayangkan bak mandi. Air masuk lewat keran, keluar lewat saluran buang, dan air 
 
 > **Keran** (masuk) → **Stok** (tertampung) → **Saluran buang** (keluar)
 
+<AiImage locale="id" src="/images/blog/econ-bath.webp" lightSrc="/images/blog/econ-bath-light.webp" width={1200} height={600} alt="Bak transparan dengan keran dan pipa pembuangan" caption="Selisih air masuk dan keluar menentukan perubahan tinggi air." />
+
 ### Saat keran lebih deras dari saluran buang
 
 Kalau yang masuk terus lebih banyak dari yang keluar, stok akan terus menggelembung. Harga yang tadinya terasa mahal jadi terasa murah, dan hadiah kehilangan daya tariknya. Inilah inflasi dalam game. Bedanya dengan ekonomi nyata, ini bukan soal harga yang naik, melainkan soal <mark>nilai satu koin yang makin kecil di mata pemain</mark>.
 
+<AiImage locale="id" src="/images/blog/econ-flood.webp" lightSrc="/images/blog/econ-flood-light.webp" width={1200} height={600} alt="Petualang tertimbun koin dari brankas" caption="Kalau tak banyak yang bisa dibeli, satu koin tambahan nyaris tak terasa." />
+
 Kebalikannya juga sama bermasalahnya. Kalau saluran buang jauh lebih kuat dari keran, pemain menabrak tembok: setiap target terlalu mahal untuk dikumpulkan dalam waktu yang wajar, dan game mulai terasa seperti _grinding_ tanpa ujung.
 
+<AiImage locale="id" src="/images/blog/econ-scarce.webp" lightSrc="/images/blog/econ-scarce-light.webp" width={1200} height={600} alt="Petualang memeriksa koin terakhir di depan toko" caption="Berapa kali lagi harus mengulang level untuk membeli pedang itu?" />
+
 Ekonomi yang sehat tidak harus seimbang sempurna di setiap saat. Wajar kalau koin menumpuk sebentar sebelum pembelian besar. Yang penting, dalam jangka panjang masih ada sesuatu yang layak ditabung.
+
+<AiImage locale="id" src="/images/blog/econ-save.webp" lightSrc="/images/blog/econ-save-light.webp" width={1200} height={600} alt="Petualang membeli pedang biru dengan tabungannya" caption="Saldo bisa turun tajam dan kamu tetap senang karena akhirnya mendapat pedang impian." />
 
 Kalau tiga keadaannya dijajarkan:
 
@@ -58,17 +76,27 @@ Banyak game membagi uang menjadi dua jenis.
 | Dipakai untuk | Kebutuhan sehari-hari seperti upgrade kecil atau mencoba ulang | Hal-hal yang langka dan seru |
 | Seberapa deras | Murah hati | Hemat |
 
+<AiImage locale="id" src="/images/blog/econ-dual.webp" lightSrc="/images/blog/econ-dual-light.webp" width={1200} height={600} alt="Tumpukan koin dan satu permata ungu dalam kotak" caption="Koin harian dan permata langka bisa terkumpul dengan kecepatan berbeda." />
+
 Pembagian ini ada supaya setiap mata uang punya tempo sendiri. Mata uang lunak bisa mengalir deras tanpa merusak target jangka panjang, sementara mata uang keras menjaga hal-hal yang langka dan seru. Risikonya adalah kebingungan. Kalau pemain tidak tahu mana yang harus ditabung dan mana yang boleh dihabiskan, dua mata uang malah jadi teka-teki yang tidak diminta siapa pun. Patokan kami: <mark>beri setiap mata uang satu tugas yang bisa dijelaskan dalam satu kalimat</mark>.
+
+<AiImage locale="id" src="/images/blog/econ-confuse.webp" lightSrc="/images/blog/econ-confuse-light.webp" width={1200} height={600} alt="Pemain kebingungan di antara beragam token" caption="Sebelum menambah mata uang, pikirkan apakah pemain langsung tahu kegunaannya." />
 
 ## Contoh terkenal: EVE Online
 
 EVE Online terkenal dengan ekonominya yang digerakkan pemain. Pengembangnya, CCP Games, menerbitkan Monthly Economic Report, laporan ekonomi bulanan yang antara lain berisi grafik berapa banyak ISK, mata uang dalam game, yang masuk lewat keran dan berapa yang keluar lewat saluran buang. ISK muncul dari hadiah dalam game, dan hilang lewat biaya pasar, pajak, dan sejenisnya.
 
+<AiImage locale="id" src="/images/blog/econ-space.webp" lightSrc="/images/blog/econ-space-light.webp" width={1200} height={600} alt="Kapal kargo keluar masuk stasiun antariksa" caption="Pusat perdagangan imajiner yang terinspirasi ekonomi pemain EVE Online." />
+
 Kami jelas tidak akan membangun semesta sebesar itu, tetapi kebiasaannya layak ditiru. CCP tidak hanya melihat seberapa kaya para pemain. <mark>Mereka melihat **alirannya**: apa yang masuk, apa yang keluar, dan sisi mana yang makin besar</mark>. Cara pandang yang sama juga berlaku untuk game puzzle kecil dengan satu mata uang.
+
+<AiImage locale="id" src="/images/blog/econ-report.webp" lightSrc="/images/blog/econ-report-light.webp" width={1200} height={600} alt="Analis memantau dua aliran di stasiun antariksa" caption="Amati tempat ISK tercipta dan menghilang. Kurva ini hanya ilustrasi." />
 
 ## Menentukan harga tanpa menebak-nebak
 
 Kesalahan umum adalah memilih harga karena angkanya enak dilihat, misalnya 100, 500, atau 1.000, lalu baru belakangan mengecek berapa lama mengumpulkannya. Bagi kami, lebih mudah kalau urutannya dibalik.
+
+<AiImage locale="id" src="/images/blog/econ-pace.webp" lightSrc="/images/blog/econ-pace-light.webp" width={1200} height={600} alt="Pijakan berbentuk koin menuju gerbang terkunci" caption="Tentukan dulu berapa ronde untuk mencapai gerbang sebelum memasang harga." />
 
 1. Tentukan berapa banyak waktu bermain yang pantas untuk satu konten yang dibuka. Misalnya "kira-kira satu malam" atau "sekitar sepuluh level".
 2. Perkirakan rata-rata koin yang didapat per level atau per sesi.
@@ -78,9 +106,13 @@ Kesalahan umum adalah memilih harga karena angkanya enak dilihat, misalnya 100, 
 
 Kalau satu level rata-rata memberi sekitar 50 koin dan kamu ingin pemain bermain kira-kira sepuluh level, harganya jatuh di sekitar 500. Sekarang angka itu punya alasan, dan saat kamu mengubah jumlah hadiah nanti, kamu langsung tahu harga mana yang ikut harus disesuaikan.
 
+<EconomyChart kind="unlock" labels={["Koin per ronde", "Ronde", "Harga buka"]} caption="Rata-rata 50 koin per ronde menghasilkan 500 koin setelah 10 ronde." />
+
 ## Membuat model di spreadsheet
 
 Sebelum mencari alat khusus, spreadsheet biasa sudah bisa menunjukkan banyak hal. Satu baris untuk satu hari bermain, dengan empat kolom:
+
+<AiImage locale="id" src="/images/blog/econ-sheet.webp" lightSrc="/images/blog/econ-sheet-light.webp" width={1200} height={600} alt="Pengembang memeriksa lembar kerja di meja penuh koin" caption="Satu baris per hari memudahkanmu melihat kapan pemain membeli dan menabung lagi." />
 
 ```text
 Hari  Didapat  Dipakai  Saldo
@@ -99,13 +131,19 @@ Kalau tabelnya dibaca baris demi baris:
 
 Saldonya naik turun berulang kali, persis keadaan "kurang lebih seimbang dalam jangka panjang" tadi.
 
+<EconomyChart kind="balance" labels={["Hari 1", "Hari 2", "Hari 3", "Hari 4"]} caption="Saldo koin di akhir hari. Pemain menghabiskan masing-masing 500 koin pada hari kedua dan keempat." />
+
 Sel saldo cukup berisi saldo hari sebelumnya ditambah yang didapat dikurangi yang dipakai, misalnya `=D2+B3-C3`. Isi berapa koin yang didapat pemain per hari dan apa yang akan mereka beli, lalu kamu bisa langsung melihat apakah koin terus menumpuk, cepat habis, atau naik turun di kisaran yang nyaman. Coba buat dua lembar terpisah untuk pemain santai dan pemain serius. Kalau di minggu kedua saldo pemain serius melonjak tanpa ada yang bisa dibeli, kamu sudah menemukan masalah inflasi sebelum pemain menemukannya.
 
 Kalau modelnya sudah lebih rumit dari beberapa kolom, alat visual seperti Machinations bisa membantu karena kamu bisa menggambar _source_, _pool_, dan _drain_ lalu menjalankan simulasinya. Tapi untuk game kecil, spreadsheet biasanya sudah cukup.
 
+<AiImage locale="id" src="/images/blog/econ-network.webp" lightSrc="/images/blog/econ-network-light.webp" width={1200} height={600} alt="Koin mengalir dari corong melalui wadah kaca menuju tungku" caption="Model mekanis untuk menggambarkan sumber, penampung, dan pembuangan di Machinations." />
+
 ## Menerapkannya di game kami
 
 Di [Get Well Soon, Zombies!](/id/games/zombie-care/), game tower defense kami, pemain mengelola tiga sumber daya. Kristal dari setiap zombi yang disembuhkan dipakai untuk memperkuat santa selama pertempuran itu, emas dipakai di antara pertempuran untuk meningkatkan kemampuan secara permanen, dan permata dipakai untuk merekrut santa baru. Dengan kacamata keran dan saluran buang, alasan pembagian ini jadi lebih jelas. Kristal hilang setiap kali pertempuran selesai, jadi pertempuran itu sendiri berfungsi sebagai saluran buang, dan kristal boleh dibagikan dengan murah hati. Emas tetap tersimpan, jadi harga-harganya harus bisa mengimbangi jumlah yang terkumpul dari banyak level. Pertanyaan yang terus kami ajukan pada diri sendiri: setelah pemain bermain cukup jauh, apakah ketiga sumber daya ini masih punya tugas yang jelas?
+
+<AiImage locale="id" src="/images/blog/econ-battle.webp" lightSrc="/images/blog/econ-battle-light.webp" width={1200} height={600} alt="Kristal muncul di papan saat para santa memurnikan zombi" caption="Kristal diperoleh dan digunakan dalam pertempuran yang sama." />
 
 | Sumber daya | Dipakai untuk | Dilihat dari keran dan saluran buang |
 | --- | --- | --- |
@@ -113,7 +151,11 @@ Di [Get Well Soon, Zombies!](/id/games/zombie-care/), game tower defense kami, p
 | **Emas** | Meningkatkan kemampuan secara permanen | Tetap tersimpan, jadi harga harus mengimbangi jumlah yang terkumpul dari banyak level |
 | **Permata** | Merekrut santa baru | Santa baru adalah target yang jelas, jadi permata selalu punya tujuan |
 
+<AiImage locale="id" src="/images/blog/econ-team.webp" lightSrc="/images/blog/econ-team-light.webp" width={1200} height={600} alt="Kristal, emas, dan permata di depan para santa" caption="Dari kiri, untuk peningkatan selama pertempuran, peningkatan permanen, dan perekrutan anggota baru." />
+
 MusePiece punya pertanyaan serupa dalam bentuk yang lebih tenang. Ada empat gambar yang bisa langsung dimainkan, dan sisanya dibuka dengan koin dari menyelesaikan puzzle. Berapa puzzle yang terasa "pas" sebelum gambar berikutnya terbuka?
+
+<AiImage locale="id" src="/images/blog/econ-gallery.webp" lightSrc="/images/blog/econ-gallery-light.webp" width={1200} height={600} alt="Tokoh memegang keping emas di galeri MusePiece" caption="Apakah empat gambar pertama menghasilkan cukup koin untuk membuka gambar berikutnya?" />
 
 ## Daftar periksa ekonomi game
 
@@ -124,11 +166,15 @@ MusePiece punya pertanyaan serupa dalam bentuk yang lebih tenang. Ada empat gamb
 - **Simulasikan dua minggu pertama di spreadsheet.** Pisahkan pemain santai dan pemain serius.
 - **Pastikan masih ada alasan menabung.** Bahkan setelah beberapa pembelian besar pertama.
 
+<AiImage locale="id" src="/images/blog/econ-audit.webp" lightSrc="/images/blog/econ-audit-light.webp" width={1200} height={600} alt="Kaca pembesar dan berbagai sumber daya di atas meja" caption="Kalau baru mencatat koin, periksa juga kunci, barang habis pakai, dan waktu." />
+
 Di bagian terakhir seri ini, kita akan melihat cara mengecek apakah semua teori ini benar-benar berhasil: [playtest dan metrik](/id/blog/playtesting-and-metrics/).
 
 <LinkCard url="/id/blog/playtesting-and-metrics/" />
 
 ## Referensi
+
+<AiImage locale="id" src="/images/blog/econ-virtual.webp" lightSrc="/images/blog/econ-virtual-light.webp" width={1200} height={600} alt="Dua penulis berlatar kota virtual" caption="Potret Vili Lehdonvirta (kiri) dan Edward Castronova (kanan), penulis Virtual Economies: Design and Analysis." />
 
 - Ernest Adams dan Joris Dormans, [_Game Mechanics: Advanced Game Design_](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704) (New Riders, 2012). Lihat bab tentang ekonomi internal dan Machinations.
 - [Machinations](https://machinations.io/), alat untuk memodelkan dan menyimulasikan ekonomi game.

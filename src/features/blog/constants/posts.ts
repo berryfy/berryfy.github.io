@@ -108,6 +108,12 @@ export const blogPosts = [
     publishedAt: "2026-11-14T10:29:00+09:00",
     tags: ["Economy", "Balance", "Monetization", "Spreadsheet"],
     series: series(9),
+    cover: {
+      src: "/images/blog/econ-cover.webp",
+      lightSrc: "/images/blog/econ-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     slug: "playtesting-and-metrics",

@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import EconomyChart from "@/features/blog/components/EconomyChart";
+
 export const meta = {
   title: "게임 경제 기초: 코인이 넘쳐나지 않게 하려면",
   description:
     "들어오는 곳과 나가는 곳, 인플레이션, 소프트·하드 재화, 스프레드시트로 해 보는 간단한 모델링까지. 게임 속 코인의 흐름을 처음부터 정리합니다.",
+  coverAlt: "ECONOMY 글자 옆에서 황금 수도꼭지가 동전 주머니로 금화를 쏟아냅니다.",
 };
 
 스테이지를 깰 때마다 코인을 주는 게임을 떠올려 봅시다. 처음에는 코인 하나하나가 소중합니다. 모아 두었다가 무엇을 살지 고민하고, 하나 사는 순간이 작은 이벤트가 됩니다. 그런데 몇 주가 지나면 보유량은 99,999에 멈춰 있고, 더는 살 만한 것이 없습니다. 결과 화면에 코인이 쏟아져도 아무 감흥이 없습니다. 숫자 하나가 잘못된 것이 아닙니다. <mark>게임 전체에서 코인이 흐르는 방식이 문제</mark>이고, 이번 글은 그 이야기입니다.
+
+<AiImage locale="ko" src="/images/blog/econ-intro.webp" lightSrc="/images/blog/econ-intro-light.webp" width={1200} height={600} alt="수북한 금화에 둘러싸인 채 휴대폰을 보는 플레이어" caption="코인을 더 받아도 반갑지 않다면 어디에 쓸 수 있는지부터 살펴봅니다." />
 
 게임학 입문 시리즈의 9편입니다. 저희도 배우면서 만드는 작은 스튜디오라, 공부한 내용을 정리해 나누는 노트로 읽어 주시면 좋겠습니다.
 
@@ -12,9 +18,13 @@ export const meta = {
 
 게임 경제는 게임이 만들어 내고, 쌓아 두고, 바꾸고, 없애는 자원과 그 자원을 움직이는 규칙을 한데 묶은 말입니다. 어니스트 애덤스와 요리스 도르만스는 『Game Mechanics: Advanced Game Design』에서 이를 _내부 경제(internal economy)_ 라고 부릅니다. 여기서 경제는 돈만 뜻하지 않습니다. 목숨, 탄약, 에너지, 경험치, 건설 재료, 심지어 시간도 재화처럼 움직입니다.
 
+<AiImage locale="ko" src="/images/blog/econ-authors.webp" lightSrc="/images/blog/econ-authors-light.webp" width={1200} height={600} alt="자원 흐름도를 배경으로 그린 두 저자" caption="『Game Mechanics: Advanced Game Design』을 함께 쓴 어니스트 애덤스(왼쪽)와 요리스 도르만스(오른쪽)의 초상화입니다." />
+
 이렇게 보기 시작하면 밸런스 고민 상당수가 질문 하나로 모입니다.
 
 > **각 자원이 얼마나 빨리 들어오고, 얼마나 빨리 나가는가?**
+
+<AiImage locale="ko" src="/images/blog/econ-flow.webp" lightSrc="/images/blog/econ-flow-light.webp" width={1200} height={600} alt="광산과 금고, 대장간을 잇는 금화 길" caption="광산에서 번 돈을 금고에 모았다가 대장간에서 강화 비용으로 쓰는 예입니다." />
 
 ## 수도꼭지와 배수구
 
@@ -32,13 +42,21 @@ export const meta = {
 
 > **수도꼭지**(들어온다) → **보유량**(고인다) → **배수구**(빠져나간다)
 
+<AiImage locale="ko" src="/images/blog/econ-bath.webp" lightSrc="/images/blog/econ-bath-light.webp" width={1200} height={600} alt="수도꼭지와 배수관이 보이는 투명한 욕조" caption="들어오는 물과 빠져나가는 물의 차이만큼 욕조의 수위가 달라집니다." />
+
 ### 들어오는 양이 나가는 양보다 많을 때
 
 들어오는 양이 계속 더 많으면 보유량은 끝없이 불어납니다. 비싸게 느껴지던 가격이 싸 보이고, 보상이 주던 설렘도 사라집니다. 이것이 게임 속 인플레이션입니다. 현실처럼 물가가 오르는 현상이라기보다, <mark>플레이어가 느끼는 코인 한 닢의 가치가 떨어지는 현상</mark>에 가깝습니다.
 
+<AiImage locale="ko" src="/images/blog/econ-flood.webp" lightSrc="/images/blog/econ-flood-light.webp" width={1200} height={600} alt="금고에서 쏟아지는 금화에 파묻힌 모험가" caption="쓸 곳이 부족하면 보상으로 받은 금화 한 닢이 더는 눈에 띄지 않습니다." />
+
 반대 상황도 똑같이 문제입니다. 배수구가 수도꼭지보다 훨씬 세면 플레이어는 벽에 부딪힙니다. 목표마다 가격이 적당한 시간 안에 벌 수 있는 양을 넘으니 게임이 노가다처럼 느껴집니다.
 
+<AiImage locale="ko" src="/images/blog/econ-scarce.webp" lightSrc="/images/blog/econ-scarce-light.webp" width={1200} height={600} alt="상점 앞에서 동전 한 닢이 남은 지갑을 확인하는 모험가" caption="원하는 검을 사기까지 같은 판을 몇 번이나 더 돌아야 할까요?" />
+
 건강한 경제가 매 순간 딱 맞아떨어질 필요는 없습니다. 큰 구매를 앞두고 코인이 한동안 쌓이는 것은 자연스럽습니다. 중요한 것은 길게 봤을 때 여전히 모을 이유가 남아 있느냐입니다.
+
+<AiImage locale="ko" src="/images/blog/econ-save.webp" lightSrc="/images/blog/econ-save-light.webp" width={1200} height={600} alt="모아 둔 금화를 건네고 푸른 검을 사는 모험가" caption="갖고 싶던 검을 사는 날에는 잔액이 크게 줄어도 기분이 좋습니다." />
 
 세 경우를 나란히 놓으면 이렇습니다.
 
@@ -58,17 +76,27 @@ export const meta = {
 | 쓰는 곳 | 작은 강화, 재도전처럼 일상적인 곳 | 드물고 설레는 것 |
 | 흘리는 양 | 넉넉히 | 아껴서 |
 
+<AiImage locale="ko" src="/images/blog/econ-dual.webp" lightSrc="/images/blog/econ-dual-light.webp" width={1200} height={600} alt="금화 더미와 상자 속 보랏빛 보석 한 개" caption="자주 쓰는 코인과 드물게 얻는 보석은 모이는 속도를 따로 정할 수 있습니다." />
+
 이렇게 나누는 이유는 재화마다 속도를 따로 정하기 위해서입니다. 소프트 재화는 넉넉히 흘려도 장기 목표가 무너지지 않고, 하드 재화는 드물고 설레는 것의 가치를 지킵니다. 위험한 건 플레이어가 헷갈릴 때입니다. 어느 재화를 모으고 어느 재화를 써야 할지 모르면, 재화가 두 개라는 사실 자체가 아무도 원하지 않은 퍼즐이 됩니다. 저희가 기준으로 삼는 것은 하나입니다. <mark>재화마다 한 문장으로 설명할 수 있는 역할을 하나씩 준다</mark>.
+
+<AiImage locale="ko" src="/images/blog/econ-confuse.webp" lightSrc="/images/blog/econ-confuse-light.webp" width={1200} height={600} alt="여러 모양의 재화에 둘러싸여 고민하는 플레이어" caption="새 재화를 추가하기 전, 플레이어가 어디에 쓰는지 바로 알 수 있을지 묻습니다." />
 
 ## 잘 알려진 사례, EVE Online
 
 EVE Online은 플레이어가 움직이는 경제로 유명합니다. 개발사 CCP Games는 월간 경제 보고서(Monthly Economic Report)를 공개하는데, 여기에는 게임 화폐인 ISK가 수도꼭지로 얼마나 들어오고 배수구로 얼마나 빠져나갔는지 보여 주는 차트가 들어 있습니다. 게임 속 보상이 ISK를 만들어 내고, 거래 수수료나 세금 같은 항목이 ISK를 없앱니다.
 
+<AiImage locale="ko" src="/images/blog/econ-space.webp" lightSrc="/images/blog/econ-space-light.webp" width={1200} height={600} alt="우주 정거장을 오가는 화물선" caption="EVE Online의 플레이어 경제를 떠올리며 그린 가상의 교역소입니다." />
+
 저희가 그만한 우주를 만들 일은 아마 없겠지만, 이 습관은 따라 할 만합니다. CCP는 플레이어가 얼마나 부자인지만 보지 않습니다. <mark>무엇이 들어오고 무엇이 나가며 어느 쪽이 커지는지, 곧 **흐름**을 봅니다</mark>. 재화가 하나뿐인 작은 퍼즐 게임에도 같은 시선이 통합니다.
+
+<AiImage locale="ko" src="/images/blog/econ-report.webp" lightSrc="/images/blog/econ-report-light.webp" width={1200} height={600} alt="두 흐름을 추적하는 우주 정거장의 관제 화면" caption="ISK가 생기는 곳과 사라지는 곳을 함께 본다는 뜻을 그렸습니다. 선은 설명용입니다." />
 
 ## 해금 가격은 감이 아니라 계산으로
 
 흔한 실수는 100, 500, 1,000처럼 보기 좋은 숫자로 가격을 먼저 정하고, 나중에야 그만큼 모으는 데 얼마나 걸리는지 확인하는 것입니다. 저희는 순서를 뒤집는 편이 더 쉬웠습니다.
+
+<AiImage locale="ko" src="/images/blog/econ-pace.webp" lightSrc="/images/blog/econ-pace-light.webp" width={1200} height={600} alt="잠긴 문까지 이어진 동전 모양 발판" caption="가격을 정하기 전에 저 문까지 몇 판 만에 닿게 할지 정합니다." />
 
 1. 해금 하나에 플레이를 얼마나 들이게 할지 정합니다. 예를 들어 "저녁 한 번 정도", "스테이지 열 판쯤".
 2. 스테이지나 세션 하나당 평균 획득량을 어림합니다.
@@ -78,9 +106,13 @@ EVE Online은 플레이어가 움직이는 경제로 유명합니다. 개발사 
 
 보통 스테이지 하나에 50코인 정도를 받고 해금에 열 판쯤 들이게 하고 싶다면, 가격은 500 근처가 됩니다. 이제 숫자에 이유가 생겼고, 나중에 획득량을 바꾸면 어떤 가격을 함께 고쳐야 하는지도 바로 알 수 있습니다.
 
+<EconomyChart kind="unlock" labels={["판당 코인", "판 수", "해금 가격"]} caption="한 판에 평균 50코인씩 열 판이면 500코인이 모입니다." />
+
 ## 스프레드시트로 모델링하기
 
 전용 도구를 찾기 전에 평범한 스프레드시트만으로도 꽤 많은 것을 볼 수 있습니다. 플레이한 날을 한 행씩, 열은 네 개면 됩니다.
+
+<AiImage locale="ko" src="/images/blog/econ-sheet.webp" lightSrc="/images/blog/econ-sheet-light.webp" width={1200} height={600} alt="책상 위 금화와 스프레드시트를 살피는 개발자" caption="하루를 한 행에 놓으면 물건을 산 날과 다시 모으는 날을 따라갈 수 있습니다." />
 
 ```text
 일차  획득  사용  보유량
@@ -99,13 +131,19 @@ EVE Online은 플레이어가 움직이는 경제로 유명합니다. 개발사 
 
 쌓였다 줄었다를 반복하니, 앞에서 본 '길게 보면 비슷'한 상태입니다.
 
+<EconomyChart kind="balance" labels={["1일차", "2일차", "3일차", "4일차"]} caption="하루가 끝날 때 남은 코인입니다. 2일차와 4일차에는 각각 500코인을 썼습니다." />
+
 보유량 칸에는 전날 보유량에 획득을 더하고 사용을 빼는 식, 예를 들어 `=D2+B3-C3`을 넣습니다. 하루 획득량과 살 만한 것을 채워 넣으면 코인이 쌓이기만 하는지, 바닥나는지, 적당한 선에서 오르내리는지 한눈에 보입니다. 가볍게 즐기는 플레이어와 오래 붙잡고 하는 플레이어를 시트 두 장으로 나눠 보세요. 2주 차에 오래 하는 플레이어의 보유량이 치솟는데 쓸 곳이 없다면, 플레이어보다 먼저 인플레이션을 찾아낸 셈입니다.
 
 열이 늘어나 복잡해지면 Machinations 같은 시각 도구가 도움이 됩니다. source, pool, drain을 그리고 시뮬레이션을 돌려 볼 수 있습니다. 다만 작은 게임이라면 대개 스프레드시트로 충분합니다.
 
+<AiImage locale="ko" src="/images/blog/econ-network.webp" lightSrc="/images/blog/econ-network-light.webp" width={1200} height={600} alt="금화가 투입구와 유리 저장통을 거쳐 용광로로 이동하는 모형" caption="Machinations의 생성·저장·소비 과정을 기계에 빗대어 그렸습니다." />
+
 ## 저희 게임에 적용해 보기
 
 저희 디펜스 게임 [좀비님 치료받으세요](/ko/games/zombie-care/)에는 자원이 세 가지 있습니다. 좀비를 정화해 모은 정화석은 그 전투 동안 성녀를 강화하는 데 쓰고, 골드는 전투가 끝난 뒤 성녀의 능력을 영구히 키우는 데 쓰며, 보석으로는 새 동료를 맞이합니다. 수도꼭지와 배수구로 보면 왜 이렇게 나눴는지가 더 잘 보입니다. 정화석은 전투가 끝나면 사라지니 전투 자체가 배수구 역할을 하고, 그래서 넉넉히 줘도 됩니다. 골드는 계속 남기 때문에 여러 스테이지에 걸쳐 모이는 양을 가격이 따라가야 합니다. 저희가 계속 던지는 질문은 이것입니다. 스테이지를 한참 진행한 뒤에도 세 자원이 저마다 분명한 역할을 하고 있는가?
+
+<AiImage locale="ko" src="/images/blog/econ-battle.webp" lightSrc="/images/blog/econ-battle-light.webp" width={1200} height={600} alt="성녀들이 좀비를 정화하고 전투판에 정화석이 나타난 장면" caption="정화석은 이번 전투에서 얻어 이번 전투에 씁니다." />
 
 | 자원 | 쓰는 곳 | 수도꼭지·배수구로 보면 |
 | --- | --- | --- |
@@ -113,7 +151,11 @@ EVE Online은 플레이어가 움직이는 경제로 유명합니다. 개발사 
 | **골드** | 성녀의 능력을 영구히 키우기 | 계속 남는다. 여러 스테이지에 걸쳐 모이는 양을 가격이 따라가야 한다 |
 | **보석** | 새 동료 맞이하기 | 동료라는 분명한 목표가 쓸 곳이 된다 |
 
+<AiImage locale="ko" src="/images/blog/econ-team.webp" lightSrc="/images/blog/econ-team-light.webp" width={1200} height={600} alt="성녀들 앞에 놓인 청록색 정화석과 골드, 보라색 보석" caption="왼쪽부터 전투 중 강화, 영구 강화, 새 동료 영입에 씁니다." />
+
 MusePiece에도 규모는 작지만 비슷한 질문이 있습니다. 처음에는 그림 네 점이 열려 있고, 나머지는 퍼즐로 모은 코인으로 엽니다. 다음 그림이 열리기까지 퍼즐을 몇 판 맞추면 "딱 좋다"고 느낄까요?
+
+<AiImage locale="ko" src="/images/blog/econ-gallery.webp" lightSrc="/images/blog/econ-gallery-light.webp" width={1200} height={600} alt="황금 퍼즐 조각을 든 인물과 여러 그림이 걸린 MusePiece 갤러리" caption="처음 열린 그림 네 점을 즐기는 동안 다음 그림을 열 코인이 모일까요?" />
 
 ## 우리 게임 경제 점검 목록
 
@@ -124,11 +166,15 @@ MusePiece에도 규모는 작지만 비슷한 질문이 있습니다. 처음에�
 - **첫 2주를 스프레드시트로 따라가 봅니다.** 가볍게 하는 플레이어와 오래 하는 플레이어를 나눠서 봅니다.
 - **모을 이유가 남아 있는지 확인합니다.** 처음 큰 구매를 몇 번 한 뒤에도요.
 
+<AiImage locale="ko" src="/images/blog/econ-audit.webp" lightSrc="/images/blog/econ-audit-light.webp" width={1200} height={600} alt="돋보기로 금화와 여러 게임 자원을 살펴보는 책상" caption="목록에 코인만 적었다면 열쇠와 소모품, 시간도 살펴봅니다." />
+
 시리즈 마지막 편에서는 지금까지의 이론이 실제로 통하는지 확인하는 방법, [플레이테스트와 지표](/ko/blog/playtesting-and-metrics/)를 다룹니다.
 
 <LinkCard url="/ko/blog/playtesting-and-metrics/" />
 
 ## 참고 자료
+
+<AiImage locale="ko" src="/images/blog/econ-virtual.webp" lightSrc="/images/blog/econ-virtual-light.webp" width={1200} height={600} alt="가상 도시를 배경으로 한 두 저자의 초상" caption="『Virtual Economies: Design and Analysis』의 저자 빌리 레흐돈비르타(왼쪽)와 에드워드 캐스트로노바(오른쪽)입니다." />
 
 - Ernest Adams, Joris Dormans, [_Game Mechanics: Advanced Game Design_](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704) (New Riders, 2012). 내부 경제와 Machinations를 다룬 장을 참고하세요.
 - [Machinations](https://machinations.io/): 게임 경제를 모델링하고 시뮬레이션하는 도구.
