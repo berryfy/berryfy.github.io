@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Good choices, bad choices: what makes a decision interesting",
   description:
     "Sid Meier's idea of interesting decisions and Salen and Zimmerman's meaningful play, plus how to spot dominant strategies and choices that only look like choices.",
+  coverAlt: "An adventurer holds a red potion and a sword beside the word CHOICE.",
 };
 
 Think about the last time a game asked you to pick between two things and you actually paused. Maybe you hovered over a shop item, did some quick math, and changed your mind twice. Now think of a choice you made without looking, because one option was obviously better. Both were "choices" on paper. <mark>Only one of them was part of the game.</mark>
+
+<AiImage locale="en" src="/images/blog/choice-shop.webp" lightSrc="/images/blog/choice-shop-light.webp" width={1200} height={600} alt="An adventurer counts coins while eyeing a sword" caption="If I buy the sword, will I have enough left for a healing potion?" />
 
 This is the fifth post in our series on game design theory. In the [first post](/blog/mda-framework/) we looked at how rules create dynamics, and in the [last one](/blog/player-motivation/) at why players want to play at all. This time we zoom in on the smallest unit of play: a single decision.
 
@@ -13,6 +18,8 @@ This is the fifth post in our series on game design theory. In the [first post](
 Sid Meier, the designer behind _Civilization_, gave a talk at GDC 2012 called "Interesting Decisions." It is built around a line he is well known for:
 
 > A game is a series of interesting decisions.
+
+<AiImage locale="en" src="/images/blog/choice-meier.webp" lightSrc="/images/blog/choice-meier-light.webp" width={1200} height={600} alt="Sid Meier framed by cities and pyramids" caption="A portrait of Sid Meier, who gave the talk “Interesting Decisions” at GDC 2012." />
 
 The talk doesn't leave that as a slogan. It turns it into criteria you can actually use. Here is our paraphrase, in five points.
 
@@ -24,7 +31,11 @@ The talk doesn't leave that as a slogan. It turns it into criteria you can actua
 | **The result lasts** | The choice keeps shaping the game for a while | A path picked early still matters mid-game |
 | **The game responds** | Picking something visibly changes something | The screen, the sound, or the situation shifts right after |
 
+<AiImage locale="en" src="/images/blog/choice-speed.webp" lightSrc="/images/blog/choice-speed-light.webp" width={1200} height={600} alt="A red race car skids on a coastal bend" caption="The fastest car on a straight can be a handful on a tight turn." />
+
 A few points are worth adding. On information, Meier said <mark>it's better to give players too much than too little.</mark> And the longer a decision's effects last, especially an early choice that could ruin the run later, the more carefully it should be presented.
+
+<AiImage locale="en" src="/images/blog/choice-map.webp" lightSrc="/images/blog/choice-map-light.webp" width={1200} height={600} alt="A magnifying glass over rivers and red flags on a map" caption="Before founding your first city, check the terrain and the enemy’s position." />
 
 Meier also listed common decision types.
 
@@ -36,16 +47,24 @@ Meier also listed common decision types.
 
 Apart from naming cities, the examples in the table are ours.
 
+<AiImage locale="en" src="/images/blog/choice-risk.webp" lightSrc="/images/blog/choice-risk-light.webp" width={1200} height={600} alt="An adventurer pauses before a chest beyond a spike trap" caption="Do you have enough health to get the treasure and make it back?" />
+
 ## Meaningful play, in two words
 
 Others have described the same problem in academic terms. In _Rules of Play_ (MIT Press, 2003), Katie Salen and Eric Zimmerman describe the goal of game design as creating **meaningful play**. They name two properties the link between action and outcome should have.
+
+<AiImage locale="en" src="/images/blog/choice-rules.webp" lightSrc="/images/blog/choice-rules-light.webp" width={1200} height={600} alt="Two authors surrounded by dice and game pieces" caption="Portraits of Rules of Play coauthors Katie Salen (left) and Eric Zimmerman (right)." />
 
 | Property | Meaning | What happens without it |
 | --- | --- | --- |
 | **Discernable** | Players can tell what their action changed | You play a card and nothing on screen changes. However clever the math behind it, the action means nothing |
 | **Integrated** | The outcome is woven into the larger game | A number changes right now, but what you can do next stays the same |
 
+<AiImage locale="en" src="/images/blog/choice-forge.webp" lightSrc="/images/blog/choice-forge-light.webp" width={1200} height={600} alt="A blade glows under a smith’s hammer" caption="The glow tells you right away that the upgrade worked." />
+
 Say you upgrade a sword at the blacksmith. Right after the upgrade, you should see the sword glow and its attack number go up (**discernable**), and because of it you should be able to beat the boss that used to stop you (**integrated**).
+
+<AiImage locale="en" src="/images/blog/choice-boss.webp" lightSrc="/images/blog/choice-boss-light.webp" width={1200} height={600} alt="A knight shatters a stone giant’s shield with a glowing sword" caption="When a shield that once stopped you breaks, the choice at the forge reaches into combat." />
 
 Meier's criteria and these two properties fit together well. Split into before and after the choice, it looks like this:
 
@@ -56,6 +75,8 @@ Meier's criteria and these two properties fit together well. Split into before a
 ## A familiar example: Civilization
 
 Meier used his own series to illustrate these ideas. Picture a city in _Civilization_ choosing what to build.
+
+<AiImage locale="en" src="/images/blog/choice-city.webp" lightSrc="/images/blog/choice-city-light.webp" width={1200} height={600} alt="Miniatures of a pyramid and a horse-drawn chariot on a map" caption="Should the city invest in a slow wonder or a quick chariot?" />
 
 | | Wonder | Chariot |
 | --- | --- | --- |
@@ -71,6 +92,8 @@ Meier used his own series to illustrate these ideas. Picture a city in _Civiliza
 - **Information**: most of what you need to judge is on screen.
 - **Lasting result**: a wonder keeps mattering for the rest of the game.
 
+<AiImage locale="en" src="/images/blog/choice-frontier.webp" lightSrc="/images/blog/choice-frontier-light.webp" width={1200} height={600} alt="A sentry watches troops approach the city walls" caption="Enemy troops at the border make that same chariot a higher priority." />
+
 ## When choices go wrong
 
 ### Dominant strategies
@@ -80,7 +103,11 @@ An option that is best in every situation is called a **dominant strategy**. Onc
 - Almost every player picks the same thing.
 - Picking anything else feels like a mistake, not a personal style.
 
+<AiImage locale="en" src="/images/blog/choice-best.webp" lightSrc="/images/blog/choice-best-light.webp" width={1200} height={600} alt="Wooden tokens piled on the crown card alone" caption="If everyone picks the same card, ask when the others would ever be better." />
+
 Rock-paper-scissors is the classic fix. Rock beats scissors, scissors beat paper, paper beats rock. Every option wins against one and loses to another, so the best choice depends on your opponent. Real games don't need perfect symmetry, but <mark>every option should have at least one situation where it shines.</mark>
+
+<AiImage locale="en" src="/images/blog/choice-cycle.webp" lightSrc="/images/blog/choice-cycle-light.webp" width={1200} height={600} alt="A rock, a sheet of paper and scissors on a table" caption="Rock beats scissors but loses to paper. The best move depends on your opponent." />
 
 ### False choices
 
@@ -93,13 +120,19 @@ Sometimes a choice looks like a choice but there's nothing to choose. Lining the
 | Hidden or pure luck | Picking one of two boxes with no clue what's inside | Information to judge by |
 | Too small to notice | +1% attack | A discernable result |
 
+<AiImage locale="en" src="/images/blog/choice-boxes.webp" lightSrc="/images/blog/choice-boxes-light.webp" width={1200} height={600} alt="Two identical closed chests in a cave" caption="With no clues before you open one, what can you base your decision on?" />
+
 The examples are ours, added to make each form concrete. These choices aren't always bad. Picking your character's hair color is perfectly fun as self-expression. <mark>The problem is when something is presented as a strategic choice but is hollow inside.</mark>
+
+<AiImage locale="en" src="/images/blog/choice-hair.webp" lightSrc="/images/blog/choice-hair-light.webp" width={1200} height={600} alt="Three versions of an avatar with different hair colors" caption="Choosing your favorite hair color needs no stat bonus." />
 
 ### Pacing
 
 Meier also stressed how decisions are spaced out. A nonstop run of heavy decisions wears players out, and a stretch of trivial decisions during a quiet moment bores them. This connects to our post on [flow and difficulty](/blog/flow-and-difficulty/). <mark>Decisions are part of the difficulty curve too.</mark> It helps to leave a breather after a heavy one. For example, a rhythm like this:
 
 > **Heavy decision** → a few light ones to catch your breath → **heavy decision** again
+
+<AiImage locale="en" src="/images/blog/choice-pace.webp" lightSrc="/images/blog/choice-pace-light.webp" width={1200} height={600} alt="A traveler rests by a fire between two peaks" caption="Small choices between big ones give you time to catch your breath." />
 
 ## Applying it to our games
 
@@ -111,6 +144,8 @@ We think about this most in [Get Well Soon, Zombies!](/games/zombie-care/), our 
 | Lumi | Casts spells that hit groups of zombies from afar |
 | Riel | Slows the horde and strengthens nearby allies |
 
+<AiImage locale="en" src="/images/blog/choice-team.webp" lightSrc="/images/blog/choice-team-light.webp" width={1200} height={600} alt="Roze with a sword, Lumi with a staff and Riel in prayer" caption="From left, Roze, Lumi and Riel bring melee attacks, ranged magic and support to one lineup." />
+
 You can't bring everyone, so it's a trade-off by design. These are the questions we keep asking ourselves:
 
 - **Is there a "correct" trio?** (Criterion: situation) If one team works for every stage, the formation screen becomes a formality. We want different regions and zombies to reward different combinations.
@@ -119,6 +154,8 @@ You can't bring everyone, so it's a trade-off by design. These are the questions
 - **Is the outcome discernable?** (Criterion: discernable) Moving a saint mid-battle should produce a change the player can actually see, or the option to move her starts to feel empty.
 
 We can't claim to have fully answered all of these. But writing them down helps us spot <mark>choices that only pretend to be choices</mark> a little sooner.
+
+<AiImage locale="en" src="/images/blog/choice-resources.webp" lightSrc="/images/blog/choice-resources-light.webp" width={1200} height={600} alt="A bowl of purification stones beside stacks of coins" caption="Stones help in this battle. Gold pays for upgrades that last into the next." />
 
 ## A quick checklist for your own choices
 
@@ -135,6 +172,8 @@ Next time we move from the head to the hands: why simply pressing a button can f
 <LinkCard url="/blog/game-feel/" />
 
 ## References
+
+<AiImage locale="en" src="/images/blog/choice-press.webp" lightSrc="/images/blog/choice-press-light.webp" width={1200} height={600} alt="Leigh Alexander taking notes at a conference" caption="A portrait of Leigh Alexander, who covered Meier’s GDC 2012 talk. The setting is imagined." />
 
 - Sid Meier, "Interesting Decisions," GDC 2012 (GDC Vault): [gdcvault.com/play/1015756/Interesting](https://gdcvault.com/play/1015756/Interesting)
 - Leigh Alexander, "GDC 2012: Sid Meier on how to see games as sets of interesting decisions," Game Developer, 2012: [gamedeveloper.com](https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions)

@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "좋은 선택, 나쁜 선택: 고민할 맛이 나는 결정의 조건",
   description:
     "시드 마이어의 '흥미로운 결정'과 살렌·짐머만의 '의미 있는 플레이'를 정리하고, 늘 정답인 전략과 고르나 마나 한 선택을 가려내는 법을 살펴봅니다.",
+  coverAlt: "CHOICE 글자 옆에서 모험가가 붉은 물약과 검을 들고 있습니다.",
 };
 
 게임 속 상점에서 아이템 하나를 두고 한참 망설인 적이 있으실 겁니다. 남은 골드를 세어 보고, 샀다가 후회할까 봐 손가락을 뗐다가 다시 누르기도 합니다. 반대로 보자마자 고른 선택도 있습니다. 한쪽이 누가 봐도 좋으니 고민할 이유가 없었던 경우입니다. <mark>둘 다 겉으로는 '선택'이지만 실제로 게임의 일부였던 건 앞쪽뿐입니다.</mark>
+
+<AiImage locale="ko" src="/images/blog/choice-shop.webp" lightSrc="/images/blog/choice-shop-light.webp" width={1200} height={600} alt="손바닥 위의 금화를 세며 진열된 검을 바라보는 모험가" caption="이 검을 사고 나면 회복약을 살 돈이 남을까요?" />
 
 '게임 개발자를 위한 게임학 입문' 다섯 번째 글입니다. [첫 글](/ko/blog/mda-framework/)에서는 규칙이 어떻게 플레이의 흐름을 만드는지, [지난 글](/ko/blog/player-motivation/)에서는 사람들이 왜 게임을 하는지 살펴봤습니다. 이번에는 플레이를 이루는 가장 작은 단위, 결정 하나를 들여다봅니다.
 
@@ -13,6 +18,8 @@ export const meta = {
 「문명」 시리즈를 만든 시드 마이어는 GDC 2012에서 'Interesting Decisions(흥미로운 결정)'라는 강연을 했습니다. 강연은 그가 오래전부터 해 온 말에서 출발합니다.
 
 > 게임은 흥미로운 결정의 연속이다.
+
+<AiImage locale="ko" src="/images/blog/choice-meier.webp" lightSrc="/images/blog/choice-meier-light.webp" width={1200} height={600} alt="도시와 피라미드를 배경으로 한 시드 마이어" caption="GDC 2012에서 ‘흥미로운 결정’을 주제로 강연한 시드 마이어의 초상화입니다." />
 
 강연은 이 문장을 구호로 두지 않고, 실제로 써먹을 수 있는 기준으로 풀었습니다. 저희가 이해한 내용을 다섯 가지로 정리하면 이렇습니다.
 
@@ -24,7 +31,11 @@ export const meta = {
 | **결과가 오래 남는다** | 고른 뒤에도 한동안 게임에 영향을 준다 | 초반에 고른 길이 중반까지 이어진다 |
 | **게임이 반응한다** | 고르면 무언가 눈에 띄게 달라진다 | 고른 직후 화면, 소리, 상황이 바뀐다 |
 
+<AiImage locale="ko" src="/images/blog/choice-speed.webp" lightSrc="/images/blog/choice-speed-light.webp" width={1200} height={600} alt="굽은 해안 도로에서 미끄러지는 빨간 경주차" caption="직선에서 가장 빠른 차도 급커브에서는 다루기 어렵습니다." />
+
 몇 가지는 덧붙일 만합니다. 정보에 대해 마이어는 <mark>모자란 것보다 차라리 넘치는 편이 낫다</mark>고 했습니다. 또 결과가 오래 남는 결정일수록, 특히 나중에 판을 망칠 수 있는 초반 선택일수록 신중하게 보여 줘야 합니다.
+
+<AiImage locale="ko" src="/images/blog/choice-map.webp" lightSrc="/images/blog/choice-map-light.webp" width={1200} height={600} alt="돋보기로 지도 위 강과 붉은 깃발을 살피는 손" caption="첫 도시의 자리를 정하기 전에 주변 지형과 적의 위치를 살핍니다." />
 
 마이어는 흔히 쓰이는 결정 유형도 꼽았습니다.
 
@@ -36,16 +47,24 @@ export const meta = {
 
 표의 예 가운데 도시 이름 짓기를 뺀 나머지는 저희가 붙였습니다.
 
+<AiImage locale="ko" src="/images/blog/choice-risk.webp" lightSrc="/images/blog/choice-risk-light.webp" width={1200} height={600} alt="가시 함정 너머의 보물 상자 앞에서 멈춘 모험가" caption="남은 체력으로 보물을 챙겨 돌아올 수 있을까요?" />
+
 ## 의미 있는 플레이의 두 조건
 
 같은 문제를 학자의 눈으로 정리한 책도 있습니다. 케이티 살렌과 에릭 짐머만은 『Rules of Play』(MIT Press, 2003)에서 게임 디자인의 목표를 **의미 있는 플레이**(meaningful play)를 만드는 일로 봤습니다. 그리고 행동과 결과의 관계가 갖춰야 할 성질 두 가지를 짚었습니다.
+
+<AiImage locale="ko" src="/images/blog/choice-rules.webp" lightSrc="/images/blog/choice-rules-light.webp" width={1200} height={600} alt="주사위와 게임 말을 배경으로 나란히 그린 두 저자" caption="『Rules of Play』를 함께 쓴 케이티 살렌(왼쪽)과 에릭 짐머만(오른쪽)의 초상화입니다." />
 
 | 조건 | 뜻 | 없으면 생기는 일 |
 | --- | --- | --- |
 | **알아볼 수 있다** (discernable) | 내 행동이 무엇을 바꿨는지 플레이어가 알 수 있다 | 카드를 냈는데 화면에서 아무것도 달라지지 않는다. 뒤에서 아무리 정교한 계산이 돌아가도 그 행동은 의미가 없다 |
 | **전체와 이어진다** (integrated) | 결과가 게임 전체에 엮여 있다 | 당장 숫자만 바뀌고 이후에 할 수 있는 일은 그대로다 |
 
+<AiImage locale="ko" src="/images/blog/choice-forge.webp" lightSrc="/images/blog/choice-forge-light.webp" width={1200} height={600} alt="대장장이가 검을 두드리자 빛나는 칼날" caption="검이 빛나는 순간, 강화에 성공했다는 걸 알아봅니다." />
+
 예를 들어 대장간에서 검을 강화했다고 해 봅시다. 강화 직후 검이 빛나고 공격력 숫자가 오르는 게 보여야 하고(**알아볼 수 있다**), 그 덕분에 전에는 막히던 보스를 이길 수 있어야 합니다(**전체와 이어진다**).
+
+<AiImage locale="ko" src="/images/blog/choice-boss.webp" lightSrc="/images/blog/choice-boss-light.webp" width={1200} height={600} alt="빛나는 검으로 거대한 석상의 방패를 깨는 기사" caption="전에 뚫지 못한 방패가 깨질 때, 대장간에서 한 선택이 전투까지 이어집니다." />
 
 마이어의 기준과 이 두 조건은 잘 맞물립니다. 고르기 전과 고른 뒤로 나눠 보면 이렇습니다.
 
@@ -56,6 +75,8 @@ export const meta = {
 ## 익숙한 예: 「문명」
 
 마이어도 강연에서 자기 게임을 예로 들었습니다. 「문명」에서 도시가 무엇을 만들지 고르는 장면입니다.
+
+<AiImage locale="ko" src="/images/blog/choice-city.webp" lightSrc="/images/blog/choice-city-light.webp" width={1200} height={600} alt="지도 위에 놓인 피라미드와 말이 끄는 전차 모형" caption="오래 걸리는 불가사의와 금방 만드는 전차. 도시의 생산력을 어디에 쓸까요?" />
 
 | | 불가사의 | 전차 |
 | --- | --- | --- |
@@ -71,6 +92,8 @@ export const meta = {
 - **정보**: 판단에 필요한 정보가 대부분 화면에 보입니다.
 - **오래 남는 결과**: 불가사의는 남은 게임 내내 영향을 줍니다.
 
+<AiImage locale="ko" src="/images/blog/choice-frontier.webp" lightSrc="/images/blog/choice-frontier-light.webp" width={1200} height={600} alt="성벽 너머로 다가오는 적군을 지켜보는 보초" caption="국경에 적이 나타나면 같은 전차도 더 급해집니다." />
+
 ## 선택이 망가지는 경우
 
 ### 늘 정답인 전략
@@ -80,7 +103,11 @@ export const meta = {
 - 거의 모든 플레이어가 같은 걸 고릅니다.
 - 다른 걸 고르면 개성이 아니라 실수처럼 느껴집니다.
 
+<AiImage locale="ko" src="/images/blog/choice-best.webp" lightSrc="/images/blog/choice-best-light.webp" width={1200} height={600} alt="왕관 카드 위에만 쌓인 나무 토큰" caption="모두가 같은 카드를 고른다면 다른 카드가 유리한 상황도 있는지 살펴볼 때입니다." />
+
 가위바위보가 고전적인 해법입니다. 가위는 보를, 보는 바위를, 바위는 가위를 이깁니다. 모든 선택지가 하나를 이기고 하나에 지니 정답은 상대에 따라 달라집니다. 실제 게임이 이렇게 완벽하게 대칭일 필요는 없지만, <mark>모든 선택지에 빛나는 상황이 하나쯤은 있어야 합니다.</mark>
+
+<AiImage locale="ko" src="/images/blog/choice-cycle.webp" lightSrc="/images/blog/choice-cycle-light.webp" width={1200} height={600} alt="돌과 종이, 가위가 나란히 놓인 탁자" caption="바위는 가위를 이기지만 보에는 집니다. 상대가 무엇을 내느냐에 따라 답이 바뀝니다." />
 
 ### 고르나 마나 한 선택
 
@@ -93,13 +120,19 @@ export const meta = {
 | 결과가 숨겨져 있거나 완전히 운이다 | 무엇이 나올지 전혀 알 수 없는 상자 둘 중 하나 고르기 | 판단할 정보 |
 | 효과가 너무 작아 차이를 못 느낀다 | 공격력 1% 올리기 | 알아볼 수 있는 결과 |
 
+<AiImage locale="ko" src="/images/blog/choice-boxes.webp" lightSrc="/images/blog/choice-boxes-light.webp" width={1200} height={600} alt="동굴 속 똑같이 생긴 닫힌 보물 상자 두 개" caption="상자를 열기 전까지 아무 단서가 없다면 무엇을 근거로 고를까요?" />
+
 표의 예는 이해를 돕기 위해 저희가 붙였습니다. 이런 선택이 늘 나쁜 건 아닙니다. 캐릭터 머리 색을 고르는 건 개성 표현으로 충분히 즐겁습니다. <mark>문제는 전략적인 선택처럼 내놓고는 알맹이가 비어 있을 때입니다.</mark>
+
+<AiImage locale="ko" src="/images/blog/choice-hair.webp" lightSrc="/images/blog/choice-hair-light.webp" width={1200} height={600} alt="머리색만 다른 세 가지 캐릭터 모습" caption="좋아하는 머리색을 고르는 데는 성능 차이가 필요 없습니다." />
 
 ### 결정의 호흡
 
 마이어는 결정의 배치도 강조했습니다. 무거운 결정이 쉬지 않고 몰아치면 플레이어는 지치고, 한가한 순간에 시시한 결정만 이어지면 지루해합니다. [몰입과 난이도](/ko/blog/flow-and-difficulty/) 글과 이어지는 이야기입니다. <mark>결정도 난이도 곡선의 일부입니다.</mark> 무거운 결정 다음에는 숨 돌릴 틈을 두는 게 좋습니다. 예를 들면 이런 리듬입니다.
 
 > **무거운 결정** → 가벼운 결정 몇 개로 숨 고르기 → 다시 **무거운 결정**
+
+<AiImage locale="ko" src="/images/blog/choice-pace.webp" lightSrc="/images/blog/choice-pace-light.webp" width={1200} height={600} alt="두 봉우리 사이에서 모닥불을 피우고 쉬는 여행자" caption="큰 결정 사이에 가벼운 선택을 두면 다음 고민을 앞두고 숨을 고를 수 있습니다." />
 
 ## 저희 게임에 적용하기
 
@@ -111,6 +144,8 @@ export const meta = {
 | 루미 | 멀리서 여러 좀비에게 마법을 날린다 |
 | 리엘 | 좀비의 발을 늦추고 동료를 강하게 만든다 |
 
+<AiImage locale="ko" src="/images/blog/choice-team.webp" lightSrc="/images/blog/choice-team-light.webp" width={1200} height={600} alt="검을 든 로제, 지팡이를 든 루미, 기도하는 리엘" caption="왼쪽부터 로제, 루미, 리엘입니다. 근접 공격과 원거리 마법, 지원을 한 팀에 담은 편성 예시입니다." />
+
 모두 데려갈 수는 없으니 처음부터 대가가 있는 결정입니다. 저희가 스스로에게 계속 던지는 질문은 이렇습니다.
 
 - **'정답 조합'이 생기지 않았나?** (기준: 상황) 한 팀으로 모든 스테이지를 깰 수 있다면 편성 화면은 형식이 됩니다. 지역과 좀비가 달라질 때 다른 조합이 빛나야 합니다.
@@ -119,6 +154,8 @@ export const meta = {
 - **결과를 알아볼 수 있나?** (기준: 알아볼 수 있다) 전투 중에 성녀 자리를 옮겼다면 플레이어 눈에 보이는 변화가 있어야 합니다. 그렇지 않으면 자리를 옮기는 기능 자체가 의미를 잃습니다.
 
 이 질문에 다 답했다고 말하기는 어렵습니다. 다만 이렇게 적어 두면 <mark>선택인 척하는 선택</mark>을 조금 더 빨리 찾아낼 수 있습니다.
+
+<AiImage locale="ko" src="/images/blog/choice-resources.webp" lightSrc="/images/blog/choice-resources-light.webp" width={1200} height={600} alt="정화석이 담긴 그릇과 금화 더미" caption="정화석으로 이번 전투를 유리하게 만들고, 골드로 다음 전투까지 이어질 힘을 키웁니다." />
 
 ## 내 게임의 선택 점검하기
 
@@ -135,6 +172,8 @@ export const meta = {
 <LinkCard url="/ko/blog/game-feel/" />
 
 ## 참고 자료
+
+<AiImage locale="ko" src="/images/blog/choice-press.webp" lightSrc="/images/blog/choice-press-light.webp" width={1200} height={600} alt="강연장에서 수첩에 메모하는 리 알렉산더" caption="마이어의 GDC 2012 강연을 기사로 전한 리 알렉산더의 초상화입니다. 취재 장면은 상상해 그렸습니다." />
 
 - Sid Meier, "Interesting Decisions", GDC 2012 (GDC Vault): [gdcvault.com/play/1015756/Interesting](https://gdcvault.com/play/1015756/Interesting)
 - Leigh Alexander, "GDC 2012: Sid Meier on how to see games as sets of interesting decisions", Game Developer, 2012: [gamedeveloper.com](https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions)

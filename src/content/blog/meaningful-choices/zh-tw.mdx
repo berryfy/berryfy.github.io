@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "好選擇與壞選擇：怎樣的決定才值得煩惱？",
   description:
     "整理席德・梅爾的「有趣的決定」與 Salen、Zimmerman 的「有意義的遊玩」，看看怎麼找出永遠最佳的策略，以及選了也沒差的假選擇。",
+  coverAlt: "冒險者在 CHOICE 字樣旁拿著紅色藥水與長劍。",
 };
 
 你一定有過這種經驗：在遊戲商店裡盯著一件道具猶豫很久，算了算剩下的金幣，想買又怕後悔，按下去之前改了好幾次主意。也一定有過另一種選擇：一眼就決定了，因為其中一邊明顯比較好，根本沒什麼好想的。<mark>兩者表面上都叫「選擇」，但真正屬於遊戲的，只有前面那一種。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/choice-shop.webp" lightSrc="/images/blog/choice-shop-light.webp" width={1200} height={600} alt="冒險者數著掌心的金幣，望向架上的劍" caption="買下這把劍，還有錢買補血藥水嗎？" />
 
 這是「給遊戲開發者的遊戲學入門」系列的第五篇。[第一篇](/zh-tw/blog/mda-framework/)我們看了規則如何產生遊玩的動態，[上一篇](/zh-tw/blog/player-motivation/)聊了玩家為什麼想玩。這次要把鏡頭拉近，看看構成遊玩的最小單位：一個決定。
 
@@ -13,6 +18,8 @@ export const meta = {
 做出《文明帝國》系列的席德・梅爾（Sid Meier），在 GDC 2012 發表了一場名為「Interesting Decisions（有趣的決定）」的演講。演講的起點，是他那句廣為流傳的話：
 
 > 遊戲是一連串有趣的決定。
+
+<AiImage locale="zh-tw" src="/images/blog/choice-meier.webp" lightSrc="/images/blog/choice-meier-light.webp" width={1200} height={600} alt="以城市與金字塔為背景的席德・梅爾" caption="在 GDC 2012 主講「有趣的決定」的席德・梅爾肖像畫。" />
 
 演講沒有讓這句話停在口號，而是把它拆成實際能用的標準。以下是我們整理的五點。
 
@@ -24,7 +31,11 @@ export const meta = {
 | **結果會留很久** | 選完之後，仍會影響遊戲一段時間 | 前期選的路線一路影響到中期 |
 | **遊戲有反應** | 一選下去，就有看得見的改變 | 選完立刻有畫面、聲音或局勢變化 |
 
+<AiImage locale="zh-tw" src="/images/blog/choice-speed.webp" lightSrc="/images/blog/choice-speed-light.webp" width={1200} height={600} alt="紅色賽車在海岸彎道打滑" caption="直線上最快的車，過急彎時可能很難操控。" />
+
 有幾點值得補充。關於資訊，梅爾說<mark>與其不夠，不如多給一點。</mark>結果影響越久的決定，尤其是可能讓整局後來崩盤的前期選擇，越要小心地呈現。
+
+<AiImage locale="zh-tw" src="/images/blog/choice-map.webp" lightSrc="/images/blog/choice-map-light.webp" width={1200} height={600} alt="放大鏡下的地圖上有河川與紅旗" caption="建立第一座城市前，先看看周圍的地形和敵人在哪裡。" />
 
 梅爾也列出了常見的決定類型。
 
@@ -36,16 +47,24 @@ export const meta = {
 
 表中的例子除了替城市命名，其餘是我們補上的。
 
+<AiImage locale="zh-tw" src="/images/blog/choice-risk.webp" lightSrc="/images/blog/choice-risk-light.webp" width={1200} height={600} alt="冒險者望著尖刺陷阱另一端的寶箱" caption="剩下的生命值夠你拿到寶物再回來嗎？" />
+
 ## 有意義的遊玩：兩個條件
 
 也有書用學術的眼光整理了同一個問題。Katie Salen 與 Eric Zimmerman 在《Rules of Play》（MIT Press，2003）中，把遊戲設計的目標視為創造**有意義的遊玩**（meaningful play），並指出行動與結果之間應該具備兩種特性。
+
+<AiImage locale="zh-tw" src="/images/blog/choice-rules.webp" lightSrc="/images/blog/choice-rules-light.webp" width={1200} height={600} alt="骰子和棋子前的兩位作者" caption="《Rules of Play》共同作者 Katie Salen（左）與 Eric Zimmerman（右）的肖像畫。" />
 
 | 條件 | 意思 | 少了它會怎樣 |
 | --- | --- | --- |
 | **看得出來**（discernable） | 玩家知道自己的行動改變了什麼 | 出了一張牌，畫面卻什麼都沒變。背後的計算再精密，這個行動也沒有意義 |
 | **與整體相連**（integrated） | 結果和整個遊戲交織在一起 | 只有眼前的數字變了，之後能做的事完全一樣 |
 
+<AiImage locale="zh-tw" src="/images/blog/choice-forge.webp" lightSrc="/images/blog/choice-forge-light.webp" width={1200} height={600} alt="鐵匠捶打時亮起的劍刃" caption="劍一發光，你就知道強化成功了。" />
+
 舉例來說，假設你在鐵匠鋪強化了一把劍。強化完的那一刻，應該看得到劍發光、攻擊力數字上升（**看得出來**）；而且因為這次強化，你應該能打贏以前卡住你的頭目（**與整體相連**）。
+
+<AiImage locale="zh-tw" src="/images/blog/choice-boss.webp" lightSrc="/images/blog/choice-boss-light.webp" width={1200} height={600} alt="騎士以發光的劍擊碎石巨人的盾牌" caption="以前打不穿的盾牌碎了，鐵匠鋪裡的決定也影響了這場戰鬥。" />
 
 梅爾的標準和這兩個條件剛好互相呼應。分成選之前和選之後來看，就是這樣：
 
@@ -56,6 +75,8 @@ export const meta = {
 ## 熟悉的例子：《文明帝國》
 
 梅爾在演講中也拿自己的作品舉例。想像《文明帝國》裡，一座城市要決定生產什麼。
+
+<AiImage locale="zh-tw" src="/images/blog/choice-city.webp" lightSrc="/images/blog/choice-city-light.webp" width={1200} height={600} alt="地圖上的金字塔和戰車模型" caption="城市的生產力該投入耗時的奇觀，還是很快就能造好的戰車？" />
 
 | | 奇觀 | 戰車 |
 | --- | --- | --- |
@@ -71,6 +92,8 @@ export const meta = {
 - **資訊**：判斷需要的資訊，大多都看得到。
 - **影響長久**：奇觀會在之後整場遊戲持續發揮作用。
 
+<AiImage locale="zh-tw" src="/images/blog/choice-frontier.webp" lightSrc="/images/blog/choice-frontier-light.webp" width={1200} height={600} alt="哨兵在城牆上看著敵軍接近" caption="敵軍一到邊境，同一輛戰車就變得更迫切了。" />
+
 ## 選擇壞掉的時候
 
 ### 永遠最佳的策略
@@ -80,7 +103,11 @@ export const meta = {
 - 幾乎所有玩家都選同一個。
 - 選別的會讓人覺得是失誤，而不是個人風格。
 
+<AiImage locale="zh-tw" src="/images/blog/choice-best.webp" lightSrc="/images/blog/choice-best-light.webp" width={1200} height={600} alt="木製籌碼全都堆在王冠牌上" caption="如果大家都選同一張牌，想想其他牌在什麼時候更有利。" />
+
 剪刀石頭布是經典的解法。剪刀贏布，布贏石頭，石頭贏剪刀。每個選項都贏一個、輸一個，所以最佳選擇取決於對手。實際的遊戲不需要這麼完美對稱，但<mark>每個選項至少都該有一個能發光的情境。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/choice-cycle.webp" lightSrc="/images/blog/choice-cycle-light.webp" width={1200} height={600} alt="桌上並排的石頭、紙和剪刀" caption="石頭贏剪刀，卻輸給布。答案取決於對手。" />
 
 ### 選了也沒差的假選擇
 
@@ -93,13 +120,19 @@ export const meta = {
 | 結果被藏起來，或全憑運氣 | 從兩個毫無線索的箱子裡選一個 | 判斷用的資訊 |
 | 效果太小，感覺不出差別 | 攻擊力提升 1% | 看得出來的結果 |
 
+<AiImage locale="zh-tw" src="/images/blog/choice-boxes.webp" lightSrc="/images/blog/choice-boxes-light.webp" width={1200} height={600} alt="洞穴裡兩個一模一樣的寶箱" caption="打開前沒有任何線索，要憑什麼選？" />
+
 表中的例子是我們為了幫助理解補上的。這些選擇不一定都不好。替角色選髮色，作為個人風格的表現就已經很有趣。<mark>問題在於，把它包裝成策略性的選擇，裡面卻是空的。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/choice-hair.webp" lightSrc="/images/blog/choice-hair-light.webp" width={1200} height={600} alt="同一個角色的三種髮色" caption="挑喜歡的髮色，不需要能力值有差別。" />
 
 ### 決定的節奏
 
 梅爾也很重視決定的安排。沉重的決定一個接一個，玩家會累；悠閒的時刻只有無聊的決定，玩家會膩。這和[心流與難度](/zh-tw/blog/flow-and-difficulty/)那篇是相連的。<mark>決定也是難度曲線的一部分。</mark>在沉重的決定之後，最好留一點喘息的空間。例如這樣的節奏：
 
 > **沉重的決定** → 幾個輕鬆的決定喘口氣 → 再來一個**沉重的決定**
+
+<AiImage locale="zh-tw" src="/images/blog/choice-pace.webp" lightSrc="/images/blog/choice-pace-light.webp" width={1200} height={600} alt="旅人在兩座山峰之間的營火旁休息" caption="兩次重大決定之間穿插幾個輕鬆的選擇，讓人喘口氣。" />
 
 ## 套用到我們的遊戲
 
@@ -111,6 +144,8 @@ export const meta = {
 | Lumi | 從遠處施法，一次擊中多隻殭屍 |
 | Riel | 讓殭屍緩速，並強化身旁的隊友 |
 
+<AiImage locale="zh-tw" src="/images/blog/choice-team.webp" lightSrc="/images/blog/choice-team-light.webp" width={1200} height={600} alt="拿劍的 Roze、拿法杖的 Lumi 和祈禱的 Riel" caption="由左到右是 Roze、Lumi 和 Riel，這支隊伍結合了近戰、遠程魔法和支援。" />
+
 不能全部帶上場，所以從一開始就是有代價的決定。我們一直問自己這些問題：
 
 - **有沒有出現「標準答案隊伍」？**（標準：情況） 如果一支隊伍就能打通所有關卡，編隊畫面就只剩形式。我們希望不同區域、不同殭屍，能讓不同的組合發光。
@@ -119,6 +154,8 @@ export const meta = {
 - **結果看得出來嗎？**（標準：看得出來） 戰鬥中替聖女換了位置，玩家就應該看得到變化。否則「可以換位置」這件事本身就失去意義。
 
 我們不敢說這些問題都已經答好了。但把它們寫下來，就能更快找出<mark>假裝成選擇的選擇</mark>。
+
+<AiImage locale="zh-tw" src="/images/blog/choice-resources.webp" lightSrc="/images/blog/choice-resources-light.webp" width={1200} height={600} alt="一碗淨化石和成堆的金幣" caption="淨化石用在這場戰鬥，金幣則能換來下一場仍有效的強化。" />
 
 ## 檢查自己遊戲裡的選擇
 
@@ -135,6 +172,8 @@ export const meta = {
 <LinkCard url="/zh-tw/blog/game-feel/" />
 
 ## 參考資料
+
+<AiImage locale="zh-tw" src="/images/blog/choice-press.webp" lightSrc="/images/blog/choice-press-light.webp" width={1200} height={600} alt="Leigh Alexander 在會場做筆記" caption="報導梅爾 GDC 2012 演講的 Leigh Alexander 肖像畫。採訪場景為想像示意。" />
 
 - Sid Meier, "Interesting Decisions", GDC 2012（GDC Vault）：[gdcvault.com/play/1015756/Interesting](https://gdcvault.com/play/1015756/Interesting)
 - Leigh Alexander, "GDC 2012: Sid Meier on how to see games as sets of interesting decisions", Game Developer, 2012：[gamedeveloper.com](https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions)

@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "いい選択、つまらない選択：悩みがいのある決断の条件",
   description:
     "シド・マイヤーの「面白い決断」とサレン&ジマーマンの「意味のあるプレイ」を整理し、いつでも正解の戦略や、選んでも変わらない選択の見分け方を考えます。",
+  coverAlt: "CHOICEの文字の横で、冒険者が赤い薬と剣を手にしています。",
 };
 
 ゲームのショップで、ひとつのアイテムを前にしばらく迷った経験はありませんか。残りのゴールドを数えて、買うかどうか何度も考え直す。その一方で、見た瞬間に決めた選択もあったはずです。片方が明らかに得なので、迷う理由がなかったときです。<mark>どちらも形の上では「選択」ですが、本当にゲームの一部だったのは前者だけです。</mark>
+
+<AiImage locale="ja" src="/images/blog/choice-shop.webp" lightSrc="/images/blog/choice-shop-light.webp" width={1200} height={600} alt="手のひらの金貨を数えながら剣を見つめる冒険者" caption="この剣を買ったら、回復薬を買うお金は残るでしょうか。" />
 
 「ゲーム開発者のためのゲームデザイン入門」シリーズの第5回です。[第1回](/ja/blog/mda-framework/)ではルールがどのようにプレイの流れを生むかを、[前回](/ja/blog/player-motivation/)では人がなぜゲームを遊ぶのかを見てきました。今回はプレイを構成するいちばん小さな単位、ひとつの「決断」に目を向けます。
 
@@ -13,6 +18,8 @@ export const meta = {
 『シヴィライゼーション』シリーズで知られるシド・マイヤーは、GDC 2012で「Interesting Decisions(面白い決断)」という講演を行いました。出発点は、彼の言葉として広く知られる一文です。
 
 > ゲームとは、面白い決断の連続である。
+
+<AiImage locale="ja" src="/images/blog/choice-meier.webp" lightSrc="/images/blog/choice-meier-light.webp" width={1200} height={600} alt="街とピラミッドを背にしたシド・マイヤー" caption="GDC 2012で「面白い決断」を語ったシド・マイヤーの肖像画です。" />
 
 講演はこの一文をスローガンで終わらせず、実際に使える基準に落とし込んでいます。私たちなりに五つにまとめると、次のとおりです。
 
@@ -24,7 +31,11 @@ export const meta = {
 | **結果が長く残る** | 選んだあとも、しばらくゲームに影響する | 序盤に選んだ道が中盤まで続く |
 | **ゲームが反応する** | 選ぶと何かがはっきり変わる | 選んだ直後に画面、音、状況が変わる |
 
+<AiImage locale="ja" src="/images/blog/choice-speed.webp" lightSrc="/images/blog/choice-speed-light.webp" width={1200} height={600} alt="海沿いのカーブで滑る赤いレースカー" caption="直線で最速の車も、急カーブでは扱いにくいかもしれません。" />
+
 いくつか補足があります。情報についてマイヤーは、<mark>足りないよりは多すぎるほうがいい</mark>と話しています。また、結果が長く残る決断ほど、特にあとで勝負を台なしにしかねない序盤の選択ほど、慎重に見せる必要があります。
+
+<AiImage locale="ja" src="/images/blog/choice-map.webp" lightSrc="/images/blog/choice-map-light.webp" width={1200} height={600} alt="地図の川と赤い旗を虫眼鏡で確認する手" caption="最初の都市を築く前に、地形と敵の位置を確かめます。" />
 
 マイヤーは、よく使われる決断のタイプも挙げています。
 
@@ -36,16 +47,24 @@ export const meta = {
 
 表の例のうち、都市の名前以外は私たちが添えたものです。
 
+<AiImage locale="ja" src="/images/blog/choice-risk.webp" lightSrc="/images/blog/choice-risk-light.webp" width={1200} height={600} alt="トゲの罠の先にある宝箱を前に立ち止まる冒険者" caption="残りの体力で宝を持ち帰れるでしょうか。" />
+
 ## 意味のあるプレイの2つの条件
 
 同じ問題を研究者の目で整理した本もあります。ケイティ・サレンとエリック・ジマーマンは『Rules of Play』(MIT Press、2003年)で、ゲームデザインの目標を**意味のあるプレイ**(meaningful play)をつくることだと考えました。そして、行動と結果の関係が備えるべき性質を二つ挙げています。
+
+<AiImage locale="ja" src="/images/blog/choice-rules.webp" lightSrc="/images/blog/choice-rules-light.webp" width={1200} height={600} alt="サイコロとコマを背にした二人の著者" caption="『Rules of Play』を共著したケイティ・サレン（左）とエリック・ジマーマン（右）の肖像画です。" />
 
 | 条件 | 意味 | ないとどうなるか |
 | --- | --- | --- |
 | **見て分かる**(discernable) | 自分の行動が何を変えたか、プレイヤーにわかる | カードを出したのに画面が何も変わらない。裏でどれほど精巧な計算が動いていても、その行動に意味は生まれない |
 | **全体とつながる**(integrated) | 結果がゲーム全体に組み込まれている | その場の数字が変わるだけで、そのあとできることは何も変わらない |
 
+<AiImage locale="ja" src="/images/blog/choice-forge.webp" lightSrc="/images/blog/choice-forge-light.webp" width={1200} height={600} alt="鍛冶屋の槌で光り出す剣" caption="剣が光った瞬間、強化が成功したとわかります。" />
+
 たとえば鍛冶屋で剣を強化したとします。強化した直後に剣が光り、攻撃力の数字が上がるのが見えるべきです（**見て分かる**）。そしてそのおかげで、以前は勝てなかったボスに勝てるようになるべきです（**全体とつながる**）。
+
+<AiImage locale="ja" src="/images/blog/choice-boss.webp" lightSrc="/images/blog/choice-boss-light.webp" width={1200} height={600} alt="光る剣で石の巨人の盾を砕く騎士" caption="前は歯が立たなかった盾が砕けると、鍛冶屋での選択が戦いに結びつきます。" />
 
 マイヤーの基準と、この二つの条件はうまくかみ合います。選ぶ前と選んだあとに分けると、こうなります。
 
@@ -56,6 +75,8 @@ export const meta = {
 ## おなじみの例：『シヴィライゼーション』
 
 マイヤー自身も講演で自作を例に挙げています。『シヴィライゼーション』で、都市が何を作るかを選ぶ場面です。
+
+<AiImage locale="ja" src="/images/blog/choice-city.webp" lightSrc="/images/blog/choice-city-light.webp" width={1200} height={600} alt="地図の上のピラミッドと戦車の模型" caption="時間のかかる遺産とすぐ作れる戦車。都市の生産力をどちらに使いますか。" />
 
 | | 遺産(ワンダー) | 戦車(チャリオット) |
 | --- | --- | --- |
@@ -71,6 +92,8 @@ export const meta = {
 - **情報**：判断に必要な情報の多くが画面に見えています。
 - **長く残る結果**：遺産はその後ずっと影響を与えます。
 
+<AiImage locale="ja" src="/images/blog/choice-frontier.webp" lightSrc="/images/blog/choice-frontier-light.webp" width={1200} height={600} alt="城壁から迫る敵を見張る兵士" caption="敵が国境に現れると、同じ戦車でも優先度が上がります。" />
+
 ## 選択が壊れるとき
 
 ### いつでも正解の戦略
@@ -80,7 +103,11 @@ export const meta = {
 - ほとんどのプレイヤーが同じものを選ぶ。
 - ほかを選ぶと、個性ではなくミスのように感じられる。
 
+<AiImage locale="ja" src="/images/blog/choice-best.webp" lightSrc="/images/blog/choice-best-light.webp" width={1200} height={600} alt="王冠のカードだけに集まった木のチップ" caption="全員が同じカードを選ぶなら、他のカードが有利な場面を探してみましょう。" />
+
 じゃんけんは古典的な解決策です。グーはチョキに、チョキはパーに、パーはグーに勝ちます。どの選択肢も一つに勝って一つに負けるので、正解は相手しだいで変わります。実際のゲームがここまで完全に対称である必要はありませんが、<mark>どの選択肢にも、輝く状況が一つはあるべきです。</mark>
+
+<AiImage locale="ja" src="/images/blog/choice-cycle.webp" lightSrc="/images/blog/choice-cycle-light.webp" width={1200} height={600} alt="机に並んだ石と紙とはさみ" caption="グーはチョキに勝ち、パーに負けます。正解は相手次第です。" />
 
 ### 選んでも変わらない選択
 
@@ -93,13 +120,19 @@ export const meta = {
 | 結果が隠れている、または完全に運 | 中身の手がかりがまったくない箱を二つから選ぶ | 判断材料 |
 | 効果が小さすぎて違いを感じない | 攻撃力1%アップ | 見て分かる結果 |
 
+<AiImage locale="ja" src="/images/blog/choice-boxes.webp" lightSrc="/images/blog/choice-boxes-light.webp" width={1200} height={600} alt="洞窟に並ぶ同じ見た目の宝箱" caption="開けるまで手がかりがなければ、何を頼りに選ぶのでしょう。" />
+
 表の例は、イメージしやすいように私たちが添えたものです。こうした選択がいつも悪いわけではありません。キャラクターの髪の色を選ぶのは、個性の表現として十分楽しいものです。<mark>問題は、戦略的な選択のように見せておきながら中身が空っぽなときです。</mark>
+
+<AiImage locale="ja" src="/images/blog/choice-hair.webp" lightSrc="/images/blog/choice-hair-light.webp" width={1200} height={600} alt="髪色だけが違う三つのアバター" caption="好きな髪色を選ぶ楽しさに、性能差はいりません。" />
 
 ### 決断のリズム
 
 マイヤーは決断の配置も重視していました。重い決断が休みなく続けばプレイヤーは疲れ、のんびりした場面でつまらない決断ばかりが続けば退屈します。[フローと難易度](/ja/blog/flow-and-difficulty/)の回とつながる話です。<mark>決断も難易度曲線の一部です。</mark>重い決断のあとには、ひと息つける間を置くのがよいでしょう。たとえば、こんなリズムです。
 
 > **重い決断** → 軽い決断をいくつか挟んでひと息 → また**重い決断**
+
+<AiImage locale="ja" src="/images/blog/choice-pace.webp" lightSrc="/images/blog/choice-pace-light.webp" width={1200} height={600} alt="二つの峰の間でたき火を囲む旅人" caption="重い決断の間に軽い選択を挟むと、ひと息つけます。" />
 
 ## 私たちのゲームに当てはめると
 
@@ -111,6 +144,8 @@ export const meta = {
 | ルミ | 遠くからまとめて魔法でゾンビを狙う |
 | リエル | ゾンビの足を遅くし、仲間を強くする |
 
+<AiImage locale="ja" src="/images/blog/choice-team.webp" lightSrc="/images/blog/choice-team-light.webp" width={1200} height={600} alt="剣を持つロゼ、杖を持つルミ、祈るリエル" caption="左からロゼ、ルミ、リエル。近接攻撃、遠距離魔法、支援を組み合わせた編成例です。" />
+
 全員は連れて行けないので、最初から代償のある決断になっています。私たちが自分たちに問い続けているのは、次のことです。
 
 - **「正解の組み合わせ」ができていないか。**（基準：状況） ひとつのチームで全ステージを突破できるなら、編成画面はただの手続きになります。地域やゾンビが変われば、違う組み合わせが輝いてほしいと考えています。
@@ -119,6 +154,8 @@ export const meta = {
 - **結果は見て分かるか。**（基準：見て分かる） 戦闘中に聖女の場所を変えたなら、プレイヤーの目に見える変化があるべきです。そうでなければ、配置を変えられること自体が意味を失います。
 
 これらの問いにすべて答えられたとは言えません。それでも書き出しておくと、<mark>選択のふりをした選択</mark>を少し早く見つけられます。
+
+<AiImage locale="ja" src="/images/blog/choice-resources.webp" lightSrc="/images/blog/choice-resources-light.webp" width={1200} height={600} alt="浄化石の器と積み重ねた金貨" caption="浄化石は今の戦いに、ゴールドは次の戦いにも残る強化に使います。" />
 
 ## 自分のゲームの選択をチェックする
 
@@ -135,6 +172,8 @@ export const meta = {
 <LinkCard url="/ja/blog/game-feel/" />
 
 ## 参考資料
+
+<AiImage locale="ja" src="/images/blog/choice-press.webp" lightSrc="/images/blog/choice-press-light.webp" width={1200} height={600} alt="講演会場でメモを取るリー・アレクサンダー" caption="マイヤーの講演を記事にしたリー・アレクサンダーの肖像画です。取材の様子は想像で描きました。" />
 
 - Sid Meier, "Interesting Decisions", GDC 2012 (GDC Vault): [gdcvault.com/play/1015756/Interesting](https://gdcvault.com/play/1015756/Interesting)
 - Leigh Alexander, "GDC 2012: Sid Meier on how to see games as sets of interesting decisions", Game Developer, 2012: [gamedeveloper.com](https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions)

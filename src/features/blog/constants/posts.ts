@@ -56,6 +56,12 @@ export const blogPosts = [
     publishedAt: "2026-12-09T22:59:00+09:00",
     tags: ["Decisions"],
     series: series(5),
+    cover: {
+      src: "/images/blog/choice-cover.webp",
+      lightSrc: "/images/blog/choice-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     slug: "game-feel",
