@@ -6,6 +6,13 @@ export const meta = {
 
 Imagine two games with the exact same rules. In one, you tap and a block quietly disappears. In the other, the block squashes for a moment, pops into a little burst of sparks, the screen nudges, and a bright click lands right on your tap. <mark>Nothing about the rules changed, yet most people would say the second one is "more fun."</mark> That difference is what this post is about.
 
+| | First game | Second game |
+| --- | --- | --- |
+| When you tap a block | It quietly disappears | It squashes for a moment, then pops into sparks |
+| Screen | Stays still | Nudges |
+| Sound | None | A bright click right on your tap |
+| Rules | Same | Same |
+
 This is the sixth post in our series on game design theory. [Last time](/blog/meaningful-choices/) we looked at decisions, the thinking side of play. Today we move to the hands: the moment-to-moment sensation of controlling something on screen.
 
 ## What game feel means
@@ -22,7 +29,18 @@ It reads as dense at first, but it's easy once you split it into three pieces.
 | **Simulated space** | Objects move in a world with its own rules for speed, weight, and collision | A heavy crate slides slowly and stops at a wall. That gives your input something to push against |
 | **Polish** | Effects that don't change the simulation but tell your senses what just happened | Animation, particles, sound, camera motion |
 
-Swink breaks the experience down further into parts such as input, response, context, polish, metaphor, and rules. You don't need to memorize the list. What matters is that <mark>"feel" isn't magic; it's a combination of parts you can take apart one by one.</mark>
+Swink breaks the experience down further into six parts. Here they are, using a single jump in a platformer:
+
+| Part | Meaning | In a jump |
+| --- | --- | --- |
+| **Input** | How the player expresses intent | You press the jump button |
+| **Response** | How the game turns input into motion | The character rises in an arc |
+| **Context** | The space and obstacles that give motion meaning | A pit to clear and a ledge to land on |
+| **Polish** | Effects that tell your senses what happened | A jump sound, a puff of dust at your feet |
+| **Metaphor** | What the object represents | It looks like a person, so you expect about this much height |
+| **Rules** | Game rules layered on top of motion | Fall into the pit and you lose a life |
+
+The jump examples are ours. You don't need to memorize the list. What matters is that <mark>"feel" isn't magic; it's a combination of parts you can take apart one by one.</mark>
 
 Earlier, in an article for Gamasutra (now Game Developer), Swink stressed **immediacy**: without instant feedback, there is no sense of controlling anything at all. <mark>If a character starts moving a beat after you press the button, it feels less like your hand and more like a request.</mark>
 
@@ -58,6 +76,8 @@ Here are techniques that show up again and again. None of them are new, which is
 | **Particles** | Show where something happened and how big it was | Sparks, dust, confetti |
 | **Easing** | Gives motion personality | Speed up and slow down instead of moving at a constant speed. Even a sliding menu can feel bouncy or stiff |
 
+A **frame**, as used in the table, is one redraw of the screen. Games usually draw 60 per second, so one frame is about 0.017 seconds. A hit-stop of "a few frames" is a pause of less than a tenth of a second.
+
 ## When juice turns into noise
 
 More isn't always better. We keep three risks in mind.
@@ -82,7 +102,20 @@ Last time we talked about discernable outcomes: players need to see what their a
 
 Screen shake, flashes, and constant motion can be uncomfortable or harmful for some players, such as people prone to motion sickness or sensitive to light. Microsoft's Xbox accessibility guidelines recommend avoiding camera shake, screen bobbing, and motion blur, or offering **an option to turn them off**. They also point to games that let players set the strength of effects like screen shake anywhere from zero to full.
 
-On mobile, both Android and iOS have system settings to reduce or remove animation. **Respecting that setting, or adding an in-game toggle,** is a small effort that makes a big difference.
+On mobile, both Android and iOS have system settings to reduce or remove animation.
+
+| Device | Setting name |
+| --- | --- |
+| iPhone, iPad | Reduce Motion |
+| Android | Remove animations |
+
+The name and location can vary a little by manufacturer and version. In short, there are three things to do:
+
+- **Let players turn off shake, bobbing, and flashes.**
+- Where you can, **let them adjust effect strength.**
+- **Respect the system's reduce-motion setting.**
+
+It's a small effort that makes a big difference.
 
 ## Applying it to our games
 

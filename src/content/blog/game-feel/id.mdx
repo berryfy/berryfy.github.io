@@ -6,6 +6,13 @@ export const meta = {
 
 Bayangkan dua game dengan aturan yang persis sama. Di game pertama, kamu mengetuk sebuah balok dan balok itu hilang begitu saja. Di game kedua, balok itu gepeng sesaat, pecah jadi percikan kecil, layar bergetar sedikit, dan bunyi "klik" yang renyah terdengar tepat saat jarimu menyentuh layar. <mark>Aturannya tidak berubah sama sekali, tapi kebanyakan orang akan bilang game kedua "lebih seru".</mark> Perbedaan itulah yang kita bahas kali ini.
 
+| | Game pertama | Game kedua |
+| --- | --- | --- |
+| Saat balok diketuk | Hilang begitu saja | Gepeng sesaat, lalu pecah jadi percikan |
+| Layar | Diam | Bergetar sedikit |
+| Suara | Tidak ada | "Klik" renyah tepat saat disentuh |
+| Aturan | Sama | Sama |
+
 Ini tulisan keenam dalam seri "Belajar teori desain game untuk developer". Di [tulisan sebelumnya](/id/blog/meaningful-choices/) kita membahas sisi berpikir dalam bermain, yaitu keputusan. Sekarang kita turun ke ujung jari: rasa yang muncul dari detik ke detik saat mengendalikan sesuatu di layar.
 
 ## Apa itu game feel
@@ -22,7 +29,18 @@ Awalnya terdengar rumit, tapi jadi mudah kalau dipecah menjadi tiga bagian.
 | **Ruang simulasi** | Objek bergerak di dunia dengan aturannya sendiri, seperti kecepatan, berat, dan tabrakan | Peti yang berat terdorong pelan dan berhenti saat menabrak dinding. Itulah yang membuat input terasa "ada perlawanannya" |
 | **Polish** | Efek yang tidak mengubah simulasi, tapi memberi tahu indra apa yang baru saja terjadi | Animasi, partikel, suara, gerakan kamera |
 
-Swink memecah pengalaman ini lebih jauh lagi menjadi bagian-bagian seperti input, respons, konteks, polish, metafora, dan aturan. Daftarnya tidak perlu dihafal. Yang penting, <mark>"rasa" bukan sihir, melainkan gabungan komponen yang bisa dibongkar satu per satu.</mark>
+Swink memecah pengalaman ini lebih jauh lagi menjadi enam bagian. Kalau dilihat lewat satu lompatan di game platformer, hasilnya begini:
+
+| Bagian | Artinya | Dalam satu lompatan |
+| --- | --- | --- |
+| **Input** | Cara pemain menyampaikan niatnya | Menekan tombol lompat |
+| **Respons** | Cara game mengubah input menjadi gerakan | Karakter melompat membentuk lengkungan |
+| **Konteks** | Ruang dan rintangan yang memberi makna pada gerakan | Lubang yang harus dilompati dan pijakan untuk mendarat |
+| **Polish** | Efek yang memberi tahu indra apa yang terjadi | Suara lompatan, debu yang mengepul di kaki |
+| **Metafora** | Apa yang diwakili objek itu | Bentuknya manusia, jadi kamu mengharapkan lompatan setinggi ini |
+| **Aturan** | Aturan game di atas gerakan | Jatuh ke lubang berarti kehilangan satu nyawa |
+
+Contoh lompatan di tabel adalah tambahan dari kami. Daftarnya tidak perlu dihafal. Yang penting, <mark>"rasa" bukan sihir, melainkan gabungan komponen yang bisa dibongkar satu per satu.</mark>
 
 Sebelumnya, dalam tulisan untuk Gamasutra (sekarang Game Developer), Swink menekankan **kesegeraan**: tanpa umpan balik instan, tidak akan ada rasa sedang mengendalikan sesuatu. <mark>Kalau karakter baru mulai bergerak satu ketukan setelah tombol ditekan, rasanya bukan seperti tanganmu sendiri, melainkan seperti sedang meminta tolong.</mark>
 
@@ -58,6 +76,8 @@ Berikut teknik-teknik yang sering dipakai. Tidak ada yang baru, dan justru karen
 | **Partikel** | Menunjukkan di mana sesuatu terjadi dan seberapa besar | Percikan, debu, konfeti |
 | **Easing** | Memberi karakter pada gerakan | Percepat lalu perlambat, bukan kecepatan tetap. Bahkan menu yang meluncur masuk bisa terasa kenyal atau kaku |
 
+**Frame** di tabel adalah satu kali layar digambar ulang. Biasanya game menggambar 60 kali per detik, jadi satu frame sekitar 0,017 detik. Hit-stop "beberapa frame" berarti jeda kurang dari sepersepuluh detik.
+
 ## Saat juice berubah jadi kebisingan
 
 Lebih banyak tidak selalu lebih baik. Kami selalu mengingat tiga risiko.
@@ -82,7 +102,20 @@ Di tulisan sebelumnya kita membahas hasil yang bisa dikenali: pemain perlu melih
 
 Guncangan layar, kilatan, dan gerakan tanpa henti bisa terasa tidak nyaman atau bahkan berbahaya bagi sebagian pemain, misalnya orang yang mudah mabuk gerak atau peka terhadap cahaya. Panduan aksesibilitas Xbox dari Microsoft menyarankan untuk menghindari guncangan kamera, layar yang naik-turun, dan motion blur, atau menyediakan **opsi untuk mematikannya**. Panduan itu juga mencontohkan game yang membiarkan pemain mengatur kekuatan efek seperti guncangan layar dari nol sampai maksimal.
 
-Di ponsel, Android dan iOS sama-sama punya pengaturan sistem untuk mengurangi atau menghilangkan animasi. **Mengikuti pengaturan itu, atau menyediakan opsi mati di dalam game,** adalah usaha kecil yang membawa perbedaan besar.
+Di ponsel, Android dan iOS sama-sama punya pengaturan sistem untuk mengurangi atau menghilangkan animasi.
+
+| Perangkat | Nama pengaturan |
+| --- | --- |
+| iPhone, iPad | Kurangi Gerakan |
+| Android | Hapus animasi |
+
+Nama dan letaknya bisa sedikit berbeda tergantung pabrikan dan versi. Singkatnya, ada tiga hal yang perlu dilakukan:
+
+- **Biarkan pemain mematikan guncangan, layar naik-turun, dan kilatan.**
+- Kalau bisa, **biarkan pemain mengatur kekuatan efek.**
+- **Ikuti pengaturan sistem untuk mengurangi gerakan.**
+
+Ini usaha kecil yang membawa perbedaan besar.
 
 ## Penerapan di game kami
 
