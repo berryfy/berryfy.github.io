@@ -15,8 +15,9 @@ const PostCard = ({
   post: LoadedPost;
   locale: PublicLocale;
 }) => (
-  <article className="group relative flex flex-col overflow-hidden rounded-lg bg-card shadow-raised transition-colors duration-300 ease-standard focus-within:bg-popover hover:bg-popover">
+  <article className="group relative flex flex-col overflow-hidden rounded-lg bg-card shadow-raised transition-[background-color,box-shadow,translate] duration-300 ease-standard focus-within:bg-popover focus-within:shadow-overlay hover:bg-popover hover:shadow-overlay motion-safe:focus-within:-translate-y-1 motion-safe:hover:-translate-y-1 motion-reduce:transition-none">
     <PostThumbnail
+      className="[&>*]:transition-transform [&>*]:duration-500 [&>*]:ease-standard motion-safe:group-focus-within:[&>*]:scale-105 motion-safe:group-hover:[&>*]:scale-105 motion-reduce:[&>*]:transition-none"
       cover={post.cover}
       alt={post.meta.coverAlt}
       sizes="(min-width: 1024px) 368px, (min-width: 640px) 50vw, 100vw"
@@ -30,7 +31,7 @@ const PostCard = ({
       <h2 className="mt-3 font-display text-title-md font-extrabold tracking-[-0.03em] text-pretty">
         <Link
           href={postPaths(post.slug)[locale]}
-          className="rounded-xs outline-none after:absolute after:inset-0 after:rounded-lg focus-visible:after:ring-3 focus-visible:after:ring-ring/60"
+          className="rounded-xs transition-colors duration-300 outline-none group-hover:text-primary after:absolute after:inset-0 after:rounded-lg focus-visible:text-primary focus-visible:after:ring-3 focus-visible:after:ring-ring/60 focus-visible:after:ring-inset"
         >
           {post.meta.title}
         </Link>
@@ -40,7 +41,7 @@ const PostCard = ({
       </p>
       <ArrowRight
         aria-hidden="true"
-        className="mt-6 size-5 text-muted-foreground transition-[color,transform] duration-300 ease-standard group-focus-within:text-foreground group-hover:text-foreground motion-safe:group-hover:translate-x-1"
+        className="mt-6 size-5 text-muted-foreground transition-[color,translate] duration-300 ease-standard group-focus-within:text-primary group-hover:text-primary motion-safe:group-focus-within:translate-x-1 motion-safe:group-hover:translate-x-1 motion-reduce:transition-none"
       />
     </div>
   </article>
