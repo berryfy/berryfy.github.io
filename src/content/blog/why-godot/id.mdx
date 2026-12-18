@@ -1,0 +1,94 @@
+export const meta = {
+  title: "Kenapa Godot: alasan developer solo memilihnya dibanding Unity dan Flutter",
+  description:
+    "Developer solo yang sedang membuat tujuh game mobile dengan Godot membandingkannya dengan Unity dan Flutter, lalu berbagi kelebihan dan kekurangan yang terasa setelah benar-benar memakainya.",
+};
+
+Kami membuat aplikasi dan game mobile sendirian. Aplikasi kami buat dengan Flutter, game dengan Godot, dan saat ini ada tujuh game yang sedang kami kembangkan dengan Godot. Karena sering ditanya "kenapa tidak pakai Unity?", kami rangkum jawabannya di sini.
+
+Supaya jelas dari awal, **ini bukan tulisan "Godot yang terbaik".** Engine yang cocok bergantung pada game yang dibuat dan orang yang membuatnya. Di sini kami tulis kenapa Godot cocok dengan kondisi kami, dan di mana kekurangannya setelah kami pakai sendiri.
+
+## Kesimpulannya dulu
+
+> Mau membuat beberapa game mobile 2D kecil sendirian? Pilih Godot. Targetnya game 3D besar atau rilis di konsol? Pilih Unity. Yang dibuat aplikasi, bukan game? Pilih Flutter.
+
+<mark>Memilih engine bukan soal mana yang paling bagus, melainkan mana yang paling sedikit menghalangi game yang ingin kita buat.</mark>
+
+## Perbandingan tiga alat
+
+| | Godot | Unity | Flutter |
+|---|---|---|---|
+| Dibuat untuk | Game | Game | UI aplikasi |
+| Biaya | Gratis, lisensi MIT | Personal gratis sampai pendapatan USD 200.000 per tahun | Gratis, open source |
+| Bahasa utama | GDScript (bisa juga C#) | C# | Dart |
+| Kelebihan | 2D ringan, cepat dicoba ulang | 3D, konsol, ekosistem besar | Aplikasi dengan banyak layar |
+| Kelemahan | Plugin dan tutorial lebih sedikit, konsol | Berat, risiko perubahan kebijakan | Fitur game butuh engine terpisah seperti Flame |
+
+Biaya di atas berlaku per Desember 2026. Unity membatalkan Runtime Fee yang kontroversial pada September 2024, dan sejak Unity 6 menaikkan batas gratis paket Personal menjadi USD 200.000 untuk pendapatan dan pendanaan.
+
+## Kenapa kami memilih Godot
+
+### Tidak perlu khawatir soal lisensi
+
+Godot memakai lisensi MIT. Menurut halaman resminya, Godot bebas dipakai "untuk tujuan apa pun", dan lisensi engine tidak berlaku untuk game yang kita buat dengannya. Tidak ada royalti atau paket berbayar, berapa pun pendapatan kita. Kewajibannya kurang lebih hanya mencantumkan pemberitahuan hak cipta engine, misalnya di kredit.
+
+Bagi developer solo, ini lebih penting daripada kedengarannya. Waktu Unity mengumumkan biaya per instalasi pada 2023, banyak developer bimbang apakah harus ganti engine di tengah proyek. Mega Crit, studio di balik _Slay the Spire 2_, benar-benar memindahkan game yang sudah dikembangkan lebih dari dua tahun ke Godot. Unity akhirnya membatalkan biaya itu, tetapi <mark>bisa menghapus risiko perubahan kebijakan sama sekali</mark> adalah alasan terbesar kami.
+
+### Ringan dan cepat dicoba
+
+Editornya kecil untuk diunduh dan cepat dibuka. Jarak antara mengubah satu scene dan langsung menjalankannya pendek, jadi bagian yang baru terasa saat dimainkan, seperti game feel, mudah disetel berkali-kali. Cara menyetel game feel sudah kami bahas di [Kenapa menekan tombol bisa terasa memuaskan](/id/blog/game-feel/).
+
+### Node dan scene cocok untuk game kecil
+
+Di Godot, semuanya adalah **node**, dan kumpulan node disebut **scene**. Satu botol ramuan, satu tombol, atau satu layar bisa menjadi scene sendiri, lalu game disusun dengan memasukkan scene ke dalam scene lain. Game puzzle kecil mudah dipecah menjadi bagian-bagian seperti ini, jadi strukturnya cepat terbentuk.
+
+### File teks biasa, mudah dikelola
+
+Scene (`.tscn`) dan file pengaturan berupa teks yang bisa dibaca manusia. Perubahan mudah dibandingkan di Git, dan kode yang dipakai bersama oleh banyak game bisa dikumpulkan dalam satu folder add-on. Komponen UI, penyimpanan, dan integrasi iklan kami jadikan add-on bersama yang dipakai ketujuh game.
+
+## Kekurangan yang kami rasakan
+
+| Kekurangan | Yang kami alami | Cara kami mengatasinya |
+|---|---|---|
+| Plugin dan materi lebih sedikit | Iklan dan pembelian dalam aplikasi bukan fitur bawaan, jadi bergantung pada plugin komunitas | Memilih plugin yang teruji dan menguji sendiri logika pemberian hadiah |
+| Jawaban di internet lebih sedikit | Pertanyaan yang di Unity cepat terjawab sering hanya menemukan tulisan era Godot 3 | Membaca dokumentasi resmi dulu dan selalu mengecek versinya |
+| C# masih terbatas | Proyek C# tidak bisa diekspor ke web, dan dukungan Android dan iOS masih eksperimental | Kami menyeragamkan semuanya dengan GDScript |
+| Rilis di konsol merepotkan | Tidak ada dukungan konsol resmi, jadi harus lewat perusahaan luar | Kami fokus di mobile |
+
+Soal konsol, keadaannya mulai berubah. Pada 4 Desember 2026, Godot Foundation mengumumkan bahwa W4 Games menyumbangkan teknologi porting konsolnya. Rencananya, pada 2027 alat porting akan diberikan gratis kepada developer yang sudah mendapat izin dari produsen konsol. Namun prosesnya masih dalam masa transisi, jadi kalau targetmu rilis di konsol sekarang juga, cek jadwalnya dengan teliti.
+
+<mark>Sebagian besar kekurangan ini berasal dari ekosistem yang lebih kecil.</mark> Bukan karena engine-nya tidak mampu, melainkan karena sering tidak ada barang jadi buatan orang lain yang bisa langsung dipakai.
+
+## Kapan alat lain lebih cocok
+
+- **Unity lebih cocok jika:**
+  - Game-mu banyak memakai 3D, atau sejak awal menargetkan konsol
+  - Kamu perlu cepat selesai dengan banyak aset siap pakai dari Asset Store
+  - Anggota tim sudah terbiasa dengan Unity
+- **Flutter lebih cocok jika:**
+  - Yang dibuat bukan game, melainkan aplikasi dengan banyak formulir dan daftar
+  - Semua aplikasi yang kami buat memakai Flutter.
+  - Game sederhana bisa dibuat dengan engine Flame, tetapi makin banyak fitur game yang dibutuhkan, makin terasa untungnya memakai game engine.
+
+## Di game kami
+
+Ketujuh game kami dibuat dengan Godot 4.7 dan GDScript. Lima di antaranya memakai renderer Compatibility yang lebih ringan supaya bisa berjalan di perangkat lama. Dari game puzzle seperti [Otter Logic](/id/games/otter-logic/) sampai game strategi seperti [Get Well Soon, Zombies!](/id/games/zombie-care/), genrenya berbeda, tetapi semuanya dibangun di atas add-on bersama yang sama.
+
+Setelah memakai satu engine untuk semuanya, ada satu keuntungan lagi. <mark>Komponen yang kami perbaiki di satu game langsung bisa dipakai di game lain.</mark> Bagi kami yang membuat banyak game sendirian, ini lebih penting daripada fitur engine mana pun.
+
+## Daftar periksa sebelum memilih engine
+
+- **Tulis game yang ingin dibuat dalam satu kalimat.** 2D atau 3D, mobile atau konsol, biasanya sudah menentukan jawabannya.
+- **Cek model bisnis dulu.** Kalau akan memakai iklan atau pembelian dalam aplikasi, pastikan ada plugin untuk engine itu.
+- **Baca lisensi dan biayanya.** Pikirkan juga apa yang terjadi kalau ketentuannya berubah, bukan hanya kondisi sekarang.
+- **Buat satu prototipe kecil.** Satu tombol dan satu perpindahan layar sudah cukup untuk tahu cocok atau tidak di tangan.
+- **Pertimbangkan apakah kamu sendirian atau dalam tim.** Kalau sendirian, pilih yang ringan dan mudah dipelajari. Kalau tim, pilih yang sudah dikuasai semua orang.
+
+## Referensi
+
+- Godot Engine, [License](https://godotengine.org/license/)
+- Godot Engine, [Godot Foundation receives donation of console porting technology from W4 Games](https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games), 2026.
+- Godot Engine, [Platform state in C# for Godot 4.2](https://godotengine.org/article/platform-state-in-csharp-for-godot-4-2/), 2023.
+- Unity, [A message to our community: Unity is canceling the Runtime Fee](https://unity.com/blog/unity-is-canceling-the-runtime-fee), 2024.
+- PC Gamer, [Slay the Spire 2 ditched Unity for open-source engine Godot after over 2 years of development](https://www.pcgamer.com/games/card-games/slay-the-spire-2-ditched-unity-for-open-source-engine-godot-after-2-years-of-development/), 2024.
+- Flame, [Flame engine](https://flame-engine.org/)

@@ -109,7 +109,9 @@ export const seriesPosts = (post: BlogPost): BlogPost[] =>
     : [];
 
 export const seriesTotal = (post: BlogPost) =>
-  blogPosts.filter((item) => item.series?.id === post.series?.id).length;
+  (blogPosts as readonly BlogPost[]).filter(
+    (item) => item.series?.id === post.series?.id,
+  ).length;
 
 // 이전·다음 글. 시리즈 글은 시리즈 순서, 나머지는 발행 순서를 따른다.
 export const adjacentPosts = (post: BlogPost) => {

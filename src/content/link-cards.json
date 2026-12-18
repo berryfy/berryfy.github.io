@@ -86,6 +86,13 @@
     },
     "fetchedAt": "2026-12-18"
   },
+  "https://flame-engine.org/": {
+    "title": "Flame Engine",
+    "description": "Flame is a game engine built on top of Flutter. It runs on mobile, desktop, and web.",
+    "siteName": "flame-engine.org",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
   "https://gameaccessibilityguidelines.com/celeste-assist-mode": {
     "title": "Celeste assist mode – Game Accessibility Guidelines",
     "description": "How Celeste's Assist Mode lets players adjust game speed, invincibility and more.",
@@ -135,6 +142,39 @@
       "src": "/images/blog/link-cards/9b89efe96b77.webp",
       "width": 720,
       "height": 360
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games": {
+    "title": "Godot Foundation receives donation of console porting technology from W4 Games – Godot Engine",
+    "description": "This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers.",
+    "siteName": "Godot Engine",
+    "image": {
+      "src": "/images/blog/link-cards/82f0082f1498.webp",
+      "width": 720,
+      "height": 405
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://godotengine.org/article/platform-state-in-csharp-for-godot-4-2/": {
+    "title": "Current state of C# platform support in Godot 4.2 – Godot Engine",
+    "description": "How the transition to a unified .NET has impacted platform support, and re-adding the ability to port to mobile.",
+    "siteName": "Godot Engine",
+    "image": {
+      "src": "/images/blog/link-cards/20fffaafb4e9.webp",
+      "width": 720,
+      "height": 405
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://godotengine.org/license/": {
+    "title": "License – Godot Engine",
+    "description": "Godot Engine is free and open source software released under the permissive MIT license.",
+    "siteName": "Godot Engine",
+    "image": {
+      "src": "/images/blog/link-cards/5f7c3669d270.webp",
+      "width": 720,
+      "height": 378
     },
     "fetchedAt": "2026-12-18"
   },
@@ -257,6 +297,17 @@
     "description": "Avoid sending PII to Google when collecting Analytics data.To protect user privacy, Google policies mandate that no data be passed to Google that Google could use or recognize as personally identifiab",
     "siteName": "support.google.com",
     "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://unity.com/blog/unity-is-canceling-the-runtime-fee": {
+    "title": "Unity is Canceling the Runtime Fee",
+    "description": "After deep consultation with our community, customers, and partners, we’ve made the decision to cancel the Runtime Fee, effective immediately.",
+    "siteName": "Unity",
+    "image": {
+      "src": "/images/blog/link-cards/7105a510365d.webp",
+      "width": 720,
+      "height": 378
+    },
     "fetchedAt": "2026-12-18"
   },
   "https://users.cs.northwestern.edu/~hunicke/MDA.pdf": {
@@ -393,6 +444,17 @@
       "src": "/images/blog/link-cards/a67853ee5f52.webp",
       "width": 720,
       "height": 917
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.pcgamer.com/games/card-games/slay-the-spire-2-ditched-unity-for-open-source-engine-godot-after-2-years-of-development/": {
+    "title": "Slay the Spire 2 ditched Unity for open-source engine Godot after over 2 years of development",
+    "description": "Mega Crit switched to the free engine after the install fee debacle that led to the resignation of Unity's CEO.",
+    "siteName": "PC Gamer",
+    "image": {
+      "src": "/images/blog/link-cards/34e7258388b2.webp",
+      "width": 720,
+      "height": 405
     },
     "fetchedAt": "2026-12-18"
   },

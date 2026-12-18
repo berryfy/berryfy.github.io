@@ -128,4 +128,10 @@ export const blogPosts = [
       height: 630,
     },
   },
+  {
+    slug: "why-godot",
+    category: "dev-notes",
+    publishedAt: "2026-12-17T21:34:00+09:00",
+    tags: ["Godot", "Unity", "Flutter", "Game engine", "Solo dev"],
+  },
 ] as const satisfies readonly BlogPost[];

@@ -1,0 +1,94 @@
+export const meta = {
+  title: "為什麼選 Godot：獨立開發者捨棄 Unity 和 Flutter 的理由",
+  description:
+    "一位用 Godot 開發七款手機遊戲的獨立開發者，比較 Unity 與 Flutter，分享選擇 Godot 的理由，以及實際使用後的優點與不足。",
+};
+
+我們一個人開發手機 App 和遊戲。App 用 Flutter 做，遊戲用 Godot 做，目前光是用 Godot 開發中的遊戲就有七款。常有人問「為什麼不用 Unity？」，所以我們把答案整理在這裡。
+
+先說清楚，**這不是一篇「Godot 最棒」的文章。** 該用哪個引擎，取決於要做什麼遊戲、由誰來做。這裡寫的是在我們的條件下 Godot 為什麼合適，以及實際用過後覺得不足的地方。
+
+## 先說結論
+
+> 一個人要做好幾款小型 2D 手機遊戲，選 Godot；目標是大型 3D 遊戲或上主機，選 Unity；要做的是 App 而不是遊戲，選 Flutter。
+
+<mark>選引擎不是在問「哪個最好」，而是在問「哪個最不會妨礙我要做的遊戲」。</mark>
+
+## 三種工具一次比較
+
+| | Godot | Unity | Flutter |
+|---|---|---|---|
+| 原本用途 | 遊戲引擎 | 遊戲引擎 | App 介面框架 |
+| 費用 | 免費，MIT 授權 | Personal 方案年收入 20 萬美元以內免費 | 免費，開源 |
+| 主要語言 | GDScript（也能用 C#） | C# | Dart |
+| 擅長 | 輕量 2D、快速反覆測試 | 3D、主機、龐大的生態系 | 畫面很多的 App |
+| 弱點 | 外掛和資料較少、主機 | 較笨重、授權政策可能改變 | 遊戲功能需要 Flame 等另外的引擎 |
+
+費用以 2026 年 12 月為準。Unity 在 2024 年 9 月撤回了引發爭議的「Runtime Fee」，並從 Unity 6 起把 Personal 方案的免費門檻提高到收入和募資合計 20 萬美元。
+
+## 為什麼選 Godot
+
+### 不用擔心授權
+
+Godot 採用 MIT 授權。借用官方的說法，可以「為任何目的自由使用」，用它做出的遊戲也不受引擎授權約束。不管賺多少，都沒有權利金或付費方案。要做的大概只有在製作名單等地方放上引擎的版權聲明。
+
+對獨立開發者來說，這比想像中重要。2023 年 Unity 宣布要依安裝次數收費時，很多開發者都在煩惱要不要中途換引擎。開發《殺戮尖塔 2》的 Mega Crit 就真的把開發了兩年多的遊戲移到 Godot。Unity 最後撤回了這項收費，但<mark>能把政策改變的風險整個拿掉</mark>，才是我們最大的理由。
+
+### 輕巧，馬上就能試
+
+編輯器下載檔很小，打開也很快。改完一個場景就能立刻執行，這段過程很短，所以像手感這種「要玩過才知道」的地方，很方便反覆調整。調整手感的方法我們在[為什麼按個按鈕也這麼爽？](/zh-tw/blog/game-feel/)談過。
+
+### 節點和場景很適合小遊戲
+
+在 Godot 裡，所有東西都是**節點**，一組節點就是一個**場景**。一個藥水瓶、一個按鈕、一整個畫面都可以各自是場景，再把場景放進場景裡，一層層組成遊戲。小型解謎遊戲很容易這樣拆成零件，架構很快就能定下來。
+
+### 純文字檔，管理方便
+
+場景（`.tscn`）和設定檔都是人看得懂的文字。用 Git 比較改了什麼很容易，多款遊戲共用的程式碼也能整理成一個外掛資料夾來共用。我們把 UI 元件、存檔和廣告串接做成共用外掛，七款遊戲一起使用。
+
+## 用過後覺得不足的地方
+
+| 不足之處 | 實際遇到的情況 | 我們的做法 |
+|---|---|---|
+| 外掛和資料較少 | 廣告和內購不是內建功能，得靠社群做的外掛 | 選有實績的外掛，獎勵發放的邏輯自己測試 |
+| 搜得到的答案少 | 換成 Unity 馬上找得到的問題，常常只搜到 Godot 3 時代的文章 | 先看官方文件，一定確認版本 |
+| C# 還有限制 | C# 專案不能匯出到網頁，Android 和 iOS 支援還在實驗階段 | 統一使用 GDScript |
+| 上主機很麻煩 | 沒有官方主機支援，得透過外部公司 | 專心做手機平台 |
+
+主機這部分正在改變。2026 年 12 月 4 日，Godot 基金會宣布獲得 W4 Games 捐贈的主機移植技術，預計在 2027 年內，免費提供移植工具給取得主機廠商授權的開發者。不過目前還在過渡階段，如果現在就想上主機，請仔細確認時程。
+
+<mark>大部分的缺點都來自「生態系較小」。</mark> 與其說引擎做不到，不如說很多時候找不到別人已經做好的東西可以直接用。
+
+## 這些情況換別的工具比較好
+
+- **適合 Unity 的情況：**
+  - 3D 比重高，或一開始就打算上主機的遊戲
+  - 需要大量使用 Asset Store 的現成素材、快速做出來的時候
+  - 團隊成員本來就熟悉 Unity
+- **適合 Flutter 的情況：**
+  - 要做的不是遊戲，而是輸入畫面和清單很多的 App
+  - 我們做的 App 全都是用 Flutter。
+  - 簡單的遊戲也能用 Flame 引擎做，但遊戲功能越多，用遊戲引擎越輕鬆。
+
+## 在我們的遊戲裡
+
+七款遊戲全都用 Godot 4.7 和 GDScript 開發，其中五款考量到舊機型，使用較輕量的「Compatibility」算繪器。從 [Otter Logic](/zh-tw/games/otter-logic/) 這類解謎遊戲，到 [Get Well Soon, Zombies!](/zh-tw/games/zombie-care/) 這類策略遊戲，類型雖然不同，都建立在同一套共用外掛上。
+
+把引擎統一之後，還多了一個好處：<mark>在一款遊戲裡修好的零件，可以直接搬到其他遊戲。</mark> 對一個人做好幾款遊戲的我們來說，這比任何單一引擎功能都重要。
+
+## 選引擎前的檢查清單
+
+- **用一句話寫出你要做的遊戲。** 是 2D 還是 3D、手機還是主機，答案大致就決定了。
+- **先確認營利模式。** 如果要放廣告或內購，先確認那個引擎有沒有可用的外掛。
+- **讀一讀授權和費用。** 不只看現在的條件，也想想條件改變時會怎樣。
+- **先做一個小原型。** 只做一個按鈕、一次畫面切換，就能知道順不順手。
+- **想想是一個人還是團隊。** 一個人的話選好學又輕巧的，團隊的話選大家都熟的。
+
+## 參考資料
+
+- Godot Engine, [License](https://godotengine.org/license/)
+- Godot Engine, [Godot Foundation receives donation of console porting technology from W4 Games](https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games), 2026.
+- Godot Engine, [Platform state in C# for Godot 4.2](https://godotengine.org/article/platform-state-in-csharp-for-godot-4-2/), 2023.
+- Unity, [A message to our community: Unity is canceling the Runtime Fee](https://unity.com/blog/unity-is-canceling-the-runtime-fee), 2024.
+- PC Gamer, [Slay the Spire 2 ditched Unity for open-source engine Godot after over 2 years of development](https://www.pcgamer.com/games/card-games/slay-the-spire-2-ditched-unity-for-open-source-engine-godot-after-2-years-of-development/), 2024.
+- Flame, [Flame engine](https://flame-engine.org/)
