@@ -1,4 +1,5 @@
-// 블로그 글의 <LinkCard url="..."> 링크마다 OG 정보(제목·설명·사이트 이름·이미지)를 한 번 읽어 저장한다.
+// 블로그 글의 외부 링크(본문 [글자](https://...)와 <LinkCard url="...">)마다 OG 정보(제목·설명·사이트 이름·이미지)를 한 번 읽어 저장한다.
+// 본문 링크의 미리보기 카드와 <LinkCard>가 이 정보를 쓴다. 읽지 못한 링크는 주소에서 만든 간단한 정보로 남기고 다음 실행 때 다시 시도한다.
 // 결과는 src/content/link-cards.json, 이미지는 public/images/blog/link-cards/에 WebP로 둔다.
 // 빌드는 저장된 결과만 읽으므로 외부 사이트가 막혀도 배포가 실패하지 않는다.
 //
@@ -32,9 +33,15 @@ const urls = new Set();
 for (const file of readdirSync(contentDir, { recursive: true })) {
   if (!String(file).endsWith(".mdx")) continue;
   const source = readFileSync(join(contentDir, String(file)), "utf8");
+  // 우리 사이트 주소는 글·게임 정보를 바로 쓰므로 외부 주소만 모은다.
   for (const match of source.matchAll(/<LinkCard\b[^>]*?\burl="([^"]+)"/g)) {
-    // 우리 블로그 글 주소는 글 정보를 바로 쓰므로 외부 주소만 모은다.
     if (/^https?:\/\//.test(match[1])) urls.add(match[1]);
+  }
+  // 주소 안의 괄호 한 겹(예: Flow_(video_game))까지 읽는다.
+  for (const match of source.matchAll(
+    /\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/g,
+  )) {
+    urls.add(match[1]);
   }
 }
 
@@ -134,6 +141,9 @@ const fetchCard = async (url) => {
     signal: AbortSignal.timeout(20000),
   });
   if (!response.ok) throw new Error(`page ${response.status}`);
+  if (!(response.headers.get("content-type") ?? "").includes("html")) {
+    throw new Error(`not html: ${response.headers.get("content-type")}`);
+  }
   const html = await response.text();
   const meta = metaTags(html);
   const pageTitle = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1];
@@ -166,14 +176,34 @@ const fetchCard = async (url) => {
   return card;
 };
 
+// 페이지를 읽지 못했을 때 주소만으로 만드는 정보. 파일이면 파일 이름, 아니면 도메인을 제목으로 쓴다.
+const fallbackCard = (url) => {
+  const { hostname, pathname } = new URL(url);
+  const site = hostname.replace(/^www\./, "");
+  const last = decodeURIComponent(
+    pathname.split("/").filter(Boolean).pop() ?? "",
+  );
+  return {
+    title: /\.[a-z0-9]{2,4}$/i.test(last) ? last : site,
+    description: "",
+    siteName: site,
+    image: null,
+    fetchedAt: new Date().toISOString().slice(0, 10),
+    failed: true,
+  };
+};
+
 for (const url of urls) {
-  if (data[url] && !refresh) continue;
+  // manual: true인 항목은 손으로 채운 정보라 다시 가져오지 않는다(봇 차단·PDF 등).
+  if (data[url]?.manual) continue;
+  if (data[url] && !data[url].failed && !refresh) continue;
   process.stdout.write(`${url}\n`);
   try {
     data[url] = await fetchCard(url);
     console.log(`  ${data[url].title}${data[url].image ? " (image)" : ""}`);
   } catch (error) {
     console.warn(`  failed: ${error.message} (card shows the address only)`);
+    data[url] = fallbackCard(url);
   }
 }
 

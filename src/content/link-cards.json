@@ -1,10 +1,168 @@
 {
+  "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/": {
+    "title": "MDA: A Formal Approach to Game Design and Game Research - AAAI",
+    "description": "",
+    "siteName": "AAAI",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://archive.org/details/flowpsychologyof2008csik": {
+    "title": "Flow : the psychology of optimal experience : Csikszentmihalyi, Mihaly, author : Free Download, Borrow, and Streaming : Internet Archive",
+    "description": "Mihaly Csikszentmihalyi, Harper Perennial, 2008",
+    "siteName": "Internet Archive",
+    "image": {
+      "src": "/images/blog/link-cards/5ffcdbe6b2a6.webp",
+      "width": 720,
+      "height": 495
+    },
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://bingschool.stanford.edu/news/mark-lepper-intrinsic-motivation-extrinsic-motivation-and-process-learning": {
+    "title": "Mark Lepper: Intrinsic Motivation, Extrinsic Motivation and the Process of Learning | Bing Nursery School",
+    "description": "By Christine VanDeVelde Luskin, writer and former Bing parent Some years ago, after a lecture, Professor Mark Lepper was approached by a couple who told him about a system of rewards they had set up for their son, which had produced much improved behavior at the dinner table. “He sits up straight and eats his peas and the Brussels sprouts and he is really very well behaved,” they reported. Until, that is, the first time the family dined at a nice restaurant.",
+    "siteName": "bingschool.stanford.edu",
+    "image": {
+      "src": "/images/blog/link-cards/508438b89a30.webp",
+      "width": 720,
+      "height": 377
+    },
+    "fetchedAt": "2026-12-18"
+  },
   "https://create.roblox.com/docs/production/game-design/core-loops": {
     "title": "Core loops | Documentation - Roblox Creator Hub",
     "description": "Core Loops",
     "siteName": "create.roblox.com",
     "image": {
       "src": "/images/blog/link-cards/a2604ceed1fe.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://doi.org/10.1007/s11031-006-9051-8": {
+    "title": "The Motivational Pull of Video Games: A Self-Determination Theory Approach",
+    "description": "Richard M. Ryan, C. Scott Rigby, Andrew Przybylski, Motivation and Emotion 30(4), 2006",
+    "siteName": "Springer",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://doi.org/10.1089/cpb.2006.9.772": {
+    "title": "Motivations for Play in Online Games",
+    "description": "Nick Yee, CyberPsychology & Behavior 9(6), 2006",
+    "siteName": "Mary Ann Liebert",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://doi.org/10.1145/1232743.1232769": {
+    "title": "Flow in Games (and Everything Else)",
+    "description": "Jenova Chen, Communications of the ACM 50(4), 2007",
+    "siteName": "ACM Digital Library",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://en.wikipedia.org/wiki/Flow_(video_game)": {
+    "title": "Flow (video game) - Wikipedia",
+    "description": "",
+    "siteName": "en.wikipedia.org",
+    "image": {
+      "src": "/images/blog/link-cards/11b25161fc1d.webp",
+      "width": 720,
+      "height": 400
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://en.wikipedia.org/wiki/World_1-1": {
+    "title": "World 1-1 - Wikipedia",
+    "description": "",
+    "siteName": "en.wikipedia.org",
+    "image": {
+      "src": "/images/blog/link-cards/2a2e41c2edcd.webp",
+      "width": 720,
+      "height": 675
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://gameaccessibilityguidelines.com/celeste-assist-mode": {
+    "title": "Celeste assist mode – Game Accessibility Guidelines",
+    "description": "How Celeste's Assist Mode lets players adjust game speed, invincibility and more.",
+    "siteName": "gameaccessibilityguidelines.com",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://gdcvault.com/play/1015756/Interesting": {
+    "title": "Interesting Decisions",
+    "description": "Long, long ago at a GDC far, far away, I introduced the idea that a useful way of looking at gameplay is as",
+    "siteName": "gdcvault.com",
+    "image": {
+      "src": "/images/blog/link-cards/d56618865076.webp",
+      "width": 720,
+      "height": 519
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://gdcvault.com/play/1016487/Juice-It-or-Lose": {
+    "title": "Juice It or Lose It",
+    "description": "Martin and Petri will demonstrate the neat little tricks you can apply to any game to make it more satisfying to play. To do this they will be cranking a boring old game up to eleven, live on stage. There will be particles, children cheering, and...",
+    "siteName": "gdcvault.com",
+    "image": {
+      "src": "/images/blog/link-cards/ad2696d82d2c.webp",
+      "width": 720,
+      "height": 519
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://gdcvault.com/play/1022951/": {
+    "title": "The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement",
+    "description": "Engaging your audience within the first minutes of play is a delicate endeavor, and has become a critical aspect of development in the era of free-to-play games. If the developers fail to captivate their audience's attention quickly, there won't...",
+    "siteName": "gdcvault.com",
+    "image": {
+      "src": "/images/blog/link-cards/d11de39ae803.webp",
+      "width": 720,
+      "height": 519
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://github.com/grapefrukt/juicy-breakout": {
+    "title": "GitHub - grapefrukt/juicy-breakout",
+    "description": "Contribute to grapefrukt/juicy-breakout development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": {
+      "src": "/images/blog/link-cards/9b89efe96b77.webp",
+      "width": 720,
+      "height": 360
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://gup.ub.gu.se/file/101018": {
+    "title": "Dark Patterns in the Design of Games (PDF)",
+    "description": "José P. Zagal, Staffan Björk, Chris Lewis, Foundations of Digital Games 2013",
+    "siteName": "University of Gothenburg",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://iwataasks.nintendo.com/interviews/wii/nsmb/0/3/": {
+    "title": "Iwata Asks - New Super Mario Bros: Volume 1 - Page 4",
+    "description": "Read the in-depth interview conducted by former Nintendo Global President Satoru Iwata.",
+    "siteName": "iwataasks.nintendo.com",
+    "image": {
+      "src": "/images/blog/link-cards/8cb6790ca4f8.webp",
+      "width": 720,
+      "height": 720
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117": {
+    "title": "XBOX Accessibility Guideline 117 - Microsoft Game Dev",
+    "description": "XBOX Accessibility Guideline 117.",
+    "siteName": "learn.microsoft.com",
+    "image": {
+      "src": "/images/blog/link-cards/b7aa9c3cf041.webp",
       "width": 720,
       "height": 378
     },
@@ -18,6 +176,278 @@
       "src": "/images/blog/link-cards/f6be2741abb0.webp",
       "width": 720,
       "height": 871
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://machinations.io/": {
+    "title": "Machinations - The AI Economic Harness",
+    "description": "Machinations gives AI a transparent, causal and precise sandbox, so you can change live economies without breaking them.",
+    "siteName": "Machinations",
+    "image": {
+      "src": "/images/blog/link-cards/741a97711787.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://mitpress.mit.edu/9780262240451/rules-of-play/": {
+    "title": "Rules of Play: Game Design Fundamentals",
+    "description": "Katie Salen, Eric Zimmerman, 2003",
+    "siteName": "MIT Press",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://mud.co.uk/richard/hcds.htm": {
+    "title": "Richard A. Bartle: Players Who Suit MUDs",
+    "description": "",
+    "siteName": "mud.co.uk",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://nickyee.com/facets/bartle.html": {
+    "title": "Facets: 5 Motivation Factors for Why People Play MMORPG's",
+    "description": "",
+    "siteName": "nickyee.com",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning": {
+    "title": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+    "description": "The most effective way to teach a person or animal a new behavior is with positive reinforcement. In positive reinforcement, a desirable stimulus is add...",
+    "siteName": "openstax.org",
+    "image": {
+      "src": "/images/blog/link-cards/80fabec2d97a.webp",
+      "width": 720,
+      "height": 294
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/10589297/": {
+    "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+    "description": "Edward L. Deci, Richard Koestner, Richard M. Ryan, Psychological Bulletin 125(6), 1999",
+    "siteName": "PubMed",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://selfdeterminationtheory.org/the-theory/": {
+    "title": "The Theory – selfdeterminationtheory.org",
+    "description": "",
+    "siteName": "selfdeterminationtheory.org",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://stardewvalleywiki.com/Shipping": {
+    "title": "Shipping",
+    "description": "Shipping allows the player to sell items by placing them into a Shipping Bin or Mini-Shipping Bin. Gold is received after going to sleep for the night.",
+    "siteName": "Stardew Valley Wiki",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://support.google.com/analytics/answer/11004084": {
+    "title": "[GA4] Retention overview report - Computer - Analytics Help",
+    "description": "The Retention overview report is a pre-made overview report that summarizes how well your website or app retains users, including the average amount of time users spend engaged on your site or app aft",
+    "siteName": "support.google.com",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://support.google.com/analytics/answer/6366371": {
+    "title": "Best practices to avoid sending Personally Identifiable Information (PII) - Analytics Help",
+    "description": "Avoid sending PII to Google when collecting Analytics data.To protect user privacy, Google policies mandate that no data be passed to Google that Google could use or recognize as personally identifiab",
+    "siteName": "support.google.com",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://users.cs.northwestern.edu/~hunicke/MDA.pdf": {
+    "title": "MDA: A Formal Approach to Game Design and Game Research (PDF)",
+    "description": "Robin Hunicke, Marc LeBlanc, Robert Zubek, 2004",
+    "siteName": "Northwestern University",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf": {
+    "title": "Schedules of Reinforcement (PDF)",
+    "description": "Charles B. Ferster, B. F. Skinner, 1957",
+    "siteName": "B. F. Skinner Foundation",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://www.engadget.com/2015-06-03-resident-evil-4-difficulty.html": {
+    "title": "'Resident Evil 4' secretly adjusted its difficulty for you - Engadget",
+    "description": "Resident Evil 4 is one of the most beloved entries in the survival horror franchise, and the last game before the series moved towards a more bombastic, action-focused style. There are many reasons to love this Leon Kennedy adventure, but one that often goes unrecognised is its dynamic approach to difficulty. As Pocket Gamer's Mark Brown explains, Resident Evil 4 would subtly tweak your experience depending on how well you were playing. Enemies would deliver greater damage, for instance, and appear more aggressive if you were easily charging through each area, and some players have suggested that ammo drops would automatically decrease for your preferred weapons. All of this culminated in a game that naturally balanced challenge and progression -- you never felt completely safe or in control, but neither did you feel that tricky sections were impossible. As Brown notes, to Capcom's credit they've never confirmed the feature's existence -- all we have are anecdotes and corroborating gameplay footage from the fans.",
+    "siteName": "Engadget",
+    "image": {
+      "src": "/images/blog/link-cards/082626969ced.webp",
+      "width": 720,
+      "height": 405
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level": {
+    "title": "Video: Miyamoto on how Nintendo made Mario's most iconic level",
+    "description": "Back in July, we got to meet one of our heroes and ask him to break down one of the most famous video game levels of all time.",
+    "siteName": "Eurogamer.net",
+    "image": {
+      "src": "/images/blog/link-cards/5686e0052c66.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.eveonline.com/news/view/monthly-economic-report-march-2026": {
+    "title": "Monthly Economic Report - March 2026 | EVE Online",
+    "description": "The Monthly Economic Report for March 2026 is now available!",
+    "siteName": "EVE Online",
+    "image": {
+      "src": "/images/blog/link-cards/dd37f481cd35.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/design/10-years-of-behavioral-game-design-with-bungie-s-research-boss": {
+    "title": "10 Years of Behavioral Game Design with Bungie's Research Boss",
+    "description": "Bungie's head of user research takes another look at his decade-plus old article, which has become both influential and infamous for its suggestion that games can be better when developers take the psychology of players into account.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/f116c077cb7f.webp",
+      "width": 720,
+      "height": 379
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions": {
+    "title": "GDC 2012: Sid Meier on how to see games as sets of interesting decisions",
+    "description": "Firaxis' Sid Meier talked about how crafting interesting decisions through gameplay can create a more compelling experience for players -- and how thinking of games as sets of choices helps.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/d9b13e10d86e.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1": {
+    "title": "How Miyamoto built Super Mario Bros.' legendary World 1-1",
+    "description": "In a recent interview with Eurogamer, Nintendo's Shigeru Miyamoto spoke at length about the creation of Super Mario Bros.' iconic World 1-1.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/b37eca864a02.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/design/principles-of-virtual-sensation": {
+    "title": "Principles of Virtual Sensation",
+    "description": "In today's insightful Gamasutra feature, Flashbang Studios game designer Steve Swink explores the principles of creating 'feel' in games: the art of giving players a feeling of challenge, mastery, and control.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/d4c5f82d262c.webp",
+      "width": 720,
+      "height": 380
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/game-platforms/reflections-on-difficulty-pacing-in-i-puzzledorf-i-": {
+    "title": "Reflections on difficulty pacing in Puzzledorf",
+    "description": "This article talks about the difficulty level of Puzzledorf, how it changes over time, and how I tried to use that both to engage and retain players to help them finish the game.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/acc99958e61d.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.nngroup.com/articles/progressive-disclosure/": {
+    "title": "Progressive Disclosure",
+    "description": "Progressive disclosure defers advanced or rarely used features to a secondary screen, making applications easier to learn and less error-prone.",
+    "siteName": "Nielsen Norman Group",
+    "image": {
+      "src": "/images/blog/link-cards/c8cd05d9fd1d.webp",
+      "width": 720,
+      "height": 377
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/": {
+    "title": "Thinking Aloud: The #1 Usability Tool",
+    "description": "Simple usability tests where users think out loud are cheap, robust, flexible, and easy to learn. Thinking aloud should be the first tool in your UX toolbox, even though it entails some risks and doesn't solve all problems.",
+    "siteName": "Nielsen Norman Group",
+    "image": {
+      "src": "/images/blog/link-cards/f08ba86a3ac0.webp",
+      "width": 720,
+      "height": 377
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.oii.ox.ac.uk/research/publications/virtual-economies-design-and-analysis/": {
+    "title": "Virtual Economies: Design and Analysis",
+    "description": "This book introduces the basic concepts of economics into the game developer's toolkit. It explains how the basics of economics—markets, institutions, and money—can be used to create or analyze economies based on artificially scarce virtual goods.",
+    "siteName": "Oxford Internet Institute",
+    "image": {
+      "src": "/images/blog/link-cards/a67853ee5f52.webp",
+      "width": 720,
+      "height": 917
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704": {
+    "title": "Game Mechanics: Advanced Game Design | Peachpit",
+    "description": "This is the eBook version of the printed book.Game mechanics--the rules and systems that govern the functional behavior of a game--lie at the heart of all game design. The mechanics implement the living world of the game; they generate active challenges for players to solve in the game world and they determine the effects of the players' actions on that world. Here to teach game designers and students the essentials of game mechanics are two leading authorities in game design.",
+    "siteName": "peachpit.com",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.rochester.edu/warner/lida/wp-content/uploads/2022/11/02bfe513dd59366750000000.pdf": {
+    "title": "The Motivational Pull of Video Games (PDF)",
+    "description": "Richard M. Ryan, C. Scott Rigby, Andrew Przybylski, 2006",
+    "siteName": "University of Rochester",
+    "image": null,
+    "fetchedAt": "2026-12-18",
+    "manual": true
+  },
+  "https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009": {
+    "title": "Game Design Workshop: A Playcentric Approach to Creating Innovative Games",
+    "description": "“Create the digital games you love to play.” Discover an exercise-driven, non-technical approach to game design without the need for programming or artistic experience with Game Design Workshop, Fifth Edition. Tracy Fullerton demystifies the creative process with clear and accessible guidance on the formal, dramatic, and dynamic systems of game design. Using examples of classic and popular games, illustrations of design techniques, and refined exercises to strengthen your understanding of ho",
+    "siteName": "Routledge & CRC Press",
+    "image": {
+      "src": "/images/blog/link-cards/c338599376e9.webp",
+      "width": 720,
+      "height": 872
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282": {
+    "title": "Game Feel: A Game Designer's Guide to Virtual Sensation",
+    "description": "",
+    "siteName": "Routledge & CRC Press",
+    "image": {
+      "src": "/images/blog/link-cards/f398b2cb9d2d.webp",
+      "width": 720,
+      "height": 900
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.wired.com/2007/08/ff-halo-2/": {
+    "title": "Halo 3: How Microsoft Labs Invented a New Science of Play",
+    "description": "Sitting in an office chair and frowning slightly, Randy Pagulayan peers through a one-way mirror. The scene on the other side looks like the game room in a typical suburban house: There’s a large flat-panel TV hooked up to an Xbox 360, and a 34-year-old woman is sprawled in a comfy chair, blasting away at \\[…\\]",
+    "siteName": "WIRED",
+    "image": null,
+    "fetchedAt": "2026-12-18"
+  },
+  "https://www.youtube.com/watch?v=Fy0aCDmgnxg": {
+    "title": "Juice it or lose it - a talk by Martin Jonasson & Petri Purho",
+    "description": "Try the game here: http://grapefrukt.com/f/games/juicy-breakout/ (ESC for menu)Fork us on github: https://github.com/grapefrukt/juicy-breakout\"A juicy game f...",
+    "siteName": "YouTube",
+    "image": {
+      "src": "/images/blog/link-cards/bce977199ec5.webp",
+      "width": 720,
+      "height": 405
     },
     "fetchedAt": "2026-12-18"
   }
