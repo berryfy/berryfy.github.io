@@ -1,21 +1,14 @@
 import { lulu } from "@/constants/games";
-import { notFound } from "next/navigation";
 import GameDetailPage from "@/features/game-detail/components/GameDetailPage";
 import { createGameMetadata } from "@/features/game-detail/utils/metadata";
-import { publicLocaleFromSlug, publicLocaleParams } from "@/lib/locale";
+import { publicLocaleRoute } from "@/lib/locale-route";
+
+const route = publicLocaleRoute({
+  metadata: (locale) => createGameMetadata(lulu, locale),
+  page: (locale) => <GameDetailPage game={lulu} locale={locale} />,
+});
+
 export const dynamicParams = false;
-export function generateStaticParams() {
-  return publicLocaleParams();
-}
-interface Props {
-  params: Promise<{ locale: string }>;
-}
-export async function generateMetadata({ params }: Props) {
-  const locale = publicLocaleFromSlug((await params).locale);
-  return locale ? createGameMetadata(lulu, locale) : {};
-}
-export default async function Page({ params }: Props) {
-  const locale = publicLocaleFromSlug((await params).locale);
-  if (!locale || locale === "en") notFound();
-  return <GameDetailPage game={lulu} locale={locale} />;
-}
+export const generateStaticParams = route.generateStaticParams;
+export const generateMetadata = route.generateMetadata;
+export default route.Page;

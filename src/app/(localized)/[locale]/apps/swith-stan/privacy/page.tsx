@@ -1,7 +1,4 @@
-import { notFound } from "next/navigation";
-
 import { siteFontVariables } from "@/app/fonts";
-import { siteLocales } from "@/constants/site";
 import PrivacyPolicyPage from "@/features/legal/components/privacy-policy-page";
 import {
   swithPrivacyLanguageAlternates,
@@ -9,50 +6,27 @@ import {
   swithPrivacyPolicies,
 } from "@/features/legal/constants/swith-privacy-copy";
 import { createPrivacyMetadata } from "@/features/legal/utils/metadata";
-import { isSiteLocale } from "@/lib/locale";
+import { siteLocaleRoute } from "@/lib/locale-route";
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return siteLocales.map((locale) => ({ locale }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return createPrivacyMetadata({
-    locale,
-    policies: swithPrivacyPolicies,
-    localePaths: swithPrivacyLocalePaths,
-    languageAlternates: swithPrivacyLanguageAlternates,
-  });
-}
-
-export default async function Page({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return (
+const route = siteLocaleRoute({
+  metadata: (locale) =>
+    createPrivacyMetadata({
+      locale,
+      policies: swithPrivacyPolicies,
+      localePaths: swithPrivacyLocalePaths,
+      languageAlternates: swithPrivacyLanguageAlternates,
+    }),
+  page: (locale) => (
     <PrivacyPolicyPage
       locale={locale}
       fontClassName={siteFontVariables[locale]}
       policies={swithPrivacyPolicies}
       localePaths={swithPrivacyLocalePaths}
     />
-  );
-}
+  ),
+});
+
+export const dynamicParams = false;
+export const generateStaticParams = route.generateStaticParams;
+export const generateMetadata = route.generateMetadata;
+export default route.Page;

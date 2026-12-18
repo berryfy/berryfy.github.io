@@ -1,7 +1,4 @@
-import { notFound } from "next/navigation";
-
 import { siteFontVariables } from "@/app/fonts";
-import { siteLocales } from "@/constants/site";
 import ShiftPayPrivacyPage from "@/features/legal/components/ShiftPayPrivacyPage";
 import {
   shiftPayPrivacyLanguageAlternates,
@@ -9,48 +6,25 @@ import {
   shiftPayPrivacyPolicies,
 } from "@/features/legal/constants/shift-pay-privacy-copy";
 import { createPrivacyMetadata } from "@/features/legal/utils/metadata";
-import { isSiteLocale } from "@/lib/locale";
+import { siteLocaleRoute } from "@/lib/locale-route";
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return siteLocales.map((locale) => ({ locale }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return createPrivacyMetadata({
-    locale,
-    policies: shiftPayPrivacyPolicies,
-    localePaths: shiftPayPrivacyLocalePaths,
-    languageAlternates: shiftPayPrivacyLanguageAlternates,
-  });
-}
-
-export default async function Page({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return (
+const route = siteLocaleRoute({
+  metadata: (locale) =>
+    createPrivacyMetadata({
+      locale,
+      policies: shiftPayPrivacyPolicies,
+      localePaths: shiftPayPrivacyLocalePaths,
+      languageAlternates: shiftPayPrivacyLanguageAlternates,
+    }),
+  page: (locale) => (
     <ShiftPayPrivacyPage
       locale={locale}
       fontClassName={siteFontVariables[locale]}
     />
-  );
-}
+  ),
+});
+
+export const dynamicParams = false;
+export const generateStaticParams = route.generateStaticParams;
+export const generateMetadata = route.generateMetadata;
+export default route.Page;

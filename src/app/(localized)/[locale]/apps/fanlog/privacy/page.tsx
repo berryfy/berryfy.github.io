@@ -1,7 +1,4 @@
-import { notFound } from "next/navigation";
-
 import { siteFontVariables } from "@/app/fonts";
-import { siteLocales } from "@/constants/site";
 import FanlogPrivacyPage from "@/features/legal/components/FanlogPrivacyPage";
 import {
   fanlogPrivacyLanguageAlternates,
@@ -9,48 +6,25 @@ import {
   fanlogPrivacyPolicies,
 } from "@/features/legal/constants/fanlog-privacy-copy";
 import { createPrivacyMetadata } from "@/features/legal/utils/metadata";
-import { isSiteLocale } from "@/lib/locale";
+import { siteLocaleRoute } from "@/lib/locale-route";
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return siteLocales.map((locale) => ({ locale }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return createPrivacyMetadata({
-    locale,
-    policies: fanlogPrivacyPolicies,
-    localePaths: fanlogPrivacyLocalePaths,
-    languageAlternates: fanlogPrivacyLanguageAlternates,
-  });
-}
-
-export default async function Page({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return (
+const route = siteLocaleRoute({
+  metadata: (locale) =>
+    createPrivacyMetadata({
+      locale,
+      policies: fanlogPrivacyPolicies,
+      localePaths: fanlogPrivacyLocalePaths,
+      languageAlternates: fanlogPrivacyLanguageAlternates,
+    }),
+  page: (locale) => (
     <FanlogPrivacyPage
       locale={locale}
       fontClassName={siteFontVariables[locale]}
     />
-  );
-}
+  ),
+});
+
+export const dynamicParams = false;
+export const generateStaticParams = route.generateStaticParams;
+export const generateMetadata = route.generateMetadata;
+export default route.Page;

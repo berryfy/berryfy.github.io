@@ -1,7 +1,4 @@
-import { notFound } from "next/navigation";
-
 import { siteFontVariables } from "@/app/fonts";
-import { siteLocales } from "@/constants/site";
 import LottocatPrivacyPage from "@/features/legal/components/LottocatPrivacyPage";
 import {
   lottocatPrivacyLanguageAlternates,
@@ -9,48 +6,25 @@ import {
   lottocatPrivacyPolicies,
 } from "@/features/legal/constants/lottocat-privacy-copy";
 import { createPrivacyMetadata } from "@/features/legal/utils/metadata";
-import { isSiteLocale } from "@/lib/locale";
+import { siteLocaleRoute } from "@/lib/locale-route";
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return siteLocales.map((locale) => ({ locale }));
-}
-
-export async function generateMetadata({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return createPrivacyMetadata({
-    locale,
-    policies: lottocatPrivacyPolicies,
-    localePaths: lottocatPrivacyLocalePaths,
-    languageAlternates: lottocatPrivacyLanguageAlternates,
-  });
-}
-
-export default async function Page({
-  params,
-}: {
-  params: Promise<{ locale: string }>;
-}) {
-  const { locale } = await params;
-
-  if (!isSiteLocale(locale)) {
-    notFound();
-  }
-
-  return (
+const route = siteLocaleRoute({
+  metadata: (locale) =>
+    createPrivacyMetadata({
+      locale,
+      policies: lottocatPrivacyPolicies,
+      localePaths: lottocatPrivacyLocalePaths,
+      languageAlternates: lottocatPrivacyLanguageAlternates,
+    }),
+  page: (locale) => (
     <LottocatPrivacyPage
       locale={locale}
       fontClassName={siteFontVariables[locale]}
     />
-  );
-}
+  ),
+});
+
+export const dynamicParams = false;
+export const generateStaticParams = route.generateStaticParams;
+export const generateMetadata = route.generateMetadata;
+export default route.Page;

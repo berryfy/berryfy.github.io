@@ -1,8 +1,11 @@
-import { businessInfo } from "@/constants/business";
-import PrivacyPolicyLayout from "@/features/legal/components/PrivacyPolicyLayout";
+import {
+  PrivacyContactDetails,
+  PrivacyContactLink,
+  PrivacyRemedies,
+} from "@/features/legal/components/privacy-contact";
+import PrivacySectionsPage from "@/features/legal/components/PrivacySectionsPage";
 import PrivacyDataTable from "@/features/legal/components/privacy-data-table";
 import PrivacyExternalService from "@/features/legal/components/privacy-external-service";
-import PrivacySection from "@/features/legal/components/privacy-section";
 import {
   myDemonQueenPolicySections,
   myDemonQueenPrivacyPolicies,
@@ -50,11 +53,7 @@ const MyDemonQueenPrivacyPage = ({
   const emailLabel = isExtra(locale)
     ? myDemonQueenExtraPageCopy[locale].contactEmail
     : privacyPolicyCopy[locale].contact.email;
-  const contactLink = (
-    <a href={`mailto:${businessInfo.contactEmail}`}>
-      {businessInfo.contactEmail}
-    </a>
-  );
+  const contactLink = <PrivacyContactLink />;
   const sections = [
     {
       id: "purpose",
@@ -157,37 +156,27 @@ const MyDemonQueenPrivacyPage = ({
       id: "contact",
       label: policy.contact,
       content: (
-        <dl className="grid gap-2 rounded-lg bg-card p-5 text-small sm:grid-cols-2">
-          <div>
-            <dt className="font-semibold">{labels.business}</dt>
-            <dd>{businessInfo.name}</dd>
-          </div>
-          <div>
-            <dt className="font-semibold">{emailLabel}</dt>
-            <dd>{contactLink}</dd>
-          </div>
-        </dl>
+        <PrivacyContactDetails
+          businessLabel={labels.business}
+          emailLabel={emailLabel}
+        />
       ),
     },
     {
       id: "remedies",
       label: policy.remedies,
       content: (
-        <ul>
-          <li>
-            <a href={privacyLinks.kisaPrivacy}>{policy.complaint}</a>
-          </li>
-          <li>
-            <a href={privacyLinks.privacyDispute}>{policy.dispute}</a>
-          </li>
-        </ul>
+        <PrivacyRemedies
+          complaint={policy.complaint}
+          dispute={policy.dispute}
+        />
       ),
     },
     { id: "changes", label: policy.changes, content: <p>{copy.changes}</p> },
   ];
 
   return (
-    <PrivacyPolicyLayout
+    <PrivacySectionsPage
       locale={chrome}
       contentLang={locale}
       fontClassName={fontClassName}
@@ -198,40 +187,14 @@ const MyDemonQueenPrivacyPage = ({
           ? myDemonQueenExtraPageCopy[locale].appName
           : myDemonQueenPrivacyPolicies[locale].appName
       }
-      businessName={businessInfo.name}
       effectiveDate={myDemonQueenPrivacyPolicies[chrome].effectiveDate}
       pageTitle={pageTitle}
       intro={copy.intro}
       labels={labels}
-      navigation={[
-        { id: "overview", label: policy.overview },
-        ...sections.map(({ id, label }) => ({ id, label })),
-      ]}
-    >
-      <section
-        id="overview"
-        className="scroll-mt-24 rounded-lg bg-card p-6 sm:p-8"
-      >
-        <h2 className="font-display text-title-md font-extrabold tracking-[-0.02em]">
-          1. {policy.overview}
-        </h2>
-        <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground">
-          {copy.summary.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </section>
-      {sections.map(({ id, label, content }, index) => (
-        <PrivacySection
-          key={id}
-          id={id}
-          number={String(index + 2)}
-          title={label}
-        >
-          {content}
-        </PrivacySection>
-      ))}
-    </PrivacyPolicyLayout>
+      overview={policy.overview}
+      summary={copy.summary}
+      sections={sections}
+    />
   );
 };
 
