@@ -1,4 +1,4 @@
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, FolderOpen, Hash } from "lucide-react";
 import Link from "next/link";
 
 import Badge from "@/components/atoms/Badge";
@@ -90,8 +90,9 @@ const BlogPostPage = async ({
           >
             <Link
               href={categoryPaths(post.category)[locale]}
-              className="-my-3 inline-flex min-h-11 items-center rounded-xs font-mono text-caption text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/60"
+              className="-my-3 inline-flex min-h-11 items-center gap-1.5 rounded-xs font-mono text-caption text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/60"
             >
+              <FolderOpen aria-hidden="true" className="size-3.5 shrink-0" />
               {blogCategories[post.category][locale]}
             </Link>
             <div className="mt-3">
@@ -111,7 +112,13 @@ const BlogPostPage = async ({
             <ul className="mt-6 flex flex-wrap gap-2">
               {post.tags.map((tag) => (
                 <li key={tag}>
-                  <Badge lang="en">{tag}</Badge>
+                  <Badge lang="en">
+                    <Hash
+                      aria-hidden="true"
+                      className="text-muted-foreground"
+                    />
+                    {tag}
+                  </Badge>
                 </li>
               ))}
             </ul>
