@@ -1,4 +1,5 @@
 import { zombieCopy } from "./zombie";
+import { museCopy } from "./musepiece";
 import { otterCopy } from "./otter";
 import { vtuberCopy } from "./vtuber";
 import type { FeaturedGame } from "@/constants/games";
@@ -397,6 +398,7 @@ const details = {
   "my-demon-queen": queenCopy,
   "lulus-potion-shop": gameDetailCopy,
   "vtuber-idol": vtuberCopy,
+  musepiece: museCopy,
   "otter-logic": otterCopy,
   "zombie-care": zombieCopy,
 } as const;

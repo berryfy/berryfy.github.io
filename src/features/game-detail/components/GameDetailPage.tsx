@@ -61,6 +61,7 @@ const GameDetailPage = ({
   };
   const englishScreens =
     (game.id === "lulus-potion-shop" ||
+      game.id === "musepiece" ||
       game.id === "otter-logic" ||
       game.id === "zombie-care") &&
     (locale === "zh-TW" || locale === "id");
@@ -102,7 +103,9 @@ const GameDetailPage = ({
           </p>
           <p
             lang={
-              game.id === "otter-logic" || game.id === "zombie-care"
+              game.id === "musepiece" ||
+              game.id === "otter-logic" ||
+              game.id === "zombie-care"
                 ? locale
                 : "en"
             }
@@ -161,10 +164,19 @@ const GameDetailPage = ({
               {copy.screenNote}
             </p>
           )}
-          <div className="mt-12 grid gap-12 md:grid-cols-3 md:gap-8">
+          <div
+            className={
+              game.id === "musepiece"
+                ? "mt-12 grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8"
+                : "mt-12 grid gap-12 md:grid-cols-3 md:gap-8"
+            }
+          >
             {copy.features.map((feature, index) => (
               <article key={feature.image}>
-                <GameImageMotion variant="screenshot" delay={index * 100}>
+                <GameImageMotion
+                  variant="screenshot"
+                  delay={Math.min(index, 2) * 100}
+                >
                   <Image
                     src={`/images/games/${game.prefix}-${feature.image}-${screenshotLocale}.webp`}
                     width={640}

@@ -28,6 +28,7 @@ export const localizedRoutes = {
     indexable: true,
   },
   zombieCare: { paths: publicPaths("games/zombie-care/"), indexable: true },
+  musePiece: { paths: publicPaths("games/musepiece/"), indexable: true },
   otterLogic: { paths: publicPaths("games/otter-logic/"), indexable: true },
   vtuberIdol: { paths: publicPaths("games/vtuber-idol/"), indexable: true },
   myDemonQueen: {

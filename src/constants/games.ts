@@ -1,4 +1,4 @@
-import { otterApp, zombieApp } from "./apps";
+import { museApp, otterApp, zombieApp } from "./apps";
 import type { PublicLocale } from "@/types/site";
 import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
@@ -266,13 +266,72 @@ export const zombie = {
     },
   },
 } as const;
+export const muse = {
+  id: "musepiece",
+  paths: localizedRoutes.musePiece.paths,
+  name: museApp.copy.en.name,
+  iconPath: museApp.iconPath,
+  storeUrl: museApp.storeUrl,
+  trailerId: null,
+  prefix: "muse",
+  width: 1024,
+  height: 500,
+  image: (locale: PublicLocale) =>
+    `/images/games/muse-feature-${locale === "ko" || locale === "ja" ? locale : "en"}.webp`,
+  copy: {
+    ko: {
+      category: "직소 퍼즐",
+      tagline: "어느 그림부터 맞춰 볼까요?",
+      description:
+        "머리카락 한 올, 옷깃의 작은 무늬가 다음 조각을 찾는 단서예요. 애니메이션풍 일러스트 49점 중 마음에 드는 그림을 골라 보세요.",
+      imageAlt: "손끝에 금빛이 반짝이는 주황색 머리의 소녀",
+    },
+    en: {
+      category: "Jigsaw puzzle",
+      tagline: "Which picture will you piece together first?",
+      description:
+        "A strand of hair or a pattern on a collar might give away the next piece. Pick a favorite from 49 anime illustrations and see where the details lead you.",
+      imageAlt: "An orange-haired girl with golden sparks at her fingertips",
+    },
+    ja: {
+      category: "ジグソーパズル",
+      tagline: "どの絵から始める？",
+      description:
+        "髪の流れや襟元の小さな模様が、次のピースを探す手がかりに。アニメ風のイラスト49枚から、お気に入りの一枚を見つけてください。",
+      imageAlt: "指先に金色の光がきらめくオレンジ色の髪の少女",
+    },
+    "zh-TW": {
+      category: "拼圖遊戲",
+      tagline: "想先拼哪一幅？",
+      description:
+        "髮絲的走向、衣領上的花紋，都可能是下一片拼圖的線索。從 49 幅動漫風插畫中挑一幅喜歡的開始吧！",
+      imageAlt: "指尖閃著金光的橘髮少女",
+    },
+    id: {
+      category: "Puzzle gambar",
+      tagline: "Mau mulai dari gambar yang mana?",
+      description:
+        "Sehelai rambut atau motif kecil di kerah baju bisa jadi petunjuk untuk menemukan kepingan berikutnya. Pilih favoritmu dari 49 ilustrasi bergaya anime.",
+      imageAlt: "Gadis berambut jingga dengan kilau emas di ujung jari",
+    },
+  },
+} as const;
 export const gameName = (game: FeaturedGame, locale: PublicLocale) =>
-  game.id === otter.id
-    ? otterApp.copy[locale].name
-    : game.id === zombie.id
-      ? zombieApp.copy[locale].name
-      : game.name;
-export const featuredGames = [lulu, queen, vtuber, otter, zombie] as const;
+  game.id === muse.id
+    ? museApp.copy[locale].name
+    : game.id === otter.id
+      ? otterApp.copy[locale].name
+      : game.id === zombie.id
+        ? zombieApp.copy[locale].name
+        : game.name;
+export const featuredGames = [
+  lulu,
+  queen,
+  vtuber,
+  otter,
+  zombie,
+  muse,
+] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
 export const comingSoon = {
   "zh-TW": "即將在 Google Play 上架",

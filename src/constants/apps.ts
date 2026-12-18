@@ -72,6 +72,43 @@ export const zombieApp = {
   },
 } as const satisfies PublishedApp;
 
+export const museApp = {
+  packageName: "com.berryfy.musepiece",
+  group: "game",
+  iconPath: "/images/apps/musepiece.webp",
+  storeUrl: `${googlePlayBaseUrl}com.berryfy.musepiece`,
+  copy: {
+    "zh-TW": {
+      name: "MusePiece: Anime Jigsaw",
+      category: "拼圖遊戲",
+      description: "離線也能玩動漫拼圖，把拼好的作品一張張收進藝廊。",
+    },
+    id: {
+      name: "MusePiece: Anime Jigsaw",
+      category: "Teka-teki",
+      description:
+        "Susun puzzle gambar anime tanpa koneksi internet dan kumpulkan hasilnya di galeri.",
+    },
+    en: {
+      name: "MusePiece: Anime Jigsaw",
+      category: "Puzzle",
+      description:
+        "Solve anime jigsaw puzzles offline and keep the finished pictures in your gallery.",
+    },
+    ko: {
+      name: "MusePiece 애니 직소 퍼즐",
+      category: "퍼즐",
+      description:
+        "오프라인에서도 애니메이션풍 직소 퍼즐을 즐기고, 완성한 그림을 소장품에 모아 보세요.",
+    },
+    ja: {
+      name: "MusePiece アニメジグソーパズル",
+      category: "パズル",
+      description:
+        "オフラインで遊べるアニメのジグソーパズル。完成した絵をギャラリーに集めよう。",
+    },
+  },
+} as const;
 export const otterApp = {
   packageName: "com.berryfy.otterlogic",
   group: "game",
@@ -395,43 +432,7 @@ export const publishedApps = [
       },
     },
   },
-  {
-    packageName: "com.berryfy.musepiece",
-    group: "game",
-    iconPath: "/images/apps/musepiece.webp",
-    storeUrl: `${googlePlayBaseUrl}com.berryfy.musepiece`,
-    copy: {
-      "zh-TW": {
-        name: "MusePiece: Anime Jigsaw",
-        category: "拼圖遊戲",
-        description: "離線也能玩動漫拼圖，把拼好的作品一張張收進藝廊。",
-      },
-      id: {
-        name: "MusePiece: Anime Jigsaw",
-        category: "Teka-teki",
-        description:
-          "Susun puzzle gambar anime tanpa koneksi internet dan kumpulkan hasilnya di galeri.",
-      },
-      en: {
-        name: "MusePiece: Anime Jigsaw",
-        category: "Puzzle",
-        description:
-          "Solve anime jigsaw puzzles offline and keep the finished pictures in your gallery.",
-      },
-      ko: {
-        name: "MusePiece: Anime Jigsaw",
-        category: "퍼즐",
-        description:
-          "오프라인에서도 애니메이션 직소 퍼즐을 즐기고, 완성한 그림을 갤러리에 모아 보세요.",
-      },
-      ja: {
-        name: "MusePiece: Anime Jigsaw",
-        category: "パズル",
-        description:
-          "オフラインで遊べるアニメのジグソーパズル。完成した絵をギャラリーに集めよう。",
-      },
-    },
-  },
+  museApp,
   {
     packageName: "com.berryfy.easy_dots",
     group: "tool",
