@@ -9,7 +9,7 @@ export const meta = {
 
 "Is it fun?" is the question every game developer asks, and the one that is hardest to answer. When a playtest goes badly, "it's not fun" tells you that something is wrong but not where. Is it the controls? The level layout? The rewards? Or did the game simply promise one kind of fun and deliver another?
 
-We are a small studio, and we are still learning game design ourselves. So we are starting a ten-part series, _Game design theory for game developers_, to study the ideas that come up again and again in design talks and books, and to try them on our own games. The first stop is a framework that gives "fun" a vocabulary: MDA.
+We're a small studio, and we're still learning game design ourselves. So we're starting a ten-part series, _Game design theory for game developers_, to study the ideas that come up again and again in design talks and books, and to try them on our own games. The first stop is a framework that gives "fun" a vocabulary: MDA.
 
 <AiImage locale="en" src="/images/blog/mda-sketch.webp" lightSrc="/images/blog/mda-sketch-light.webp" caption="What makes a puzzle fun when it moves from a sketchbook to your phone?" width={1440} height={720} alt="A potion puzzle sketched in a notebook and the same move on a smartphone screen" />
 
@@ -27,7 +27,7 @@ The paper splits a game into three layers that are separate but causally linked:
 
 <AiImage locale="en" src="/images/blog/mda-layers.webp" lightSrc="/images/blog/mda-layers-light.webp" width={1440} height={576} alt="A player pours a potion, considers the next move, then cheers as the colors fall into place." caption="If you can only pour onto a matching color, which bottle do you pick first? Planning ahead makes that last match feel especially satisfying." />
 
-One idea from the paper sticks with us: a game is more like an artifact than a piece of media. Its content is its _behavior_, not just the art and sound it shows. You can't write "fun" directly into code.
+One idea from the paper has stuck with us: a game is more like an artifact than a piece of media. Its content is its _behavior_, not just the art and sound it shows. You can't write "fun" directly into code.
 
 > **Mechanics → Dynamics → Aesthetics.** Rules create behavior, and behavior creates feelings.
 
@@ -46,7 +46,7 @@ The three layers of MDA come in opposite order depending on who is looking.
 | Designer | Rules → what happens in play → feelings |
 | Player | Feelings → what happens in play → rules |
 
-Missing this gap leads to a common mistake: adding a feature because it sounds good as a rule, like "a time limit will make it exciting." But in a relaxing puzzle game, a time limit brings stress, not thrills. That is why the paper asks you to think about what the player will feel before you add anything. This is <mark>experience-driven rather than feature-driven design</mark>.
+Overlooking this gap leads to a common mistake: adding a feature because it sounds good as a rule, like "a time limit will make it exciting." But in a relaxing puzzle game, a time limit brings stress, not thrills. That is why the paper asks you to think about what the player will feel before you add anything. This is <mark>experience-driven rather than feature-driven design</mark>.
 
 Because the layers are connected, a small change to one rule shifts the play and the feelings too. Cutting the time limit from 30 seconds to 20 can be enough to turn tension into frustration.
 

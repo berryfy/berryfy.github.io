@@ -6,7 +6,7 @@ export const meta = {
 
 Picture a game that hands out coins for every cleared stage. At first, each coin matters. You save up, you think about what to buy, and the purchase feels like an event. A few weeks later the counter reads 99,999, there is nothing left worth buying, and a fresh pile of coins on the results screen means nothing at all. No single number was wrong. <mark>The problem is how the coins flow through the game as a whole</mark>, and that is what this post is about.
 
-This is part 9 of our series on game design theory. We are a small studio still learning this ourselves, so treat it as study notes shared out loud.
+This is part 9 of our series on game design theory. We're a small studio still learning this ourselves, so think of it as study notes shared out loud.
 
 ## What we mean by a game economy
 
@@ -14,7 +14,7 @@ A game economy is the set of resources a game creates, stores, converts and remo
 
 Once you see your game this way, many balance questions turn into one question:
 
-> **how fast does each resource come in, and how fast does it go out?**
+> **How fast does each resource come in, and how fast does it go out?**
 
 ## Faucets and sinks
 
@@ -107,11 +107,11 @@ When the model grows past a few columns, a visual tool like Machinations can hel
 
 In [Get Well Soon, Zombies!](/games/zombie-care/), our tower defense game, players deal with three resources: crystals earned by curing zombies power up saints for the rest of that battle, gold buys permanent upgrades between stages, and gems recruit new saints. Thinking in faucets and sinks helps us see why that split exists. Crystals reset after every battle, so the battle itself works as a sink and they can flow generously. Gold sticks around, so its prices have to keep up with how much players collect across many stages. The question we keep asking ourselves is whether each of the three still has a clear job when a player is many stages in.
 
-| Resource | What it's for | Through faucets and sinks |
+| Resource | What it's for | Seen as faucets and sinks |
 | --- | --- | --- |
 | **Crystals** | Powering up saints for that battle | They reset after every battle, so the battle itself is the sink. They can flow generously |
 | **Gold** | Permanent upgrades between stages | It sticks around, so prices have to keep up with what players collect across many stages |
-| **Gems** | Recruiting new saints | A clear goal, new saints, gives them somewhere to go |
+| **Gems** | Recruiting new saints | New saints are a clear goal, so gems always have somewhere to go |
 
 MusePiece poses a similar question in a quieter form: four pictures are open from the start, and the rest are unlocked with coins earned from puzzles. How many puzzles should feel "about right" before the next picture opens up?
 

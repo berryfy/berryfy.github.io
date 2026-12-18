@@ -6,7 +6,7 @@ export const meta = {
 
 A new player opens your game. They don't know your rules, they haven't read your store page closely, and they have a dozen other apps one tap away. <mark>Whatever the first few minutes feel like is, for many of them, what the whole game feels like.</mark> If those minutes are a wall of instructions, they may never reach the part you are proud of.
 
-In this eighth part of _Game design theory for game developers_, we look at **onboarding**: how a game teaches itself to a new player. We are still figuring this out ourselves, so treat this as study notes, not a recipe.
+In this eighth part of _Game design theory for game developers_, we look at **onboarding**: how a game teaches itself to a new player. We're still figuring this out ourselves, so treat this as study notes, not a recipe.
 
 ## Onboarding, tutorials and FTUE
 
@@ -18,7 +18,7 @@ These three terms get mixed up a lot, so here is how we use them in this post.
 | **Onboarding** | Everything that helps a new player understand the game and start enjoying it | Level design, feedback, menus, pacing. Great onboarding may have no "tutorial" at all |
 | **FTUE** (First-Time User Experience) | The whole stretch from first launch until the player is comfortable on their own | A term common in mobile and free-to-play development |
 
-By scope, the tutorial is the narrowest, onboarding wraps around it, and FTUE names the stretch of time where that experience happens. The goal is the same for all three:
+In terms of scope, the tutorial is the narrowest, onboarding wraps around it, and FTUE names the stretch of time where that experience happens. The goal is the same for all three:
 
 > Get players to the fun quickly, and help them understand enough to keep enjoying it.
 
@@ -31,11 +31,11 @@ A few moments show how:
 | Moment | What the level does | What the player learns |
 | --- | --- | --- |
 | **The first Goomba** | A single enemy walks toward you | How to jump over it, and that stomping on it defeats it |
-| **The first mushroom** | It pops out of a block, slides away, bounces off a pipe and comes back toward Mario | Even if you try to avoid it, you touch it, grow bigger and learn it's a good thing |
+| **The first mushroom** | It pops out of a block, slides away, bounces off a pipe and comes back toward Mario | Even if you try to dodge it, you end up touching it, grow bigger and learn it's a good thing |
 | **Pipes of different heights** | The pipes come in different heights | Holding the jump button longer jumps higher |
 | **Pits with floors** | Some early pits let Mario climb back out | You can practice jumping without losing a life |
 
-The Goomba and mushroom details come from Nintendo's Iwata Asks interview, and the pipes and pits from the World 1-1 article on Wikipedia. The mushroom has one more backstory. Goombas look a bit like mushrooms, and players who met them would often run from mushrooms in general. So the team needed to show that **this** mushroom was good, and the answer was a mushroom that comes back. **One enemy, one lesson**: one moment, one thing to learn.
+The Goomba and mushroom details come from Nintendo's Iwata Asks interview, and the pipes and pits from the World 1-1 article on Wikipedia. There's more to the mushroom story. Goombas look a bit like mushrooms, and players who met them would often run from mushrooms in general. So the team needed to show that **this** mushroom was good, and the answer was a mushroom that comes back. **One enemy, one lesson**: one moment, one thing to learn.
 
 One detail from the Iwata Asks interview is encouraging for small teams like ours. Satoru Iwata noted that this teaching design wasn't part of the original plan. Miyamoto described his process as trial and error, looking at the game both objectively and through a player's eyes. World 1-1 wasn't written as a lesson plan first. <mark>It was found by playing and fixing.</mark>
 
@@ -43,7 +43,7 @@ One detail from the Iwata Asks interview is encouraging for small teams like our
 
 Here are the five principles at a glance:
 
-| Principle | In one line | Example |
+| Principle | In short | Example |
 | --- | --- | --- |
 | Learn by doing | Let players try instead of explaining | In 1-1, a Goomba approaches and the player jumps |
 | One new idea at a time | Introduce mechanics one by one | In 1-1, one enemy, one lesson |
@@ -55,7 +55,7 @@ Here are the five principles at a glance:
 
 Reading a rule is not the same as using it. Instead of explaining, <mark>create a situation where the most natural action is the right one, then confirm it with feedback.</mark> In World 1-1, a Goomba walks toward you and you jump. Nobody has to say "Press A."
 
-Put two ways of teaching the same "jump" side by side, and the difference shows.
+Put two ways of teaching the same "jump" side by side, and the difference is clear.
 
 | | Teaching by explaining | Teaching through a situation |
 | --- | --- | --- |
@@ -114,7 +114,7 @@ Sometimes text is necessary, but every line is time not spent playing. When you 
 | Once it feels familiar | 64-piece puzzles, with a magnifier for small details |
 | When they want help | An edge-piece filter and a five-second preview of the finished picture |
 
-Looked at through this post, here are the questions we ask ourselves. The labels in parentheses are the principles above.
+Seen through the lens of this post, here are the questions we ask ourselves. The labels in parentheses are the principles above.
 
 - **Does the very first action happen within seconds of opening the game?** (Learn by doing)
 - **Does each helper show up when a player is likely to need it, rather than all at once in a list?** (Progressive disclosure)
@@ -124,7 +124,7 @@ We don't have perfect answers, but writing the questions down already changes wh
 
 ## An onboarding checklist
 
-- **Time the first action.** The time it takes a new player to do something meaningful is almost always better shorter.
+- **Time the first action.** When it comes to how long a new player takes to do something meaningful, shorter is almost always better.
 - **List your mechanics in the order they appear.** Is each one introduced on its own, with room to practice?
 - **Keep early failure cheap.** Let players retry right away.
 - **Hide systems players don't need yet.** Reveal them when they become useful.
