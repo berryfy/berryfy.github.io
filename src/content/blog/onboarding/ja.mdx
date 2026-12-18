@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "最初の5分ですべてが決まる：オンボーディングとチュートリアル",
   description:
     "遊びながら覚える、ひとつずつ教える、失敗しても大丈夫な場所、文字を減らす。『スーパーマリオブラザーズ』のワールド1-1から学ぶオンボーディングの考え方です。",
+  coverAlt: "PRESS STARTの文字の横で、赤いマフラーの冒険者が門をくぐって城へ向かいます。",
 };
 
 新しいプレイヤーがゲームを開きます。ルールは知らないし、ストアの説明もじっくり読んではいません。指を少し動かせば、ほかのアプリにすぐ移れます。<mark>多くの人にとって、最初の数分の印象がそのままゲーム全体の印象になります。</mark>その数分が説明文で埋まっていたら、私たちがいちばん見てほしい部分にたどり着く前に離れてしまうかもしれません。
+
+<AiImage locale="ja" src="/images/blog/onboard-open.webp" lightSrc="/images/blog/onboard-open-light.webp" width={1200} height={600} alt="カフェでスマホの開始ボタンに指を伸ばすプレイヤー" caption="まだルールを知らないとき、最初にどこを押したくなるでしょうか。" />
 
 「ゲーム開発者のためのゲーム学入門」第8回のテーマは**オンボーディング**、つまり、ゲームが初めてのプレイヤーに自ら遊び方を教える方法です。私たちもまだ手探りなので、正解集ではなく勉強ノートとして読んでください。
 
@@ -22,9 +27,13 @@ export const meta = {
 
 > プレイヤーを面白いところまで早く連れていき、その面白さを楽しみ続けられる程度には理解してもらう。
 
+<AiImage locale="ja" src="/images/blog/onboard-path.webp" lightSrc="/images/blog/onboard-path-light.webp" width={1200} height={600} alt="入口から城へ続く道に立つ一本の道しるべ" caption="チュートリアルが道しるべなら、オンボーディングには道を作ることも含まれます。" />
+
 ## 定番の例：ワールド1-1
 
 いちばん有名な例は、『スーパーマリオブラザーズ』（1985年）の最初のステージです。宮本茂さんは2015年のEurogamerの動画インタビューで、ワールド1-1にはプレイヤーが自分のしていることを少しずつ自然に理解するのに必要なものがすべて入っていて、そのあとは自由に遊べるように作った、という趣旨のことを話しています。ステージにはほとんど文字がありません。<mark>教えているのはステージそのものです。</mark>
+
+<AiImage locale="ja" src="/images/blog/onboard-beetle.webp" lightSrc="/images/blog/onboard-beetle-light.webp" width={1200} height={600} alt="機械の甲虫を跳び越える冒険者" caption="迫ってくる敵が一体いれば、ジャンプを試す理由ができます。最初のクリボーとの出会いを別のキャラクターで描きました。" />
 
 いくつかの場面を見てみましょう。
 
@@ -37,7 +46,11 @@ export const meta = {
 
 クリボーとキノコの話は任天堂の「社長が訊く」のインタビューから、土管と穴の話は英語版ウィキペディアのWorld 1-1の記事から取りました。キノコにはもうひとつ裏話があります。クリボーが少しキノコに似ているので、クリボーに出会ったプレイヤーはキノコを見ると逃げてしまうことが多かったそうです。そこで**この**キノコは良いものだと伝える工夫が必要になり、その答えが「戻ってくるキノコ」でした。**敵ひとつに、学ぶことひとつ**。場面ひとつに、学ぶことひとつです。
 
+<AiImage locale="ja" src="/images/blog/onboard-return.webp" lightSrc="/images/blog/onboard-return-light.webp" width={1200} height={600} alt="壁に当たって旅人のもとへ戻る羽の生えたハート" caption="一度よけても戻ってくれば、効果を知る機会が生まれます。キノコの動きをハートに置き換えました。" />
+
 同じインタビューには、私たちのような小さなチームを励ましてくれる話もあります。岩田聡さんは、こうした教えるための設計が最初から企画にあったわけではないと指摘し、宮本さんは自分のやり方を試行錯誤だと表現して、ゲームを客観的な目とプレイヤーの目の両方で見る、と話しています。ワールド1-1は授業計画として先に書かれたものではなく、<mark>遊んでは直すことを繰り返して見つかった形</mark>でした。
+
+<AiImage locale="ja" src="/images/blog/onboard-designers.webp" lightSrc="/images/blog/onboard-designers-light.webp" width={1200} height={600} alt="足場と緑の土管を背にした宮本茂さんと岩田聡さん" caption="宮本茂さん（左）と岩田聡さん（右）の肖像画です。対談では最初のステージを磨き上げた過程を語っています。" />
 
 ## ワールド1-1から学ぶ原則
 
@@ -55,6 +68,8 @@ export const meta = {
 
 ルールを読むことと、ルールを使ってみることは違います。ルールを説明する代わりに、<mark>いちばん自然な行動がそのまま正解になる状況を作り、フィードバックで確かめさせます。</mark>ワールド1-1では、クリボーが近づいてきて、プレイヤーは跳びます。誰も「Aボタンを押してください」と言う必要はありませんでした。
 
+<AiImage locale="ja" src="/images/blog/onboard-practice.webp" lightSrc="/images/blog/onboard-practice-light.webp" width={1200} height={600} alt="小さな岩を跳び越える冒険者" caption="道に障害物が一つあれば、自分でジャンプを試せます。" />
+
 同じ「ジャンプ」を教える2つの方法を並べると、違いが見えてきます。
 
 | | 説明で教える | 状況で教える |
@@ -62,6 +77,8 @@ export const meta = {
 | 画面 | 「Aボタンでジャンプします」のポップアップ | 前から敵がゆっくり近づいてくる |
 | プレイヤーがすること | 読んで、閉じて、覚えておく | よけようとしてボタンを押してみる |
 | 残るもの | 「そういう説明があったな」 | **「自分でできた」** |
+
+<AiImage locale="ja" src="/images/blog/onboard-compare.webp" lightSrc="/images/blog/onboard-compare-light.webp" width={1200} height={600} alt="大きな説明画面と岩を跳び越える場面の比較" caption="左で最初にするのは説明を閉じること。右では跳ぶことです。" />
 
 この表の例は私たちが作ったものです。ルールは同じでも、自分で見つけたことのほうがずっと長く記憶に残ります。
 
@@ -71,26 +88,38 @@ export const meta = {
 
 > ひとつ紹介する → 何度か使ってもらう → 次のものを足す
 
+<AiImage locale="ja" src="/images/blog/onboard-sequence.webp" lightSrc="/images/blog/onboard-sequence-light.webp" width={1200} height={600} alt="高さが少しずつ変わる三つの足場とジャンプの軌跡" caption="最初の足場で覚えた動きを次の足場ですぐ試せます。" />
+
 <mark>新しいことが2つ同時に出てきて失敗すると、プレイヤーはどちらを誤解したのか分かりません。</mark>[フローと難易度](/ja/blog/flow-and-difficulty/)で取り上げた内容ともつながります。挑戦は腕前に合わせて大きくなるべきで、腕前がいちばん低いのは、始めたばかりのときです。
+
+<AiImage locale="ja" src="/images/blog/onboard-overload.webp" lightSrc="/images/blog/onboard-overload-light.webp" width={1200} height={600} alt="トゲ、動く足場、揺れる鉄球を前に立ち止まる旅人" caption="落ちたら、距離とタイミングのどちらを読み違えたかわかるでしょうか。" />
 
 ### 失敗しても大丈夫な場所
 
 序盤のミスは、代償が小さくあるべきです。底のある穴、あまり痛くない敵、負けようのないパズル。<mark>失敗のコストが低ければ、プレイヤーはいろいろ試し、その試行こそが学びになります。</mark>
+
+<AiImage locale="ja" src="/images/blog/onboard-safe.webp" lightSrc="/images/blog/onboard-safe-light.webp" width={1200} height={600} alt="浅い穴の底に立つ旅人とはしご" caption="跳び損ねても、はしごですぐに戻れます。" />
 
 ここでいう「代償が小さい」には、2つの意味があります。
 
 - **失うものが少ない。** 進行状況や貯めた通貨をほとんど失いません。
 - **やり直しが速い。** 失敗した場所から数秒で再挑戦できます。
 
+<AiImage locale="ja" src="/images/blog/onboard-retry.webp" lightSrc="/images/blog/onboard-retry-light.webp" width={1200} height={600} alt="小さな旗のそばで靴ひもを結ぶ冒険者" caption="再開地点が近いと、感覚が残っているうちにまた試せます。" />
+
 ### 段階的な開示
 
 UXの分野でヤコブ・ニールセンは、**段階的な開示**（progressive disclosure）をこう説明しています。いちばん重要な選択肢をいくつかだけ先に見せ、高度な機能やめったに使わない機能は次の画面に回す。そうするとソフトウェアが覚えやすくなり、ミスも減るといいます。
+
+<AiImage locale="ja" src="/images/blog/onboard-nielsen.webp" lightSrc="/images/blog/onboard-nielsen-light.webp" width={1200} height={600} alt="重なる画面を指すヤコブ・ニールセン" caption="段階的な開示を説明したユーザビリティ研究者、ヤコブ・ニールセンの肖像画です。" />
 
 ゲームでも、システム、通貨、メニューに同じ方法が使えます。ショップや制作画面、設定画面があるからといって、**最初の1分から見えている必要はありません。** 役に立つ瞬間に出せばいいのです。
 
 たとえば、画面に見せるものを時間に沿ってこう分けられます。
 
 > **最初のプレイ**：コアの操作ひとつ → **数回遊んだあと**：報酬とショップ → **慣れてから**：高度な設定や追加機能
+
+<AiImage locale="ja" src="/images/blog/onboard-unlock.webp" lightSrc="/images/blog/onboard-unlock-light.webp" width={1200} height={600} alt="ジョイスティック、店、歯車の工房をつなぐ道" caption="まず操作を覚え、お金がたまったら店を開き、慣れた頃に詳細設定を見せる例です。" />
 
 この順番は私たちが挙げた例で、ゲームごとにふさわしい順番は違います。
 
@@ -102,17 +131,23 @@ UXの分野でヤコブ・ニールセンは、**段階的な開示**（progress
 - **必要な瞬間に**見せる。
 - 画面中央のポップアップより、**説明したいものの隣に**置く。
 
+<AiImage locale="ja" src="/images/blog/onboard-hint.webp" lightSrc="/images/blog/onboard-hint-light.webp" width={1200} height={600} alt="鍵のかかった扉のそばに浮かぶ鍵のアイコン" caption="鍵が必要な場所にヒントがあれば、扉から目を離さずにすみます。" />
+
 <mark>説明がどんどん長くなるなら、デザインそのものをもっと分かりやすくするべきだというサイン</mark>であることが多いです。
 
 ## 私たちのゲームでは
 
 アニメ風ジグソーパズル[MusePiece](/ja/games/musepiece/)は、このテーマを考えるのにぴったりのゲームです。ジグソーパズルは教えることなど何もなさそうに見えますが、ゲームにはゲームなりの小さな仕組みがあるからです。プレイヤーが出会う順に整理すると、こうなります。
 
+<AiImage locale="ja" src="/images/blog/onboard-piece.webp" lightSrc="/images/blog/onboard-piece-light.webp" width={1200} height={600} alt="MusePieceのトレイから盤面へピースを運ぶ手" caption="最初の16ピースのパズルでやることは、一つのピースをはめることです。" />
+
 | いつ | 何に出会うか |
 | --- | --- |
 | 最初 | トレイからピースをひとつ盤面へドラッグする。パズルは16ピースから |
 | 慣れてきたら | 虫眼鏡で小さな模様を確かめながら64ピースに挑戦 |
 | 助けがほしいとき | 外枠のピースだけを表示するフィルター、完成図を5秒間見られるプレビュー |
+
+<AiImage locale="ja" src="/images/blog/onboard-zoom.webp" lightSrc="/images/blog/onboard-zoom-light.webp" width={1200} height={600} alt="虫眼鏡で拡大したMusePieceのレース模様" caption="64ピースで似た模様を見分けるとき、虫眼鏡が役立ちます。" />
 
 この記事の視点から、私たちが自問していることを挙げます。かっこ内は先ほどの原則との対応です。
 
@@ -121,6 +156,8 @@ UXの分野でヤコブ・ニールセンは、**段階的な開示**（progress
 - **案内の文章をすべて読み飛ばした人でも、最初のピースを置けるか。**（文字を減らす）
 
 完璧な答えはまだありませんが、問いを書き出しておくだけで、テストプレイで注目する場所が変わります。
+
+<AiImage locale="ja" src="/images/blog/onboard-test.webp" lightSrc="/images/blog/onboard-test-light.webp" width={1200} height={600} alt="タブレットで遊ぶ人と横で記録する開発者" caption="手助けする前に、最初に手が止まった場所を書き留めます。" />
 
 ## オンボーディングのチェックリスト
 
@@ -131,11 +168,15 @@ UXの分野でヤコブ・ニールセンは、**段階的な開示**（progress
 - **チュートリアルの文章を声に出して読みます。** ステージやフィードバックで教えられるなら消します。
 - **初めて遊ぶ人のプレイを、手助けせずに見守ります。** 迷った瞬間をすべてメモします。
 
+<AiImage locale="ja" src="/images/blog/onboard-time.webp" lightSrc="/images/blog/onboard-time-light.webp" width={1200} height={600} alt="開始ボタンのあるスマホとストップウォッチ" caption="起動から自力で最初の一手を打つまで、何秒かかりましたか。" />
+
 遊び方が分かったら、次の問いは「何のために遊ぶのか」です。次回は**ゲーム内経済**を取り上げます。通貨や資源がどう流れ、そのバランスをどう保つかを見ていきます。
 
 <LinkCard url="/ja/blog/game-economy/" />
 
 ## 参考資料
+
+<AiImage locale="ja" src="/images/blog/onboard-sources.webp" lightSrc="/images/blog/onboard-sources-light.webp" width={1200} height={600} alt="Martin Robinson、Chris Kerr、Celia Hodentの肖像画" caption="左から、ワールド1-1を紹介したMartin RobinsonとChris Kerr、オンボーディングとプレイヤーの関わりについて講演したCelia Hodentです。" />
 
 - Martin Robinson, [Video: Miyamoto on how Nintendo made Mario's most iconic level](https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level), Eurogamer, 2015
 - Chris Kerr, [How Miyamoto built Super Mario Bros.' legendary World 1-1](https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1), Game Developer, 2015

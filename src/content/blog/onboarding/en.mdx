@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "The first five minutes decide everything: onboarding and tutorials",
   description:
     "Learning by doing, one mechanic at a time, safe places to fail and fewer words: what World 1-1 of Super Mario Bros. teaches us about onboarding.",
+  coverAlt: "A red-scarfed adventurer walks through an arch toward a castle beside the words PRESS START.",
 };
 
 A new player opens your game. They don't know your rules, they haven't read your store page closely, and they have a dozen other apps one tap away. <mark>Whatever the first few minutes feel like is, for many of them, what the whole game feels like.</mark> If those minutes are a wall of instructions, they may never reach the part you are proud of.
+
+<AiImage locale="en" src="/images/blog/onboard-open.webp" lightSrc="/images/blog/onboard-open-light.webp" width={1200} height={600} alt="A player in a café reaches for the start button on her phone" caption="You don’t know the rules yet. What would you try tapping first?" />
 
 In this eighth part of _Game design theory for game developers_, we look at **onboarding**: how a game teaches itself to a new player. We're still figuring this out ourselves, so treat this as study notes, not a recipe.
 
@@ -22,9 +27,13 @@ In terms of scope, the tutorial is the narrowest, onboarding wraps around it, an
 
 > Get players to the fun quickly, and help them understand enough to keep enjoying it.
 
+<AiImage locale="en" src="/images/blog/onboard-path.webp" lightSrc="/images/blog/onboard-path-light.webp" width={1200} height={600} alt="A single signpost along a path from a gate to a castle" caption="If the tutorial is a signpost, onboarding also includes designing the path." />
+
 ## The classic example: World 1-1
 
 The most famous example is the very first level of _Super Mario Bros._ (1985). In a 2015 video interview with Eurogamer, Shigeru Miyamoto described World 1-1 as a level designed to contain everything a player needs to gradually and naturally understand what they are doing, so they can then play freely on their own. There is almost no text in it. <mark>The level does the teaching.</mark>
+
+<AiImage locale="en" src="/images/blog/onboard-beetle.webp" lightSrc="/images/blog/onboard-beetle-light.webp" width={1200} height={600} alt="An adventurer leaps over a mechanical beetle" caption="One approaching enemy gives you a reason to jump. An original take on the first Goomba encounter in World 1-1." />
 
 A few moments show how:
 
@@ -37,7 +46,11 @@ A few moments show how:
 
 The Goomba and mushroom details come from Nintendo's Iwata Asks interview, and the pipes and pits from the World 1-1 article on Wikipedia. There's more to the mushroom story. Goombas look a bit like mushrooms, and players who met them would often run from mushrooms in general. So the team needed to show that **this** mushroom was good, and the answer was a mushroom that comes back. **One enemy, one lesson**: one moment, one thing to learn.
 
+<AiImage locale="en" src="/images/blog/onboard-return.webp" lightSrc="/images/blog/onboard-return-light.webp" width={1200} height={600} alt="A winged heart bounces off a wall toward the traveler" caption="An item that comes back gives you a second chance to discover what it does. The heart stands in for the mushroom." />
+
 One detail from the Iwata Asks interview is encouraging for small teams like ours. Satoru Iwata noted that this teaching design wasn't part of the original plan. Miyamoto described his process as trial and error, looking at the game both objectively and through a player's eyes. World 1-1 wasn't written as a lesson plan first. <mark>It was found by playing and fixing.</mark>
+
+<AiImage locale="en" src="/images/blog/onboard-designers.webp" lightSrc="/images/blog/onboard-designers-light.webp" width={1200} height={600} alt="Shigeru Miyamoto and Satoru Iwata against a backdrop of platforms and a green pipe" caption="Portraits of Shigeru Miyamoto (left) and Satoru Iwata (right). Their interview explores how the first level took shape." />
 
 ## Principles we take from it
 
@@ -55,6 +68,8 @@ Here are the five principles at a glance:
 
 Reading a rule is not the same as using it. Instead of explaining, <mark>create a situation where the most natural action is the right one, then confirm it with feedback.</mark> In World 1-1, a Goomba walks toward you and you jump. Nobody has to say "Press A."
 
+<AiImage locale="en" src="/images/blog/onboard-practice.webp" lightSrc="/images/blog/onboard-practice-light.webp" width={1200} height={600} alt="An adventurer jumps over a small boulder" caption="One obstacle gives the player a chance to try jumping." />
+
 Put two ways of teaching the same "jump" side by side, and the difference is clear.
 
 | | Teaching by explaining | Teaching through a situation |
@@ -62,6 +77,8 @@ Put two ways of teaching the same "jump" side by side, and the difference is cle
 | On screen | A pop-up: "Press A to jump" | An enemy slowly walks toward you |
 | What the player does | Reads it, closes it, tries to remember it | Presses the button to get out of the way |
 | What sticks | "There was some instruction about that" | **"I figured it out"** |
+
+<AiImage locale="en" src="/images/blog/onboard-compare.webp" lightSrc="/images/blog/onboard-compare-light.webp" width={1200} height={600} alt="A large dialog beside a scene of a traveler jumping over a rock" caption="On the left, your first action is dismissing instructions. On the right, it’s jumping." />
 
 The examples in this table are ours. The rule is the same, but what players discover themselves stays with them much longer.
 
@@ -71,26 +88,38 @@ Every new mechanic takes up some of the player's attention, so order matters:
 
 > Introduce one thing → let players use it a few times → then add the next
 
+<AiImage locale="en" src="/images/blog/onboard-sequence.webp" lightSrc="/images/blog/onboard-sequence-light.webp" width={1200} height={600} alt="Jump arcs over three platforms of increasing height" caption="Try the move you learned on the first platform again on the next one." />
+
 <mark>If two new things appear together and the player fails, they can't tell which one they misunderstood.</mark> This ties back to [flow and difficulty](/blog/flow-and-difficulty/): challenge should grow with skill, and skill is lowest at the start.
+
+<AiImage locale="en" src="/images/blog/onboard-overload.webp" lightSrc="/images/blog/onboard-overload-light.webp" width={1200} height={600} alt="A traveler faces spikes, moving platforms and a swinging mace" caption="If you fall here, how do you know whether you misjudged the distance or the timing?" />
 
 ### Safe places to fail
 
 Early mistakes should be cheap: a pit with a floor, an enemy that barely hurts, a puzzle you can't lose. <mark>When failure is cheap, players experiment, and experimenting is how they learn.</mark>
+
+<AiImage locale="en" src="/images/blog/onboard-safe.webp" lightSrc="/images/blog/onboard-safe-light.webp" width={1200} height={600} alt="A traveler stands at the bottom of a shallow pit with a ladder" caption="Miss a jump and you can climb right back up." />
 
 Here, "cheap" means two things:
 
 - **You lose little.** Progress and saved-up currency are barely touched.
 - **Retrying is fast.** You can try again from the same spot within seconds.
 
+<AiImage locale="en" src="/images/blog/onboard-retry.webp" lightSrc="/images/blog/onboard-retry-light.webp" width={1200} height={600} alt="An adventurer ties a boot beside a checkpoint flag" caption="A nearby restart lets you try again while the last jump is still fresh." />
+
 ### Progressive disclosure
 
 In UX, Jakob Nielsen describes **progressive disclosure** like this: show only a few of the most important options at first, and move advanced or rarely used features to a secondary screen. He says this makes software easier to learn and less error-prone.
+
+<AiImage locale="en" src="/images/blog/onboard-nielsen.webp" lightSrc="/images/blog/onboard-nielsen-light.webp" width={1200} height={600} alt="Jakob Nielsen presents a stack of interface panels" caption="A portrait of usability researcher Jakob Nielsen, who described progressive disclosure." />
 
 Games can do the same with systems, currencies and menus. Just because a game has a shop, a crafting screen or a settings panel doesn't mean **they all need to be visible in the first minute.** Bring them out when they become useful.
 
 For example, you could stage what's on screen over time like this:
 
 > **First session**: one core action → **A few sessions in**: rewards and the shop → **Once players are comfortable**: advanced settings and extra features
+
+<AiImage locale="en" src="/images/blog/onboard-unlock.webp" lightSrc="/images/blog/onboard-unlock-light.webp" width={1200} height={600} alt="A path links a joystick, a shop and a workshop with gears" caption="One possible order is to teach the controls, open the shop once there’s money to spend and introduce settings later." />
 
 This order is our own example, and the right order differs from game to game.
 
@@ -102,17 +131,23 @@ Sometimes text is necessary, but every line is time not spent playing. When you 
 - Show them **at the moment they're needed**.
 - Attach them **next to the thing they describe**, not in a pop-up in the middle of the screen.
 
+<AiImage locale="en" src="/images/blog/onboard-hint.webp" lightSrc="/images/blog/onboard-hint-light.webp" width={1200} height={600} alt="A key icon appears next to a locked door" caption="A hint beside the lock keeps your eyes on the door." />
+
 <mark>If the explanation keeps growing, it's often a sign the design itself needs to be clearer.</mark>
 
 ## Applying it to our games
 
 [MusePiece](/games/musepiece/), our anime jigsaw puzzle, is a good place for us to think about this, because a jigsaw seems like it needs no teaching at all. Still, the game has its own small systems. Here they are in the order players meet them:
 
+<AiImage locale="en" src="/images/blog/onboard-piece.webp" lightSrc="/images/blog/onboard-piece-light.webp" width={1200} height={600} alt="A hand moves one MusePiece puzzle piece from the tray to the board" caption="The first task in a 16-piece puzzle is to put one piece in place." />
+
 | When | What they meet |
 | --- | --- |
 | At first | Dragging a piece from the tray onto the board. Puzzles begin at 16 pieces |
 | Once it feels familiar | 64-piece puzzles, with a magnifier for small details |
 | When they want help | An edge-piece filter and a five-second preview of the finished picture |
+
+<AiImage locale="en" src="/images/blog/onboard-zoom.webp" lightSrc="/images/blog/onboard-zoom-light.webp" width={1200} height={600} alt="A magnifying glass reveals lace details in a MusePiece puzzle" caption="At 64 pieces, a magnifier helps you tell similar patterns apart." />
 
 Seen through the lens of this post, here are the questions we ask ourselves. The labels in parentheses are the principles above.
 
@@ -121,6 +156,8 @@ Seen through the lens of this post, here are the questions we ask ourselves. The
 - **Could someone who skips every bit of text still place their first piece?** (Fewer words)
 
 We don't have perfect answers, but writing the questions down already changes what we look at during playtests.
+
+<AiImage locale="en" src="/images/blog/onboard-test.webp" lightSrc="/images/blog/onboard-test-light.webp" width={1200} height={600} alt="A developer takes notes as a new player tries a puzzle on a tablet" caption="Before offering help, note where the player first hesitates." />
 
 ## An onboarding checklist
 
@@ -131,11 +168,15 @@ We don't have perfect answers, but writing the questions down already changes wh
 - **Read your tutorial text out loud.** If a level or feedback could teach it instead, cut it.
 - **Watch someone play for the first time without helping.** Note every moment they hesitate.
 
+<AiImage locale="en" src="/images/blog/onboard-time.webp" lightSrc="/images/blog/onboard-time-light.webp" width={1200} height={600} alt="A stopwatch beside a phone showing a start button" caption="How long does it take from launch to the player’s first independent action?" />
+
 Once players know how to play, the next question is what they are playing _for_. Next time we look at **game economies**: how currencies and resources flow, and how to keep them balanced.
 
 <LinkCard url="/blog/game-economy/" />
 
 ## References
+
+<AiImage locale="en" src="/images/blog/onboard-sources.webp" lightSrc="/images/blog/onboard-sources-light.webp" width={1200} height={600} alt="Portraits of Martin Robinson, Chris Kerr and Celia Hodent" caption="From left, Martin Robinson and Chris Kerr covered World 1-1. Celia Hodent spoke about onboarding and player engagement." />
 
 - Martin Robinson, [Video: Miyamoto on how Nintendo made Mario's most iconic level](https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level), Eurogamer, 2015
 - Chris Kerr, [How Miyamoto built Super Mario Bros.' legendary World 1-1](https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1), Game Developer, 2015

@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "最初五分鐘決定一切：新手引導與教學關卡",
   description:
     "邊玩邊學、一次只教一件事、可以放心失敗的空間、少一點文字。從《超級瑪利歐兄弟》的 1-1 關卡，看看新手引導該怎麼設計。",
+  coverAlt: "PRESS START 字樣旁，紅圍巾冒險者穿過拱門前往城堡。",
 };
 
 一位新玩家打開了你的遊戲。他不懂規則，也沒仔細看商店頁面的介紹，手指一滑就能換到別的 App。<mark>對很多人來說，最初幾分鐘的感覺，就是整款遊戲的感覺。</mark>如果那幾分鐘塞滿了說明文字，他們可能還沒走到我們最想給人看的部分，就已經離開了。
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-open.webp" lightSrc="/images/blog/onboard-open-light.webp" width={1200} height={600} alt="咖啡館裡的玩家伸手準備按下手機的開始鍵" caption="還不知道規則時，你會先想點哪裡？" />
 
 「給遊戲開發者的遊戲學入門」第八篇的主題是**新手引導**（onboarding），也就是遊戲如何把自己教給第一次接觸的玩家。我們自己也還在摸索，請把這篇當成讀書筆記，而不是標準答案。
 
@@ -22,9 +27,13 @@ export const meta = {
 
 > 盡快把玩家帶到好玩的地方，並讓他們理解到足以繼續享受那份樂趣。
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-path.webp" lightSrc="/images/blog/onboard-path-light.webp" width={1200} height={600} alt="從入口通往城堡的路旁立著一塊指標" caption="如果教學是路標，引導新手也包含鋪設道路。" />
+
 ## 經典案例：世界 1-1
 
 最有名的例子，就是《超級瑪利歐兄弟》（1985 年）的第一關。宮本茂在 2015 年接受 Eurogamer 的影片訪談時提到，世界 1-1 裡放進了玩家需要的一切，讓他們能慢慢、自然地理解自己在做什麼，之後就能自由地玩。整個關卡幾乎沒有文字，<mark>負責教學的是關卡本身。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-beetle.webp" lightSrc="/images/blog/onboard-beetle-light.webp" width={1200} height={600} alt="冒險者跳過機械甲蟲" caption="一個迎面而來的敵人就給了你嘗試跳躍的理由。這裡用新角色重現遇到第一隻栗寶寶的情境。" />
 
 看幾個場景就知道了：
 
@@ -37,7 +46,11 @@ export const meta = {
 
 栗寶寶和蘑菇的內容來自任天堂的 Iwata Asks 訪談，水管和坑洞則來自英文維基百科的 World 1-1 條目。蘑菇還有一段故事：栗寶寶長得有點像蘑菇，遇過栗寶寶的玩家常常一看到蘑菇就想躲。所以團隊需要想辦法告訴玩家**這朵**蘑菇是好東西，答案就是「會折返的蘑菇」。**一個敵人，教一件事**；一個場景，教一件事。
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-return.webp" lightSrc="/images/blog/onboard-return-light.webp" width={1200} height={600} alt="長翅膀的愛心撞牆後彈回旅人身邊" caption="道具回來，就有第二次機會發現它的用途。這裡用愛心示意蘑菇的移動方式。" />
+
 同一篇訪談裡，還有一段讓我們這種小團隊很受鼓舞的內容。岩田聰指出，這種教學設計並不是一開始就規劃好的；宮本茂則形容自己的做法是反覆嘗試，同時用客觀的眼光和玩家的眼光看遊戲。世界 1-1 不是先寫好的教案，而是<mark>一邊玩一邊修改才找到的樣子</mark>。
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-designers.webp" lightSrc="/images/blog/onboard-designers-light.webp" width={1200} height={600} alt="平台與綠色水管前的宮本茂和岩田聰" caption="宮本茂（左）與岩田聰（右）的肖像畫。兩人在訪談中聊到第一關逐步成形的過程。" />
 
 ## 從 1-1 學到的原則
 
@@ -55,6 +68,8 @@ export const meta = {
 
 讀規則和用規則是兩回事。與其解釋規則，不如<mark>創造一個最自然的行動剛好就是正解的情境，再用回饋讓玩家確認。</mark>在世界 1-1，栗寶寶走過來，玩家就跳了。沒有人需要說「請按 A 鍵」。
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-practice.webp" lightSrc="/images/blog/onboard-practice-light.webp" width={1200} height={600} alt="冒險者跳過路上的小石頭" caption="路上放一個障礙物，玩家就有機會自己試著跳。" />
+
 把教同一個「跳躍」的兩種方法放在一起，差別就看得出來：
 
 | | 用說明來教 | 用情境來教 |
@@ -62,6 +77,8 @@ export const meta = {
 | 畫面 | 彈出「按 A 鍵跳躍」 | 前方有敵人慢慢走過來 |
 | 玩家做的事 | 讀完、關掉、試著記住 | 為了閃開而按下按鈕 |
 | 留下的印象 | 「好像有過那樣的說明」 | **「我自己做到了」** |
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-compare.webp" lightSrc="/images/blog/onboard-compare-light.webp" width={1200} height={600} alt="擋住畫面的說明視窗與跳過石頭的場景" caption="左邊的第一個動作是關掉說明，右邊則是跳躍。" />
 
 這張表的例子是我們舉的。規則一樣，但自己發現的東西，記得久得多。
 
@@ -71,26 +88,38 @@ export const meta = {
 
 > 介紹一個 → 讓玩家用幾次 → 再加下一個
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-sequence.webp" lightSrc="/images/blog/onboard-sequence-light.webp" width={1200} height={600} alt="三個逐漸升高的平台與跳躍軌跡" caption="剛在第一個平台學會的動作，馬上就能在下一個平台試用。" />
+
 <mark>如果兩個新東西同時出現，玩家又失敗了，他就不知道是哪一個理解錯了。</mark>這也和[心流與難度](/zh-tw/blog/flow-and-difficulty/)談過的內容相連：挑戰應該跟著實力成長，而實力最低的時候，就是剛開始的時候。
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-overload.webp" lightSrc="/images/blog/onboard-overload-light.webp" width={1200} height={600} alt="旅人停在尖刺、移動平台和擺動的鐵球前" caption="在這裡摔下去，能分辨是距離估錯還是時機沒抓好嗎？" />
 
 ### 可以放心失敗的空間
 
 前期的失誤代價要小：有底的坑洞、打起來不太痛的敵人、不可能輸的謎題。<mark>失敗的代價低，玩家就會東試西試，而這些嘗試本身就是學習。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-safe.webp" lightSrc="/images/blog/onboard-safe-light.webp" width={1200} height={600} alt="旅人站在淺坑底部，旁邊有梯子" caption="跳失手也能立刻爬回去。" />
 
 這裡的「代價小」有兩層意思：
 
 - **損失少。** 幾乎不會失去進度或存下來的貨幣。
 - **重來快。** 在失敗的地方幾秒內就能再挑戰。
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-retry.webp" lightSrc="/images/blog/onboard-retry-light.webp" width={1200} height={600} alt="冒險者在小旗旁綁鞋帶" caption="重新開始的地方夠近，手感還在就能再試一次。" />
+
 ### 漸進式揭露
 
 在 UX 領域，Jakob Nielsen 這樣說明**漸進式揭露**（progressive disclosure）：先只顯示幾個最重要的選項，把進階或少用的功能移到下一個畫面。他說這樣能讓軟體更容易上手，也更不容易出錯。
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-nielsen.webp" lightSrc="/images/blog/onboard-nielsen-light.webp" width={1200} height={600} alt="Jakob Nielsen 指著層疊的介面" caption="介紹漸進式揭露的易用性研究者 Jakob Nielsen 肖像畫。" />
 
 遊戲的系統、貨幣和選單也能用同樣的方法。遊戲裡有商店、製作畫面或設定視窗，**不代表第一分鐘就要全部看得到。** 等它派得上用場時再拿出來就好。
 
 例如，可以把畫面上要顯示的東西依時間這樣分：
 
 > **第一局**：一個核心操作 → **玩過幾局後**：獎勵和商店 → **熟悉之後**：進階設定和額外功能
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-unlock.webp" lightSrc="/images/blog/onboard-unlock-light.webp" width={1200} height={600} alt="小路串起搖桿、商店和齒輪工坊" caption="先學操作，有錢可花時再開商店，熟悉後才顯示進階設定。" />
 
 這個順序是我們舉的例子，每款遊戲適合的順序都不一樣。
 
@@ -102,17 +131,23 @@ export const meta = {
 - 在**需要的那一刻**才出現。
 - 不要放在畫面正中央的彈出視窗，而是放在**要說明的東西旁邊**。
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-hint.webp" lightSrc="/images/blog/onboard-hint-light.webp" width={1200} height={600} alt="上鎖的門旁出現鑰匙圖示" caption="把提示放在需要鑰匙的地方，視線就不必在門和說明之間來回移動。" />
+
 <mark>如果說明越寫越長，通常代表設計本身需要變得更清楚。</mark>
 
 ## 套用到我們的遊戲
 
 我們的動漫風拼圖遊戲 [MusePiece](/zh-tw/games/musepiece/)，很適合拿來思考這個主題。拼圖看起來好像什麼都不用教，但遊戲還是有自己的小系統。依照玩家遇到的順序整理如下：
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-piece.webp" lightSrc="/images/blog/onboard-piece-light.webp" width={1200} height={600} alt="一隻手從 MusePiece 托盤拿起拼圖片移向拼圖板" caption="第一個 16 片拼圖的首要任務，是把一片放對位置。" />
+
 | 什麼時候 | 會遇到什麼 |
 | --- | --- |
 | 一開始 | 從拼圖盤裡拖一片拼圖放到板子上。拼圖從 16 片開始 |
 | 熟悉之後 | 用放大鏡看清細小的花紋，挑戰 64 片 |
 | 需要幫忙時 | 只顯示外框拼圖的篩選、可以看 5 秒完成圖的預覽 |
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-zoom.webp" lightSrc="/images/blog/onboard-zoom-light.webp" width={1200} height={600} alt="放大鏡下的 MusePiece 蕾絲花紋" caption="到了 64 片，需要分辨相似花紋時，放大鏡就派上用場了。" />
 
 從這篇文章的角度來看，我們會這樣問自己。括號裡是前面的原則。
 
@@ -121,6 +156,8 @@ export const meta = {
 - **就算跳過所有說明文字，還是能放下第一片拼圖嗎？**（少一點文字）
 
 我們還沒有完美的答案，但光是把問題寫下來，試玩時注意的地方就不一樣了。
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-test.webp" lightSrc="/images/blog/onboard-test-light.webp" width={1200} height={600} alt="開發者在一旁記錄玩家用平板拼圖的過程" caption="先別急著幫忙，記下玩家第一次停手的地方。" />
 
 ## 新手引導檢查清單
 
@@ -131,11 +168,15 @@ export const meta = {
 - **把教學文字大聲唸出來。** 如果能用關卡或回饋來教，就刪掉。
 - **看第一次玩的人玩，不要出手幫忙。** 把每一次猶豫的時刻都記下來。
 
+<AiImage locale="zh-tw" src="/images/blog/onboard-time.webp" lightSrc="/images/blog/onboard-time-light.webp" width={1200} height={600} alt="顯示開始鍵的手機和碼錶" caption="從啟動遊戲到玩家自己做出第一個動作，花了幾秒？" />
+
 知道怎麼玩之後，下一個問題就是「為了什麼而玩」。下一篇我們要聊**遊戲經濟**：貨幣和資源怎麼流動，又該怎麼維持平衡。
 
 <LinkCard url="/zh-tw/blog/game-economy/" />
 
 ## 參考資料
+
+<AiImage locale="zh-tw" src="/images/blog/onboard-sources.webp" lightSrc="/images/blog/onboard-sources-light.webp" width={1200} height={600} alt="Martin Robinson、Chris Kerr 與 Celia Hodent 的肖像畫" caption="由左至右為介紹世界 1-1 的 Martin Robinson 與 Chris Kerr，以及主講新手引導與玩家參與的 Celia Hodent。" />
 
 - Martin Robinson, [Video: Miyamoto on how Nintendo made Mario's most iconic level](https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level), Eurogamer, 2015
 - Chris Kerr, [How Miyamoto built Super Mario Bros.' legendary World 1-1](https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1), Game Developer, 2015

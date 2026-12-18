@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Lima menit pertama menentukan segalanya: onboarding dan tutorial",
   description:
     "Belajar sambil bermain, satu mekanik dalam satu waktu, tempat aman untuk gagal, dan lebih sedikit teks: pelajaran onboarding dari World 1-1 Super Mario Bros.",
+  coverAlt: "Petualang bersyal merah melewati gerbang menuju kastel di samping tulisan PRESS START.",
 };
 
 Seorang pemain baru membuka game kamu. Dia belum tahu aturannya, tidak membaca halaman toko dengan teliti, dan puluhan aplikasi lain siap dibuka hanya dengan satu ketukan. <mark>Bagi banyak orang, kesan beberapa menit pertama itulah kesan mereka terhadap seluruh game.</mark> Kalau menit-menit itu penuh petunjuk panjang, mereka mungkin tidak pernah sampai ke bagian yang paling kamu banggakan.
+
+<AiImage locale="id" src="/images/blog/onboard-open.webp" lightSrc="/images/blog/onboard-open-light.webp" width={1200} height={600} alt="Pemain di kafe hendak mengetuk tombol mulai di ponselnya" caption="Kalau belum tahu aturannya, bagian mana yang ingin kamu ketuk dulu?" />
 
 Di bagian kedelapan seri _Belajar teori desain game untuk developer_, kita membahas **onboarding**: cara sebuah game mengajarkan dirinya sendiri kepada pemain baru. Kami sendiri masih mencari-cari jawabannya, jadi anggap ini catatan belajar, bukan resep pasti.
 
@@ -22,9 +27,13 @@ Dari cakupannya, tutorial paling sempit, onboarding membungkusnya, dan FTUE meny
 
 > Bawa pemain ke bagian yang seru secepatnya, dan bantu mereka cukup paham untuk terus menikmatinya.
 
+<AiImage locale="id" src="/images/blog/onboard-path.webp" lightSrc="/images/blog/onboard-path-light.webp" width={1200} height={600} alt="Sebuah penunjuk arah di jalan dari gerbang menuju kastel" caption="Jika tutorial adalah penunjuk arah, onboarding juga mencakup merancang jalannya." />
+
 ## Contoh klasik: World 1-1
 
 Contoh paling terkenal adalah level pertama _Super Mario Bros._ (1985). Dalam wawancara video dengan Eurogamer pada 2015, Shigeru Miyamoto menjelaskan bahwa World 1-1 dirancang memuat semua yang dibutuhkan pemain agar pelan-pelan dan secara alami paham apa yang sedang mereka lakukan, supaya setelah itu mereka bisa bermain dengan bebas. Hampir tidak ada teks di level itu. <mark>Yang mengajar adalah levelnya sendiri.</mark>
+
+<AiImage locale="id" src="/images/blog/onboard-beetle.webp" lightSrc="/images/blog/onboard-beetle-light.webp" width={1200} height={600} alt="Petualang melompati kumbang mekanis" caption="Satu musuh yang mendekat memberi alasan untuk mencoba melompat. Pertemuan dengan Goomba pertama digambarkan ulang dengan karakter baru." />
 
 Beberapa momen memperlihatkan caranya:
 
@@ -37,7 +46,11 @@ Beberapa momen memperlihatkan caranya:
 
 Cerita Goomba dan jamur diambil dari wawancara Iwata Asks dari Nintendo, sedangkan pipa dan lubang dari artikel World 1-1 di Wikipedia bahasa Inggris. Jamur itu punya satu cerita lagi. Goomba agak mirip jamur, dan pemain yang sudah bertemu Goomba sering kabur setiap melihat jamur. Jadi tim perlu cara untuk menunjukkan bahwa jamur **yang ini** baik, dan jawabannya adalah "jamur yang kembali". **Satu musuh, satu pelajaran**: satu momen, satu hal untuk dipelajari.
 
+<AiImage locale="id" src="/images/blog/onboard-return.webp" lightSrc="/images/blog/onboard-return-light.webp" width={1200} height={600} alt="Hati bersayap memantul dari tembok dan kembali ke pengembara" caption="Benda yang kembali memberi kesempatan kedua untuk mengetahui fungsinya. Hati ini menggambarkan gerakan jamur." />
+
 Ada satu cerita dari wawancara Iwata Asks yang menyemangati tim kecil seperti kami. Satoru Iwata mencatat bahwa desain yang mengajar ini bukan bagian dari rencana awal. Miyamoto menggambarkan prosesnya sebagai coba-coba, sambil melihat game secara objektif sekaligus dari sudut pandang pemain. World 1-1 tidak ditulis sebagai rencana pelajaran sejak awal. <mark>Bentuknya ditemukan lewat bermain dan memperbaiki berulang kali.</mark>
+
+<AiImage locale="id" src="/images/blog/onboard-designers.webp" lightSrc="/images/blog/onboard-designers-light.webp" width={1200} height={600} alt="Shigeru Miyamoto dan Satoru Iwata berlatar pijakan dan pipa hijau" caption="Potret Shigeru Miyamoto (kiri) dan Satoru Iwata (kanan). Dalam wawancara, mereka membahas proses menyempurnakan level pertama." />
 
 ## Prinsip yang kami ambil
 
@@ -55,6 +68,8 @@ Berikut lima prinsipnya sekilas:
 
 Membaca aturan tidak sama dengan memakainya. Daripada menjelaskan, <mark>ciptakan situasi yang membuat tindakan paling alami sekaligus menjadi jawaban yang benar, lalu pastikan lewat umpan balik.</mark> Di World 1-1, Goomba berjalan mendekat dan pemain melompat. Tidak ada yang perlu bilang "Tekan A."
 
+<AiImage locale="id" src="/images/blog/onboard-practice.webp" lightSrc="/images/blog/onboard-practice-light.webp" width={1200} height={600} alt="Petualang melompati batu kecil" caption="Satu rintangan di jalan memberi pemain kesempatan untuk mencoba melompat." />
+
 Kalau dua cara mengajarkan "lompat" yang sama dijajarkan, bedanya kelihatan.
 
 | | Mengajar lewat penjelasan | Mengajar lewat situasi |
@@ -62,6 +77,8 @@ Kalau dua cara mengajarkan "lompat" yang sama dijajarkan, bedanya kelihatan.
 | Di layar | Pop-up "Tekan A untuk melompat" | Musuh berjalan pelan mendekat |
 | Yang dilakukan pemain | Membaca, menutup, mencoba mengingat | Menekan tombol supaya tidak tertabrak |
 | Yang membekas | "Rasanya tadi ada penjelasan soal itu" | **"Aku berhasil sendiri"** |
+
+<AiImage locale="id" src="/images/blog/onboard-compare.webp" lightSrc="/images/blog/onboard-compare-light.webp" width={1200} height={600} alt="Kotak petunjuk besar dibandingkan dengan adegan melompati batu" caption="Di kiri, tindakan pertama adalah menutup petunjuk. Di kanan, langsung melompat." />
 
 Contoh di tabel ini buatan kami. Aturannya sama, tapi hal yang ditemukan sendiri jauh lebih lama diingat.
 
@@ -71,26 +88,38 @@ Setiap mekanik baru menyita sebagian perhatian pemain, jadi urutannya penting:
 
 > Perkenalkan satu → biarkan pemain memakainya beberapa kali → baru tambahkan yang berikutnya
 
+<AiImage locale="id" src="/images/blog/onboard-sequence.webp" lightSrc="/images/blog/onboard-sequence-light.webp" width={1200} height={600} alt="Lintasan lompatan melewati tiga pijakan yang makin tinggi" caption="Gerakan yang dipelajari di pijakan pertama bisa langsung dicoba di pijakan berikutnya." />
+
 <mark>Kalau dua hal baru muncul bersamaan lalu pemain gagal, mereka tidak tahu mana yang mereka salah pahami.</mark> Ini berkaitan dengan [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): tantangan sebaiknya tumbuh mengikuti kemampuan, dan kemampuan paling rendah justru di awal.
+
+<AiImage locale="id" src="/images/blog/onboard-overload.webp" lightSrc="/images/blog/onboard-overload-light.webp" width={1200} height={600} alt="Pengembara menghadapi duri, pijakan bergerak, dan bola besi berayun" caption="Kalau jatuh di sini, bagaimana kamu tahu apakah salah memperkirakan jarak atau waktu?" />
 
 ### Tempat aman untuk gagal
 
 Kesalahan di awal harus murah: lubang yang punya dasar, musuh yang tidak terlalu menyakitkan, puzzle yang tidak mungkin kalah. <mark>Kalau gagal itu murah, pemain berani mencoba macam-macam, dan percobaan itulah cara mereka belajar.</mark>
+
+<AiImage locale="id" src="/images/blog/onboard-safe.webp" lightSrc="/images/blog/onboard-safe-light.webp" width={1200} height={600} alt="Pengembara di dasar lubang dangkal dengan tangga" caption="Kalau gagal melompat, kamu bisa langsung memanjat kembali." />
 
 Di sini, "murah" punya dua arti:
 
 - **Yang hilang sedikit.** Kemajuan dan mata uang yang dikumpulkan hampir tidak berkurang.
 - **Mengulang itu cepat.** Pemain bisa mencoba lagi dari tempat yang sama dalam hitungan detik.
 
+<AiImage locale="id" src="/images/blog/onboard-retry.webp" lightSrc="/images/blog/onboard-retry-light.webp" width={1200} height={600} alt="Petualang mengikat tali sepatu di samping bendera kecil" caption="Titik mulai ulang yang dekat memungkinkanmu mencoba lagi saat lompatan tadi masih terasa." />
+
 ### Pengungkapan bertahap
 
 Di bidang UX, Jakob Nielsen menjelaskan **pengungkapan bertahap** (progressive disclosure) seperti ini: tampilkan dulu beberapa pilihan terpenting saja, lalu pindahkan fitur lanjutan atau yang jarang dipakai ke layar berikutnya. Menurutnya, cara ini membuat software lebih mudah dipelajari dan mengurangi kesalahan.
+
+<AiImage locale="id" src="/images/blog/onboard-nielsen.webp" lightSrc="/images/blog/onboard-nielsen-light.webp" width={1200} height={600} alt="Jakob Nielsen menunjuk panel antarmuka yang bertumpuk" caption="Potret Jakob Nielsen, peneliti kegunaan yang menjelaskan pengungkapan bertahap." />
 
 Game juga bisa memakai cara yang sama untuk sistem, mata uang, dan menu. Meski game punya toko, layar crafting, atau panel pengaturan, **bukan berarti semuanya harus terlihat di menit pertama.** Munculkan saat mulai berguna.
 
 Misalnya, apa yang tampil di layar bisa dibagi menurut waktu seperti ini:
 
 > **Sesi pertama**: satu aksi inti → **Setelah beberapa sesi**: hadiah dan toko → **Setelah terbiasa**: pengaturan lanjutan dan fitur tambahan
+
+<AiImage locale="id" src="/images/blog/onboard-unlock.webp" lightSrc="/images/blog/onboard-unlock-light.webp" width={1200} height={600} alt="Jalan menghubungkan tuas, toko, dan bengkel roda gigi" caption="Misalnya, pelajari kontrol dulu, buka toko saat ada uang, lalu tampilkan pengaturan lanjutan setelah pemain terbiasa." />
 
 Urutan ini contoh dari kami, dan urutan yang tepat berbeda-beda di setiap game.
 
@@ -102,17 +131,23 @@ Kadang teks memang perlu, tapi setiap barisnya adalah waktu yang tidak dipakai b
 - Tampilkan **tepat saat dibutuhkan**.
 - Taruh **di samping hal yang dijelaskan**, bukan di pop-up tengah layar.
 
+<AiImage locale="id" src="/images/blog/onboard-hint.webp" lightSrc="/images/blog/onboard-hint-light.webp" width={1200} height={600} alt="Ikon kunci muncul di samping pintu terkunci" caption="Petunjuk di dekat lubang kunci membuat mata tetap tertuju pada pintu." />
+
 <mark>Kalau penjelasannya terus memanjang, sering kali itu tanda desainnya sendiri perlu dibuat lebih jelas.</mark>
 
 ## Menerapkannya pada game kami
 
 [MusePiece](/id/games/musepiece/), game puzzle gambar bergaya anime buatan kami, adalah tempat yang pas untuk memikirkan hal ini, karena jigsaw sepertinya tidak perlu diajarkan sama sekali. Tetap saja, game ini punya sistem kecilnya sendiri. Kalau diurutkan sesuai yang ditemui pemain:
 
+<AiImage locale="id" src="/images/blog/onboard-piece.webp" lightSrc="/images/blog/onboard-piece-light.webp" width={1200} height={600} alt="Tangan memindahkan satu keping dari baki MusePiece ke papan" caption="Tugas pertama dalam puzzle 16 keping adalah memasang satu keping di tempatnya." />
+
 | Kapan | Apa yang ditemui |
 | --- | --- |
 | Di awal | Menyeret satu kepingan dari baki ke papan. Puzzle dimulai dari 16 kepingan |
 | Setelah terbiasa | Mencoba 64 kepingan dengan kaca pembesar untuk melihat motif kecil |
 | Saat butuh bantuan | Filter kepingan tepi dan pratinjau gambar utuh selama lima detik |
+
+<AiImage locale="id" src="/images/blog/onboard-zoom.webp" lightSrc="/images/blog/onboard-zoom-light.webp" width={1200} height={600} alt="Kaca pembesar memperjelas motif renda dalam puzzle MusePiece" caption="Saat beralih ke 64 keping, kaca pembesar membantu membedakan motif yang mirip." />
 
 Dengan kacamata tulisan ini, berikut pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung adalah prinsip di atas.
 
@@ -121,6 +156,8 @@ Dengan kacamata tulisan ini, berikut pertanyaan yang kami ajukan pada diri sendi
 - **Bisakah orang yang melewati semua teks tetap memasang kepingan pertamanya?** (Lebih sedikit teks)
 
 Kami belum punya jawaban sempurna, tapi menuliskan pertanyaannya saja sudah mengubah apa yang kami perhatikan saat playtest.
+
+<AiImage locale="id" src="/images/blog/onboard-test.webp" lightSrc="/images/blog/onboard-test-light.webp" width={1200} height={600} alt="Pengembang mencatat saat pemain mencoba puzzle di tablet" caption="Sebelum membantu, catat di mana pemain pertama kali ragu." />
 
 ## Daftar periksa onboarding
 
@@ -131,11 +168,15 @@ Kami belum punya jawaban sempurna, tapi menuliskan pertanyaannya saja sudah meng
 - **Bacakan teks tutorial dengan suara keras.** Kalau level atau umpan balik bisa mengajarkannya, hapus.
 - **Tonton seseorang bermain untuk pertama kalinya tanpa membantu.** Catat setiap momen saat mereka ragu.
 
+<AiImage locale="id" src="/images/blog/onboard-time.webp" lightSrc="/images/blog/onboard-time-light.webp" width={1200} height={600} alt="Stopwatch di samping ponsel dengan tombol mulai" caption="Berapa lama sejak game dibuka hingga pemain bertindak sendiri untuk pertama kali?" />
+
 Setelah pemain tahu cara bermain, pertanyaan berikutnya adalah mereka bermain _untuk apa_. Lain kali kita akan membahas **ekonomi game**: bagaimana mata uang dan sumber daya mengalir, dan bagaimana menjaga keseimbangannya.
 
 <LinkCard url="/id/blog/game-economy/" />
 
 ## Referensi
+
+<AiImage locale="id" src="/images/blog/onboard-sources.webp" lightSrc="/images/blog/onboard-sources-light.webp" width={1200} height={600} alt="Potret Martin Robinson, Chris Kerr, dan Celia Hodent" caption="Dari kiri, Martin Robinson dan Chris Kerr meliput World 1-1. Celia Hodent membawakan sesi tentang onboarding dan keterlibatan pemain." />
 
 - Martin Robinson, [Video: Miyamoto on how Nintendo made Mario's most iconic level](https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level), Eurogamer, 2015
 - Chris Kerr, [How Miyamoto built Super Mario Bros.' legendary World 1-1](https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1), Game Developer, 2015

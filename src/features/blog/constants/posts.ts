@@ -8,7 +8,7 @@ export const blogPosts = [
   {
     slug: "mda-framework",
     category: "game-design",
-    publishedAt: "2026-12-01T10:57:00+09:00",
+    publishedAt: "2026-11-01T10:42:00+09:00",
     tags: ["MDA", "Game design", "Aesthetics", "Player experience"],
     series: series(1),
     cover: {
@@ -20,7 +20,7 @@ export const blogPosts = [
   {
     slug: "core-loop",
     category: "game-design",
-    publishedAt: "2026-12-03T11:09:00+09:00",
+    publishedAt: "2026-11-02T21:17:00+09:00",
     tags: ["Core loop", "Game design", "Retention", "Stardew Valley"],
     series: series(2),
     cover: {
@@ -32,7 +32,7 @@ export const blogPosts = [
   {
     slug: "flow-and-difficulty",
     category: "game-design",
-    publishedAt: "2026-12-05T11:12:00+09:00",
+    publishedAt: "2026-11-04T09:53:00+09:00",
     tags: ["Flow", "Difficulty", "Psychology", "Level design"],
     series: series(3),
     cover: { src: "/images/blog/flow-cover.webp", width: 1200, height: 630 },
@@ -40,7 +40,7 @@ export const blogPosts = [
   {
     slug: "player-motivation",
     category: "game-design",
-    publishedAt: "2026-12-07T10:04:00+09:00",
+    publishedAt: "2026-11-05T22:36:00+09:00",
     tags: ["Motivation", "SDT", "Psychology", "Player types", "Retention"],
     series: series(4),
     cover: {
@@ -53,7 +53,7 @@ export const blogPosts = [
   {
     slug: "meaningful-choices",
     category: "game-design",
-    publishedAt: "2026-12-09T22:59:00+09:00",
+    publishedAt: "2026-11-07T11:08:00+09:00",
     tags: ["Decisions", "Game design", "Trade-offs", "Balance"],
     series: series(5),
     cover: {
@@ -66,7 +66,7 @@ export const blogPosts = [
   {
     slug: "game-feel",
     category: "game-design",
-    publishedAt: "2026-12-11T09:14:00+09:00",
+    publishedAt: "2026-11-09T20:24:00+09:00",
     tags: ["Game feel", "Juice", "Feedback", "Polish", "Accessibility"],
     series: series(6),
     cover: {
@@ -79,7 +79,7 @@ export const blogPosts = [
   {
     slug: "rewards-and-motivation",
     category: "game-design",
-    publishedAt: "2026-12-13T10:20:00+09:00",
+    publishedAt: "2026-11-10T13:47:00+09:00",
     tags: ["Rewards", "Ethics", "Psychology", "Dark patterns", "Monetization"],
     series: series(7),
     cover: {
@@ -92,21 +92,27 @@ export const blogPosts = [
   {
     slug: "onboarding",
     category: "game-design",
-    publishedAt: "2026-12-15T22:02:00+09:00",
+    publishedAt: "2026-11-12T22:11:00+09:00",
     tags: ["Onboarding", "Tutorial", "UX", "Level design", "Super Mario Bros."],
     series: series(8),
+    cover: {
+      src: "/images/blog/onboard-cover.webp",
+      lightSrc: "/images/blog/onboard-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     slug: "game-economy",
     category: "game-design",
-    publishedAt: "2026-12-17T21:29:00+09:00",
+    publishedAt: "2026-11-14T10:29:00+09:00",
     tags: ["Economy", "Balance", "Monetization", "Spreadsheet"],
     series: series(9),
   },
   {
     slug: "playtesting-and-metrics",
     category: "game-design",
-    publishedAt: "2026-12-19T21:11:00+09:00",
+    publishedAt: "2026-11-15T19:56:00+09:00",
     tags: ["Playtesting", "Analytics", "Retention", "UX"],
     series: series(10),
   },
