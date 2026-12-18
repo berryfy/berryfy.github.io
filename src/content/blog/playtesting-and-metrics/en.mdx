@@ -6,7 +6,13 @@ export const meta = {
 
 By the time a game is close to done, its developers know it far too well. We know where the hidden switch is, which enemy to avoid and what the tiny icon in the corner means. Then someone else picks up the phone, and within a minute they are stuck on a screen we thought was obvious. <mark>Five minutes of watching a real player can teach more than a week of staring at our own build.</mark>
 
-This is the final part of our series on game design theory. Every earlier post ended with some version of "check whether it works." This one is about how to actually check, and we're still learning that part ourselves.
+This is the final part of our series on game design theory. Every earlier post ended with some version of "check whether it works." This one is about how to actually check, in three parts:
+
+1. **Watching:** how to observe a playtest without helping
+2. **Counting:** what numbers like retention and funnels can and can't tell you
+3. **Protecting:** how to measure play without collecting personal information
+
+We're still learning this part ourselves.
 
 ## Two ways of looking
 
@@ -82,9 +88,9 @@ Once a game is out, a few numbers come up again and again.
 |---|---|---|
 | **Retention (D1, D7, D30)** | The share of players who come back 1, 7 or 30 days after they first played | D1 reflects the first impression; D30, whether there is a reason to keep playing |
 | **Session length** | How long one sitting lasts | Where the game fits into a player's day |
-| **Funnel and drop-off** | The share of players who reach each step, such as the tutorial, stage 1, stage 2 and so on | Which step players leave at |
+| **Funnel and drop-off** | The share of players who reach each step, such as the tutorial, stage 1, stage 2 and so on. The name comes from the shape: fewer people make it through each step, like liquid narrowing through a funnel | Which step players leave at |
 
-- **Retention:** Tools define it in slightly different ways. Google Analytics, for example, groups users by the day they first arrived and counts how many have returned by each point.
+- **Retention:** For example, if 100 people play for the first time on day one and 40 of them come back the next day, D1 retention is 40%. Tools define it in slightly different ways. Google Analytics, for example, groups users by the day they first arrived and counts how many have returned by each point.
 - **Session length:** Longer is not always better. A puzzle game played in short breaks can be perfectly healthy with three-minute sessions.
 - **Funnel:** <mark>A sudden drop at one stage is the most actionable chart a small team can have,</mark> because it tells you exactly where to look.
 
