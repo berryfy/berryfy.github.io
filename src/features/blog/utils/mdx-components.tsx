@@ -1,6 +1,7 @@
 import type { MDXComponents } from "mdx/types";
 
 import HeadingAnchor from "@/features/blog/components/HeadingAnchor";
+import LinkCard from "@/features/blog/components/LinkCard";
 import CodeBlock from "@/features/blog/components/CodeBlock";
 import {
   PostFigure,
@@ -46,6 +47,7 @@ export const postComponents = (
       <PostFigure {...props} labels={labels} />
     ),
     Gallery: PostGallery,
+    LinkCard,
     // 목차가 가리키도록 id와 번호를 붙이고, 고정 헤더에 가리지 않게 위 여백을 둔다.
     h2: ({ children, ...props }) => {
       const id = headingId(nodeText(children));

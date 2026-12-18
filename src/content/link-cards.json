@@ -1,0 +1,24 @@
+{
+  "https://create.roblox.com/docs/production/game-design/core-loops": {
+    "title": "Core loops | Documentation - Roblox Creator Hub",
+    "description": "Core Loops",
+    "siteName": "create.roblox.com",
+    "image": {
+      "src": "/images/blog/link-cards/a2604ceed1fe.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-18"
+  },
+  "https://lostgarden.com/2012/04/30/loops-and-arcs/": {
+    "title": "Loops and Arcs",
+    "description": "Here are two tools I’ve been using lately to better understand the functionality of my game designs. The first is the loop, a structure that should be very familiar to those who have looked …",
+    "siteName": "Lostgarden",
+    "image": {
+      "src": "/images/blog/link-cards/f6be2741abb0.webp",
+      "width": 720,
+      "height": 871
+    },
+    "fetchedAt": "2026-12-18"
+  }
+}
