@@ -23,6 +23,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - `src/features/<기능>`: `components|constants|types|utils`. 기능 전용 코드는 전역으로 올리지 않고, 다른 기능의 내부 파일을 import하지 않는다.
 - `src/components`: 둘 이상의 기능에서 쓰는 자체 컴포넌트(`atoms`·`widgets`). 규칙은 `src/components/AGENTS.md`.
 - `src/constants`: 사업자명·이메일은 `business.ts`, 사이트명·도메인·라우트·로케일은 `site.ts`만 수정한다. 상수는 `as const`·`satisfies`.
+- 블로그 글은 `src/content/blog/<slug>/<locale>.mdx`(`en`·`ko`·`ja`·`zh-tw`·`id`)에 쓰고 맨 위에 `export const meta = { title, description }`를 둔다. 본문 제목은 `##`(큰 절)와 `###`(한 절 안에 한 문단 이상인 하위 단계·비교가 2~4개 있을 때만)까지 쓰고, 번호는 자동으로 붙으므로 직접 쓰지 않는다. 더 짧은 강조는 굵은 글씨나 목록으로 한다. GFM(표·취소선·각주·체크 목록)을 쓸 수 있고, 핵심 문장 형광펜은 `<mark>문장</mark>`로 글마다 두세 곳만 쓴다. 카테고리·시간대 붙은 작성일(`publishedAt`)·수정일(`updatedAt`)·태그·시리즈·썸네일(`cover`, 1200×630 WebP, 외부 이미지면 `cover.credit`에 출처)은 `features/blog/constants/posts.ts`에 둔다. 썸네일은 목록 카드·글 상세 상단·공유 이미지에 쓰고 대체 글은 `meta.coverAlt`에 쓴다. 본문 이미지는 설명하는 문단 바로 아래에 `<Figure src alt width height caption credit />`(여러 장은 `<Gallery>`)로 넣고, 외부 이미지 출처·편집 방법은 `docs/blog-image-sources.md`에 기록한다. 주소는 `/blog/<slug>/`만 쓰고 카테고리를 넣지 않는다. 작성 시각이 지나지 않은 글은 빌드에서 빠진다.
 - `src/lib`: 기능과 무관한 순수 함수. `src/types`: 둘 이상의 기능이 공유하는 타입.
 - 화면 문구는 기능의 `constants/`에서 관리하되, 한 번만 쓰는 표현·클래스 문자열까지 상수화하지 않는다.
 
