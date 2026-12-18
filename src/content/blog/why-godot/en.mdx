@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Why Godot: why a solo developer picked it over Unity and Flutter",
   description:
     "A solo developer making seven mobile games in Godot compares it with Unity and Flutter, and shares what works well and what falls short after real use.",
+  coverAlt: "WHY GODOT? cover with the blue Godot logo and pixel islands",
 };
 
 We make mobile apps and games. Apps are built with Flutter and games with Godot, and right now there are seven games in Godot alone. People often ask why we don't use Unity, so here is the full answer.
+
+<AiImage locale="en" src="/images/blog/godot-desk.webp" lightSrc="/images/blog/godot-desk-light.webp" width={1200} height={600} alt="A solo developer testing a game on a monitor and phone" caption="Building several games alone means switching between editing and testing dozens of times a day." />
 
 To be clear up front, **this is not a "Godot is the best" post.** The right engine depends on the game and the people making it. This is why Godot fit our situation, and where it fell short once we actually used it.
 
@@ -13,6 +18,8 @@ To be clear up front, **this is not a "Godot is the best" post.** The right engi
 > Making several small 2D mobile games on your own? Godot. A big 3D game or a console launch? Unity. An app rather than a game? Flutter.
 
 <mark>Choosing an engine isn't about what's best. It's about what gets in the way of your game the least.</mark>
+
+<AiImage locale="en" src="/images/blog/godot-choice.webp" lightSrc="/images/blog/godot-choice-light.webp" width={1200} height={600} alt="Three projects beneath the Godot, Unity and Flutter logos" caption="A small 2D game, a 3D world or a calendar app? The project narrows the choice." />
 
 ## The three tools at a glance
 
@@ -34,13 +41,19 @@ Godot uses the MIT license. In the official wording, you're "free to use Godot E
 
 For a solo developer, that matters more than it sounds. When Unity announced a per-install fee in 2023, many developers wondered whether to switch engines mid-project. Mega Crit, the studio behind _Slay the Spire 2_, actually moved a game it had been building for over two years to Godot. Unity eventually canceled the fee, but <mark>removing the risk of a policy change altogether</mark> was our biggest reason.
 
+<AiImage locale="en" src="/images/blog/godot-license.webp" lightSrc="/images/blog/godot-license-light.webp" width={1200} height={600} alt="A lock bearing the Godot logo and a key beside the MIT license" caption="Under Godot’s MIT license, engine fees stay at zero as revenue grows." />
+
 ### Light and quick to iterate
 
 There's nothing to install: you download it, run it, and the editor opens fast. It also has a dedicated 2D engine that works in screen pixels, which is handy for 2D games. The loop of changing a scene and running it right away is short, which makes it easy to tweak things you can only judge by playing, like game feel. We covered tuning game feel in [Why pressing a button can feel good](/blog/game-feel/)
 
+<AiImage locale="en" src="/images/blog/godot-speed.webp" lightSrc="/images/blog/godot-speed-light.webp" width={1200} height={600} alt="A pixel fox leaping out of the screen as a key is pressed" caption="Tweak the jump height and try it right away." />
+
 ### Nodes and scenes suit small games
 
 In Godot, everything is a **node**, and a group of nodes is a **scene**. A potion bottle, a button or a whole screen can each be a scene, and you build the game by putting scenes inside scenes. Small puzzle games break down neatly into pieces like this, so the structure comes together quickly.
+
+<AiImage locale="en" src="/images/blog/godot-nodes.webp" lightSrc="/images/blog/godot-nodes-light.webp" width={1200} height={600} alt="A pink potion linked to smaller bottles on a shelf" caption="Build the bottle as a scene once and place multiple instances on the shelf." />
 
 Scripts are mostly written in GDScript. Its syntax is close to Python, so it's easy to read even if you've never seen it. Here's an example script attached to a potion bottle scene. When the bottle is tapped, it sends a **signal** called `tapped`, and the screen the bottle sits on picks it up and handles it.
 
@@ -56,9 +69,13 @@ func _input_event(_viewport, event, _shape_idx):
 
 The bottle doesn't need to know who's listening, and the screen doesn't need to know what's inside the bottle. Because the pieces are loosely connected like this, fixing one rarely breaks another.
 
+<AiImage locale="en" src="/images/blog/godot-signal.webp" lightSrc="/images/blog/godot-signal-light.webp" width={1200} height={600} alt="Light rippling from a tapped potion to a bell" caption="The bottle signals a tap. The screen that receives the signal decides what happens next." />
+
 ### Plain text files are easy to manage
 
 Scenes (`.tscn`) and project settings are human-readable text. Changes are easy to compare in Git, and code shared across games fits neatly into a single add-on folder. Our UI parts, saving and ad integration live in a shared add-on that all seven games use.
+
+<AiImage locale="en" src="/images/blog/godot-diff.webp" lightSrc="/images/blog/godot-diff-light.webp" width={1200} height={600} alt="Two documents with red and green change marks" caption="Saving scenes as text lets Git show which lines changed." />
 
 ## Where it falls short
 
@@ -73,6 +90,8 @@ The console side is changing. On December 4, 2026, the Godot Foundation announce
 
 <mark>Most of these drawbacks come from a smaller ecosystem.</mark> It's less that the engine can't do something and more that there's often nothing ready-made to pick up.
 
+<AiImage locale="en" src="/images/blog/godot-plugins.webp" lightSrc="/images/blog/godot-plugins-light.webp" width={1200} height={600} alt="Tweezers fitting a part into a handheld console" caption="When a plugin is missing, budget time to build the integration yourself." />
+
 ## When another tool is the better fit
 
 - **Unity is better when:**
@@ -83,13 +102,21 @@ The console side is changing. On December 4, 2026, the Godot Foundation announce
   - You're making an app full of forms and lists, not a game
   - You're making a very simple game (the Flame engine runs on top of Flutter)
 
+<AiImage locale="en" src="/images/blog/godot-unity.webp" lightSrc="/images/blog/godot-unity-light.webp" width={1200} height={600} alt="A team inspecting a 3D castle under the Unity logo" caption="Available 3D assets and a team’s Unity experience can guide the choice." />
+
 We build all of our apps with Flutter too. But the more game features you need, the more a game engine pays off from day one.
+
+<AiImage locale="en" src="/images/blog/godot-flutter.webp" lightSrc="/images/blog/godot-flutter-light.webp" width={1200} height={600} alt="The Flutter logo beside a calendar app with stacked cards" caption="We use Flutter for apps built around screens and forms." />
 
 ## How this plays out in our games
 
 All seven of our games are built with Godot 4.7 and GDScript. Five of them use Compatibility, the lightest of Godot's renderers (the part that draws the graphics), so they run on older devices too. From puzzle games like [Otter Logic](/games/otter-logic/) to strategy games like [Get Well Soon, Zombies!](/games/zombie-care/), the genres differ, but they all sit on the same shared add-on.
 
+<AiImage locale="en" src="/images/blog/godot-games.webp" lightSrc="/images/blog/godot-games-light.webp" width={1200} height={600} alt="An otter in a pond and a healer and tiny zombie on the bank" caption="Otter Logic and Get Well Soon, Zombies! meet in this illustration. We built both games in Godot." />
+
 Settling on one engine brought another benefit. <mark>A part we fix in one game carries straight over to the others.</mark> For us, juggling many games at once, that mattered more than any single engine feature.
+
+<AiImage locale="en" src="/images/blog/godot-reuse.webp" lightSrc="/images/blog/godot-reuse-light.webp" width={1200} height={600} alt="A puzzle piece connecting a pond and a potion workshop" caption="A fix in a shared add-on can travel from one game to the next." />
 
 ## Checklist before you pick an engine
 
@@ -98,6 +125,8 @@ Settling on one engine brought another benefit. <mark>A part we fix in one game 
 - **Read the license and fees.** Think about what happens if the terms change, not just what they are today.
 - **Build a tiny prototype.** One button and one screen transition are enough to tell whether it feels right in your hands.
 - **Consider whether you're solo or a team.** Solo, pick what's light and easy to learn. On a team, pick what everyone already knows.
+
+<AiImage locale="en" src="/images/blog/godot-test.webp" lightSrc="/images/blog/godot-test-light.webp" width={1200} height={600} alt="A prototype on a phone beside a paper checklist" caption="Try a small prototype on a real device to see how the engine fits your game." />
 
 ## References
 

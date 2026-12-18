@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "為什麼選 Godot：獨立開發者捨棄 Unity 和 Flutter 的理由",
   description:
     "一位用 Godot 開發七款手機遊戲的獨立開發者，比較 Unity 與 Flutter，分享選擇 Godot 的理由，以及實際使用後的優點與不足。",
+  coverAlt: "像素浮島與藍色 Godot 標誌組成的 WHY GODOT? 封面",
 };
 
 我們製作手機 App 和遊戲。App 用 Flutter 做，遊戲用 Godot 做，目前光是用 Godot 開發中的遊戲就有七款。常有人問「為什麼不用 Unity？」，所以我們把答案整理在這裡。
+
+<AiImage locale="zh-tw" src="/images/blog/godot-desk.webp" lightSrc="/images/blog/godot-desk-light.webp" width={1200} height={600} alt="獨立開發者用螢幕和手機測試遊戲" caption="一個人同時做幾款遊戲，每天得在編輯與測試之間切換數十次。" />
 
 先說清楚，**這不是一篇「Godot 最棒」的文章。** 該用哪個引擎，取決於要做什麼遊戲、由誰來做。這裡寫的是在我們的條件下 Godot 為什麼合適，以及實際用過後覺得不足的地方。
 
@@ -13,6 +18,8 @@ export const meta = {
 > 一個人要做好幾款小型 2D 手機遊戲，選 Godot；目標是大型 3D 遊戲或上主機，選 Unity；要做的是 App 而不是遊戲，選 Flutter。
 
 <mark>選引擎不是在問「哪個最好」，而是在問「哪個最不會妨礙我要做的遊戲」。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/godot-choice.webp" lightSrc="/images/blog/godot-choice-light.webp" width={1200} height={600} alt="Godot、Unity 與 Flutter 標誌下的三種作品" caption="小型 2D 遊戲、立體的 3D 世界或行事曆 App？先決定要做什麼，就能縮小選擇範圍。" />
 
 ## 三種工具一次比較
 
@@ -34,13 +41,19 @@ Godot 採用 MIT 授權。借用官方的說法，可以「為任何目的自由
 
 對獨立開發者來說，這比想像中重要。2023 年 Unity 宣布要依安裝次數收費時，很多開發者都在煩惱要不要中途換引擎。開發《殺戮尖塔 2》的 Mega Crit 就真的把開發了兩年多的遊戲移到 Godot。Unity 最後撤回了這項收費，但<mark>能把政策改變的風險整個拿掉</mark>，才是我們最大的理由。
 
+<AiImage locale="zh-tw" src="/images/blog/godot-license.webp" lightSrc="/images/blog/godot-license-light.webp" width={1200} height={600} alt="印有 Godot 標誌的鎖與 MIT 授權卷軸" caption="Godot 採用 MIT 授權，遊戲營收增加也無需支付引擎使用費。" />
+
 ### 輕巧，馬上就能試
 
 幾乎不用安裝，下載後直接執行，編輯器很快就打開了。它還有專門的 2D 引擎，可以直接以螢幕像素為單位作業，做 2D 遊戲很方便。改完一個場景就能立刻執行，這段過程很短，所以像手感這種「要玩過才知道」的地方，很方便反覆調整。調整手感的方法我們在[為什麼按個按鈕也這麼爽？](/zh-tw/blog/game-feel/)談過。
 
+<AiImage locale="zh-tw" src="/images/blog/godot-speed.webp" lightSrc="/images/blog/godot-speed-light.webp" width={1200} height={600} alt="按下按鍵後躍出螢幕的像素狐狸" caption="稍微調整跳躍高度，馬上就能試跳。" />
+
 ### 節點和場景很適合小遊戲
 
 在 Godot 裡，所有東西都是**節點**，一組節點就是一個**場景**。一個藥水瓶、一個按鈕、一整個畫面都可以各自是場景，再把場景放進場景裡，一層層組成遊戲。小型解謎遊戲很容易這樣拆成零件，架構很快就能定下來。
+
+<AiImage locale="zh-tw" src="/images/blog/godot-nodes.webp" lightSrc="/images/blog/godot-nodes-light.webp" width={1200} height={600} alt="粉紅藥水瓶與架上小瓶之間的連線" caption="把藥水瓶做成一個場景，就能在架上擺放多個實例。" />
 
 腳本主要用 GDScript 寫，語法跟 Python 很像，第一次看的人也讀得懂。下面是掛在藥水瓶場景上的腳本範例：瓶子被點擊時會送出名為 `tapped` 的**訊號**，瓶子所在的畫面收到後再處理。
 
@@ -56,9 +69,13 @@ func _input_event(_viewport, event, _shape_idx):
 
 瓶子不用知道誰在等它，畫面也不用知道瓶子裡長什麼樣。零件之間這樣鬆散地連在一起，改了一個也不容易弄壞別的。
 
+<AiImage locale="zh-tw" src="/images/blog/godot-signal.webp" lightSrc="/images/blog/godot-signal-light.webp" width={1200} height={600} alt="從點按藥水瓶的指尖傳向鈴鐺的光波" caption="瓶子發出被點按的訊號，收到訊號的畫面決定下一步。" />
+
 ### 純文字檔，管理方便
 
 場景（`.tscn`）和設定檔都是人看得懂的文字。用 Git 比較改了什麼很容易，多款遊戲共用的程式碼也能整理成一個外掛資料夾來共用。我們把 UI 元件、存檔和廣告串接做成共用外掛，七款遊戲一起使用。
+
+<AiImage locale="zh-tw" src="/images/blog/godot-diff.webp" lightSrc="/images/blog/godot-diff-light.webp" width={1200} height={600} alt="用紅綠兩色標出修改處的文件" caption="場景存成文字檔，就能用 Git 比對改了哪些行。" />
 
 ## 用過後覺得不足的地方
 
@@ -73,6 +90,8 @@ func _input_event(_viewport, event, _shape_idx):
 
 <mark>大部分的缺點都來自「生態系較小」。</mark> 與其說引擎做不到，不如說很多時候找不到別人已經做好的東西可以直接用。
 
+<AiImage locale="zh-tw" src="/images/blog/godot-plugins.webp" lightSrc="/images/blog/godot-plugins-light.webp" width={1200} height={600} alt="用鑷子將零件裝進掌機的手" caption="缺少合適的外掛時，得把自行整合的時間算進去。" />
+
 ## 這些情況換別的工具比較好
 
 - **適合 Unity 的情況：**
@@ -83,13 +102,21 @@ func _input_event(_viewport, event, _shape_idx):
   - 要做的不是遊戲，而是輸入畫面和清單很多的 App
   - 非常簡單的遊戲（可以用在 Flutter 上運作的 Flame 引擎）
 
+<AiImage locale="zh-tw" src="/images/blog/godot-unity.webp" lightSrc="/images/blog/godot-unity-light.webp" width={1200} height={600} alt="團隊在 Unity 標誌下查看城堡的 3D 模型" caption="現有的 3D 素材和團隊使用 Unity 的經驗都會影響選擇。" />
+
 我們的 App 也全都用 Flutter 做。不過遊戲功能越多，一開始就用遊戲引擎會輕鬆得多。
+
+<AiImage locale="zh-tw" src="/images/blog/godot-flutter.webp" lightSrc="/images/blog/godot-flutter-light.webp" width={1200} height={600} alt="Flutter 標誌和卡片式行事曆 App" caption="我們用 Flutter 製作以畫面與表單為主的 App。" />
 
 ## 在我們的遊戲裡
 
 七款遊戲全都用 Godot 4.7 和 GDScript 開發，其中五款考量到舊機型，使用繪製畫面方式中最輕量的「Compatibility」算繪器。從 [Otter Logic](/zh-tw/games/otter-logic/) 這類解謎遊戲，到 [Get Well Soon, Zombies!](/zh-tw/games/zombie-care/) 這類策略遊戲，類型雖然不同，都建立在同一套共用外掛上。
 
+<AiImage locale="zh-tw" src="/images/blog/godot-games.webp" lightSrc="/images/blog/godot-games-light.webp" width={1200} height={600} alt="池裡的水獺與岸邊的治療師和小殭屍" caption="把《Otter Logic》和《Get Well Soon, Zombies!》畫在一起。兩款遊戲都用 Godot 開發。" />
+
 把引擎統一之後，還多了一個好處：<mark>在一款遊戲裡修好的零件，可以直接搬到其他遊戲。</mark> 對同時做好幾款遊戲的我們來說，這比任何單一引擎功能都重要。
+
+<AiImage locale="zh-tw" src="/images/blog/godot-reuse.webp" lightSrc="/images/blog/godot-reuse-light.webp" width={1200} height={600} alt="連接池塘和藥水工坊的拼圖" caption="修好共用外掛，也能把修改帶到其他遊戲。" />
 
 ## 選引擎前的檢查清單
 
@@ -98,6 +125,8 @@ func _input_event(_viewport, event, _shape_idx):
 - **讀一讀授權和費用。** 不只看現在的條件，也想想條件改變時會怎樣。
 - **先做一個小原型。** 只做一個按鈕、一次畫面切換，就能知道順不順手。
 - **想想是一個人還是團隊。** 一個人的話選好學又輕巧的，團隊的話選大家都熟的。
+
+<AiImage locale="zh-tw" src="/images/blog/godot-test.webp" lightSrc="/images/blog/godot-test-light.webp" width={1200} height={600} alt="手機上的遊戲原型與紙本檢查表" caption="用實機跑一個小原型，就能判斷引擎是否適合自己的遊戲。" />
 
 ## 參考資料
 

@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "なぜGodotなのか：個人開発者がUnityやFlutterではなく選んだ理由",
   description:
     "Godotでモバイルゲームを7本作っている個人開発者が、UnityやFlutterと比べてGodotを選んだ理由と、実際に使ってわかった良い点・物足りない点をまとめます。",
+  coverAlt: "ピクセルの浮島と青いGodotロゴを描いた「WHY GODOT?」の表紙",
 };
 
 私たちはモバイルアプリとゲームを作っています。アプリはFlutter、ゲームはGodotで作っていて、いまGodotで開発中のゲームだけで7本あります。「なぜUnityじゃないの？」とよく聞かれるので、その答えをまとめておきます。
+
+<AiImage locale="ja" src="/images/blog/godot-desk.webp" lightSrc="/images/blog/godot-desk-light.webp" width={1200} height={600} alt="モニターとスマホで動作を確かめる開発者" caption="一人で複数のゲームを作ると、編集と確認を一日に何十回も繰り返します。" />
 
 先にお伝えしておくと、**この記事は「Godotが一番」という話ではありません。** どのエンジンが合うかは、作るゲームと作る人によって変わります。私たちの条件でなぜGodotが合ったのか、そして使ってみて物足りなかったところを正直に書きました。
 
@@ -13,6 +18,8 @@ export const meta = {
 > 小さな2Dモバイルゲームを一人で何本も作るならGodot、大きな3Dゲームやコンソール展開が目標ならUnity、ゲームではなくアプリならFlutter。
 
 <mark>エンジン選びは「どれが一番いいか」ではなく、「自分のゲームの邪魔をいちばんしないのはどれか」で決まります。</mark>
+
+<AiImage locale="ja" src="/images/blog/godot-choice.webp" lightSrc="/images/blog/godot-choice-light.webp" width={1200} height={600} alt="Godot、Unity、Flutterのロゴと3種類の作品" caption="小さな2Dゲーム、立体的な3D世界、カレンダーアプリ。作るものを決めると候補が絞れます。" />
 
 ## 3つのツールを比べると
 
@@ -34,13 +41,19 @@ GodotはMITライセンスです。公式ページの言葉を借りれば「ど
 
 個人開発者にとって、これは想像以上に大きなことです。2023年にUnityがインストール数に応じた料金を発表したとき、多くの開発者が制作中のゲームのエンジンを変えるべきか悩みました。『Slay the Spire 2』を開発するMega Critは、2年以上作っていたゲームを実際にGodotへ移しています。Unityは結局この料金を撤回しましたが、<mark>規約が変わるリスクそのものをなくせること</mark>が、私たちにとって一番の理由でした。
 
+<AiImage locale="ja" src="/images/blog/godot-license.webp" lightSrc="/images/blog/godot-license-light.webp" width={1200} height={600} alt="Godotのロゴ入りの錠とMITライセンスの巻物" caption="GodotはMITライセンスで、売上が伸びてもエンジンの利用料はかかりません。" />
+
 ### 軽くて、すぐに試せる
 
 インストールの手間がほとんどなく、ダウンロードしたものをそのまま起動すればエディタがすぐ開きます。画面のピクセル単位でそのまま作業できる2D専用のエンジンがあるのも、2Dゲームには便利です。シーンを直してすぐ実行するまでの流れが短いので、手ざわりのように「遊んでみないとわからない」部分を何度も調整しやすくなります。手ざわりの磨き方は[ボタンを押すだけで気持ちいいのはなぜ？](/ja/blog/game-feel/)で紹介しました。
 
+<AiImage locale="ja" src="/images/blog/godot-speed.webp" lightSrc="/images/blog/godot-speed-light.webp" width={1200} height={600} alt="キーを押すと画面から飛び出すドット絵のキツネ" caption="ジャンプの高さを少し変えて、すぐに試せます。" />
+
 ### ノードとシーンが小さなゲームに合う
 
 Godotでは、あらゆるものが**ノード**で、ノードをまとめたものが**シーン**です。ポーションの瓶ひとつ、ボタンひとつ、画面ひとつがそれぞれシーンになり、シーンの中に別のシーンを入れてゲームを組み立てます。小さなパズルゲームはこうして部品に分けやすく、構成がすぐに固まります。
+
+<AiImage locale="ja" src="/images/blog/godot-nodes.webp" lightSrc="/images/blog/godot-nodes-light.webp" width={1200} height={600} alt="ピンクの薬瓶から棚の小瓶へ伸びる線" caption="薬瓶を一つのシーンにすれば、棚にいくつも並べられます。" />
 
 スクリプトは主にGDScriptで書きます。文法がPythonに近いので、初めて見る人でも読みやすい言語です。下はポーションの瓶のシーンに付けたスクリプトの例です。瓶がタップされると`tapped`という**シグナル**を送り、瓶が置かれた画面がそれを受け取って処理します。
 
@@ -56,9 +69,13 @@ func _input_event(_viewport, event, _shape_idx):
 
 瓶は誰が待っているかを知らなくてよく、画面は瓶の中身を知らなくてかまいません。部品どうしがゆるくつながっているので、ひとつ直してもほかが壊れにくくなります。
 
+<AiImage locale="ja" src="/images/blog/godot-signal.webp" lightSrc="/images/blog/godot-signal-light.webp" width={1200} height={600} alt="薬瓶をタップした指先からベルへ広がる光" caption="瓶はタップされたことを伝え、その先の動きはシグナルを受け取った画面が決めます。" />
+
 ### テキストファイルなので管理しやすい
 
 シーン（`.tscn`）や設定ファイルは人が読めるテキストです。Gitで変更点を比べやすく、複数のゲームで使う共通コードもアドオンのフォルダひとつにまとめて使い回せます。私たちはUI部品やセーブ、広告まわりのコードを共通アドオンにして、7本のゲームで共有しています。
+
+<AiImage locale="ja" src="/images/blog/godot-diff.webp" lightSrc="/images/blog/godot-diff-light.webp" width={1200} height={600} alt="赤と緑で変更箇所を示した2枚の書類" caption="シーンがテキストなら、Gitで変更した行を確認できます。" />
 
 ## 使ってみて物足りない点
 
@@ -73,6 +90,8 @@ func _input_event(_viewport, event, _shape_idx):
 
 <mark>弱点の多くは「エコシステムの小ささ」から来ています。</mark> エンジンにできないというより、誰かが作ったものをそのまま使えない場面が多いのです。
 
+<AiImage locale="ja" src="/images/blog/godot-plugins.webp" lightSrc="/images/blog/godot-plugins-light.webp" width={1200} height={600} alt="ピンセットで携帯ゲーム機に部品を取り付ける手" caption="必要なプラグインがなければ、自分で組み込む時間も見積もります。" />
+
 ## こんなときは別のツールがいい
 
 - **Unityが向いているとき：**
@@ -83,13 +102,21 @@ func _input_event(_viewport, event, _shape_idx):
   - ゲームではなく、入力画面やリストの多いアプリ
   - ごく簡単なゲーム（Flutterの上で動くFlameエンジンを使えます）
 
+<AiImage locale="ja" src="/images/blog/godot-unity.webp" lightSrc="/images/blog/godot-unity-light.webp" width={1200} height={600} alt="Unityのロゴの下で城の3Dモデルを見るチーム" caption="使える3D素材やチームのUnity経験も判断材料です。" />
+
 私たちもアプリはすべてFlutterで作っています。ただ、ゲームの機能が増えるほど、最初からゲームエンジンを使うほうがずっと楽です。
+
+<AiImage locale="ja" src="/images/blog/godot-flutter.webp" lightSrc="/images/blog/godot-flutter-light.webp" width={1200} height={600} alt="Flutterのロゴとカードを重ねたカレンダーアプリ" caption="画面と入力フォームが中心のアプリにはFlutterを使っています。" />
 
 ## 私たちのゲームでは
 
 7本のゲームはすべてGodot 4.7とGDScriptで作っています。そのうち5本は古い端末まで考えて、グラフィックの描き方のうちいちばん軽い「Compatibility」レンダラーを使っています。[カワウソロジック](/ja/games/otter-logic/)のようなパズルから[ゾンビさん、お大事に！](/ja/games/zombie-care/)のような戦略ゲームまで、ジャンルは違っても同じ共通アドオンの上に作っています。
 
+<AiImage locale="ja" src="/images/blog/godot-games.webp" lightSrc="/images/blog/godot-games-light.webp" width={1200} height={600} alt="池のカワウソと岸辺のヒーラーと小さなゾンビ" caption="Godotで作った『Otter Logic』と『Get Well Soon, Zombies!』の世界を一枚に描きました。" />
+
 エンジンをひとつに決めたことで、もうひとつ良いことがありました。<mark>あるゲームで直した部品が、そのまま他のゲームにも使えます。</mark> 何本ものゲームを並行して作る私たちには、エンジン単体の機能よりこちらのほうが大切でした。
+
+<AiImage locale="ja" src="/images/blog/godot-reuse.webp" lightSrc="/images/blog/godot-reuse-light.webp" width={1200} height={600} alt="池と薬の工房をつなぐパズルのピース" caption="共通アドオンの修正をほかのゲームにも反映できます。" />
 
 ## エンジンを選ぶ前のチェックリスト
 
@@ -98,6 +125,8 @@ func _input_event(_viewport, event, _shape_idx):
 - **ライセンスと料金を読む。** いまの条件だけでなく、変わったらどうなるかも考えます。
 - **小さな試作をひとつ作ってみる。** ボタンひとつ、画面遷移ひとつ作るだけでも、手になじむかがわかります。
 - **一人かチームかを考える。** 一人なら覚えやすくて軽いもの、チームならみんなが知っているものが向いています。
+
+<AiImage locale="ja" src="/images/blog/godot-test.webp" lightSrc="/images/blog/godot-test-light.webp" width={1200} height={600} alt="スマホで動く試作品とチェックリスト" caption="小さな試作品を実機で動かすと、自分のゲームに合うか判断しやすくなります。" />
 
 ## 参考資料
 

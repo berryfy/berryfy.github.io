@@ -130,6 +130,12 @@ export const blogPosts = [
   },
   {
     slug: "why-godot",
+    cover: {
+      src: "/images/blog/godot-cover.webp",
+      lightSrc: "/images/blog/godot-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
     category: "dev-notes",
     publishedAt: "2026-11-16T20:41:00+09:00",
     tags: ["Godot", "Unity", "Flutter", "Game engine", "Solo dev"],
