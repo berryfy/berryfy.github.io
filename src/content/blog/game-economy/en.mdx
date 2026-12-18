@@ -20,8 +20,11 @@ Once you see your game this way, many balance questions turn into one question:
 
 The two most useful words in economy design are simple.
 
-- A **faucet** (or source) is anything that puts a resource into the game. Stage rewards, daily bonuses, enemy drops and idle income are faucets.
-- A **sink** (or drain) is anything that takes a resource out for good. Upgrades, unlocks, repair costs, entry fees and consumable items are sinks.
+| | Faucet | Sink |
+| --- | --- | --- |
+| Also called | Source | Drain |
+| What it does | Puts a resource **into** the game | Takes a resource **out** for good |
+| Examples | Stage rewards, daily bonuses, enemy drops, idle income | Upgrades, unlocks, repair costs, entry fees, consumable items |
 
 Between them sits the **stock**: the amount a player is holding right now. Adams and Dormans use the same idea in Machinations, a diagram language where resources flow from sources into pools and out through drains. You do not need the tool to use the idea. A pencil sketch with arrows works fine.
 
@@ -49,8 +52,11 @@ Here are the three cases side by side:
 
 Many games split money into two kinds.
 
-- **Soft currency** is earned often through normal play. It pays for everyday things such as small upgrades and retries.
-- **Hard currency** is scarce. It is earned slowly, through milestones or special rewards, and in many free-to-play games it can also be bought.
+| | Soft currency | Hard currency |
+| --- | --- | --- |
+| How you get it | Often, through normal play | Slowly, through milestones or special rewards. In many free-to-play games it can also be bought |
+| What it's for | Everyday things such as small upgrades and retries | Rare, exciting things |
+| How much flows | Freely | Sparingly |
 
 The split exists so that each currency can have its own pace. Soft currency can flow freely without breaking long-term goals, while hard currency guards the rare, exciting things. The risk is confusion. If players cannot tell which currency to save and which to spend, two currencies feel like a puzzle nobody asked for. A good rule of thumb: <mark>give each currency one clear job you could explain in a single sentence</mark>.
 
@@ -83,6 +89,15 @@ Day  Earned  Spent  Balance
 3    400     0      550
 4    450     500    500
 ```
+
+Reading the table row by row:
+
+- **Day 1**: earn 300, spend nothing, 300 left.
+- **Day 2**: earn 350 but buy something for 500, down to 150.
+- **Day 3**: earn 400, back up to 550.
+- **Day 4**: earn 450, spend 500 again, 500 left.
+
+It keeps rising and falling, which is the "roughly even over time" state from earlier.
 
 The balance cell is just the previous balance plus earned minus spent, something like `=D2+B3-C3`. Fill in how much a player earns per day and what they would buy, and you can see at a glance whether coins pile up, run dry, or wobble around a comfortable level. Try a casual player and a heavy player as two separate sheets. If the heavy player's balance shoots up with nothing to spend on by week two, you have found an inflation problem before any player does.
 

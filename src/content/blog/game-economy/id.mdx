@@ -20,8 +20,11 @@ Begitu kamu melihat game dengan cara ini, banyak pertanyaan soal keseimbangan me
 
 Dua istilah paling berguna dalam desain ekonomi ternyata sederhana.
 
-- **Keran** (_faucet_ atau _source_) adalah apa saja yang memasukkan sumber daya ke dalam game. Hadiah level, bonus harian, jarahan dari musuh, dan pendapatan idle termasuk di sini.
-- **Saluran buang** (_sink_ atau _drain_) adalah apa saja yang mengeluarkan sumber daya untuk selamanya. Upgrade, membuka konten, biaya perbaikan, biaya masuk, dan item habis pakai termasuk di sini.
+| | Keran | Saluran buang |
+| --- | --- | --- |
+| Istilah Inggris | _faucet_, _source_ | _sink_, _drain_ |
+| Fungsinya | Memasukkan sumber daya **ke dalam** game | Mengeluarkan sumber daya **dari** game untuk selamanya |
+| Contoh | Hadiah level, bonus harian, jarahan musuh, pendapatan idle | Upgrade, membuka konten, biaya perbaikan, biaya masuk, item habis pakai |
 
 Di antara keduanya ada **stok**, yaitu jumlah yang sedang dipegang pemain saat ini. Adams dan Dormans memakai gagasan yang sama di Machinations, bahasa diagram tempat sumber daya mengalir dari _source_, tertampung di _pool_, lalu keluar lewat _drain_. Kamu tidak wajib memakai alatnya. Sketsa pensil dengan beberapa panah pun sudah sangat membantu.
 
@@ -49,8 +52,11 @@ Kalau tiga keadaannya dijajarkan:
 
 Banyak game membagi uang menjadi dua jenis.
 
-- **Mata uang lunak** (_soft currency_) didapat sering lewat permainan biasa. Dipakai untuk kebutuhan sehari-hari seperti upgrade kecil atau mencoba ulang.
-- **Mata uang keras** (_hard currency_) lebih langka. Didapat pelan-pelan lewat pencapaian atau hadiah khusus, dan di banyak game gratis juga bisa dibeli.
+| | Mata uang lunak (_soft currency_) | Mata uang keras (_hard currency_) |
+| --- | --- | --- |
+| Cara mendapat | Sering, lewat permainan biasa | Pelan-pelan, lewat pencapaian atau hadiah khusus. Di banyak game gratis juga bisa dibeli |
+| Dipakai untuk | Kebutuhan sehari-hari seperti upgrade kecil atau mencoba ulang | Hal-hal yang langka dan seru |
+| Seberapa deras | Murah hati | Hemat |
 
 Pembagian ini ada supaya setiap mata uang punya tempo sendiri. Mata uang lunak bisa mengalir deras tanpa merusak target jangka panjang, sementara mata uang keras menjaga hal-hal yang langka dan seru. Risikonya adalah kebingungan. Kalau pemain tidak tahu mana yang harus ditabung dan mana yang boleh dihabiskan, dua mata uang malah jadi teka-teki yang tidak diminta siapa pun. Patokan kami: <mark>beri setiap mata uang satu tugas yang bisa dijelaskan dalam satu kalimat</mark>.
 
@@ -83,6 +89,15 @@ Hari  Didapat  Dipakai  Saldo
 3     400      0        550
 4     450      500      500
 ```
+
+Kalau tabelnya dibaca baris demi baris:
+
+- **Hari 1**: dapat 300, tidak dipakai, sisa 300.
+- **Hari 2**: dapat 350 tapi membeli sesuatu seharga 500, turun ke 150.
+- **Hari 3**: dapat 400, terkumpul lagi sampai 550.
+- **Hari 4**: dapat 450, memakai 500 lagi, sisa 500.
+
+Saldonya naik turun berulang kali, persis keadaan "kurang lebih seimbang dalam jangka panjang" tadi.
 
 Sel saldo cukup berisi saldo hari sebelumnya ditambah yang didapat dikurangi yang dipakai, misalnya `=D2+B3-C3`. Isi berapa koin yang didapat pemain per hari dan apa yang akan mereka beli, lalu kamu bisa langsung melihat apakah koin terus menumpuk, cepat habis, atau naik turun di kisaran yang nyaman. Coba buat dua lembar terpisah untuk pemain santai dan pemain serius. Kalau di minggu kedua saldo pemain serius melonjak tanpa ada yang bisa dibeli, kamu sudah menemukan masalah inflasi sebelum pemain menemukannya.
 
