@@ -1,0 +1,84 @@
+export const meta = {
+  title: "Bagaimana hadiah menjadi motivasi, dan kapan justru jadi bumerang",
+  description:
+    "Motivasi intrinsik dan ekstrinsik, efek overjustifikasi, jadwal penguatan, dan dark pattern: catatan belajar kami tentang merancang hadiah yang menghargai pemain.",
+};
+
+Koin, bintang, peti harta, bonus login harian. Saat game terasa agak hambar, cara termudah adalah menambahkan sesuatu yang berkilau. Jujur saja, kami pun beberapa kali tergoda melakukannya. Tapi makin banyak hadiah yang ditumpuk, makin mengganjal satu pertanyaan: mungkinkah hadiah justru membuat pemain _kurang_ menikmati game?
+
+Psikologi sudah meneliti pertanyaan ini selama lebih dari lima puluh tahun. Di bagian ketujuh seri _Belajar teori desain game untuk developer_, kita akan melihat apa yang sebenarnya dilakukan hadiah terhadap motivasi, kenapa hadiah yang tidak bisa ditebak begitu kuat, dan di titik mana kekuatan itu berubah menjadi manipulasi.
+
+## Dua jenis motivasi
+
+Di [bagian 4](/id/blog/player-motivation/) kita sudah membahas apa yang mendorong pemain secara umum. Kali ini kita cukup butuh satu pembedaan:
+
+- **Motivasi intrinsik** berarti melakukan sesuatu karena kegiatannya sendiri memuaskan. Kamu memecahkan teka-teki karena momen "aha!" itu terasa menyenangkan.
+- **Motivasi ekstrinsik** berarti melakukan sesuatu demi hasil di luar kegiatan itu. Kamu memecahkan teka-teki karena dapat 50 koin.
+
+Kebanyakan game mencampur keduanya, dan itu tidak masalah. Yang menarik adalah apa yang terjadi saat hadiah dari luar ditambahkan pada sesuatu yang sudah orang nikmati.
+
+## Efek overjustifikasi
+
+Pada 1973, Mark Lepper, David Greene, dan Richard Nisbett melakukan studi klasik dengan anak-anak prasekolah yang memang suka menggambar dengan spidol. Kelompok pertama diberi tahu sebelumnya bahwa mereka akan mendapat sertifikat "Pemain Hebat" kalau menggambar. Kelompok kedua mendapat sertifikat yang sama sebagai kejutan. Kelompok ketiga tidak mendapat apa-apa. Sekitar dua minggu kemudian, saat bermain bebas tanpa hadiah apa pun, anak-anak yang menggambar _demi_ sertifikat itu menunjukkan minat yang jelas lebih rendah pada spidol dibanding sebelumnya. Kelompok yang mendapat kejutan tidak menunjukkan penurunan serupa.
+
+Fenomena ini dikenal sebagai **efek overjustifikasi**: ketika ada alasan eksternal yang jelas untuk melakukan sesuatu, orang bisa mulai menganggap alasan itulah yang membuat mereka melakukannya, dan minat awalnya pun memudar.
+
+Pada 1999, Edward Deci, Richard Koestner, dan Richard Ryan menggabungkan 128 eksperimen dalam sebuah meta-analisis. Temuannya jauh lebih bernuansa daripada sekadar "hadiah itu buruk":
+
+- Hadiah berwujud yang dijanjikan di awal, sebagai imbalan karena mengerjakan, menyelesaikan, atau berhasil dalam tugas yang menarik, cenderung mengurangi keinginan orang untuk melanjutkan tugas itu atas kemauan sendiri.
+- **Umpan balik positif** justru sebaliknya. Mengatakan "kerjamu bagus" meningkatkan keterlibatan sukarela sekaligus minat yang dilaporkan sendiri.
+- Hadiah berwujud cenderung lebih merugikan anak-anak dibanding mahasiswa.
+
+Perlu dicatat, topik ini pernah diperdebatkan. Peneliti lain, seperti Judy Cameron dan David Pierce, berpendapat bahwa efek negatifnya lebih kecil atau lebih terbatas. Jadi kami membacanya sebagai peringatan, bukan hukum: hadiah yang terasa seperti bayaran untuk bermain bisa menggeser kesenangan bermain, sedangkan hadiah yang memberi tahu "kamu makin jago" biasanya membantu.
+
+## Memahami jadwal penguatan pelan-pelan
+
+Separuh cerita lainnya datang dari behaviorisme. Dalam buku _Schedules of Reinforcement_ (1957), Charles Ferster dan B. F. Skinner meneliti dengan sangat rinci bagaimana waktu pemberian hadiah membentuk perilaku. Buku teks psikologi dasar biasanya merangkum jadwal utamanya seperti ini.
+
+**Penguatan berkelanjutan** memberi hadiah untuk setiap respons. Ini cara tercepat mengajarkan perilaku baru. Bayangkan tutorial yang merayakan setiap langkah yang benar.
+
+**Penguatan parsial** hanya memberi hadiah untuk sebagian respons. Ada empat jenis dasarnya:
+
+1. **Rasio tetap**: hadiah setelah sejumlah tindakan tertentu. "Setiap 10 musuh, buka satu peti." Responsnya cepat, dengan jeda singkat tepat setelah hadiah.
+2. **Rasio variabel**: hadiah setelah jumlah tindakan yang tidak bisa ditebak. "Setiap musuh punya peluang kecil menjatuhkan item langka." Tingkat responsnya paling tinggi dan stabil, dan perilakunya paling sulit hilang meski hadiah berhenti.
+3. **Interval tetap**: tindakan pertama setelah jangka waktu tertentu diberi hadiah. "Hadiah gratis setiap 24 jam." Orang cenderung berhenti sejenak setelah menerima hadiah, lalu aktif lagi saat hadiah berikutnya mendekat.
+4. **Interval variabel**: tindakan pertama setelah jangka waktu yang tidak bisa ditebak diberi hadiah. "Pedagang keliling muncul secara acak." Tingkat responsnya sedang dan stabil.
+
+Contoh game di atas adalah padanan buatan kami, bukan dari buku teks, dan sistem game sungguhan sering memadukan beberapa jadwal sekaligus. Meski begitu, kerangka ini menjelaskan banyak hal. Contoh rasio variabel yang dipakai buku teks adalah mesin slot.
+
+## Saat hadiah acak berubah jadi manipulasi
+
+Ketidakpastian itu sendiri tidak jahat. Serangan kritis yang tak terduga, ikan langka, dialog yang belum pernah kamu dengar: kejutan kecil seperti ini yang membuat game terasa hidup. Masalahnya muncul saat ketidakpastian diarahkan ke dompet atau jadwal pemain, dengan cara yang tidak akan mereka setujui kalau mereka melihatnya dengan jelas.
+
+José Zagal, Staffan Björk, dan Chris Lewis memberi nama untuk hal ini dalam makalah tahun 2013, _Dark Patterns in the Design of Games_. Jika definisi akhir mereka diparafrasekan: dark game design pattern adalah pola yang sengaja dipakai pembuat game untuk menimbulkan pengalaman negatif yang merugikan kepentingan pemain dan kemungkinan besar terjadi tanpa persetujuan mereka. Para penulis mengelompokkan pola yang mereka temukan berdasarkan apa yang tanpa sadar dihabiskan pemain:
+
+- **Waktu**: _Grinding_ (tugas berulang yang memperpanjang waktu bermain) dan _Playing by Appointment_ (game, bukan pemain, yang menentukan kapan harus bermain, misalnya tanaman yang layu kalau tidak segera dipanen).
+- **Uang**: _Pay to Skip_, _Pre-Delivered Content_ (konten yang sudah ada di dalam game tapi dikunci di balik biaya tambahan), dan _Monetized Rivalries_ (jenis pay-to-win).
+- **Modal sosial**: _Social Pyramid Schemes_ (kemajuan yang bergantung pada mengajak teman) dan _Impersonation_ (game memposting atas nama pemain).
+
+Ada dua hal dari makalah itu yang terus kami ingat. Pertama, para penulis menekankan bahwa mekanik yang sama bisa terang atau gelap, tergantung cara membuatnya dan untuk siapa. Kedua, mereka menulis bahwa _Playing by Appointment_ kehilangan sisi gelapnya kalau janji temu itu tidak wajib untuk maju. Kalimat ini jadi alat uji yang berguna untuk keputusan kami sendiri.
+
+## Menerapkannya pada game kami
+
+Ambil contoh [Otter Logic](/id/games/otter-logic/), game teka-teki logika kami yang berlatar kolam. Tidak ada batas waktu untuk memecahkan teka-teki. Tiga bintang disediakan bagi pemain yang ingin mengulang tahap favorit dan memecahkan rekornya sendiri. Dalam bahasa meta-analisis tadi, kami ingin bintang bekerja seperti umpan balik positif, tanda bahwa kamu makin cepat, bukan bayaran yang membuat teka-teki terasa seperti PR. Jadi kami bertanya pada diri sendiri: kalau bintangnya hilang, apakah pemain masih mau memecahkan teka-teki berikutnya? Kalau jawabannya tidak, berarti hadiahnya memikul terlalu banyak beban.
+
+Prinsip ini paling penting untuk iklan. Aturan kami: iklan berhadiah selalu opsional dan tidak pernah menghalangi kemajuan. Pemain yang tidak pernah menonton satu iklan pun harus tetap bisa menamatkan game. Dari sudut pandang dark pattern, iklan yang wajib ditonton agar bisa lanjut adalah biaya yang tidak pernah disetujui pemain. Iklan yang dipilih sendiri demi bonus kecil adalah pertukaran yang terlihat jelas dan boleh ditolak.
+
+## Daftar periksa desain hadiah
+
+- Tanyakan apa tujuan setiap hadiah: memberi tahu pemain bahwa mereka makin jago, atau membayar mereka supaya terus bermain?
+- Untuk kegiatan yang sudah seru, utamakan kejutan dan umpan balik. Hati-hati memasang bayaran tetap pada aktivitas inti itu sendiri.
+- Pakai hadiah acak untuk kejutan kecil, bukan untuk hal yang dibayar pemain atau yang wajib untuk maju.
+- Periksa setiap timer: kalau terlewat, apakah pemain kehilangan kemajuan, atau hanya bonus?
+- Jadikan iklan berhadiah opsional, dan pastikan game bisa ditamatkan tanpanya.
+- Uji desainmu dengan pertanyaan dari makalah tadi: apakah pemain akan merasa waktu atau uangnya terbuang, atau menyesal setelahnya?
+
+Hadiah hanyalah salah satu bagian dari kesan pertama. Lain kali kita akan membahas **onboarding**: bagaimana beberapa menit pertama mengajarkan pemain tentang game ini, sebisa mungkin tanpa dinding teks.
+
+## Referensi
+
+- Edward L. Deci, Richard Koestner, Richard M. Ryan, [A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation](https://pubmed.ncbi.nlm.nih.gov/10589297/), _Psychological Bulletin_ 125(6), 1999
+- Bing Nursery School, Stanford University, [Mark Lepper: Intrinsic Motivation, Extrinsic Motivation and the Process of Learning](https://bingschool.stanford.edu/news/mark-lepper-intrinsic-motivation-extrinsic-motivation-and-process-learning), 2003
+- Charles B. Ferster, B. F. Skinner, [Schedules of Reinforcement (PDF, cetak ulang B. F. Skinner Foundation)](https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf), 1957
+- OpenStax, [Psychology 2e, 6.3 Operant Conditioning](https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning)
+- José P. Zagal, Staffan Björk, Chris Lewis, [Dark Patterns in the Design of Games (PDF)](https://gup.ub.gu.se/file/101018), Foundations of Digital Games 2013

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+import ImageCaption from "@/features/blog/components/ImageCaption";
 import ImageCredit from "@/features/blog/components/ImageCredit";
 import ZoomableImage from "@/features/blog/components/ZoomableImage";
 import type { ViewerLocale } from "@/features/blog/constants/viewer";
@@ -49,11 +50,7 @@ export const PostFigure = ({
         />
       ) : null}
     </div>
-    {caption ? (
-      <figcaption className="mt-3 text-center text-small text-muted-foreground">
-        {caption}
-      </figcaption>
-    ) : null}
+    {caption ? <ImageCaption>{caption}</ImageCaption> : null}
   </figure>
 );
 

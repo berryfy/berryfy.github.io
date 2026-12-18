@@ -1,0 +1,79 @@
+export const meta = {
+  title: "Lima menit pertama menentukan segalanya: onboarding dan tutorial",
+  description:
+    "Belajar sambil bermain, satu mekanik dalam satu waktu, tempat aman untuk gagal, dan lebih sedikit teks: pelajaran onboarding dari World 1-1 Super Mario Bros.",
+};
+
+Seorang pemain baru membuka game kamu. Dia belum tahu aturannya, tidak membaca halaman toko dengan teliti, dan ada puluhan aplikasi lain yang tinggal satu ketukan jauhnya. Bagi banyak orang, rasa beberapa menit pertama adalah rasa game itu secara keseluruhan. Kalau menit-menit itu penuh petunjuk panjang, mereka mungkin tidak pernah sampai ke bagian yang paling kamu banggakan.
+
+Di bagian kedelapan seri _Belajar teori desain game untuk developer_, kita membahas **onboarding**: cara sebuah game mengajarkan dirinya sendiri kepada pemain baru. Kami sendiri masih mencari-cari jawabannya, jadi anggap ini catatan belajar, bukan resep pasti.
+
+## Onboarding, tutorial, dan FTUE
+
+Tiga istilah ini sering tertukar, jadi begini cara kami memakainya:
+
+- **Tutorial** adalah bagian game yang dibuat khusus untuk mengajar, biasanya disertai teks petunjuk atau langkah yang dipandu.
+- **Onboarding** lebih luas. Istilah ini mencakup semua hal yang membantu pemain baru memahami dan mulai menikmati game, termasuk desain level, umpan balik, menu, dan tempo. Onboarding yang baik bahkan bisa tidak punya "tutorial" sama sekali.
+- **FTUE** (_first-time user experience_, pengalaman pengguna pertama kali) adalah istilah dari pengembangan game mobile dan free-to-play untuk seluruh perjalanan sejak game pertama kali dibuka sampai pemain bisa bermain sendiri dengan nyaman.
+
+Tujuannya sama: bawa pemain ke bagian yang seru secepat mungkin, dan pastikan mereka cukup paham untuk terus menikmatinya.
+
+## Contoh klasik: World 1-1
+
+Contoh paling terkenal adalah level pertama _Super Mario Bros._ (1985). Dalam wawancara video dengan Eurogamer pada 2015, Shigeru Miyamoto menjelaskan bahwa World 1-1 dirancang berisi semua yang dibutuhkan pemain untuk perlahan dan secara alami memahami apa yang sedang mereka lakukan, supaya setelah itu mereka bisa bermain dengan bebas. Hampir tidak ada teks di level itu. Yang mengajar adalah levelnya sendiri.
+
+Beberapa momen memperlihatkan caranya:
+
+- **Musuh pertama.** Dalam wawancara Iwata Asks dari Nintendo, Miyamoto menjelaskan bahwa Goomba pertama ditaruh di sana supaya pemain belajar melompatinya, dan saat menginjaknya, mereka tahu musuh itu bisa dikalahkan. Satu musuh, satu pelajaran.
+- **Jamur pertama.** Goomba agak mirip jamur, dan menurut Miyamoto, pemain yang sudah bertemu Goomba sering kabur setiap melihat jamur. Jadi tim perlu cara untuk menunjukkan bahwa jamur _yang ini_ baik. Jamur pertama keluar dari balok, meluncur menjauh, memantul di pipa, lalu kembali ke arah Mario. Karena jamur itu kembali, pemain yang tadinya menghindar pun bisa saja menyentuhnya, tubuh Mario membesar, dan pemain sadar bahwa itu hadiah.
+- **Latihan yang aman.** Menurut artikel World 1-1 di Wikipedia bahasa Inggris, tinggi pipa-pipanya berbeda-beda, sehingga pemain belajar bahwa menahan tombol lompat lebih lama membuat lompatan lebih tinggi. Beberapa lubang di awal punya dasar, jadi Mario bisa naik kembali tanpa kehilangan nyawa.
+
+Ada satu cerita dari wawancara Iwata Asks yang menyemangati tim kecil seperti kami. Satoru Iwata mencatat bahwa desain yang mengajar ini bukan bagian dari rencana awal. Miyamoto menggambarkan prosesnya sebagai coba-coba, sambil melihat game secara objektif sekaligus dari sudut pandang pemain. World 1-1 tidak ditulis sebagai rencana pelajaran sejak awal. Bentuknya ditemukan lewat bermain dan memperbaiki berulang kali.
+
+## Prinsip yang kami ambil
+
+### Belajar sambil bermain
+
+Membaca sebuah aturan dan memakai aturan itu adalah dua hal yang berbeda. Daripada menjelaskan aturan, buat situasi di mana tindakan paling wajar juga merupakan tindakan yang benar, lalu biarkan umpan balik menegaskannya. Di World 1-1, Goomba berjalan mendekat dan pemain melompat. Tidak ada yang perlu bilang "tekan A".
+
+### Satu ide baru dalam satu waktu
+
+Setiap mekanik baru menyita perhatian pemain. Perkenalkan satu, biarkan pemain memakainya beberapa kali, baru tambahkan yang berikutnya. Kalau dua hal baru muncul bersamaan dan pemain gagal, mereka tidak bisa tahu bagian mana yang belum dipahami. Ini nyambung dengan tulisan tentang [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): tantangan sebaiknya tumbuh seiring kemampuan pemain, dan awal permainan adalah saat kemampuan itu paling rendah.
+
+### Tempat aman untuk gagal
+
+Kesalahan di awal sebaiknya murah. Lubang yang punya dasar, musuh yang tidak terlalu menyakitkan, teka-teki yang tidak bisa kalah. Kalau gagal tidak mahal, pemain berani bereksperimen, dan bereksperimen adalah cara mereka belajar.
+
+### Pengungkapan bertahap
+
+Dalam dunia UX, Jakob Nielsen menggambarkan **pengungkapan bertahap** (_progressive disclosure_) sebagai cara menampilkan beberapa pilihan terpenting lebih dulu, lalu memindahkan fitur lanjutan atau yang jarang dipakai ke layar kedua. Menurutnya, cara ini membuat perangkat lunak lebih mudah dipelajari dan lebih jarang menimbulkan kesalahan. Game bisa melakukan hal yang sama untuk sistem, mata uang, dan menu. Toko, layar crafting, atau panel pengaturan tidak harus muncul di menit pertama hanya karena fitur itu ada di dalam game.
+
+### Lebih sedikit teks
+
+Kadang teks memang perlu, tapi setiap baris adalah waktu saat pemain tidak sedang bermain. Kalau butuh petunjuk, buat singkat, tampilkan tepat saat dibutuhkan, dan tempelkan di dekat hal yang dijelaskan, bukan sebagai pop-up di tengah layar. Kalau penjelasannya terus memanjang, sering kali itu tanda bahwa desainnya sendiri perlu dibuat lebih jelas.
+
+## Menerapkannya pada game kami
+
+[MusePiece](/id/games/musepiece/), game puzzle gambar bergaya anime buatan kami, adalah tempat yang pas untuk memikirkan hal ini, karena jigsaw sepertinya tidak perlu diajarkan sama sekali. Tetap saja, game ini punya sistem kecilnya sendiri. Langkah pertamanya cukup menyeret satu kepingan dari baki ke papan. Puzzle dimulai dari 16 kepingan, dan setelah terbiasa, pemain bisa mencoba 64 kepingan dengan kaca pembesar untuk melihat motif kecil. Bantuan seperti filter kepingan tepi dan pratinjau gambar utuh selama lima detik tersedia kapan pun dibutuhkan.
+
+Dilihat dari kacamata tulisan ini, pertanyaan yang kami ajukan pada diri sendiri adalah: Apakah tindakan pertama terjadi dalam beberapa detik setelah game dibuka? Apakah setiap bantuan muncul saat pemain kemungkinan membutuhkannya, bukan sekaligus dalam satu daftar? Bisakah orang yang melewati semua teks tetap memasang kepingan pertamanya? Kami belum punya jawaban sempurna, tapi menuliskan pertanyaannya saja sudah mengubah apa yang kami perhatikan saat playtest.
+
+## Daftar periksa onboarding
+
+- Ukur berapa lama pemain baru sampai melakukan tindakan berarti yang pertama. Hampir selalu, makin singkat makin baik.
+- Tulis daftar mekanik sesuai urutan kemunculannya. Apakah masing-masing diperkenalkan sendiri, dengan ruang untuk berlatih?
+- Buat kegagalan di awal murah, dan biarkan pemain langsung mencoba lagi.
+- Sembunyikan sistem yang belum dibutuhkan. Tampilkan saat mulai berguna.
+- Bacakan setiap baris tutorial dengan suara keras. Hapus kalau level atau umpan balik bisa mengajarkan hal yang sama.
+- Tonton seseorang bermain untuk pertama kalinya tanpa membantu. Catat setiap momen saat mereka ragu.
+
+Setelah pemain tahu cara bermain, pertanyaan berikutnya adalah mereka bermain _untuk apa_. Lain kali kita akan membahas **ekonomi game**: bagaimana mata uang dan sumber daya mengalir, dan bagaimana menjaga keseimbangannya.
+
+## Referensi
+
+- Martin Robinson, [Video: Miyamoto on how Nintendo made Mario's most iconic level](https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level), Eurogamer, 2015
+- Chris Kerr, [How Miyamoto built Super Mario Bros.' legendary World 1-1](https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1), Game Developer, 2015
+- Nintendo, [Iwata Asks: New Super Mario Bros. Wii, "Letting Everyone Know It Was A Good Mushroom"](https://iwataasks.nintendo.com/interviews/wii/nsmb/0/3/)
+- [World 1-1](https://en.wikipedia.org/wiki/World_1-1), Wikipedia
+- Jakob Nielsen, [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/), Nielsen Norman Group, 2006
+- Celia Hodent, [The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement](https://gdcvault.com/play/1022951/), GDC 2016

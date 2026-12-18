@@ -1,0 +1,79 @@
+export const meta = {
+  title: "The first five minutes decide everything: onboarding and tutorials",
+  description:
+    "Learning by doing, one mechanic at a time, safe places to fail and fewer words: what World 1-1 of Super Mario Bros. teaches us about onboarding.",
+};
+
+A new player opens your game. They don't know your rules, they haven't read your store page closely, and they have a dozen other apps one tap away. Whatever the first few minutes feel like is, for many of them, what the whole game feels like. If those minutes are a wall of instructions, they may never reach the part you are proud of.
+
+In this eighth part of _Game design theory for game developers_, we look at **onboarding**: how a game teaches itself to a new player. We are still figuring this out ourselves, so treat this as study notes, not a recipe.
+
+## Onboarding, tutorials and FTUE
+
+These three words get mixed up, so here is how we use them:
+
+- A **tutorial** is a part of the game built specifically to teach, often with prompts or guided steps.
+- **Onboarding** is broader. It is everything that helps a new player understand the game and start enjoying it, including level design, feedback, menus and pacing. A good onboarding may not have a "tutorial" at all.
+- **FTUE**, or first-time user experience, is a term from mobile and free-to-play development for the whole stretch from first launch until the player is comfortably playing on their own.
+
+The goal is the same in each case: get the player to the fun quickly, and make sure they understand enough to keep having it.
+
+## The classic example: World 1-1
+
+The most famous example is the very first level of _Super Mario Bros._ (1985). In a 2015 video interview with Eurogamer, Shigeru Miyamoto described World 1-1 as a level designed to contain everything a player needs to gradually and naturally understand what they are doing, so they can then play freely on their own. There is almost no text in it. The level does the teaching.
+
+A few moments show how:
+
+- **The first enemy.** In an Iwata Asks interview, Miyamoto explained that the first Goomba is there so players learn to jump over it, and that stomping on it shows them they can defeat it. One enemy, one lesson.
+- **The first mushroom.** Goombas look a bit like mushrooms, and Miyamoto said players who met them would often try to run from mushrooms in general. So the team needed to show that _this_ mushroom was good. The first one pops out of a block, slides away, bounces off a pipe and comes back toward Mario. Because it comes back toward Mario, even a player who was avoiding it can end up touching it, growing bigger and realizing it was a reward.
+- **Safe practice.** As the World 1-1 article on Wikipedia notes, the pipes come in different heights, which nudges players to learn that holding the jump button longer jumps higher. Some of the early pits have floors, so Mario can climb out instead of losing a life.
+
+One detail from the Iwata Asks interview is encouraging for small teams like ours. Satoru Iwata noted that this teaching design wasn't part of the original plan. Miyamoto described his process as trial and error, looking at the game both objectively and through a player's eyes. World 1-1 wasn't written as a lesson plan first. It was found by playing and fixing.
+
+## Principles we take from it
+
+### Learn by doing
+
+Reading a rule and using a rule are not the same thing. Instead of explaining a rule, set up a situation where the obvious action is also the right one, then let feedback confirm it. In World 1-1, a Goomba walks toward you and you jump. Nobody had to say "press A."
+
+### One new idea at a time
+
+Every mechanic you introduce competes for the player's attention. Introduce one, let them use it a few times, and only then add the next. When two new things arrive together and the player fails, they can't tell which one they misunderstood. This connects to [flow and difficulty](/blog/flow-and-difficulty/): the challenge should grow with the player's skill, and the start is where skill is lowest.
+
+### Safe places to fail
+
+Early mistakes should be cheap. A pit with a floor, an enemy that can't really hurt you, a puzzle that can't be lost. When failure costs little, players experiment, and experimenting is how they learn.
+
+### Progressive disclosure
+
+In UX design, Jakob Nielsen describes **progressive disclosure** as showing people a few of the most important options first and moving advanced or rarely used features to a secondary screen. He notes that this makes software easier to learn and less error-prone. Games can do the same with systems, currencies and menus. A shop, a crafting screen or a settings panel doesn't need to exist in minute one just because it exists in the game.
+
+### Fewer words
+
+Text is sometimes necessary, but every line is a moment the player isn't playing. When a prompt is needed, make it short, show it right when it matters, and attach it to the thing it describes rather than to a pop-up in the middle of the screen. If an explanation keeps growing, that is often a sign the design itself needs to be clearer.
+
+## Applying it to our games
+
+[MusePiece](/games/musepiece/), our anime jigsaw puzzle, is a good place for us to think about this, because a jigsaw seems like it needs no teaching at all. Still, the game has its own small systems. The first step is simply dragging a piece from the tray onto the board. Puzzles begin at 16 pieces, and once that feels familiar, players can try 64 pieces with a magnifier for small details. Helpers like an edge-piece filter and a five-second preview of the finished picture are there when you want them.
+
+Looked at through this post, the questions we ask ourselves are: Does the very first action happen within seconds of opening the game? Does each helper show up when a player is likely to need it, rather than all at once in a list? Could someone who skips every bit of text still place their first piece? We don't have perfect answers, but writing the questions down already changes what we look at during playtests.
+
+## An onboarding checklist
+
+- Time how long it takes a new player to make their first meaningful action. Shorter is almost always better.
+- List the mechanics in the order they appear. Is each one introduced on its own, with room to practice?
+- Make early failures cheap, and let players retry instantly.
+- Hide systems the player doesn't need yet. Reveal them when they become useful.
+- Read every tutorial line aloud. Cut it if the level or the feedback could teach the same thing.
+- Watch someone play for the first time without helping. Note every moment they hesitate.
+
+Once players know how to play, the next question is what they are playing _for_. Next time we look at **game economies**: how currencies and resources flow, and how to keep them balanced.
+
+## References
+
+- Martin Robinson, [Video: Miyamoto on how Nintendo made Mario's most iconic level](https://www.eurogamer.net/video-miyamoto-on-how-nintendo-made-marios-most-iconic-level), Eurogamer, 2015
+- Chris Kerr, [How Miyamoto built Super Mario Bros.' legendary World 1-1](https://www.gamedeveloper.com/design/how-miyamoto-built-i-super-mario-bros-i-legendary-world-1-1), Game Developer, 2015
+- Nintendo, [Iwata Asks: New Super Mario Bros. Wii, "Letting Everyone Know It Was A Good Mushroom"](https://iwataasks.nintendo.com/interviews/wii/nsmb/0/3/)
+- [World 1-1](https://en.wikipedia.org/wiki/World_1-1), Wikipedia
+- Jakob Nielsen, [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/), Nielsen Norman Group, 2006
+- Celia Hodent, [The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement](https://gdcvault.com/play/1022951/), GDC 2016

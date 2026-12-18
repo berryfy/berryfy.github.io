@@ -1,0 +1,95 @@
+export const meta = {
+  title: "Core loop: kenapa pemain terus mengetuk layar",
+  description:
+    "Apa itu core loop, bagaimana loop bertumpuk dari hitungan detik, satu sesi, sampai berhari-hari, bagaimana aksi berujung pada hadiah dan progres, dan tanda loop yang lemah.",
+};
+
+Coba ingat game mobile terakhir yang bikin kamu susah berhenti. Kemungkinan besar kamu tidak melakukan seratus hal berbeda. Kamu melakukan satu hal, berulang-ulang, dan setiap kali rasanya sedikit lebih baik dari sebelumnya. Detak jantung yang berulang ini disebut desainer sebagai **core loop**.
+
+Di [tulisan sebelumnya](/id/blog/mda-framework/) kita membahas MDA: mekanik menciptakan dinamika, dan dinamika menciptakan perasaan. Loop adalah salah satu dinamika terpenting dalam game, karena di situlah pemain benar-benar menghabiskan waktunya. Tulisan kedua dalam seri _Belajar teori desain game untuk developer_ ini membahas apa itu core loop, bagaimana loop saling bersarang, dan bagaimana mengenali loop yang tidak bekerja dengan baik.
+
+## Apa itu core loop
+
+Core loop adalah rangkaian aksi yang paling sering diulang pemain, yaitu aktivitas inti yang menjadi pondasi bagi bagian lain dari game. Dokumentasi kreator Roblox membaginya menjadi tiga bagian:
+
+- **Interaksi dari menit ke menit**: aksi dasar yang terus-menerus dilakukan, seperti bergerak, membidik, atau mencocokkan.
+- **Rangkaian aksi yang paling sering diulang**: hal yang paling sering dilakukan pemain, dan biasanya menjadi ciri khas game itu.
+- **Mesin progres**: sistem yang membuat pemain terus maju. Menurut dokumentasi itu, tanpa mesin progres game akan terasa repetitif dan dangkal.
+
+Desainer game Daniel Cook menjelaskan loop dari isi kepala pemain dalam esainya, _Loops and Arcs_. Pemain punya model mental tentang cara kerja game. Ia melakukan aksi, aturan game merespons, pemain menerima umpan balik, lalu umpan balik itu memperbarui model mentalnya. Kemudian ia mencoba lagi. Setiap putaran membuatnya sedikit lebih paham. Cook membandingkannya dengan **arc**, yaitu pengalaman yang dilalui sekali saja, seperti membaca cerita, yang nilainya sebagian besar ada pada kontennya. Ia juga menyebut loop bersifat fraktal: muncul di banyak tingkat dan kecepatan dalam satu game yang sama.
+
+Sederhananya, loop menghubungkan tiga hal:
+
+1. **Aksi**: sesuatu yang dilakukan pemain.
+2. **Hadiah**: umpan balik bahwa aksinya berhasil, sering kali disertai sesuatu yang bisa disimpan.
+3. **Progres**: hadiah itu membuat aksi berikutnya lebih menarik, lebih kuat, atau lebih bermakna.
+
+Kalau mata rantai ketiga hilang, loop tidak benar-benar tertutup. Kamu dapat hadiah, tapi hadiah itu tidak mengarah ke mana-mana.
+
+## Loop dalam tiga skala waktu
+
+Karena loop bersifat fraktal, ada gunanya melihatnya dalam beberapa skala waktu. Menurut kami, tiga skala sudah cukup untuk kebanyakan game mobile.
+
+### Hitungan detik: loop dari momen ke momen
+
+Ini adalah satu aksi dan umpan balik langsungnya: ketukan, usapan, tuangan, lompatan. Aksi ini harus terasa enak bahkan tanpa hadiah jangka panjang, karena pemain melakukannya ribuan kali. Kita akan membahasnya lebih dalam di tulisan tentang game feel nanti.
+
+### Satu sesi: loop tujuan jangka pendek
+
+Dalam beberapa menit, aksi-aksi kecil itu terkumpul menjadi satu tujuan: menyelesaikan level, menuntaskan pesanan, mengalahkan bos. Loop sesi memberi pemain titik alami untuk merasa "sudah cukup", sekaligus alasan untuk main satu kali lagi.
+
+### Berhari-hari: loop jangka panjang
+
+Dalam hitungan hari dan minggu, sesi-sesi itu terkumpul menjadi progres yang lebih besar: area baru, karakter baru, koleksi yang makin lengkap, cerita yang terus berjalan. Loop inilah yang menjawab pertanyaan "kenapa aku harus kembali besok?"
+
+Ketiga loop ini saling menghidupi. Ketukan yang memuaskan membuat sesi terasa menyenangkan. Sesi menghasilkan hadiah yang menggerakkan loop jangka panjang. Dan loop jangka panjang memberi tujuan pada ketukan hari ini.
+
+## Contoh terkenal: Stardew Valley
+
+Stardew Valley adalah contoh yang bagus karena loop-nya mudah terlihat.
+
+- **Hitungan detik**: kamu mencangkul tanah, menanam benih, dan menyiramnya. Setiap aksi punya respons suara dan visual yang jelas.
+- **Satu hari di dalam game**: energi dan jam membatasi apa yang bisa kamu lakukan, jadi setiap hari menjadi rencana kecil. Kamu memasukkan hasil panen dan barang ke kotak pengiriman, dan uangnya masuk setelah kamu tidur. Tidur mengakhiri hari dan memberi titik berhenti yang alami.
+- **Jangka lebih panjang**: tanaman butuh beberapa hari untuk tumbuh, dan musim menentukan apa yang bisa ditanam. Uang hasil pengiriman bisa dipakai membeli benih, alat, dan bangunan yang lebih baik, sehingga hari berikutnya terasa berbeda.
+
+Perhatikan betapa rapinya hadiah mengalir ke aksi berikutnya. Mengirim barang menghasilkan uang, uang dipakai membeli benih, dan benih memberimu sesuatu untuk ditanam besok. Tidak ada jalan buntu. Tentu saja, hari di Stardew Valley adalah hari di dalam game. Di game mobile, loop "berhari-hari" biasanya berarti hari sungguhan, dan itu tantangan desain yang sedikit berbeda.
+
+## Menerapkannya di game kami
+
+Begini cara kami memikirkan loop di [Ratu Iblisku](/id/games/my-demon-queen/), game idle clicker kami tentang Ratu Iblis yang malah betah di sofamu, dengan pasukan yang baru berisi satu Slime kecil.
+
+- **Hitungan detik**: kamu mengetuk layar untuk mengumpulkan mana. Kami ingin ketukan itu sendiri punya kepribadian, jadi sang Ratu bereaksi, kadang menggodamu, kadang membentuk tanda hati.
+- **Satu sesi**: mana dipakai untuk membesarkan pasukan. Ada 15 pet dengan keahlian masing-masing yang bertarung otomatis melawan bos. Mengalahkan bos berikutnya adalah tujuan jangka pendeknya.
+- **Berhari-hari**: dalam jangka panjang, ada lemari berisi 40 kostum dan 20 latar yang bisa dipadukan, juga stage yang lebih jauh untuk dicapai.
+
+Pertanyaan yang terus kami ajukan pada diri sendiri: apakah setiap hadiah mengarah ke suatu tempat? Apakah mana terasa berguna begitu didapat? Apakah pet baru mengubah jalannya pertarungan bos berikutnya? Apakah kostum baru memberi alasan kecil untuk membuka game lagi? Kalau jawabannya kabur, biasanya di situlah loop perlu diperbaiki.
+
+## Tanda-tanda loop yang lemah
+
+Inilah tanda peringatan yang kami perhatikan, baik di game kami sendiri maupun di game yang kami pelajari:
+
+- **Aksi intinya terasa seperti tugas.** Kalau pemain mengetuk hanya demi hadiah, loop-nya rapuh. John Hopson, yang memimpin riset pengguna di Bungie, berpendapat bahwa hadiah tidak bisa menggantikan keseruan, dan aksi maupun hadiahnya sama-sama harus benar-benar menyenangkan.
+- **Hadiah tidak mengarah ke mana-mana.** Mata uang tanpa barang yang layak dibeli, atau item yang tidak mengubah apa pun, memutus mata rantai ke progres.
+- **Hadiah pertama datang terlambat.** Kalau loop sesi terlalu lama tertutup, pemain baru keburu pergi sebelum merasakannya.
+- **Progres tidak terlihat.** Pemain tidak bisa merasakan loop yang tidak bisa mereka lihat. Bar, angka, dan perubahan yang kelihatan sangat membantu.
+- **Hanya loop luar yang penting.** Kalau pemain ingin melewati atau mengotomatiskan aksi momen ke momen secepat mungkin, berarti intinya tidak bekerja.
+- **Ada loop yang hilang.** Ketukan yang enak tanpa tujuan sesi terasa hampa. Tujuan jangka panjang dengan ketukan yang membosankan terasa seperti kerja.
+
+## Checklist core loop singkat
+
+- Tulis core loop kamu dalam satu kalimat: "Pemain melakukan X untuk mendapat Y, yang membuat mereka bisa Z."
+- Pastikan setiap hadiah mengarah ke aksi berikutnya. Coret semua yang buntu.
+- Jelaskan loop kamu dalam tiga skala: hitungan detik, satu sesi, berhari-hari.
+- Buat aksi momen ke momen terasa enak bahkan tanpa hadiah.
+- Ukur berapa lama pemain baru menutup loop sesi pertamanya.
+- Amati playtest dan catat di mana pemain berhenti. Di situ sering ada loop yang tidak tertutup.
+
+Di tulisan berikutnya, kita akan membahas flow dan tingkat kesulitan: kenapa loop yang terlalu mudah jadi membosankan, kenapa loop yang terlalu sulit ditinggalkan, dan bagaimana menjaga pemain tetap di antara keduanya.
+
+## Referensi
+
+- Daniel Cook, [Loops and Arcs](https://lostgarden.com/2012/04/30/loops-and-arcs/), Lostgarden, 2012
+- Roblox Creator Hub, [Core loops](https://create.roblox.com/docs/production/game-design/core-loops)
+- John Hopson, [10 Years of Behavioral Game Design with Bungie's Research Boss](https://www.gamedeveloper.com/design/10-years-of-behavioral-game-design-with-bungie-s-research-boss), Game Developer, 2012
+- Stardew Valley Wiki, [Shipping](https://stardewvalleywiki.com/Shipping)
+- Robin Hunicke, Marc LeBlanc, Robert Zubek, [MDA: A Formal Approach to Game Design and Game Research (PDF)](https://users.cs.northwestern.edu/~hunicke/MDA.pdf), 2004

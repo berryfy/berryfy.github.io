@@ -38,6 +38,8 @@ export const localizedRoutes = {
     paths: publicPaths("games/lulus-potion-shop/"),
     indexable: true,
   },
+  // 글 주소는 이 경로 뒤에 `<slug>/`를 붙인다. 공개 전까지 검색 노출과 사이트맵에서 뺀다.
+  blog: { paths: publicPaths("blog/"), indexable: false },
   potionPrivacy: {
     paths: {
       en: "/apps/potion-sort-quest/privacy/",

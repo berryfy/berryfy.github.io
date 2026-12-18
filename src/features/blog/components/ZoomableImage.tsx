@@ -3,6 +3,7 @@
 import { X } from "lucide-react";
 import { useRef } from "react";
 
+import ImageCaption from "@/features/blog/components/ImageCaption";
 import {
   type ViewerLocale,
   viewerLabels,
@@ -18,7 +19,7 @@ interface ZoomableImageProps {
 }
 
 // 본문 이미지. 마우스를 올리면 살짝 커지고, 누르면 화면 가득 크게 보는 뷰어(<dialog>)가 열린다.
-// Esc, 닫기 버튼, 이미지 바깥 클릭으로 닫는다. 열려 있는 동안 뒤 페이지는 스크롤되지 않는다.
+// Esc, 닫기 버튼, 이미지 바깥 클릭으로 닫는다. 열고 닫을 때 이미지와 배경이 함께 서서히 나타나고 사라진다. 열려 있는 동안 뒤 페이지는 스크롤되지 않는다.
 const ZoomableImage = ({
   src,
   alt,
@@ -63,27 +64,32 @@ const ZoomableImage = ({
           document.documentElement.style.overflow = "";
         }}
         onClick={(event) => {
-          if (event.target === event.currentTarget) close();
+          // 이미지 자체를 누른 경우만 빼고 닫는다(바깥 여백·캡션 포함).
+          if (!(event.target instanceof HTMLImageElement)) close();
         }}
-        className="m-0 size-full max-h-none max-w-none cursor-zoom-out bg-transparent p-4 opacity-0 transition-[opacity,display,overlay] transition-discrete duration-200 backdrop:bg-background/90 backdrop:backdrop-blur-sm open:grid open:place-items-center open:opacity-100 sm:p-10 starting:open:opacity-0"
+        className="m-0 size-full max-h-none max-w-none cursor-zoom-out bg-transparent p-0 opacity-0 transition-[opacity,display,overlay] transition-discrete duration-200 backdrop:bg-background/90 backdrop:opacity-0 backdrop:backdrop-blur-sm backdrop:transition-[opacity,display,overlay] backdrop:transition-discrete backdrop:duration-200 open:opacity-100 open:backdrop:opacity-100 starting:open:opacity-0 starting:open:backdrop:opacity-0"
       >
-        <figure className="pointer-events-none flex max-h-full flex-col items-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={src}
-            alt={alt}
-            loading="lazy"
-            width={width}
-            height={height}
-            decoding="async"
-            className="pointer-events-auto max-h-[calc(100dvh-8rem)] w-auto max-w-full cursor-default rounded-lg object-contain"
-          />
-          {caption ? (
-            <figcaption className="mt-4 max-w-(--container-prose) text-center text-small text-muted-foreground">
-              {caption}
-            </figcaption>
-          ) : null}
-        </figure>
+        {/* 가운데 정렬은 dialog의 열림 상태와 상관없는 안쪽 상자가 맡는다.
+            dialog에 open: 정렬을 두면 닫히는 페이드 동안 정렬이 먼저 풀려 이미지가 위로 튄다. */}
+        <div className="flex size-full items-center justify-center p-4 sm:p-10">
+          <figure className="flex max-h-full flex-col items-center">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={src}
+              alt={alt}
+              loading="lazy"
+              width={width}
+              height={height}
+              decoding="async"
+              className="max-h-[calc(100dvh-8rem)] w-auto max-w-full cursor-default rounded-lg object-contain"
+            />
+            {caption ? (
+              <ImageCaption className="mt-4 max-w-(--container-prose)">
+                {caption}
+              </ImageCaption>
+            ) : null}
+          </figure>
+        </div>
         <button
           type="button"
           onClick={close}

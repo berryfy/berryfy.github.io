@@ -5,3 +5,5 @@ node_modules/
 out/
 pnpm-lock.yaml
 public/google8ae0c2a16b4b1e23.html
+# 블로그 글은 서식기가 `*강조*`를 `_강조_`로 바꿔 한중일 글자 옆 강조가 깨지므로 제외한다.
+src/content/

@@ -1,0 +1,90 @@
+export const meta = {
+  title: "Pilihan yang baik, pilihan yang hambar: kapan keputusan terasa menarik",
+  description:
+    "Mengenal gagasan keputusan menarik dari Sid Meier dan meaningful play dari Salen & Zimmerman, serta cara mengenali strategi yang selalu menang dan pilihan palsu.",
+};
+
+Pernah lama bimbang di toko dalam game? Kamu menghitung sisa koin, menimbang apakah barang itu sepadan, lalu berubah pikiran dua kali sebelum akhirnya membeli. Pasti pernah juga memilih tanpa berpikir, karena salah satu opsi jelas lebih unggul. Di atas kertas keduanya sama-sama "pilihan", tapi hanya yang pertama benar-benar bagian dari permainan.
+
+Ini tulisan kelima dalam seri "Belajar teori desain game untuk developer". Di [tulisan pertama](/id/blog/mda-framework/) kita membahas bagaimana aturan melahirkan dinamika permainan, dan di [tulisan sebelumnya](/id/blog/player-motivation/) kita membahas kenapa orang mau bermain. Kali ini kita memperbesar satuan terkecil dalam bermain: satu keputusan.
+
+## Game adalah rangkaian keputusan
+
+Sid Meier, perancang seri _Civilization_, membawakan sesi berjudul "Interesting Decisions" di GDC 2012. Sesi itu berangkat dari kalimat yang terkenal darinya: game adalah "rangkaian keputusan yang menarik". Isinya bukan sekadar slogan, melainkan daftar periksa yang bisa langsung dipakai. Berikut rangkuman versi kami.
+
+- **Ada harga yang dibayar.** Keputusan yang baik selalu mengorbankan sesuatu. Item kuat yang menghabiskan seluruh uang, atau mobil cepat yang sulit dikendalikan, memaksa pemain menimbang untung dan rugi.
+- **Nilainya bergantung situasi.** Kalau jawaban terbaik selalu sama di setiap keadaan, pemain berhenti berpikir.
+- **Informasinya cukup.** Pemain perlu memahami pilihan yang ada supaya bisa memilih dengan baik. Menurut Meier, lebih baik memberi informasi terlalu banyak daripada terlalu sedikit.
+- **Akibatnya bertahan.** Keputusan yang menarik memengaruhi permainan untuk beberapa waktu. Karena itu pula, pilihan di awal yang bisa merusak permainan di akhir perlu disajikan dengan hati-hati.
+- **Game memberi tanggapan.** Kalau pemain sudah memilih tapi game diam saja dan langsung lanjut, pilihan itu terasa seperti tidak pernah terjadi.
+
+Ia juga menyebut beberapa jenis keputusan yang sering muncul: risiko lawan imbalan, jangka pendek lawan jangka panjang, serta ekspresi diri seperti memberi nama kota.
+
+## Meaningful play dalam dua kata
+
+Dunia akademis juga membahas masalah yang sama dari sudut lain. Dalam buku _Rules of Play_ (MIT Press, 2003), Katie Salen dan Eric Zimmerman menyebut tujuan desain game adalah menciptakan **meaningful play**, permainan yang bermakna. Mereka menguraikannya menjadi dua sifat hubungan antara tindakan dan hasilnya.
+
+- **Discernable, bisa dikenali.** Pemain harus tahu apa yang diubah oleh tindakannya. Kalau kamu memainkan kartu dan tidak ada yang berubah di layar, tindakan itu tidak bermakna, serumit apa pun perhitungan di baliknya.
+- **Integrated, menyatu.** Hasilnya terhubung dengan permainan secara keseluruhan. Bukan cuma angka di layar yang berubah, tapi juga apa yang bisa kamu lakukan sesudahnya.
+
+Daftar Meier dan dua sifat ini saling melengkapi. Harga dan situasi membuat sebuah keputusan layak dipikirkan. Hasil yang bisa dikenali dan menyatu membuat pemikiran itu terbayar.
+
+## Contoh yang akrab: Civilization
+
+Meier memakai seri buatannya sendiri sebagai contoh. Di _Civilization_, membangun keajaiban dunia (wonder) memakan banyak giliran, tapi pengaruhnya terasa sepanjang sisa permainan. Kereta perang (chariot) selesai dengan cepat, tapi pengaruhnya jauh lebih kecil. Tak ada yang selalu benar. Kalau musuh sudah di perbatasan, sibuk membangun keajaiban bisa membuatmu kehilangan kota. Kalau keadaan aman, membuat unit cepat bisa jadi pemborosan produksi.
+
+Satu keputusan ini memenuhi hampir semua syarat tadi. Ada harganya (produksi dan waktu), nilainya bergantung pada situasi, informasinya sebagian besar terlihat, dan akibatnya bertahan lama.
+
+## Saat pilihan tidak berfungsi
+
+### Strategi yang selalu menang
+
+Opsi yang terbaik dalam keadaan apa pun disebut strategi dominan (dominant strategy). Begitu pemain menemukannya, opsi lain hanya jadi hiasan. Tandanya biasanya dua: hampir semua pemain memilih hal yang sama, dan memilih yang lain terasa seperti kesalahan, bukan gaya bermain.
+
+Batu-gunting-kertas adalah obat klasiknya. Setiap opsi mengalahkan satu dan kalah dari yang lain, jadi jawaban yang tepat bergantung pada lawan. Game sungguhan tidak harus seimbang sempurna seperti itu, tapi setiap opsi perlu punya situasi di mana ia bersinar.
+
+### Pilihan palsu
+
+Pilihan palsu terlihat seperti keputusan, padahal tidak ada yang benar-benar dipilih. Bentuk yang sering muncul:
+
+- Dua opsi dengan hasil sama, hanya labelnya berbeda.
+- Satu opsi yang jelas merugikan sehingga tak ada yang memilihnya.
+- Pilihan yang hasilnya tersembunyi atau murni untung-untungan, sehingga pemain tidak bisa menalarnya.
+- Pilihan yang efeknya terlalu kecil untuk disadari. Ini gagal memenuhi syarat "bisa dikenali".
+
+Pilihan seperti ini tidak selalu buruk. Memilih warna rambut karakter tetap menyenangkan sebagai ekspresi diri. Masalahnya muncul saat sebuah pilihan disajikan sebagai keputusan strategis, padahal isinya kosong.
+
+### Ritme keputusan
+
+Meier juga mengingatkan soal ritme. Keputusan berat yang datang beruntun bisa membuat pemain kewalahan, sedangkan keputusan remeh di saat santai bisa membuat bosan. Ini berkaitan dengan tulisan kita tentang [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): keputusan juga bagian dari kurva tantangan.
+
+## Penerapan di game kami
+
+Kami paling sering memikirkan hal ini di [Get Well Soon, Zombies!](/id/games/zombie-care/), game tower defense kami. Sebelum setiap tahap, kamu memilih tiga santa. Roze menyerang dari dekat dengan sabetan pedang yang cepat, sihir Lumi bisa mengenai banyak zombi dari jauh, dan Riel memperlambat mereka sambil memperkuat rekan di sebelahnya. Kamu tidak bisa membawa semuanya, jadi sejak awal sudah ada harga yang dibayar.
+
+Ini pertanyaan yang terus kami ajukan kepada diri sendiri:
+
+- **Apakah ada tim "jawaban benar"?** Kalau satu tim bisa menamatkan semua tahap, layar pemilihan tim hanya jadi formalitas. Kami ingin wilayah dan zombi yang berbeda menghargai kombinasi yang berbeda.
+- **Apakah informasinya terlihat?** Saat menempatkan santa di papan 4×4, lingkaran jangkauan menunjukkan seberapa jauh serangannya mencapai jalan. Itulah syarat "informasi cukup" dalam bentuk layar.
+- **Apakah sekarang dan nanti sama-sama penting?** Kristal dari zombi yang disembuhkan memperkuat santa hanya selama pertempuran itu, sedangkan emas dipakai untuk peningkatan permanen di antara pertempuran. Pakai sekarang atau tabung untuk nanti adalah salah satu jenis keputusan klasik menurut Meier.
+- **Apakah hasilnya bisa dikenali?** Kalau pemain memindahkan santa di tengah pertempuran, harus ada perubahan yang benar-benar terlihat. Kalau tidak, fitur memindahkan posisi itu kehilangan maknanya.
+
+Kami tidak mengklaim semuanya sudah terjawab. Menuliskannya seperti ini membantu kami lebih cepat menemukan pilihan yang hanya berpura-pura menjadi pilihan.
+
+## Daftar periksa untuk pilihan di game-mu
+
+1. Apakah setiap opsi punya harga yang dipedulikan pemain?
+2. Apakah setiap opsi punya situasi di mana ia menjadi yang terbaik?
+3. Apakah pemain bisa memahami opsi sebelum memilih?
+4. Apakah pemain bisa melihat apa yang berubah tepat setelah memilih?
+5. Apakah pilihan itu masih berpengaruh beberapa menit kemudian?
+6. Kalau sebagian besar pemain memilih hal yang sama, apakah itu memang disengaja?
+7. Apakah ada jeda untuk bernapas setelah keputusan yang berat?
+
+Di tulisan berikutnya kita pindah dari kepala ke ujung jari: kenapa sekadar menekan tombol bisa terasa memuaskan, atau yang biasa disebut game feel.
+
+## Referensi
+
+- Sid Meier, "Interesting Decisions", GDC 2012 (GDC Vault): [gdcvault.com/play/1015756/Interesting](https://gdcvault.com/play/1015756/Interesting)
+- Leigh Alexander, "GDC 2012: Sid Meier on how to see games as sets of interesting decisions", Game Developer, 2012: [gamedeveloper.com](https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions)
+- Katie Salen dan Eric Zimmerman, _Rules of Play: Game Design Fundamentals_, MIT Press, 2003: [mitpress.mit.edu](https://mitpress.mit.edu/9780262240451/rules-of-play/)

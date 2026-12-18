@@ -1,0 +1,84 @@
+export const meta = {
+  title: "How rewards become motivation, and when they backfire",
+  description:
+    "Intrinsic vs. extrinsic motivation, the overjustification effect, reinforcement schedules and dark patterns: what we are learning about designing rewards that respect players.",
+};
+
+Coins, stars, chests, daily bonuses. When a game feels a little flat, the easiest fix is to hand out something shiny. We have been tempted by that fix more than once. But a growing pile of rewards raises an uncomfortable question: can a reward make players enjoy a game _less_?
+
+Psychology has been asking that question for more than fifty years. In this seventh part of _Game design theory for game developers_, we look at what rewards actually do to motivation, why unpredictable rewards are so powerful, and where that power turns into manipulation.
+
+## Two kinds of motivation
+
+In [part 4](/blog/player-motivation/) we looked at what drives players in general. Here we need just one distinction:
+
+- **Intrinsic motivation** means doing something because the activity itself is satisfying. You solve a puzzle because the "aha" feels good.
+- **Extrinsic motivation** means doing something for a separate outcome. You solve a puzzle because it pays out 50 coins.
+
+Most games mix both, and that is fine. The interesting part is what happens when you add an extrinsic reward to something people already enjoy.
+
+## The overjustification effect
+
+A classic study by Mark Lepper, David Greene and Richard Nisbett, published in 1973, worked with preschool children who already liked drawing with markers. One group was told in advance they would get a "Good Player" award for drawing. Another group got the same award as a surprise. A third group got nothing. About two weeks later, during free play with no rewards on offer, the children who had drawn _for_ the award showed noticeably less interest in the markers than before. The surprise group did not show the same drop.
+
+This became known as the **overjustification effect**: when there is an obvious external reason for doing something, people may start to see that reason as _why_ they do it, and the original interest fades.
+
+In 1999, Edward Deci, Richard Koestner and Richard Ryan pulled together 128 experiments in a meta-analysis. Their findings are more nuanced than "rewards are bad":
+
+- Expected, tangible rewards given for doing, finishing or performing well at an interesting task tended to reduce how much people chose to keep doing it afterwards.
+- **Positive feedback** went the other way. Telling people they did well _increased_ both free-choice engagement and self-reported interest.
+- Tangible rewards tended to hurt children more than college students.
+
+It is fair to say this topic has been debated. Other researchers, notably Judy Cameron and David Pierce, have argued that the negative effects are smaller or more limited. We read it as a caution, not a law: rewards that feel like payment for play can crowd out the joy of play, while rewards that tell you "you got better" tend to help.
+
+## Reinforcement schedules, carefully
+
+The other half of the story comes from behaviorism. In _Schedules of Reinforcement_ (1957), Charles Ferster and B. F. Skinner studied in great detail how the timing of rewards shapes behavior. Introductory psychology textbooks summarize the main schedules like this.
+
+**Continuous reinforcement** rewards every single response. It is the fastest way to teach a new behavior. Think of a tutorial that celebrates every correct move.
+
+**Partial reinforcement** rewards only some responses. It comes in four basic types:
+
+1. **Fixed ratio**: a reward after a set number of actions. "Every 10 enemies, open a chest." This tends to produce fast responding, with a short pause right after each reward.
+2. **Variable ratio**: a reward after an unpredictable number of actions. "Each enemy has a small chance to drop a rare item." This produces the highest, steadiest response rate and is the hardest to extinguish.
+3. **Fixed interval**: the first action after a set amount of time is rewarded. "A free gift every 24 hours." People tend to pause after each reward and pick up again as the next one gets close.
+4. **Variable interval**: the first action after an unpredictable amount of time is rewarded. "A wandering merchant shows up at random." This produces a moderate, steady rate.
+
+The game examples above are our own mapping, not from the textbooks, and real game systems often blend several schedules. Still, the pattern explains a lot: the slot machine is the textbook example of a variable ratio schedule.
+
+## When variable rewards become manipulative
+
+Unpredictability isn't evil. A surprise critical hit, a rare fish, an unexpected line of dialogue: these are small delights, and they are part of why games feel alive. The problem starts when unpredictability is pointed at the player's wallet or calendar, in ways the player wouldn't agree to if they saw it clearly.
+
+José Zagal, Staffan Björk and Chris Lewis gave this a name in their 2013 paper _Dark Patterns in the Design of Games_. Their final definition, paraphrased: a dark game design pattern is one a creator uses on purpose to cause negative experiences that go against players' best interests and are likely to happen without their consent. They group the patterns they found by what players are tricked into spending:
+
+- **Time**: _Grinding_ (repetitive tasks that stretch play time) and _Playing by Appointment_ (the game, not the player, decides when you must play, such as crops that wither if you don't return in time).
+- **Money**: _Pay to Skip_, _Pre-Delivered Content_ (content already in the game, locked behind an extra fee) and _Monetized Rivalries_ (the pay-to-win kind).
+- **Social capital**: _Social Pyramid Schemes_ (progress tied to recruiting friends) and _Impersonation_ (the game posts in your name).
+
+Two details in the paper stuck with us. First, the authors stress that the same mechanic can be light or dark depending on how it is built and who it is for. Second, they write that Playing by Appointment loses its darkness when the appointments are not required for progress. That turned out to be a useful test for our own decisions.
+
+## Applying it to our games
+
+Take [Otter Logic](/games/otter-logic/), our pond logic puzzle. There is no time limit on solving a puzzle. Three stars are there for players who want to revisit a stage and beat their best time. In the language of the meta-analysis, we want the stars to work like positive feedback, a sign that you got faster, rather than a payment that makes the puzzle feel like a chore. The question we ask ourselves is simple: would a player still solve the next puzzle if the stars disappeared? If the answer is no, the rewards are doing too much of the work.
+
+Ads are where this matters most. Our rule is that rewarded ads are always optional and never block progress. A player who never watches one should be able to finish the game. Through the dark patterns lens, an ad you must watch to continue is a cost the player didn't agree to. An ad you can choose for a small bonus is a trade they can see and refuse.
+
+## A reward design checklist
+
+- Ask what each reward is for: does it tell players they got better, or does it pay them to keep going?
+- Prefer surprise and feedback for activities that are already fun. Be careful with fixed payouts for the core activity itself.
+- Use variable rewards for small delights, not for things players pay for or need in order to progress.
+- Check every timer: if a player misses it, do they lose progress, or just a bonus?
+- Keep rewarded ads optional, and make sure the game can be finished without them.
+- Run your design through the paper's guiding questions: would players feel their time or money was wasted, or regret it afterwards?
+
+Rewards are only one part of the first impression. Next time we look at **onboarding**: how the first few minutes teach players what the game is, ideally without a wall of text.
+
+## References
+
+- Edward L. Deci, Richard Koestner, Richard M. Ryan, [A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation](https://pubmed.ncbi.nlm.nih.gov/10589297/), _Psychological Bulletin_ 125(6), 1999
+- Bing Nursery School, Stanford University, [Mark Lepper: Intrinsic Motivation, Extrinsic Motivation and the Process of Learning](https://bingschool.stanford.edu/news/mark-lepper-intrinsic-motivation-extrinsic-motivation-and-process-learning), 2003
+- Charles B. Ferster, B. F. Skinner, [Schedules of Reinforcement (PDF, B. F. Skinner Foundation reprint)](https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf), 1957
+- OpenStax, [Psychology 2e, 6.3 Operant Conditioning](https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning)
+- José P. Zagal, Staffan Björk, Chris Lewis, [Dark Patterns in the Design of Games (PDF)](https://gup.ub.gu.se/file/101018), Foundations of Digital Games 2013

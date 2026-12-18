@@ -1,0 +1,116 @@
+export const meta = {
+  title: "Tidak terlalu mudah, tidak terlalu sulit: flow dan kurva kesulitan",
+  description:
+    "Apa itu flow, mengapa kurva kesulitan sebaiknya naik seperti gigi gergaji alih-alih tanjakan lurus, dan untung-rugi game yang diam-diam mengatur tingkat kesulitannya sendiri.",
+};
+
+Siapa pun yang suka main game pasti pernah berhenti main karena salah satu dari dua alasan ini. Pertama, menghela napas setelah gagal lima kali di level yang terasa tidak adil. Kedua, menguap di tengah level yang sama sekali tidak menantang. Keduanya berakhir sama, yaitu aplikasi ditutup. Penyebabnya pun sama: tantangan dan kemampuan pemain sudah terlalu jauh berbeda.
+
+Ini adalah tulisan ketiga dalam seri pengantar teori desain game kami. Di tulisan [kerangka MDA](/id/blog/mda-framework/), kami membahas cara merancang game dengan bertolak dari pengalaman pemain. Di tulisan [core loop](/id/blog/core-loop/), kami melihat aksi yang diulang-ulang oleh pemain. Kali ini kita bahas seberapa sulit aksi itu seharusnya, dan bagaimana tingkat kesulitannya berubah sepanjang game. Kami sendiri juga masih belajar, jadi anggap saja ini catatan belajar yang kami bagikan.
+
+## Apa itu flow
+
+Psikolog Mihaly Csikszentmihalyi bertahun-tahun mewawancarai orang-orang yang pernah benar-benar tenggelam dalam kegiatannya: pemanjat tebing, dokter bedah, pemain catur, seniman. Ia menyebut keadaan itu _flow_ dan menuliskannya dalam buku _Flow: The Psychology of Optimal Experience_ (1990). Orang yang sedang flow lupa waktu, tidak lagi memikirkan pandangan orang lain, dan merasa kegiatan itu layak dilakukan demi kegiatan itu sendiri.
+
+Dalam artikel pendek di _Communications of the ACM_ tahun 2007, desainer game Jenova Chen merangkum komponen flow yang ditemukan Csikszentmihalyi:
+
+- kegiatan menantang yang membutuhkan keterampilan
+- tindakan dan kesadaran yang menyatu
+- tujuan yang jelas
+- umpan balik yang langsung dan segera
+- konsentrasi pada tugas yang sedang dikerjakan
+- rasa memegang kendali
+- hilangnya kesadaran diri
+- persepsi waktu yang berubah
+
+Chen juga menyebutkan bahwa flow tidak membutuhkan semua komponen itu sekaligus. Game sudah punya banyak di antaranya hampir secara otomatis. Tujuannya jelas, umpan baliknya instan, dan kontrolnya memberi rasa memegang kendali. Komponen yang paling butuh kerja desain justru yang pertama: tantangan yang pas dengan kemampuan.
+
+## Saluran flow
+
+Gagasan dari teori flow yang paling sering dipinjam desainer game adalah sebuah grafik sederhana. Satu sumbu untuk besarnya tantangan, sumbu lain untuk kemampuan pemain. Kalau tantangan jauh di atas kemampuan, pemain merasa cemas. Kalau jauh di bawah, pemain merasa bosan. Di antara keduanya ada pita yang sering disebut saluran flow atau zona flow. Di situ tantangan membuat pemain sedikit berjinjit, tapi tidak sampai menjatuhkannya.
+
+Ada dua hal yang membuat grafik ini lebih berguna daripada kelihatannya.
+
+Pertama, salurannya bergerak. Setiap kali menyelesaikan level, kemampuan pemain bertambah sedikit. Level yang terasa pas kemarin jadi agak membosankan hari ini. Game harus terus menaikkan tantangan hanya agar pemain tetap berada di tempat yang sama.
+
+Kedua, salurannya berbeda untuk tiap pemain. Chen menunjukkan bahwa kebanyakan game hanya menawarkan satu jalur kesulitan yang sempit dan tetap, cocok untuk pemain rata-rata, tapi berat bagi pemula dan membosankan bagi pemain berpengalaman. Makin luas target pemainnya, makin sulit satu jalur cocok untuk semua orang.
+
+Chen juga menyebutkan hal yang menenangkan. Orang mau bertahan sebentar di bagian yang kurang seru, asalkan ada harapan bahwa sesuatu yang lebih menarik akan segera datang. Inilah alasan kurva kesulitan tidak harus naik lurus.
+
+## Contoh terkenal: flOw
+
+Chen menguji idenya sendiri lewat _flOw_, game yang ia buat untuk tesis magisternya di University of Southern California. Game ini dirilis sebagai game browser gratis pada 2006, lalu thatgamecompany merilis versi PlayStation 3 pada 2007.
+
+Di flOw, kita menggerakkan makhluk air kecil melewati lapisan-lapisan laut yang bertumpuk. Setiap lapisan punya makhluk khusus yang, kalau dimakan, membawa kita turun atau naik satu lapisan. Makin dalam, makin kuat lawannya. Namun tidak ada yang memaksa kita turun. Kita boleh tinggal dulu untuk membesarkan tubuh, atau langsung menyelam ke dasar.
+
+Intinya, memilih tingkat kesulitan bukan urusan layar menu, melainkan bagian dari permainan itu sendiri. Pemain yang hati-hati dan pemain yang percaya diri mendapat pengalaman yang sangat berbeda, tapi tidak ada yang perlu berhenti dan bertanya, "Aku harus pilih mode apa?" Inilah yang disarankan Chen dalam artikelnya: sediakan pilihan yang menyesuaikan diri dengan pemain yang berbeda-beda, lalu tanamkan pilihan itu di dalam aktivitas inti agar flow tidak terputus.
+
+## Membentuk kurva kesulitan
+
+Kurva kesulitan adalah garis yang muncul kalau kita menandai tingkat kesulitan setiap level secara berurutan, dari yang pertama sampai yang terakhir. Bentuknya sama pentingnya dengan tingginya.
+
+### Kenapa tanjakan lurus melelahkan
+
+Desain yang paling mudah terpikir adalah tanjakan yang stabil: setiap level sedikit lebih sulit daripada level sebelumnya. Dalam artikel di Game Developer tahun 2021, Stuart Burfield, pengembang game puzzle _Puzzledorf_, menceritakan reaksi para playtester terhadap kurva seperti itu. Setiap level memakan waktu lebih lama daripada sebelumnya, dan banyak pemain menganggapnya tanda bahwa mereka kurang jago, lalu berhenti. Bahkan pemain yang sebenarnya lancar pun merasa kelelahan.
+
+### Istirahat dulu, lalu naik lagi
+
+Setelah banyak playtest, Burfield memilih kurva yang tetap naik secara keseluruhan, tapi menyisipkan level yang lebih mudah setelah level yang sulit. Bentuk ini sering disebut kurva gigi gergaji. Level mudah setelah puncak bukan sekadar pengisi. Level itu memberi ruang bernapas, kesempatan berlatih teknik yang baru dipelajari, dan momen untuk menyadari bahwa kita sudah makin mahir. Hasilnya, level sulit berikutnya terasa seperti ujian yang adil, bukan tembok.
+
+Dari sudut pandang teori flow, gigi gergaji menjaga pemain tetap di dalam saluran dengan membiarkan tantangan dan kemampuan bergantian memimpin. Tantangan melangkah lebih dulu, kemampuan menyusul saat istirahat, lalu tantangan melangkah lagi.
+
+## Dynamic difficulty adjustment: perhatian atau tipuan?
+
+Dynamic difficulty adjustment (DDA) adalah cara game memantau performa pemain lalu mengubah tantangannya secara otomatis. Contoh yang sering disebut adalah _Resident Evil 4_ (2005). Banyak pemain dan analis melaporkan bahwa musuh jadi lebih tangguh saat pemain bermain bagus, dan melunak saat pemain kesulitan. Capcom tidak pernah menonjolkan hal ini, dan sebagian besar informasinya berasal dari analisis penggemar, seperti video Mark Brown yang diliput Engadget pada 2015.
+
+Daya tariknya jelas. Tanpa membuka menu, satu game bisa menyesuaikan diri untuk pemula yang kewalahan sekaligus pemain ahli. Tapi ada harga yang harus dibayar:
+
+- **Terasa tidak adil kalau ketahuan.** Kalau pemain tahu game melunak setelah mereka gagal, kemenangan terasa kurang berarti. Kalau game jadi lebih sulit karena mereka bermain bagus, keterampilan malah terasa dihukum.
+- **Bisa diakali.** Pemain yang tahu aturannya mungkin sengaja bermain buruk agar bagian berikutnya lebih mudah.
+- **Menyembunyikan informasi.** Kalau kesulitan berubah diam-diam, pemain sulit melihat seberapa jauh mereka berkembang, padahal itu bagian dari serunya jadi makin mahir.
+
+Alternatifnya adalah membiarkan pemain memilih secara terbuka. _Celeste_ (2018) punya Assist Mode dengan opsi seperti memperlambat kecepatan game, stamina tak terbatas, dan kebal serangan. Pemain sendiri yang memilih opsi mana yang dipakai. Pilihan "menyelam atau tinggal" di flOw adalah versi lain dari ide yang sama: game menyesuaikan diri, tapi kemudi tetap di tangan pemain.
+
+## Cara game puzzle mengatur level
+
+Di game puzzle, setiap level adalah ujian tersendiri, jadi saluran flow terlihat sangat jelas. Ritme yang umum dipakai kira-kira seperti ini:
+
+1. **Perkenalkan** satu aturan baru di level yang hampir mustahil salah.
+2. **Latih** aturan itu di beberapa level untuk membangun rasa percaya diri.
+3. **Pelintir** aturan yang sudah dikenal dengan cara yang tidak terduga.
+4. **Gabungkan** dengan aturan yang sudah dipelajari sebelumnya.
+5. **Beri jeda** dengan level yang lebih mudah sebelum ide baru berikutnya.
+
+Burfield juga menekankan pentingnya mengajar lewat susunan level, bukan lewat teks. Level pertama yang memuat aturan baru sebaiknya sudah menjelaskan aturan itu hanya dari susunannya.
+
+## Menerapkannya di game kami
+
+Game puzzle sortir warna kami, [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), adalah tempat yang pas untuk menguji ide-ide ini. Setiap pesanan adalah teka-teki memisahkan ramuan berdasarkan warna. Di tengah jalan, muncul botol yang tersegel dan warna yang tersembunyi, sehingga resep yang sudah dikenal pun terasa menantang lagi.
+
+Elemen seperti inilah yang paling mudah merusak saluran flow. Jadi saat menggarap level, kami terus bertanya pada diri sendiri:
+
+- Saat botol tersegel pertama kali muncul, apakah levelnya cukup sederhana sehingga pemain cukup fokus pada satu aturan baru itu?
+- Setelah level yang membuat kami lama berpikir, apakah level berikutnya memberi kesempatan menikmati hal yang baru dipelajari?
+- Apakah variasi baru datang sebelum menyortir terasa seperti kerja rutin?
+
+Kami belum punya jawaban sempurna. Cara paling jujur menurut kami adalah memainkan level secara berurutan, berulang kali, dan mencari titik-titik yang membuat kami menghela napas atau menguap.
+
+## Daftar periksa singkat
+
+- Tandai tingkat kesulitan setiap level secara berurutan, lalu perhatikan bentuknya, bukan hanya puncaknya.
+- Setelah setiap puncak kesulitan, sediakan level untuk memakai hal yang baru dipelajari.
+- Perkenalkan satu aturan baru dalam satu waktu, di level yang menjelaskannya lewat susunan.
+- Kalau mengatur kesulitan secara otomatis, putuskan apakah pemain perlu tahu, dan uji bagaimana rasanya saat mereka mengetahuinya.
+- Kalau bisa, biarkan pemain memilih tantangan di dalam permainan biasa, tidak hanya di menu pengaturan.
+- Amati pemain sungguhan. Kurva yang mulus di atas kertas bisa terasa seperti tembok saat dimainkan.
+
+Di tulisan berikutnya, kita akan melihat mengapa pemain kembali ke sebuah game, lewat Self-Determination Theory dan tipe pemain Bartle.
+
+## Referensi
+
+- Mihaly Csikszentmihalyi, [_Flow: The Psychology of Optimal Experience_](https://archive.org/details/flowpsychologyof2008csik), Harper & Row, 1990 (edisi Harper Perennial, 2008)
+- Jenova Chen, ["Flow in Games (and Everything Else)"](https://doi.org/10.1145/1232743.1232769), _Communications of the ACM_ 50(4), 2007
+- ["Flow (video game)"](https://en.wikipedia.org/wiki/Flow_(video_game)), Wikipedia
+- Stuart Burfield, ["Reflections on difficulty pacing in Puzzledorf"](https://www.gamedeveloper.com/game-platforms/reflections-on-difficulty-pacing-in-i-puzzledorf-i-), Game Developer, 2021
+- Nick Summers, ["'Resident Evil 4' secretly adjusted its difficulty for you"](https://www.engadget.com/2015-06-03-resident-evil-4-difficulty.html), Engadget, 2015
+- ["Celeste Assist Mode"](https://gameaccessibilityguidelines.com/celeste-assist-mode), Game Accessibility Guidelines

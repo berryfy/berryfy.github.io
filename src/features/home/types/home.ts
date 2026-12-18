@@ -14,6 +14,7 @@ export interface SiteCopy {
   navigation: {
     products: string;
     about: string;
+    blog: string;
     contact: string;
   };
 }

@@ -1,0 +1,106 @@
+export const meta = {
+  title: "Why do players come back? Self-Determination Theory and player types",
+  description:
+    "Competence, autonomy and relatedness: what a 2006 study found about why games pull us back, plus Bartle's player types and why to use them with care.",
+};
+
+Nobody has to open a mobile game again. There is no homework, no boss, no subscription reminding you that you paid for it. Most players try a game once and never return, and the ones who do come back are making a free choice every single time. So what are they choosing?
+
+This is the fourth post in our game design theory series. [Last time](/blog/flow-and-difficulty/) we looked at keeping challenge and skill in balance. That explains why a single session feels good. This time we step back and ask why someone comes back for the next session at all. We will look at one of the most tested answers, Self-Determination Theory, and at one of the most popular, Bartle's player types. As always, we are learning alongside you.
+
+## Three needs players bring with them
+
+Self-Determination Theory, or SDT, is a theory of human motivation developed by psychologists Edward Deci and Richard Ryan. One of its central claims is that people have three basic psychological needs. When an activity satisfies them, people tend to do it willingly and feel better for it. When it frustrates them, motivation fades.
+
+- **Competence** is the feeling of being effective, of getting better at something and seeing that your actions work.
+- **Autonomy** is the feeling of acting by your own will. You do something because you find it interesting or worthwhile, not because you are pushed.
+- **Relatedness** is the feeling of being connected to other people.
+
+None of these were invented for games. SDT has been studied in schools, workplaces, sports and healthcare. What makes it interesting for game developers is that someone tested it directly on players.
+
+## What the 2006 study found
+
+In 2006, Richard Ryan, C. Scott Rigby and Andrew Przybylski published "The Motivational Pull of Video Games: A Self-Determination Theory Approach" in the journal _Motivation and Emotion_. Their hypothesis was simple. Games pull us in to the extent that playing them satisfies competence, autonomy and relatedness. They ran four studies to check.
+
+- **Study 1** had participants play _Super Mario 64_ for 20 minutes. Players who felt more competent and autonomous enjoyed the game more and were more likely to keep playing when given a free choice afterward.
+- **Study 2** compared two 3D adventure games that critics had rated very differently. More on this below.
+- **Study 3** had the same people play four different Nintendo 64 games on separate visits. Enjoyment varied both between people and within the same person from game to game, and need satisfaction helped explain both kinds of variation.
+- **Study 4** was an online survey of 730 players of massively multiplayer online games. Here relatedness joined the picture. Feeling connected to other players, along with autonomy and competence, was linked to enjoyment and to wanting to keep playing.
+
+One more finding stuck with us. The researchers also measured how intuitive the controls felt. Intuitive controls helped, but mainly because they made players feel competent and free. The authors described controls as a kind of price of admission: necessary for good experiences, but not enough to create them.
+
+## A well-known example: Zelda versus A Bug's Life
+
+Study 2 is the easiest to picture. Each participant played two games on two separate visits: _The Legend of Zelda: Ocarina of Time_, which had a review average of about 98 percent on the site GameRankings at the time, and the licensed game _A Bug's Life_, which averaged about 57 percent.
+
+As you would expect, players enjoyed Zelda more. The interesting part is why. Players reported feeling more competent and more autonomous in Zelda, and those two feelings accounted for the difference in enjoyment and in wanting to play again. Intuitive controls were related to motivation only in Zelda. In the weaker game, easy controls alone did not make anyone want to keep playing.
+
+In other words, the "good game" in this study was not good because of some mysterious quality. It gave players more chances to feel capable and more room to act on their own interests.
+
+## What each need looks like in a game
+
+### Competence
+
+The paper connects competence to opportunities to learn new skills, challenges that are just right, and positive feedback. This is where flow, from our previous post, meets motivation. A well-paced difficulty curve and clear feedback are not just polish. They are how players feel themselves getting better.
+
+### Autonomy
+
+In SDT, autonomy is about volition, not about the number of options. The paper notes that choice, rewards used as information rather than as control, and non-controlling instructions tend to support autonomy. For games, this suggests a question worth asking about every reward and reminder: does it tell players how they are doing, or does it pressure them? We will come back to rewards later in the series.
+
+### Relatedness
+
+Study 4 measured relatedness through relationships with other real players. The authors wrote that they were curious whether computer-generated characters could also meet this need, but they did not test it. So when single-player games give players characters to care about, it is reasonable to think this touches relatedness, but that is our interpretation, not a finding of the paper.
+
+## Bartle's player types
+
+If SDT asks what all players need, Bartle's model asks how players differ. In 1996, game designer Richard Bartle published "Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs." MUDs were text-based multiplayer worlds, and the paper grew out of a long discussion among experienced players of one of them.
+
+Bartle described four styles of play, each matched to a card suit:
+
+- **Achievers** (diamonds) want to gain points, levels and treasure.
+- **Explorers** (spades) want to find out how the world works and uncover its secrets.
+- **Socialisers** (hearts) want to talk and form relationships with other players.
+- **Killers** (clubs) want to act on other players, often at their expense.
+
+He arranged them on two axes: whether a player wants to act on things or interact with them, and whether their interest is in other players or in the world. The model is easy to remember, and it is still taught everywhere.
+
+## Why to be careful with player types
+
+Bartle himself was modest about the model. In the paper, he says he is describing stereotypes, not individuals, notes that he is not a psychologist, and observes that many players drift between styles. The model was also written to understand the balance of players in a multiplayer world, not to sort everyone who plays any game.
+
+Later research raised further questions. Researcher Nick Yee pointed out that the model came from discussion, not data. In a 2006 study, he surveyed about 3,000 players of online role-playing games and ran a factor analysis. Their motivations grouped into three broad components: achievement, social and immersion. Bartle had assumed that a strong preference for one style pushed out the others. Yee's data did not show that. A player who scored high on achievement did not, as a result, score low on social. Yee had also noted earlier that forced-choice quizzes can create divisions that do not really exist, a bit like asking whether you prefer pizza or ice cream.
+
+So here is how we treat player types now:
+
+- As a **brainstorming list** of kinds of fun, not as labels for real people.
+- As something that **mixes inside one player**. The same person may want mastery today and a quiet chat tomorrow.
+- As a **multiplayer-era model**. Some quadrants, like killers, barely apply to a single-player puzzle game.
+
+SDT and player types are not rivals. SDT suggests that everyone needs competence, autonomy and relatedness, while types remind us that people satisfy those needs in different ways.
+
+## Applying it to our games
+
+We find it useful to look at one of our own games through these three needs. Take [Otter Logic](/games/otter-logic/), our offline logic puzzle about finding lily pads for otters.
+
+- **Competence.** Every numbered stone tells you how many otters belong beside it. The moment one otter satisfies two clues at once is the kind of small "I figured that out" feeling the paper links to competence. We ask ourselves whether each puzzle gives players at least one of those moments.
+- **Autonomy.** There is no time limit, so players can think at their own pace. Those who want more can return to a favorite puzzle, beat their best time and chase three stars. We like that the challenge is something players choose, not something imposed on them.
+- **Relatedness.** Honestly, this is the need Otter Logic speaks to least. It is a quiet, solo puzzle without social features. Rather than forcing something in, we think it is fine for a game to lean on two needs, as long as we know that is the choice we made.
+
+## A quick checklist
+
+- For each core action, ask: where does the player feel competent, free and connected?
+- Make controls easy to learn, but do not mistake easy controls for fun.
+- Check whether rewards and reminders inform players or pressure them.
+- Give players at least one meaningful way to choose their own challenge or goal.
+- Use player types to brainstorm kinds of fun, not to label or segment real people.
+- Remember that the same player can want different things on different days.
+
+Next time we will look more closely at autonomy in action: what makes a choice in a game feel meaningful.
+
+## References
+
+- Richard M. Ryan, C. Scott Rigby, Andrew Przybylski, ["The Motivational Pull of Video Games: A Self-Determination Theory Approach"](https://doi.org/10.1007/s11031-006-9051-8), _Motivation and Emotion_ 30(4), 2006 ([free PDF hosted by the University of Rochester](https://www.rochester.edu/warner/lida/wp-content/uploads/2022/11/02bfe513dd59366750000000.pdf))
+- ["The Theory"](https://selfdeterminationtheory.org/the-theory/), selfdeterminationtheory.org
+- Richard A. Bartle, ["Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs"](https://mud.co.uk/richard/hcds.htm), 1996
+- Nick Yee, ["Motivations for Play in Online Games"](https://doi.org/10.1089/cpb.2006.9.772), _CyberPsychology & Behavior_ 9(6), 2006
+- Nick Yee, ["Facets: Bartle's Types"](https://nickyee.com/facets/bartle.html), 2002

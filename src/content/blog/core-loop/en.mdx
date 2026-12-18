@@ -1,0 +1,95 @@
+export const meta = {
+  title: "The core loop: why players keep tapping",
+  description:
+    "What a core loop is, how loops stack from seconds to a session to days, how action leads to reward and progress, and simple signs that a loop is weak.",
+};
+
+Think about the last mobile game you couldn't put down. Chances are you weren't doing a hundred different things. You were doing one thing, over and over, and each time it felt slightly better than the last. That repeating heartbeat is what designers call the **core loop**.
+
+In the [previous post](/blog/mda-framework/) we looked at MDA: mechanics create dynamics, and dynamics create feelings. A loop is one of the most important dynamics a game has, because it is the part players actually spend their time in. This post, the second in our _Game design theory for game developers_ series, is about what a core loop is, how loops nest inside each other, and how to tell when one isn't pulling its weight.
+
+## What a core loop is
+
+A core loop is the set of actions a player repeats most, the activity the rest of the game is built around. Roblox's creator documentation offers a handy breakdown into three parts:
+
+- **Minute-to-minute interaction**: the constant, basic actions, such as moving, aiming or matching.
+- **The most repeated set of actions**: what players do most often, which usually defines the game.
+- **A progression engine**: whatever moves the player forward. Without it, the docs point out, a game becomes repetitive and shallow.
+
+Designer Daniel Cook describes loops from the player's mind outward in his essay _Loops and Arcs_. The player has a mental model of how the game works, takes an action, the game's rules respond, the player gets feedback, and the feedback updates their mental model. Then they go again. Each pass teaches them a bit more. Cook contrasts this with an **arc**, an experience you go through once, like reading a story, where the value is mostly in the content itself. He also notes that loops are fractal: they show up at many levels and speeds within the same game.
+
+Put simply, a loop links three things:
+
+1. **Action**: something the player does.
+2. **Reward**: feedback that the action worked, often with something to keep.
+3. **Progression**: the reward makes the next action more interesting, more powerful or more meaningful.
+
+If the third link is missing, the loop doesn't really close. You get a reward, and it goes nowhere.
+
+## Loops at three time scales
+
+Because loops are fractal, it helps to look at them at different time scales. We find three to be enough for most mobile games.
+
+### Seconds: the moment-to-moment loop
+
+This is the single action and its immediate feedback: a tap, a swipe, a pour, a jump. It needs to feel good even with no long-term reward attached, because players do it thousands of times. (We'll look at this closely in a later post on game feel.)
+
+### One session: the short-term goal loop
+
+Over a few minutes, those small actions add up to a goal: clear a level, finish an order, beat a boss. The session loop gives players a natural place to feel done, and a reason to start one more.
+
+### Days: the long-term loop
+
+Over days and weeks, sessions add up to bigger progress: new areas, new characters, a collection that fills in, a story that moves forward. This is the loop that answers "why should I come back tomorrow?"
+
+The three loops feed each other. Satisfying taps make sessions enjoyable. Sessions produce rewards that move the long-term loop. And the long-term loop gives today's taps a purpose.
+
+## A well-known example: Stardew Valley
+
+Stardew Valley is a good example because its loops are easy to see.
+
+- **Seconds**: you hoe soil, plant seeds and water them. Each action has a clear sound and visual response.
+- **One in-game day**: your energy and the clock limit what you can do, so each day is a small plan. You put crops and goods in the shipping bin, and the gold arrives after you go to sleep. Sleeping ends the day and gives a natural stopping point.
+- **Longer**: crops take several days to grow, and seasons change what you can plant. Money from shipping buys better seeds, tools and buildings, which change what the next day looks like.
+
+Notice how cleanly the reward feeds the next action. Shipping gives gold, gold buys seeds, and seeds give you something to plant tomorrow. Nothing is a dead end. (Stardew's days are in-game days, of course. On mobile, the "days" loop usually means real days, which is a slightly different design problem.)
+
+## Applying it to our games
+
+Here's how we think about loops in [My Demon Queen](/games/my-demon-queen/), our idle clicker about a Demon Queen who moved onto your couch with an army of exactly one slime.
+
+- **Seconds**: you tap to collect mana. We wanted the tap itself to have personality, so the queen reacts: sometimes teasing, sometimes with a heart.
+- **One session**: mana grows the army. There are 15 pets, each with its own ability, and they battle bosses automatically. Beating the next boss is the short-term goal.
+- **Days**: over the long run there is a wardrobe of 40 outfits and 20 backgrounds to mix and match, and later stages to reach.
+
+The question we keep asking ourselves is whether each reward leads somewhere. Does mana feel useful the moment you earn it? Does a new pet change how the next boss fight plays out? Does a new outfit give players a small reason to open the game again? When the answer is unclear, that is usually where a loop needs work.
+
+## Signs of a weak loop
+
+Here are the warning signs we watch for, both in our own games and in games we study:
+
+- **The core action is a chore.** If players only tap to reach the reward, the loop is fragile. John Hopson, writing about reward design from his time at Bungie, argues that rewards can't replace fun, and that both the actions and the rewards should be genuinely enjoyable.
+- **Rewards go nowhere.** A currency with nothing worth buying, or an item that doesn't change anything, breaks the link to progression.
+- **The first reward comes too late.** If the session loop takes too long to close, new players leave before they ever feel it.
+- **Progress is invisible.** Players can't feel a loop they can't see. Bars, counters and visible changes all help.
+- **Only the outer loop matters.** If players skip or automate the moment-to-moment action as fast as possible, the core isn't carrying its weight.
+- **One loop is missing.** Great taps with no session goal feel aimless. A long-term goal with dull taps feels like work.
+
+## A quick core loop checklist
+
+- Write your core loop as one sentence: "Players do X to get Y, which lets them Z."
+- Check that each reward feeds a next action. Cross out anything that is a dead end.
+- Describe your loops at three scales: seconds, a session, days.
+- Make the moment-to-moment action feel good even with no reward attached.
+- Time how long a new player takes to finish their first session loop.
+- Watch a playtest and note where players stop. That spot is often a loop that didn't close.
+
+Next time, we'll look at flow and difficulty: why a loop that is too easy gets boring, why one that is too hard gets dropped, and how to keep players in between.
+
+## References
+
+- Daniel Cook, [Loops and Arcs](https://lostgarden.com/2012/04/30/loops-and-arcs/), Lostgarden, 2012
+- Roblox Creator Hub, [Core loops](https://create.roblox.com/docs/production/game-design/core-loops)
+- John Hopson, [10 Years of Behavioral Game Design with Bungie's Research Boss](https://www.gamedeveloper.com/design/10-years-of-behavioral-game-design-with-bungie-s-research-boss), Game Developer, 2012
+- Stardew Valley Wiki, [Shipping](https://stardewvalleywiki.com/Shipping)
+- Robin Hunicke, Marc LeBlanc, Robert Zubek, [MDA: A Formal Approach to Game Design and Game Research (PDF)](https://users.cs.northwestern.edu/~hunicke/MDA.pdf), 2004

@@ -1,0 +1,93 @@
+export const meta = {
+  title: "Kenapa menekan tombol bisa terasa memuaskan: game feel dan juice",
+  description:
+    "Mengenal game feel menurut Steve Swink, juice yang ditambahkan di atasnya, dan trik kecil di balik kontrol yang terasa enak: respons, guncangan layar, hit-stop, squash and stretch, suara.",
+};
+
+Bayangkan dua game dengan aturan yang persis sama. Di game pertama, kamu mengetuk sebuah balok dan balok itu hilang begitu saja. Di game kedua, balok itu gepeng sesaat, pecah jadi percikan kecil, layar bergetar sedikit, dan bunyi "klik" yang renyah terdengar tepat saat jarimu menyentuh layar. Aturannya tidak berubah sama sekali, tapi kebanyakan orang akan bilang game kedua "lebih seru". Perbedaan itulah yang kita bahas kali ini.
+
+Ini tulisan keenam dalam seri "Belajar teori desain game untuk developer". Di [tulisan sebelumnya](/id/blog/meaningful-choices/) kita membahas sisi berpikir dalam bermain, yaitu keputusan. Sekarang kita turun ke ujung jari: rasa yang muncul dari detik ke detik saat mengendalikan sesuatu di layar.
+
+## Apa itu game feel
+
+Desainer Steve Swink benar-benar menulis satu buku tentang topik ini. Dalam _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), ia mendefinisikan game feel sebagai kendali waktu nyata atas objek virtual di ruang simulasi, dengan interaksi yang ditonjolkan oleh polish. Setiap bagian kalimat itu punya peran.
+
+- **Kendali waktu nyata.** Kamu bergerak, game langsung merespons tanpa jeda. Menu berbasis giliran sulit menghasilkan sensasi yang sama.
+- **Ruang simulasi.** Objek bergerak di dunia yang punya aturannya sendiri: kecepatan, bobot, tabrakan. Dunia itulah yang membuat input-mu terasa "mendorong" sesuatu.
+- **Polish.** Efek yang tidak mengubah simulasinya, tapi memberi tahu indra kita apa yang baru saja terjadi: animasi, partikel, suara, gerakan kamera.
+
+Swink memecah pengalaman ini menjadi beberapa komponen, seperti input, respons, konteks, polish, metafora, dan aturan. Daftarnya tidak perlu dihafal. Yang penting, "rasa" itu bukan sihir. Ia tersusun dari bagian-bagian yang bisa diperiksa satu per satu.
+
+Dalam artikel yang lebih awal di Gamasutra (sekarang Game Developer), Swink menekankan pentingnya kesegeraan: tanpa umpan balik yang langsung, tidak akan ada rasa sedang mengendalikan sesuatu. Kalau karakter baru bergerak sesaat setelah tombol ditekan, rasanya bukan lagi seperti tangan sendiri, melainkan seperti menitip permintaan.
+
+## Juice: umpan balik yang diperbanyak
+
+Beberapa tahun kemudian, Martin Jonasson dan Petri Purho membawakan presentasi singkat berjudul "Juice it or lose it" (2012) yang sampai sekarang masih sering direkomendasikan untuk pengembang indie. Mereka mengambil game ala Breakout yang datar, lalu sedikit demi sedikit menambahkan easing, efek gepeng dan memanjang, partikel, suara, dan efek lainnya. Aturannya nyaris tidak berubah, tapi game itu jadi terasa hidup.
+
+Kode sumber yang mereka rilis merangkum idenya dengan baik. Dengan kata-kata kami: game yang "juicy" terasa hidup dan menanggapi semua yang kamu lakukan, dengan rentetan reaksi untuk input yang sangat kecil. Juice pada dasarnya adalah polish yang didorong sampai melimpah.
+
+Cara tercepat memahaminya adalah menonton videonya langsung. Setiap efek terlihat sepele kalau berdiri sendiri, tapi begitu digabung, bola dan papan pemantul yang sama terasa sangat berbeda.
+
+## Kotak perkakas kecil
+
+Berikut teknik yang paling sering muncul. Tidak ada yang baru, dan justru itu sebabnya teknik-teknik ini bisa diandalkan.
+
+- **Waktu respons.** Frame pertama paling penting. Walaupun aksinya panjang, mulailah animasi atau suara di frame saat input masuk.
+- **Guncangan layar.** Kamera yang bergetar sebentar membuat benturan terasa. Pendek, kecil, dan cepat mereda lebih baik daripada panjang dan keras.
+- **Hit-stop.** Menghentikan aksi selama beberapa frame saat serangan mengenai sasaran. Otak punya waktu untuk mencerna benturan, sehingga serangan terasa berat.
+- **Squash and stretch.** Prinsip animasi klasik. Objek gepeng saat mendarat dan memanjang saat bergerak cepat, sehingga terlihat lentur dan hidup.
+- **Suara.** Sering kali umpan balik yang paling murah sekaligus paling kuat. Suara pendek yang pas dengan aksi lebih baik daripada suara panjang dan megah yang datang terlambat.
+- **Partikel.** Percikan, debu, dan konfeti menunjukkan di mana sesuatu terjadi dan seberapa besar.
+- **Easing.** Alih-alih bergerak dengan kecepatan tetap, objek dan UI berakselerasi lalu melambat. Menu yang meluncur masuk pun bisa terasa kenyal atau kaku.
+
+## Saat juice berubah jadi kebisingan
+
+Lebih banyak belum tentu lebih baik. Kami biasanya mengingat tiga risiko.
+
+### Bisa menutupi informasi
+
+Di tulisan tentang pilihan, kita membahas hasil yang bisa dikenali: pemain perlu melihat apa yang diubah oleh tindakannya. Kalau setiap aksi memicu ledakan efek yang sama, kejadian penting jadi tenggelam. Simpan reaksi terbesar untuk momen yang paling berarti.
+
+### Tidak bisa menyelamatkan inti yang lemah
+
+Juice hanya memperbesar apa yang sudah ada. Kalau [core loop](/id/blog/core-loop/)-nya tidak berjalan, percikan sebanyak apa pun tidak akan menolong. Lebih aman menguji versi kasar tanpa polish dulu, baru menambahkan rasa di atasnya.
+
+### Bisa membuat orang tidak nyaman
+
+Guncangan layar, kilatan, dan gerakan terus-menerus bisa membuat sebagian pemain tidak nyaman, bahkan berbahaya bagi mereka, misalnya orang yang mudah mabuk gerak atau yang peka terhadap cahaya. Xbox Accessibility Guidelines dari Microsoft menyarankan untuk menghindari guncangan kamera, kamera yang naik-turun, dan motion blur, atau menyediakan opsi untuk mematikannya. Salah satu contohnya adalah game yang membiarkan pemain mengatur kekuatan guncangan layar dan efek lain dari nol sampai penuh.
+
+Di ponsel, Android dan iOS juga punya pengaturan sistem untuk mengurangi atau menghapus animasi. Mengikuti pengaturan itu, atau menyediakan tombol matikan di dalam game, hanya butuh sedikit usaha tapi dampaknya nyata.
+
+## Penerapan di game kami
+
+Game yang paling membuat kami memikirkan soal rasa adalah [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), puzzle santai menyortir warna ramuan. Aksi utamanya sederhana: ambil ramuan, lalu tuang ke botol lain. Aksi ini diulang terus-menerus, jadi rasa dari satu kali menuang lebih penting daripada satu efek besar yang megah.
+
+Ini pertanyaan yang sering kami ajukan kepada diri sendiri:
+
+- **Apakah tuangan dimulai tepat saat diketuk?** Jeda sekecil apa pun bisa membuat puzzle yang tenang terasa lamban.
+- **Apakah menyelesaikan satu botol terasa berbeda dari tuangan biasa?** Kalau setiap tuangan dirayakan sama meriahnya, momen saat satu warna lengkap jadi kehilangan bobot.
+- **Apakah umpan baliknya cocok dengan suasana?** Toko yang hangat bersama Lulu dan Mochi si kucing lebih cocok dengan reaksi yang lembut, bukan ledakan.
+- **Apakah gerakannya bisa dikurangi?** Pemain yang lebih suka tampilan dengan sedikit gerakan tetap harus bisa menikmati puzzle dengan nyaman.
+
+Kami pun masih belajar di mana batasnya. Merekam klip pendek lalu menontonnya dengan mata orang yang baru pertama kali melihat, atau dengan suara dimatikan, sering kali lebih banyak memberi tahu daripada aturan apa pun.
+
+## Daftar periksa game feel
+
+1. Apakah setiap input mendapat respons yang terlihat atau terdengar di frame yang sama?
+2. Apakah umpan balik terkuat disimpan untuk momen paling penting?
+3. Apakah layar tetap mudah dibaca saat banyak efek muncul bersamaan?
+4. Apakah tetap terasa enak saat suara dimatikan? Bagaimana saat suara dinyalakan?
+5. Apakah guncangan layar dan kilatan cukup singkat, dan bisa dikurangi atau dimatikan?
+6. Apakah game mengikuti pengaturan sistem untuk mengurangi gerakan?
+7. Apakah inti permainan sudah diuji tanpa polish sebelum juice ditambahkan?
+
+Di tulisan berikutnya kita akan melihat apa yang terjadi setelah tombol ditekan dan usaha terbayar: hadiah, dan bagaimana hadiah membuat pemain ingin kembali lagi.
+
+## Referensi
+
+- Steve Swink, _Game Feel: A Game Designer's Guide to Virtual Sensation_, Morgan Kaufmann, 2008 (kini diterbitkan CRC Press): [routledge.com](https://www.routledge.com/Game-Feel-A-Game-Designers-Guide-to-Virtual-Sensation/Swink/p/book/9780123743282)
+- Steve Swink, "Principles of Virtual Sensation", Game Developer (Gamasutra), 2006: [gamedeveloper.com](https://www.gamedeveloper.com/design/principles-of-virtual-sensation)
+- Martin Jonasson dan Petri Purho, video presentasi "Juice it or lose it": [youtube.com](https://www.youtube.com/watch?v=Fy0aCDmgnxg)
+- "Juice It or Lose It", halaman sesi GDC Vault: [gdcvault.com/play/1016487/Juice-It-or-Lose](https://gdcvault.com/play/1016487/Juice-It-or-Lose)
+- Kode sumber demo presentasi, juicy-breakout: [github.com/grapefrukt/juicy-breakout](https://github.com/grapefrukt/juicy-breakout)
+- Xbox Accessibility Guideline 117, "Visual distractions and motion settings": [learn.microsoft.com](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117)

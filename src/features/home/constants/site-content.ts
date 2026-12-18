@@ -14,7 +14,12 @@ export const siteCopy: Record<PublicLocale, SiteCopy> = {
     hero: { description: "我們不斷推出新作，也持續改進你常用的 App。" },
     about: { description: "從一個小點子開始，慢慢把它做得更好。" },
     navigationLabel: "主選單",
-    navigation: { products: "作品", about: "關於我們", contact: "聯絡我們" },
+    navigation: {
+      products: "作品",
+      about: "關於我們",
+      blog: "部落格",
+      contact: "聯絡我們",
+    },
     description:
       "berryfy 是個開發遊戲、生活小工具和追星 App 的工作室。我們常推出新作品，也持續改進大家正在用的 App。",
   },
@@ -39,6 +44,7 @@ export const siteCopy: Record<PublicLocale, SiteCopy> = {
     navigation: {
       products: "Karya kami",
       about: "Tentang kami",
+      blog: "Blog",
       contact: "Kontak",
     },
     description:
@@ -64,6 +70,7 @@ export const siteCopy: Record<PublicLocale, SiteCopy> = {
     navigation: {
       products: "Products",
       about: "About",
+      blog: "Blog",
       contact: "Contact",
     },
     description:
@@ -87,6 +94,7 @@ export const siteCopy: Record<PublicLocale, SiteCopy> = {
     navigation: {
       products: "앱과 게임",
       about: "소개",
+      blog: "블로그",
       contact: "문의",
     },
     description:
@@ -110,6 +118,7 @@ export const siteCopy: Record<PublicLocale, SiteCopy> = {
     navigation: {
       products: "アプリとゲーム",
       about: "私たちについて",
+      blog: "ブログ",
       contact: "お問い合わせ",
     },
     description:

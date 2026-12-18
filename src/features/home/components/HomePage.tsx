@@ -3,6 +3,7 @@ import SiteHeader from "@/components/widgets/SiteHeader";
 import {
   homeLocalePaths,
   localeDetails,
+  localizedRoutes,
   mainContentId,
 } from "@/constants/site";
 import AboutSection from "@/features/home/components/AboutSection";
@@ -24,6 +25,7 @@ const HomePage = ({ locale, copy }: HomePageProps) => {
   const navigation = [
     { label: copy.navigation.products, href: `#${homeSections.products}` },
     { label: copy.navigation.about, href: `#${homeSections.about}` },
+    { label: copy.navigation.blog, href: localizedRoutes.blog.paths[locale] },
     { label: copy.navigation.contact, href: `#${homeSections.contact}` },
   ];
 

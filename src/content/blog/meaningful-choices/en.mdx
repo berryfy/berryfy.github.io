@@ -1,0 +1,90 @@
+export const meta = {
+  title: "Good choices, bad choices: what makes a decision interesting",
+  description:
+    "Sid Meier's idea of interesting decisions and Salen and Zimmerman's meaningful play, plus how to spot dominant strategies and choices that only look like choices.",
+};
+
+Think about the last time a game asked you to pick between two things and you actually paused. Maybe you hovered over a shop item, did some quick math, and changed your mind twice. Now think of a choice you made without looking, because one option was obviously better. Both were "choices" on paper. Only one of them was part of the game.
+
+This is the fifth post in our series on game design theory. In the [first post](/blog/mda-framework/) we looked at how rules create dynamics, and in the [last one](/blog/player-motivation/) at why players want to play at all. This time we zoom in on the smallest unit of play: a single decision.
+
+## A game as a series of decisions
+
+Sid Meier, the designer behind _Civilization_, gave a talk at GDC 2012 called "Interesting Decisions." It is built around a line he is well known for: a game is "a series of interesting decisions." The talk is less a slogan than a working checklist. Here is our paraphrase of what he described.
+
+- **Trade-offs.** A good decision costs something. A powerful item that eats your whole budget, or a car that is fast but hard to handle, makes you weigh what you gain against what you give up.
+- **Situational value.** The best option depends on what is happening right now. If one answer is right in every situation, the player stops thinking.
+- **Enough information.** Players need to understand their options to choose well. Meier suggested leaning toward giving too much information rather than too little.
+- **Consequences that last.** An interesting decision affects the game for a while. That is also why early choices that can ruin a run later deserve careful presentation.
+- **A response.** When a player commits to a choice, the game should acknowledge it. Moving on silently makes the choice feel like it didn't happen.
+
+He also named familiar flavors of decisions: risk versus reward, short term versus long term, and personal expression such as naming a city.
+
+## Meaningful play, in two words
+
+Game design scholars have looked at the same problem from another angle. In _Rules of Play_ (MIT Press, 2003), Katie Salen and Eric Zimmerman describe the goal of game design as creating **meaningful play**. They break it into two properties of the link between an action and its outcome.
+
+- **Discernable**: the player can tell what their action did. If you play a card and nothing visible changes, the action carries no meaning, however clever the math underneath.
+- **Integrated**: the outcome connects to the larger game. It changes what you can do later, not just the number on screen right now.
+
+Meier's list and this pair fit together nicely. Trade-offs and situational value make a decision worth thinking about. Discernable and integrated outcomes make sure the thinking pays off.
+
+## A familiar example: Civilization
+
+Meier used his own series to illustrate these ideas. In _Civilization_, building a wonder takes many turns but changes your empire for the rest of the game. A chariot is finished quickly and matters far less. Neither is always correct. If an enemy is at the border, the slow wonder may cost you a city. If you are safe, the quick unit may be wasted production.
+
+That one choice ticks almost every box. It has a cost (production and time), its value depends on the situation (threats, neighbors, your plans), the information is mostly visible, and the result shapes many turns to come.
+
+## When choices go wrong
+
+### Dominant strategies
+
+A dominant strategy is an option that is best no matter what. Once players find it, every other option becomes decoration. You can usually spot one in two ways: almost everyone picks the same thing, and picking anything else feels like a mistake rather than a style.
+
+Rock, paper, scissors is the classic cure. Each option beats one and loses to another, so the right answer depends on the opponent. You don't need perfect symmetry in a real game, but every option needs a situation where it shines.
+
+### False choices
+
+A false choice looks like a decision but isn't one. Common shapes:
+
+- Two options with the same result, only a different label.
+- One option that is clearly worse for everyone, so nobody would pick it.
+- A choice whose outcome is hidden or random, so the player can't reason about it.
+- A choice whose effect is so small that nobody can notice it, which fails the "discernable" test.
+
+False choices aren't always bad. Picking a color for your character is fine as expression. The trouble starts when a choice is presented as strategic and turns out to be empty.
+
+### Pacing
+
+Meier also warned about pacing. A string of heavy decisions back to back can overwhelm players, while trivial decisions during slow moments can bore them. This ties back to our post on [flow and difficulty](/blog/flow-and-difficulty/): decisions are part of the challenge curve too.
+
+## Applying it to our games
+
+We think about this most in [Get Well Soon, Zombies!](/games/zombie-care/), our tower defense game. Before each stage you choose three saints. Roze strikes fast with her sword, Lumi casts spells that hit groups from afar, and Riel slows the horde and strengthens nearby allies. That is a trade-off by design: you can't bring everyone.
+
+These are questions we keep asking ourselves:
+
+- **Is there a "correct" trio?** If one team works for every stage, the formation screen becomes a formality. We want different regions and zombies to reward different combinations.
+- **Can the player see enough?** When placing a saint on the 4×4 board, a range circle shows how far she reaches over the path. That is the "enough information" rule in action.
+- **Do short and long term both matter?** Crystals earned by curing zombies power up saints for the current battle, while gold buys permanent upgrades between stages. Spending now versus investing later is one of Meier's classic decision types.
+- **Is the outcome discernable?** Moving a saint mid-battle should produce a change the player can actually see, or the option to move her starts to feel empty.
+
+We don't claim we've solved these. Writing them down is how we catch the places where a choice is only pretending.
+
+## A quick checklist for your own choices
+
+1. Does each option cost something the player cares about?
+2. Is there a situation where each option is the best one?
+3. Can the player understand the options before choosing?
+4. Can the player see what their choice did right afterward?
+5. Does the choice still matter a few minutes later?
+6. If most players pick the same thing, is that intended?
+7. Is a heavy decision followed by some breathing room?
+
+Next time we move from the head to the hands: why simply pressing a button can feel good, and what designers call game feel.
+
+## References
+
+- Sid Meier, "Interesting Decisions," GDC 2012 (GDC Vault): [gdcvault.com/play/1015756/Interesting](https://gdcvault.com/play/1015756/Interesting)
+- Leigh Alexander, "GDC 2012: Sid Meier on how to see games as sets of interesting decisions," Game Developer, 2012: [gamedeveloper.com](https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions)
+- Katie Salen and Eric Zimmerman, _Rules of Play: Game Design Fundamentals_, MIT Press, 2003: [mitpress.mit.edu](https://mitpress.mit.edu/9780262240451/rules-of-play/)

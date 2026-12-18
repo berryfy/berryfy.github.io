@@ -1,0 +1,115 @@
+export const meta = {
+  title: "Playtest dan Metrik: Mengecek Keseruan dengan Angka",
+  description:
+    "Cara mengamati playtest tanpa ikut membantu, apa yang bisa dan tidak bisa diceritakan retensi dan funnel, serta cara mengukur permainan tanpa data pribadi.",
+};
+
+Saat sebuah game hampir rampung, pembuatnya sudah terlalu hafal dengan game itu. Kami tahu di mana tombol rahasianya, musuh mana yang harus dihindari, dan apa arti ikon kecil di pojok layar. Lalu ada orang lain yang memegang ponselnya, dan dalam satu menit mereka sudah tersangkut di layar yang menurut kami jelas sekali. Lima menit mengamati pemain sungguhan sering kali lebih berharga daripada seminggu menatap build kami sendiri.
+
+Ini bagian terakhir dari seri pengantar teori desain game kami. Hampir semua tulisan sebelumnya ditutup dengan pesan "cek apakah ini berhasil". Kali ini kita membahas cara mengeceknya, dan jujur saja, kami pun masih belajar.
+
+## Dua cara melihat
+
+Ada dua jenis bukti, dan masing-masing menjawab pertanyaan yang berbeda.
+
+- **Bukti kualitatif** datang dari mengamati dan mendengarkan: di mana pemain ragu, apa yang mereka gumamkan, ekspresi wajah mereka saat kalah. Bukti ini menjelaskan _mengapa_ sesuatu terjadi, biasanya dari segelintir orang.
+- **Bukti kuantitatif** datang dari menghitung: berapa pemain yang menamatkan level 5, berapa lama satu sesi berlangsung, berapa yang kembali keesokan harinya. Bukti ini menunjukkan _apa_ yang terjadi dan _seberapa sering_, dari banyak orang.
+
+Keduanya tidak bisa saling menggantikan. Angka bisa menunjuk letak masalah tanpa menjelaskannya, dan satu sesi playtest bisa menjelaskan masalah tanpa memberi tahu seberapa umum masalah itu.
+
+## Menjalankan playtest
+
+Dasarnya sederhana: cari orang yang belum pernah melihat game kamu, serahkan ponselnya, lalu amati.
+
+### Amati dalam diam, jangan menjelaskan
+
+Bagian tersulit adalah menahan diri untuk tidak bicara. Begitu pemain kebingungan, setiap developer pasti ingin bilang, "Tekan tombol yang di kiri." Tahan. Kalau kamu merasa perlu menjelaskan sesuatu, perasaan itu sendiri adalah temuan. Catat. Pemain yang mengunduh game kamu dari toko tidak akan ditemani kamu di sebelahnya.
+
+Lebih baik beri tugas daripada instruksi, misalnya "coba tamatkan beberapa level pertama", lalu biarkan mereka mencari tahu sendiri.
+
+### Minta mereka berpikir dengan suara keras
+
+Dalam sesi _think-aloud_, kamu meminta pemain mengucapkan apa yang sedang mereka pikirkan sambil bermain: "Ini toko, ya?", "Kok gagal?" Pakar usability Jakob Nielsen merangkum metode ini dalam tiga langkah: rekrut pengguna yang mewakili target, beri tugas yang mewakili penggunaan nyata, lalu diamlah selagi mereka berbicara. Ia juga mengingatkan bahwa fasilitator yang terus menyela bisa mengubah perilaku orang, sehingga hasilnya tidak lagi mencerminkan penggunaan yang sebenarnya.
+
+Kalau pemain mendadak diam, pertanyaan netral seperti "Lagi mikir apa sekarang?" tidak masalah. Hindari pertanyaan yang menggiring, seperti "Kamu lihat tombol petunjuknya?"
+
+### Bertanya setelahnya, bukan selama bermain
+
+Simpan pertanyaan sampai akhir. Tanyakan apa yang membingungkan, apa yang menyenangkan, dan apa yang ingin mereka lakukan berikutnya. Setelah itu, bandingkan ucapan mereka dengan apa yang kamu lihat. Keduanya sering tidak cocok, dan selisih itu juga informasi yang berguna.
+
+## Contoh terkenal: Halo 3
+
+Pada 2007, Wired menerbitkan artikel karya Clive Thompson tentang cara laboratorium riset pengguna Microsoft menguji Halo 3. Menurut artikel itu, selama penguji bermain, kamera merekam wajah dan input kontroler mereka, semua kejadian di layar ikut tercatat, dan setiap beberapa menit muncul pertanyaan tentang seberapa larut atau seberapa frustrasi mereka. Pemain juga diminta mengucapkan pikiran mereka. Dari catatan itu, para peneliti membuat peta yang menunjukkan di mana saja pemain tewas.
+
+Yang membuat kisah ini berguna adalah cara kedua jenis bukti dipakai bersama. Artikel itu menceritakan sebuah peta multipemain yang heatmap-nya menunjukkan kematian menumpuk di salah satu markas, lalu desainer mengubah medannya agar kedua pihak punya peluang yang sama. Di level lain, pemain berkeliaran tanpa arah, jadi desainer membentuk ulang medan supaya pemain terus bergerak maju. Angka menunjukkan di mana masalahnya, dan pengamatan membantu menjelaskan mengapa.
+
+## Metrik dasar yang perlu dikenal
+
+Setelah game dirilis, ada beberapa angka yang akan terus kamu temui.
+
+- **Retensi (D1, D7, D30)**: persentase pemain yang kembali 1, 7, atau 30 hari setelah pertama kali bermain. Setiap alat mendefinisikannya sedikit berbeda. Google Analytics, misalnya, mengelompokkan pengguna berdasarkan hari pertama mereka datang dan menghitung berapa yang sudah kembali sampai titik tertentu. D1 cenderung mencerminkan kesan pertama, sedangkan D30 lebih banyak bercerita tentang ada tidaknya alasan untuk terus bermain.
+- **Durasi sesi**: berapa lama satu kali bermain. Lebih lama belum tentu lebih baik. Game puzzle yang dimainkan di sela istirahat bisa sangat sehat dengan sesi tiga menit.
+- **Funnel dan drop-off**: persentase pemain yang mencapai setiap tahap, misalnya tutorial, level 1, level 2, dan seterusnya. Grafik yang tiba-tiba anjlok di satu level adalah grafik paling berguna bagi tim kecil, karena langsung menunjukkan ke mana harus melihat.
+
+## Hal yang tidak bisa diceritakan angka
+
+Funnel bisa menunjukkan bahwa banyak pemain berhenti di level 12. Tapi funnel tidak bisa memberi tahu apakah level 12 terlalu sulit, terlalu membosankan, bermasalah di ponsel tertentu, atau sekadar titik ketika banyak orang kebetulan menaruh ponsel dan pergi tidur. Hanya dengan melihat orang bermain, atau bertanya langsung, kamu bisa membedakannya.
+
+Ada beberapa jebakan lain yang patut diingat.
+
+- **Angka kecil sangat mudah berayun.** Kalau hanya dua puluh orang yang bermain, dua orang berhenti sudah berarti turun 10%. Anggap angka awal sebagai petunjuk, bukan vonis.
+- **Kamu hanya melihat apa yang kamu catat.** Kalau kamu tidak pernah mencatat kapan pemain membuka menu pengaturan, kamu tidak akan sadar bahwa semua orang sedang mencari tombol bisu.
+- **Angka bukan tujuan.** Memperpanjang durasi sesi dengan menambah layar tunggu memang membuat grafik lebih bagus, tapi game-nya jadi lebih buruk.
+
+## Mengukur tanpa data pribadi
+
+Metrik yang baik tidak perlu tahu siapa pemainnya. Cukup tahu apa yang terjadi di dalam game. Biasanya event seperti ini sudah cukup:
+
+```text
+event: stage_end
+stage_id: 12
+result: fail
+duration_sec: 94
+hints_used: 1
+```
+
+Jangan masukkan nama, alamat email, teks bebas yang diketik pengguna, atau lokasi yang presisi. Panduan Google Analytics sendiri meminta agar informasi identitas pribadi tidak dikirim, dan menyebut teks yang diketik pengguna serta lokasi yang terlalu detail sebagai hal yang perlu diwaspadai. Bagi studio kecil, ini juga cara sederhana untuk menghormati pemain: kumpulkan seperlunya saja untuk menjawab pertanyaan yang benar-benar ingin kamu jawab.
+
+## Menerapkannya di game kami
+
+[Otter Logic](/id/games/otter-logic/) punya 100 teka-teki logika yang bisa dimainkan tanpa internet. Untuk game seperti ini, kami jadi membayangkan sebuah funnel berdasarkan nomor teka-teki, karena grafik itu bisa memberi petunjuk di teka-teki mana orang berhenti. Tapi cekungan di grafik bisa berarti "teka-teki ini menantang dengan cara yang memuaskan", bisa juga berarti "teka-teki ini tidak adil", dan angka saja tidak akan memberi tahu yang mana. Karena itu, pertanyaan yang kami ajukan pada diri sendiri bukan sekadar "di mana pemain berhenti?", melainkan "saat melihat seseorang tersangkut di teka-teki itu, apakah wajahnya penasaran atau kesal?" Game kami dirancang agar tetap jalan tanpa internet, jadi kami juga ingin pengukuran apa pun berjalan diam-diam di latar belakang dan tidak pernah mengganggu permainan.
+
+## Daftar periksa playtest
+
+- Rekrut orang yang belum pernah melihat game kamu, sebisa mungkin yang mirip dengan target pemain.
+- Beri tugas, bukan instruksi, dan diamlah selama mereka bermain.
+- Minta mereka berpikir dengan suara keras, dan gunakan pertanyaan netral saja.
+- Catat setiap momen ketika kamu ingin menjelaskan sesuatu.
+- Tentukan pertanyaan yang ingin dijawab sebelum menambahkan event.
+- Pantau retensi, durasi sesi, dan funnel per level, lalu baca bersama hasil pengamatanmu.
+- Jangan masukkan nama, teks bebas, atau lokasi presisi ke event mana pun.
+
+## Menengok kembali seri ini
+
+Inilah seluruh seri dalam satu tempat.
+
+1. [Kerangka MDA](/id/blog/mda-framework/): melihat game sebagai mekanik, dinamika, dan estetika, dari sisi desainer maupun pemain.
+2. [Core loop](/id/blog/core-loop/): siklus kecil tindakan yang diulang pemain, dan mengapa siklus itu harus terasa menyenangkan dengan sendirinya.
+3. [Flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): menjaga tantangan dan kemampuan tetap berdekatan supaya permainan terasa larut.
+4. [Motivasi pemain](/id/blog/player-motivation/): alasan orang bermain itu beragam, dan satu game jarang bisa memuaskan semuanya.
+5. [Pilihan yang bermakna](/id/blog/meaningful-choices/): keputusan dengan untung rugi yang nyata, bukan pilihan yang jawabannya sudah jelas.
+6. [Game feel](/id/blog/game-feel/): respons, timing, dan sentuhan akhir yang membuat satu ketukan sederhana terasa memuaskan.
+7. [Hadiah dan motivasi](/id/blog/rewards-and-motivation/): kapan hadiah mendukung permainan, dan kapan justru menggeser keseruannya.
+8. [Onboarding](/id/blog/onboarding/): mengajar lewat permainan supaya pemain baru tidak tenggelam dalam teks.
+9. [Ekonomi game](/id/blog/game-economy/): keran, saluran buang, dan menjaga nilai mata uang dalam jangka panjang.
+10. Playtest dan metrik: menguji semua hal di atas pada pemain sungguhan.
+
+Teori memberi kita pertanyaan yang lebih baik. Jawabannya datang dari pemain sungguhan. Terima kasih sudah belajar bersama kami.
+
+## Referensi
+
+- Jakob Nielsen, [Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/) (Nielsen Norman Group, 2012).
+- Clive Thompson, [Halo 3: How Microsoft Labs Invented a New Science of Play](https://www.wired.com/2007/08/ff-halo-2/) (Wired, 2007).
+- Tracy Fullerton, [_Game Design Workshop: A Playcentric Approach to Creating Innovative Games_](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009), edisi ke-5 (CRC Press, 2024). Lihat bab tentang playtest.
+- Bantuan Google Analytics, [User retention by cohort](https://support.google.com/analytics/answer/11004084).
+- Bantuan Google Analytics, [Best practices to avoid sending Personally Identifiable Information (PII)](https://support.google.com/analytics/answer/6366371).

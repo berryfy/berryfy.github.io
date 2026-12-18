@@ -1,5 +1,6 @@
 import type { ImageProps } from "next/image";
 
+import ImageCaption from "@/features/blog/components/ImageCaption";
 import ImageCredit from "@/features/blog/components/ImageCredit";
 import ZoomableImage from "@/features/blog/components/ZoomableImage";
 import { aiImageNotice } from "@/features/blog/constants/ai-image";
@@ -40,11 +41,7 @@ const AiImage = ({
         )}
         <ImageCredit aiNotice={aiImageNotice[locale]} />
       </div>
-      {caption && (
-        <figcaption className="mt-3 text-center text-small text-muted-foreground">
-          {caption}
-        </figcaption>
-      )}
+      {caption && <ImageCaption>{caption}</ImageCaption>}
     </figure>
   );
 };
