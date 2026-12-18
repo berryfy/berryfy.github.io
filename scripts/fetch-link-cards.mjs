@@ -33,7 +33,8 @@ for (const file of readdirSync(contentDir, { recursive: true })) {
   if (!String(file).endsWith(".mdx")) continue;
   const source = readFileSync(join(contentDir, String(file)), "utf8");
   for (const match of source.matchAll(/<LinkCard\b[^>]*?\burl="([^"]+)"/g)) {
-    urls.add(match[1]);
+    // 우리 블로그 글 주소는 글 정보를 바로 쓰므로 외부 주소만 모은다.
+    if (/^https?:\/\//.test(match[1])) urls.add(match[1]);
   }
 }
 
