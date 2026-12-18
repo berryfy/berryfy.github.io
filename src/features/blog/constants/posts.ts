@@ -35,6 +35,7 @@ export const blogPosts = [
     publishedAt: "2026-12-05T11:12:00+09:00",
     tags: ["Flow", "Difficulty"],
     series: series(3),
+    cover: { src: "/images/blog/flow-cover.webp", width: 1200, height: 630 },
   },
   {
     slug: "player-motivation",
