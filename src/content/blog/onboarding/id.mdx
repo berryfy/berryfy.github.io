@@ -4,70 +4,115 @@ export const meta = {
     "Belajar sambil bermain, satu mekanik dalam satu waktu, tempat aman untuk gagal, dan lebih sedikit teks: pelajaran onboarding dari World 1-1 Super Mario Bros.",
 };
 
-Seorang pemain baru membuka game kamu. Dia belum tahu aturannya, tidak membaca halaman toko dengan teliti, dan ada puluhan aplikasi lain yang tinggal satu ketukan jauhnya. Bagi banyak orang, rasa beberapa menit pertama adalah rasa game itu secara keseluruhan. Kalau menit-menit itu penuh petunjuk panjang, mereka mungkin tidak pernah sampai ke bagian yang paling kamu banggakan.
+Seorang pemain baru membuka game kamu. Dia belum tahu aturannya, tidak membaca halaman toko dengan teliti, dan ada puluhan aplikasi lain yang tinggal satu ketukan jauhnya. <mark>Bagi banyak orang, rasa beberapa menit pertama adalah rasa game itu secara keseluruhan.</mark> Kalau menit-menit itu penuh petunjuk panjang, mereka mungkin tidak pernah sampai ke bagian yang paling kamu banggakan.
 
 Di bagian kedelapan seri _Belajar teori desain game untuk developer_, kita membahas **onboarding**: cara sebuah game mengajarkan dirinya sendiri kepada pemain baru. Kami sendiri masih mencari-cari jawabannya, jadi anggap ini catatan belajar, bukan resep pasti.
 
 ## Onboarding, tutorial, dan FTUE
 
-Tiga istilah ini sering tertukar, jadi begini cara kami memakainya:
+Tiga istilah ini sering tertukar, jadi di tulisan ini kami membedakannya seperti berikut.
 
-- **Tutorial** adalah bagian game yang dibuat khusus untuk mengajar, biasanya disertai teks petunjuk atau langkah yang dipandu.
-- **Onboarding** lebih luas. Istilah ini mencakup semua hal yang membantu pemain baru memahami dan mulai menikmati game, termasuk desain level, umpan balik, menu, dan tempo. Onboarding yang baik bahkan bisa tidak punya "tutorial" sama sekali.
-- **FTUE** (_first-time user experience_, pengalaman pengguna pertama kali) adalah istilah dari pengembangan game mobile dan free-to-play untuk seluruh perjalanan sejak game pertama kali dibuka sampai pemain bisa bermain sendiri dengan nyaman.
+| Istilah | Artinya | Contoh |
+| --- | --- | --- |
+| **Tutorial** | Bagian yang dibuat khusus untuk mengajar | Teks petunjuk, langkah ikuti-aku seperti "ketuk di sini" |
+| **Onboarding** | Semua hal yang membantu pemain baru memahami game dan mulai menikmatinya | Desain level, umpan balik, menu, tempo. Onboarding yang bagus bisa saja tidak punya "tutorial" sama sekali |
+| **FTUE** (First-Time User Experience, pengalaman pertama) | Seluruh rentang dari pertama kali game dibuka sampai pemain nyaman bermain sendiri | Istilah yang umum di pengembangan game mobile dan free-to-play |
 
-Tujuannya sama: bawa pemain ke bagian yang seru secepat mungkin, dan pastikan mereka cukup paham untuk terus menikmatinya.
+Dari cakupannya, tutorial paling sempit, onboarding membungkusnya, dan FTUE menyebut rentang waktu saat pengalaman itu terjadi. Tujuan ketiganya sama:
+
+> Bawa pemain ke bagian yang seru secepatnya, dan bantu mereka cukup paham untuk terus menikmatinya.
 
 ## Contoh klasik: World 1-1
 
-Contoh paling terkenal adalah level pertama _Super Mario Bros._ (1985). Dalam wawancara video dengan Eurogamer pada 2015, Shigeru Miyamoto menjelaskan bahwa World 1-1 dirancang berisi semua yang dibutuhkan pemain untuk perlahan dan secara alami memahami apa yang sedang mereka lakukan, supaya setelah itu mereka bisa bermain dengan bebas. Hampir tidak ada teks di level itu. Yang mengajar adalah levelnya sendiri.
+Contoh paling terkenal adalah level pertama _Super Mario Bros._ (1985). Dalam wawancara video dengan Eurogamer pada 2015, Shigeru Miyamoto menjelaskan bahwa World 1-1 dirancang berisi semua yang dibutuhkan pemain untuk perlahan dan secara alami memahami apa yang sedang mereka lakukan, supaya setelah itu mereka bisa bermain dengan bebas. Hampir tidak ada teks di level itu. <mark>Yang mengajar adalah levelnya sendiri.</mark>
 
 Beberapa momen memperlihatkan caranya:
 
-- **Musuh pertama.** Dalam wawancara Iwata Asks dari Nintendo, Miyamoto menjelaskan bahwa Goomba pertama ditaruh di sana supaya pemain belajar melompatinya, dan saat menginjaknya, mereka tahu musuh itu bisa dikalahkan. Satu musuh, satu pelajaran.
-- **Jamur pertama.** Goomba agak mirip jamur, dan menurut Miyamoto, pemain yang sudah bertemu Goomba sering kabur setiap melihat jamur. Jadi tim perlu cara untuk menunjukkan bahwa jamur _yang ini_ baik. Jamur pertama keluar dari balok, meluncur menjauh, memantul di pipa, lalu kembali ke arah Mario. Karena jamur itu kembali, pemain yang tadinya menghindar pun bisa saja menyentuhnya, tubuh Mario membesar, dan pemain sadar bahwa itu hadiah.
-- **Latihan yang aman.** Menurut artikel World 1-1 di Wikipedia bahasa Inggris, tinggi pipa-pipanya berbeda-beda, sehingga pemain belajar bahwa menahan tombol lompat lebih lama membuat lompatan lebih tinggi. Beberapa lubang di awal punya dasar, jadi Mario bisa naik kembali tanpa kehilangan nyawa.
+| Momen | Apa yang dilakukan level | Apa yang dipelajari pemain |
+| --- | --- | --- |
+| **Goomba pertama** | Satu musuh berjalan mendekat | Cara melompatinya, dan bahwa menginjaknya bisa mengalahkannya |
+| **Jamur pertama** | Keluar dari balok, meluncur, memantul di pipa, lalu kembali ke arah Mario | Walau mencoba menghindar, pemain tetap menyentuhnya, tubuh membesar, dan tahu itu hal baik |
+| **Pipa dengan tinggi berbeda** | Tinggi pipa-pipanya berbeda-beda | Menahan tombol lompat lebih lama membuat lompatan lebih tinggi |
+| **Lubang yang punya dasar** | Beberapa lubang di awal bisa dipanjat keluar | Bisa berlatih melompat tanpa kehilangan nyawa |
 
-Ada satu cerita dari wawancara Iwata Asks yang menyemangati tim kecil seperti kami. Satoru Iwata mencatat bahwa desain yang mengajar ini bukan bagian dari rencana awal. Miyamoto menggambarkan prosesnya sebagai coba-coba, sambil melihat game secara objektif sekaligus dari sudut pandang pemain. World 1-1 tidak ditulis sebagai rencana pelajaran sejak awal. Bentuknya ditemukan lewat bermain dan memperbaiki berulang kali.
+Cerita Goomba dan jamur diambil dari wawancara Iwata Asks dari Nintendo, sedangkan pipa dan lubang dari artikel World 1-1 di Wikipedia bahasa Inggris. Jamur itu punya satu cerita lagi. Goomba agak mirip jamur, dan pemain yang sudah bertemu Goomba sering kabur setiap melihat jamur. Jadi tim perlu cara untuk menunjukkan bahwa jamur **yang ini** baik, dan jawabannya adalah "jamur yang kembali". **Satu musuh, satu pelajaran**: satu momen, satu hal untuk dipelajari.
+
+Ada satu cerita dari wawancara Iwata Asks yang menyemangati tim kecil seperti kami. Satoru Iwata mencatat bahwa desain yang mengajar ini bukan bagian dari rencana awal. Miyamoto menggambarkan prosesnya sebagai coba-coba, sambil melihat game secara objektif sekaligus dari sudut pandang pemain. World 1-1 tidak ditulis sebagai rencana pelajaran sejak awal. <mark>Bentuknya ditemukan lewat bermain dan memperbaiki berulang kali.</mark>
 
 ## Prinsip yang kami ambil
 
+Berikut lima prinsipnya sekilas:
+
+| Prinsip | Dalam satu kalimat | Contoh |
+| --- | --- | --- |
+| Belajar sambil bermain | Biarkan pemain mencoba, jangan menjelaskan | Di 1-1, Goomba mendekat dan pemain melompat |
+| Satu ide baru dalam satu waktu | Perkenalkan mekanik satu per satu | Di 1-1, satu musuh, satu pelajaran |
+| Tempat aman untuk gagal | Buat kesalahan awal murah | Lubang yang punya dasar di 1-1 |
+| Pengungkapan bertahap | Tampilkan hanya yang dibutuhkan sekarang | Buka toko atau pengaturan saat mulai berguna |
+| Lebih sedikit teks | Ajari lewat level dan umpan balik, bukan teks | 1-1 hampir tidak punya teks |
+
 ### Belajar sambil bermain
 
-Membaca sebuah aturan dan memakai aturan itu adalah dua hal yang berbeda. Daripada menjelaskan aturan, buat situasi di mana tindakan paling wajar juga merupakan tindakan yang benar, lalu biarkan umpan balik menegaskannya. Di World 1-1, Goomba berjalan mendekat dan pemain melompat. Tidak ada yang perlu bilang "tekan A".
+Membaca aturan tidak sama dengan memakainya. Daripada menjelaskan, <mark>ciptakan situasi saat tindakan paling alami adalah jawaban yang benar, lalu pastikan lewat umpan balik.</mark> Di World 1-1, Goomba berjalan mendekat dan pemain melompat. Tidak ada yang perlu bilang "Tekan A."
 
 ### Satu ide baru dalam satu waktu
 
-Setiap mekanik baru menyita perhatian pemain. Perkenalkan satu, biarkan pemain memakainya beberapa kali, baru tambahkan yang berikutnya. Kalau dua hal baru muncul bersamaan dan pemain gagal, mereka tidak bisa tahu bagian mana yang belum dipahami. Ini nyambung dengan tulisan tentang [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): tantangan sebaiknya tumbuh seiring kemampuan pemain, dan awal permainan adalah saat kemampuan itu paling rendah.
+Setiap mekanik baru menyita sebagian perhatian pemain, jadi urutannya penting:
+
+> Perkenalkan satu → biarkan pemain memakainya beberapa kali → baru tambahkan yang berikutnya
+
+<mark>Kalau dua hal baru muncul bersamaan lalu pemain gagal, mereka tidak tahu mana yang mereka salah pahami.</mark> Ini berkaitan dengan [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): tantangan sebaiknya tumbuh mengikuti kemampuan, dan kemampuan paling rendah justru di awal.
 
 ### Tempat aman untuk gagal
 
-Kesalahan di awal sebaiknya murah. Lubang yang punya dasar, musuh yang tidak terlalu menyakitkan, teka-teki yang tidak bisa kalah. Kalau gagal tidak mahal, pemain berani bereksperimen, dan bereksperimen adalah cara mereka belajar.
+Kesalahan di awal harus murah: lubang yang punya dasar, musuh yang tidak terlalu menyakitkan, puzzle yang tidak mungkin kalah. <mark>Kalau gagal itu murah, pemain berani mencoba macam-macam, dan percobaan itulah cara mereka belajar.</mark>
 
 ### Pengungkapan bertahap
 
-Dalam dunia UX, Jakob Nielsen menggambarkan **pengungkapan bertahap** (_progressive disclosure_) sebagai cara menampilkan beberapa pilihan terpenting lebih dulu, lalu memindahkan fitur lanjutan atau yang jarang dipakai ke layar kedua. Menurutnya, cara ini membuat perangkat lunak lebih mudah dipelajari dan lebih jarang menimbulkan kesalahan. Game bisa melakukan hal yang sama untuk sistem, mata uang, dan menu. Toko, layar crafting, atau panel pengaturan tidak harus muncul di menit pertama hanya karena fitur itu ada di dalam game.
+Di bidang UX, Jakob Nielsen menjelaskan **pengungkapan bertahap** (progressive disclosure) seperti ini: tampilkan dulu beberapa pilihan terpenting saja, lalu pindahkan fitur lanjutan atau yang jarang dipakai ke layar berikutnya. Menurutnya, cara ini membuat software lebih mudah dipelajari dan mengurangi kesalahan.
+
+Game juga bisa memakai cara yang sama untuk sistem, mata uang, dan menu. Game punya toko, layar crafting, atau panel pengaturan **bukan berarti semuanya harus terlihat di menit pertama.** Munculkan saat mulai berguna.
 
 ### Lebih sedikit teks
 
-Kadang teks memang perlu, tapi setiap baris adalah waktu saat pemain tidak sedang bermain. Kalau butuh petunjuk, buat singkat, tampilkan tepat saat dibutuhkan, dan tempelkan di dekat hal yang dijelaskan, bukan sebagai pop-up di tengah layar. Kalau penjelasannya terus memanjang, sering kali itu tanda bahwa desainnya sendiri perlu dibuat lebih jelas.
+Kadang teks memang perlu, tapi setiap barisnya adalah waktu yang tidak dipakai bermain. Kalau butuh petunjuk, pegang tiga hal:
+
+- Tulis **singkat**.
+- Tampilkan **tepat saat dibutuhkan**.
+- Taruh **di samping hal yang dijelaskan**, bukan di pop-up tengah layar.
+
+<mark>Kalau penjelasannya terus memanjang, sering kali itu tanda desainnya sendiri perlu dibuat lebih jelas.</mark>
 
 ## Menerapkannya pada game kami
 
-[MusePiece](/id/games/musepiece/), game puzzle gambar bergaya anime buatan kami, adalah tempat yang pas untuk memikirkan hal ini, karena jigsaw sepertinya tidak perlu diajarkan sama sekali. Tetap saja, game ini punya sistem kecilnya sendiri. Langkah pertamanya cukup menyeret satu kepingan dari baki ke papan. Puzzle dimulai dari 16 kepingan, dan setelah terbiasa, pemain bisa mencoba 64 kepingan dengan kaca pembesar untuk melihat motif kecil. Bantuan seperti filter kepingan tepi dan pratinjau gambar utuh selama lima detik tersedia kapan pun dibutuhkan.
+[MusePiece](/id/games/musepiece/), game puzzle gambar bergaya anime buatan kami, adalah tempat yang pas untuk memikirkan hal ini, karena jigsaw sepertinya tidak perlu diajarkan sama sekali. Tetap saja, game ini punya sistem kecilnya sendiri. Kalau diurutkan sesuai yang ditemui pemain:
 
-Dilihat dari kacamata tulisan ini, pertanyaan yang kami ajukan pada diri sendiri adalah: Apakah tindakan pertama terjadi dalam beberapa detik setelah game dibuka? Apakah setiap bantuan muncul saat pemain kemungkinan membutuhkannya, bukan sekaligus dalam satu daftar? Bisakah orang yang melewati semua teks tetap memasang kepingan pertamanya? Kami belum punya jawaban sempurna, tapi menuliskan pertanyaannya saja sudah mengubah apa yang kami perhatikan saat playtest.
+| Kapan | Apa yang ditemui |
+| --- | --- |
+| Di awal | Menyeret satu kepingan dari baki ke papan. Puzzle dimulai dari 16 kepingan |
+| Setelah terbiasa | Mencoba 64 kepingan dengan kaca pembesar untuk melihat motif kecil |
+| Saat butuh bantuan | Filter kepingan tepi dan pratinjau gambar utuh selama lima detik |
+
+Dilihat dari kacamata tulisan ini, inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung adalah prinsip di atas.
+
+- **Apakah tindakan pertama terjadi dalam beberapa detik setelah game dibuka?** (Belajar sambil bermain)
+- **Apakah setiap bantuan muncul saat pemain kemungkinan membutuhkannya, bukan sekaligus dalam satu daftar?** (Pengungkapan bertahap)
+- **Bisakah orang yang melewati semua teks tetap memasang kepingan pertamanya?** (Lebih sedikit teks)
+
+Kami belum punya jawaban sempurna, tapi menuliskan pertanyaannya saja sudah mengubah apa yang kami perhatikan saat playtest.
 
 ## Daftar periksa onboarding
 
-- Ukur berapa lama pemain baru sampai melakukan tindakan berarti yang pertama. Hampir selalu, makin singkat makin baik.
-- Tulis daftar mekanik sesuai urutan kemunculannya. Apakah masing-masing diperkenalkan sendiri, dengan ruang untuk berlatih?
-- Buat kegagalan di awal murah, dan biarkan pemain langsung mencoba lagi.
-- Sembunyikan sistem yang belum dibutuhkan. Tampilkan saat mulai berguna.
-- Bacakan setiap baris tutorial dengan suara keras. Hapus kalau level atau umpan balik bisa mengajarkan hal yang sama.
-- Tonton seseorang bermain untuk pertama kalinya tanpa membantu. Catat setiap momen saat mereka ragu.
+- **Ukur waktu sampai tindakan pertama.** Waktu yang dibutuhkan pemain baru untuk melakukan sesuatu yang berarti hampir selalu lebih baik kalau lebih singkat.
+- **Tulis mekanik sesuai urutan kemunculannya.** Apakah masing-masing diperkenalkan sendiri, dengan ruang untuk berlatih?
+- **Buat kegagalan di awal murah.** Biarkan pemain langsung mencoba lagi.
+- **Sembunyikan sistem yang belum dibutuhkan.** Tampilkan saat mulai berguna.
+- **Bacakan teks tutorial dengan suara keras.** Kalau level atau umpan balik bisa mengajarkannya, hapus.
+- **Tonton seseorang bermain untuk pertama kalinya tanpa membantu.** Catat setiap momen saat mereka ragu.
 
 Setelah pemain tahu cara bermain, pertanyaan berikutnya adalah mereka bermain _untuk apa_. Lain kali kita akan membahas **ekonomi game**: bagaimana mata uang dan sumber daya mengalir, dan bagaimana menjaga keseimbangannya.
+
+<LinkCard url="/id/blog/game-economy/" />
 
 ## Referensi
 
