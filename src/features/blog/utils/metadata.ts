@@ -10,11 +10,14 @@ import {
   findPost,
   loadPost,
   postPaths,
+  publishedPosts,
+  tagPaths,
 } from "@/features/blog/utils/posts";
 import { createSocialMetadata } from "@/lib/social-metadata";
 import type { PublicLocale } from "@/types/site";
 
 interface PageMetadataOptions {
+  noindex?: boolean;
   locale: PublicLocale;
   paths: Record<PublicLocale, string>;
   title: string;
@@ -30,6 +33,7 @@ const createPageMetadata = ({
   title,
   description,
   image,
+  noindex = false,
 }: PageMetadataOptions): Metadata => ({
   metadataBase: new URL(siteConfig.url),
   title: { absolute: title },
@@ -38,9 +42,11 @@ const createPageMetadata = ({
     canonical: paths[locale],
     languages: { ...paths, "x-default": paths.en },
   },
-  ...(localizedRoutes.blog.indexable
-    ? {}
-    : { robots: { index: false, follow: false } }),
+  ...(!localizedRoutes.blog.indexable
+    ? { robots: { index: false, follow: false } }
+    : noindex
+      ? { robots: { index: false, follow: true } }
+      : {}),
   ...createSocialMetadata({
     locale,
     path: paths[locale],
@@ -61,6 +67,19 @@ export const createBlogIndexMetadata = (
       ? `${blogCategories[category][locale]} | ${blogEyebrow} | ${siteConfig.name}`
       : `${blogCopy[locale].title} | ${blogEyebrow} | ${siteConfig.name}`,
     description: blogCopy[locale].description,
+  });
+
+// 태그 목록은 글 몇 편만 모인 얇은 페이지라 블로그를 공개한 뒤에도 noindex로 두고 사이트맵에서 뺀다.
+// 링크는 따라가게(follow) 해서 글 수집에는 도움이 되게 한다.
+export const createBlogTagMetadata = (locale: PublicLocale, tag: string) =>
+  createPageMetadata({
+    locale,
+    paths: tagPaths(tag),
+    title: `#${tag} | ${blogEyebrow} | ${siteConfig.name}`,
+    description: blogCopy[locale].tagDescription(
+      publishedPosts.filter((post) => post.tags.includes(tag)).length,
+    ),
+    noindex: true,
   });
 
 export const createBlogPostMetadata = async (

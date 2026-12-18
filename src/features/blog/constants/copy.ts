@@ -13,6 +13,7 @@ interface BlogCopy {
   linkCopied: string;
   backToTop: string;
   readingTime: (minutes: number) => string;
+  tagDescription: (count: number) => string;
   published: string;
   updated: string;
   all: string;
@@ -40,6 +41,8 @@ export const blogCopy = {
     linkCopied: "Link copied",
     backToTop: "Back to top",
     readingTime: (minutes) => `${minutes} min read`,
+    tagDescription: (count) =>
+      `${count} ${count === 1 ? "post" : "posts"} with this tag`,
     published: "Published",
     updated: "Updated",
     all: "All",
@@ -61,6 +64,7 @@ export const blogCopy = {
     linkCopied: "링크를 복사했습니다",
     backToTop: "맨 위로",
     readingTime: (minutes) => `읽는 데 ${minutes}분`,
+    tagDescription: (count) => `이 태그가 붙은 글 ${count}편`,
     published: "작성",
     updated: "수정",
     all: "전체",
@@ -83,6 +87,7 @@ export const blogCopy = {
     linkCopied: "リンクをコピーしました",
     backToTop: "ページの先頭へ",
     readingTime: (minutes) => `${minutes}分で読めます`,
+    tagDescription: (count) => `このタグが付いた記事（${count}件）`,
     published: "公開",
     updated: "更新",
     all: "すべて",
@@ -104,6 +109,7 @@ export const blogCopy = {
     linkCopied: "已複製連結",
     backToTop: "回到頂端",
     readingTime: (minutes) => `閱讀時間約 ${minutes} 分鐘`,
+    tagDescription: (count) => `含有這個標籤的文章共 ${count} 篇`,
     published: "發布",
     updated: "更新",
     all: "全部",
@@ -126,6 +132,7 @@ export const blogCopy = {
     linkCopied: "Tautan disalin",
     backToTop: "Kembali ke atas",
     readingTime: (minutes) => `Waktu baca ${minutes} menit`,
+    tagDescription: (count) => `${count} tulisan dengan tag ini`,
     published: "Terbit",
     updated: "Diperbarui",
     all: "Semua",

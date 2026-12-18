@@ -26,6 +26,7 @@ import {
   postPaths,
   seriesPosts,
   seriesTotal,
+  tagPaths,
 } from "@/features/blog/utils/posts";
 import type { PublicLocale } from "@/types/site";
 
@@ -112,13 +113,18 @@ const BlogPostPage = async ({
             <ul className="mt-6 flex flex-wrap gap-2">
               {post.tags.map((tag) => (
                 <li key={tag}>
-                  <Badge lang="en">
-                    <Hash
-                      aria-hidden="true"
-                      className="text-muted-foreground"
-                    />
-                    {tag}
-                  </Badge>
+                  <Link
+                    href={tagPaths(tag)[locale]}
+                    className="block rounded-full outline-none focus-visible:ring-3 focus-visible:ring-ring/60 [&:hover>span]:bg-primary/20 [&:hover>span]:text-foreground [&>span]:transition-colors"
+                  >
+                    <Badge lang="en">
+                      <Hash
+                        aria-hidden="true"
+                        className="text-muted-foreground"
+                      />
+                      {tag}
+                    </Badge>
+                  </Link>
                 </li>
               ))}
             </ul>

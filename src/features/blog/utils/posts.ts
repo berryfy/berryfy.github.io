@@ -36,6 +36,30 @@ export const categoryPaths = (id: CategoryId): Record<PublicLocale, string> =>
     ]),
   ) as Record<PublicLocale, string>;
 
+// 태그 주소. 영어 태그를 소문자와 하이픈으로 바꾼다(예: "Super Mario Bros." → "super-mario-bros").
+export const tagSlug = (tag: string) =>
+  tag
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+// 발행된 글에 붙은 태그를 이름순으로 돌려준다.
+export const usedTags = (): string[] =>
+  [...new Set(publishedPosts.flatMap((post) => post.tags))].sort((a, b) =>
+    a.localeCompare(b),
+  );
+
+export const findTag = (slug: string) =>
+  usedTags().find((tag) => tagSlug(tag) === slug);
+
+export const tagPaths = (tag: string): Record<PublicLocale, string> =>
+  Object.fromEntries(
+    publicLocales.map((locale) => [
+      locale,
+      `${blogIndexPaths[locale]}tag/${tagSlug(tag)}/`,
+    ]),
+  ) as Record<PublicLocale, string>;
+
 // 같은 시리즈의 발행된 글을 순서대로 돌려준다.
 export const seriesPosts = (post: BlogPost): BlogPost[] =>
   post.series
