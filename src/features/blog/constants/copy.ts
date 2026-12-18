@@ -14,6 +14,10 @@ interface BlogCopy {
   backToTop: string;
   readingTime: (minutes: number) => string;
   tagDescription: (count: number) => string;
+  pagination: string;
+  pageLabel: (page: number) => string;
+  previousPage: string;
+  nextPage: string;
   published: string;
   updated: string;
   all: string;
@@ -43,6 +47,10 @@ export const blogCopy = {
     readingTime: (minutes) => `${minutes} min read`,
     tagDescription: (count) =>
       `${count} ${count === 1 ? "post" : "posts"} with this tag`,
+    pagination: "Pages",
+    pageLabel: (page) => `Page ${page}`,
+    previousPage: "Previous page",
+    nextPage: "Next page",
     published: "Published",
     updated: "Updated",
     all: "All",
@@ -65,6 +73,10 @@ export const blogCopy = {
     backToTop: "맨 위로",
     readingTime: (minutes) => `읽는 데 ${minutes}분`,
     tagDescription: (count) => `이 태그가 붙은 글 ${count}편`,
+    pagination: "페이지",
+    pageLabel: (page) => `${page}페이지`,
+    previousPage: "이전 페이지",
+    nextPage: "다음 페이지",
     published: "작성",
     updated: "수정",
     all: "전체",
@@ -88,6 +100,10 @@ export const blogCopy = {
     backToTop: "ページの先頭へ",
     readingTime: (minutes) => `${minutes}分で読めます`,
     tagDescription: (count) => `このタグが付いた記事（${count}件）`,
+    pagination: "ページ",
+    pageLabel: (page) => `${page}ページ目`,
+    previousPage: "前のページ",
+    nextPage: "次のページ",
     published: "公開",
     updated: "更新",
     all: "すべて",
@@ -110,6 +126,10 @@ export const blogCopy = {
     backToTop: "回到頂端",
     readingTime: (minutes) => `閱讀時間約 ${minutes} 分鐘`,
     tagDescription: (count) => `含有這個標籤的文章共 ${count} 篇`,
+    pagination: "分頁",
+    pageLabel: (page) => `第 ${page} 頁`,
+    previousPage: "上一頁",
+    nextPage: "下一頁",
     published: "發布",
     updated: "更新",
     all: "全部",
@@ -133,6 +153,10 @@ export const blogCopy = {
     backToTop: "Kembali ke atas",
     readingTime: (minutes) => `Waktu baca ${minutes} menit`,
     tagDescription: (count) => `${count} tulisan dengan tag ini`,
+    pagination: "Halaman",
+    pageLabel: (page) => `Halaman ${page}`,
+    previousPage: "Halaman sebelumnya",
+    nextPage: "Halaman berikutnya",
     published: "Terbit",
     updated: "Diperbarui",
     all: "Semua",

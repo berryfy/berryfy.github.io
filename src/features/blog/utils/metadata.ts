@@ -5,13 +5,11 @@ import { blogCopy, blogEyebrow } from "@/features/blog/constants/copy";
 import { blogCategories } from "@/features/blog/constants/taxonomy";
 import type { CategoryId } from "@/features/blog/types/blog";
 import {
-  blogIndexPaths,
-  categoryPaths,
   findPost,
   loadPost,
+  filterPosts,
+  listPaths,
   postPaths,
-  publishedPosts,
-  tagPaths,
 } from "@/features/blog/utils/posts";
 import { createSocialMetadata } from "@/lib/social-metadata";
 import type { PublicLocale } from "@/types/site";
@@ -56,29 +54,45 @@ const createPageMetadata = ({
   }),
 });
 
+// 목록 제목. 2쪽부터는 쪽 번호를 붙여 페이지마다 제목이 다르게 한다.
+const listTitle = (name: string, locale: PublicLocale, page: number) =>
+  [
+    name,
+    page > 1 ? blogCopy[locale].pageLabel(page) : null,
+    blogEyebrow,
+    siteConfig.name,
+  ]
+    .filter(Boolean)
+    .join(" | ");
+
 export const createBlogIndexMetadata = (
   locale: PublicLocale,
   category?: CategoryId,
+  page = 1,
 ) =>
   createPageMetadata({
     locale,
-    paths: category ? categoryPaths(category) : blogIndexPaths,
-    title: category
-      ? `${blogCategories[category][locale]} | ${blogEyebrow} | ${siteConfig.name}`
-      : `${blogCopy[locale].title} | ${blogEyebrow} | ${siteConfig.name}`,
+    paths: listPaths({ category }, page),
+    title: listTitle(
+      category ? blogCategories[category][locale] : blogCopy[locale].title,
+      locale,
+      page,
+    ),
     description: blogCopy[locale].description,
   });
 
 // 태그 목록은 글 몇 편만 모인 얇은 페이지라 블로그를 공개한 뒤에도 noindex로 두고 사이트맵에서 뺀다.
 // 링크는 따라가게(follow) 해서 글 수집에는 도움이 되게 한다.
-export const createBlogTagMetadata = (locale: PublicLocale, tag: string) =>
+export const createBlogTagMetadata = (
+  locale: PublicLocale,
+  tag: string,
+  page = 1,
+) =>
   createPageMetadata({
     locale,
-    paths: tagPaths(tag),
-    title: `#${tag} | ${blogEyebrow} | ${siteConfig.name}`,
-    description: blogCopy[locale].tagDescription(
-      publishedPosts.filter((post) => post.tags.includes(tag)).length,
-    ),
+    paths: listPaths({ tag }, page),
+    title: listTitle(`#${tag}`, locale, page),
+    description: blogCopy[locale].tagDescription(filterPosts({ tag }).length),
     noindex: true,
   });
 

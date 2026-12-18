@@ -6,12 +6,13 @@ import PostCard from "@/features/blog/components/PostCard";
 import { blogCopy, blogEyebrow } from "@/features/blog/constants/copy";
 import { blogCategories } from "@/features/blog/constants/taxonomy";
 import type { CategoryId } from "@/features/blog/types/blog";
+import Pagination from "@/features/blog/components/Pagination";
 import {
-  blogIndexPaths,
-  categoryPaths,
+  filterPosts,
+  listPaths,
   loadPost,
-  publishedPosts,
-  tagPaths,
+  pageCount,
+  postsPerPage,
 } from "@/features/blog/utils/posts";
 import type { PublicLocale } from "@/types/site";
 
@@ -20,21 +21,20 @@ const BlogIndexPage = async ({
   locale,
   category,
   tag,
+  page = 1,
 }: {
   locale: PublicLocale;
   category?: CategoryId;
   tag?: string;
+  page?: number;
 }) => {
   const copy = blogCopy[locale];
-  const paths = tag
-    ? tagPaths(tag)
-    : category
-      ? categoryPaths(category)
-      : blogIndexPaths;
+  const filter = { category, tag };
+  const paths = listPaths(filter, page);
+  const matched = filterPosts(filter);
   const posts = await Promise.all(
-    publishedPosts
-      .filter((post) => !category || post.category === category)
-      .filter((post) => !tag || post.tags.includes(tag))
+    matched
+      .slice((page - 1) * postsPerPage, page * postsPerPage)
       .map((post) => loadPost(post, locale)),
   );
 
@@ -60,7 +60,7 @@ const BlogIndexPage = async ({
             )}
           </h1>
           <p className="mt-6 max-w-prose text-body-lg text-pretty text-muted-foreground">
-            {tag ? copy.tagDescription(posts.length) : copy.description}
+            {tag ? copy.tagDescription(matched.length) : copy.description}
           </p>
           {/* 태그 목록에서는 카테고리 탭의 '전체'가 선택된 것처럼 보이지 않게 숨긴다. */}
           {tag ? null : (
@@ -75,6 +75,12 @@ const BlogIndexPage = async ({
               <PostCard key={post.slug} post={post} locale={locale} />
             ))}
           </div>
+          <Pagination
+            locale={locale}
+            page={page}
+            total={pageCount(filter)}
+            href={(item) => listPaths(filter, item)[locale]}
+          />
         </section>
       </main>
       <SiteFooter

@@ -2,7 +2,11 @@ import { CalendarDays, Clock, PencilLine } from "lucide-react";
 
 import { blogCopy } from "@/features/blog/constants/copy";
 import type { BlogPost } from "@/features/blog/types/blog";
-import { formatPostDate, isUpdated } from "@/features/blog/utils/posts";
+import {
+  formatPostDate,
+  formatPostDateTime,
+  isUpdated,
+} from "@/features/blog/utils/posts";
 import type { PublicLocale } from "@/types/site";
 
 interface PostMetaProps {
@@ -28,7 +32,9 @@ const PostMeta = ({
         <CalendarDays aria-hidden="true" />
         <span className="sr-only">{copy.published}</span>
         <time dateTime={post.publishedAt}>
-          {formatPostDate(post.publishedAt, locale)}
+          {showUpdated
+            ? formatPostDateTime(post.publishedAt, locale)
+            : formatPostDate(post.publishedAt, locale)}
         </time>
       </span>
       {showUpdated && isUpdated(post) ? (
@@ -36,7 +42,7 @@ const PostMeta = ({
           <PencilLine aria-hidden="true" />
           {copy.updated}
           <time dateTime={post.updatedAt}>
-            {formatPostDate(post.updatedAt, locale)}
+            {formatPostDateTime(post.updatedAt, locale)}
           </time>
         </span>
       ) : null}

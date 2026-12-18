@@ -60,6 +60,46 @@ export const tagPaths = (tag: string): Record<PublicLocale, string> =>
     ]),
   ) as Record<PublicLocale, string>;
 
+// 목록은 한 페이지에 6편씩 보여 준다(3열이면 2줄, 2열이면 3줄).
+export const postsPerPage = 6;
+
+export interface PostListFilter {
+  category?: CategoryId;
+  tag?: string;
+}
+
+export const filterPosts = ({ category, tag }: PostListFilter) =>
+  publishedPosts.filter(
+    (post) =>
+      (!category || post.category === category) &&
+      (!tag || post.tags.includes(tag)),
+  );
+
+export const pageCount = (filter: PostListFilter) =>
+  Math.max(1, Math.ceil(filterPosts(filter).length / postsPerPage));
+
+// 2쪽부터의 쪽 번호. 1쪽은 목록 기본 주소를 쓴다.
+export const extraPages = (filter: PostListFilter) =>
+  Array.from({ length: pageCount(filter) - 1 }, (_, index) => index + 2);
+
+// 목록의 언어별 주소. 2쪽부터는 기본 주소 뒤에 `page/<n>/`을 붙인다.
+export const listPaths = (
+  { category, tag }: PostListFilter,
+  page = 1,
+): Record<PublicLocale, string> => {
+  const base = tag
+    ? tagPaths(tag)
+    : category
+      ? categoryPaths(category)
+      : blogIndexPaths;
+  return Object.fromEntries(
+    publicLocales.map((locale) => [
+      locale,
+      page > 1 ? `${base[locale]}page/${page}/` : base[locale],
+    ]),
+  ) as Record<PublicLocale, string>;
+};
+
 // 같은 시리즈의 발행된 글을 순서대로 돌려준다.
 export const seriesPosts = (post: BlogPost): BlogPost[] =>
   post.series
@@ -127,6 +167,15 @@ export const loadPost = async (
 export const formatPostDate = (date: string, locale: PublicLocale) =>
   new Intl.DateTimeFormat(locale, {
     dateStyle: "long",
+    timeZone: "Asia/Seoul",
+  }).format(new Date(date));
+
+// 글 상세에서는 시·분까지 24시간제로 보여 준다.
+export const formatPostDateTime = (date: string, locale: PublicLocale) =>
+  new Intl.DateTimeFormat(locale, {
+    dateStyle: "long",
+    timeStyle: "short",
+    hourCycle: "h23",
     timeZone: "Asia/Seoul",
   }).format(new Date(date));
 

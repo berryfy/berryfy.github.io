@@ -3,6 +3,8 @@ import type { MetadataRoute } from "next";
 import { localizedRoutes, siteConfig } from "@/constants/site";
 import {
   categoryPaths,
+  extraPages,
+  listPaths,
   postPaths,
   publishedPosts,
   usedCategories,
@@ -32,11 +34,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = Object.values(localizedRoutes)
     .filter((route) => route.indexable)
     .flatMap(({ paths }) => entries(paths));
-  // 블로그 목록은 위 routes에 들어 있고, 글과 카테고리는 공개한 뒤에만 싣는다.
+  // 블로그 목록 1쪽은 위 routes에 들어 있고, 목록 2쪽부터·카테고리·글은 공개한 뒤에만 싣는다.
+  // 태그 목록은 noindex라 싣지 않는다.
   if (!localizedRoutes.blog.indexable) return pages;
   return [
     ...pages,
-    ...usedCategories().flatMap((id) => entries(categoryPaths(id))),
+    ...extraPages({}).flatMap((page) => entries(listPaths({}, page))),
+    ...usedCategories().flatMap((id) => [
+      ...entries(categoryPaths(id)),
+      ...extraPages({ category: id }).flatMap((page) =>
+        entries(listPaths({ category: id }, page)),
+      ),
+    ]),
     ...publishedPosts.flatMap((post) =>
       entries(postPaths(post.slug), post.updatedAt ?? post.publishedAt),
     ),
