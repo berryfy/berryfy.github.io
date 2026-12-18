@@ -4,84 +4,119 @@ export const meta = {
     "Mengenal gagasan keputusan menarik dari Sid Meier dan meaningful play dari Salen & Zimmerman, serta cara mengenali strategi yang selalu menang dan pilihan palsu.",
 };
 
-Pernah lama bimbang di toko dalam game? Kamu menghitung sisa koin, menimbang apakah barang itu sepadan, lalu berubah pikiran dua kali sebelum akhirnya membeli. Pasti pernah juga memilih tanpa berpikir, karena salah satu opsi jelas lebih unggul. Di atas kertas keduanya sama-sama "pilihan", tapi hanya yang pertama benar-benar bagian dari permainan.
+Pernah lama bimbang di toko dalam game? Kamu menghitung sisa koin, menimbang apakah barang itu sepadan, lalu berubah pikiran dua kali sebelum akhirnya membeli. Pasti pernah juga memilih tanpa berpikir, karena salah satu opsi jelas lebih unggul. Di atas kertas keduanya sama-sama "pilihan", <mark>tapi hanya yang pertama benar-benar bagian dari permainan.</mark>
 
 Ini tulisan kelima dalam seri "Belajar teori desain game untuk developer". Di [tulisan pertama](/id/blog/mda-framework/) kita membahas bagaimana aturan melahirkan dinamika permainan, dan di [tulisan sebelumnya](/id/blog/player-motivation/) kita membahas kenapa orang mau bermain. Kali ini kita memperbesar satuan terkecil dalam bermain: satu keputusan.
 
 ## Game adalah rangkaian keputusan
 
-Sid Meier, perancang seri _Civilization_, membawakan sesi berjudul "Interesting Decisions" di GDC 2012. Sesi itu berangkat dari kalimat yang terkenal darinya: game adalah "rangkaian keputusan yang menarik". Isinya bukan sekadar slogan, melainkan daftar periksa yang bisa langsung dipakai. Berikut rangkuman versi kami.
+Sid Meier, perancang seri _Civilization_, membawakan sesi berjudul "Interesting Decisions" di GDC 2012. Sesi itu berangkat dari kalimat yang terkenal darinya:
 
-- **Ada harga yang dibayar.** Keputusan yang baik selalu mengorbankan sesuatu. Item kuat yang menghabiskan seluruh uang, atau mobil cepat yang sulit dikendalikan, memaksa pemain menimbang untung dan rugi.
-- **Nilainya bergantung situasi.** Kalau jawaban terbaik selalu sama di setiap keadaan, pemain berhenti berpikir.
-- **Informasinya cukup.** Pemain perlu memahami pilihan yang ada supaya bisa memilih dengan baik. Menurut Meier, lebih baik memberi informasi terlalu banyak daripada terlalu sedikit.
-- **Akibatnya bertahan.** Keputusan yang menarik memengaruhi permainan untuk beberapa waktu. Karena itu pula, pilihan di awal yang bisa merusak permainan di akhir perlu disajikan dengan hati-hati.
-- **Game memberi tanggapan.** Kalau pemain sudah memilih tapi game diam saja dan langsung lanjut, pilihan itu terasa seperti tidak pernah terjadi.
+> Game adalah rangkaian keputusan yang menarik.
 
-Ia juga menyebut beberapa jenis keputusan yang sering muncul: risiko lawan imbalan, jangka pendek lawan jangka panjang, serta ekspresi diri seperti memberi nama kota.
+Sesi itu tidak membiarkan kalimat tersebut hanya jadi slogan, tapi menguraikannya menjadi kriteria yang bisa langsung dipakai. Berikut rangkuman kami dalam lima poin.
+
+| Kriteria | Bahasa sederhananya | Contoh |
+| --- | --- | --- |
+| **Ada harga yang dibayar** | Mendapat satu hal berarti melepas hal lain | Item kuat yang menghabiskan seluruh anggaran, mobil cepat yang sulit dikendalikan |
+| **Jawabannya tergantung situasi** | Kalau jawabannya selalu sama, pemain berhenti berpikir | Bertahan saat musuh dekat, berkembang saat musuh jauh |
+| **Informasinya cukup** | Kamu hanya bisa memilih dengan baik kalau paham pilihannya | Tunjukkan efek dan angka sebelum pemain memilih |
+| **Hasilnya bertahan lama** | Pilihan itu terus memengaruhi game untuk sementara waktu | Jalur yang dipilih di awal masih terasa di pertengahan |
+| **Game memberi respons** | Memilih sesuatu membuat sesuatu berubah dengan jelas | Layar, suara, atau situasi langsung berubah |
+
+Ada beberapa hal yang patut ditambahkan. Soal informasi, Meier bilang <mark>lebih baik terlalu banyak daripada terlalu sedikit.</mark> Lalu, makin lama dampak sebuah keputusan, terutama pilihan awal yang bisa merusak permainan nanti, makin hati-hati cara menampilkannya. Ia juga menyebut jenis keputusan yang umum, seperti risiko lawan imbalan, jangka pendek lawan jangka panjang, dan ekspresi diri seperti memberi nama kota.
 
 ## Meaningful play dalam dua kata
 
-Dunia akademis juga membahas masalah yang sama dari sudut lain. Dalam buku _Rules of Play_ (MIT Press, 2003), Katie Salen dan Eric Zimmerman menyebut tujuan desain game adalah menciptakan **meaningful play**, permainan yang bermakna. Mereka menguraikannya menjadi dua sifat hubungan antara tindakan dan hasilnya.
+Masalah yang sama juga dirumuskan dari sudut pandang akademis. Dalam _Rules of Play_ (MIT Press, 2003), Katie Salen dan Eric Zimmerman menyebut tujuan desain game adalah menciptakan **meaningful play** (permainan yang bermakna). Mereka menyebut dua sifat yang harus dimiliki hubungan antara aksi dan hasil.
 
-- **Discernable, bisa dikenali.** Pemain harus tahu apa yang diubah oleh tindakannya. Kalau kamu memainkan kartu dan tidak ada yang berubah di layar, tindakan itu tidak bermakna, serumit apa pun perhitungan di baliknya.
-- **Integrated, menyatu.** Hasilnya terhubung dengan permainan secara keseluruhan. Bukan cuma angka di layar yang berubah, tapi juga apa yang bisa kamu lakukan sesudahnya.
+| Syarat | Artinya | Kalau tidak ada |
+| --- | --- | --- |
+| **Bisa dikenali** (discernable) | Pemain tahu apa yang diubah oleh aksinya | Kamu memainkan kartu, tapi tidak ada yang berubah di layar. Secanggih apa pun hitungan di baliknya, aksi itu tidak bermakna |
+| **Terhubung** (integrated) | Hasilnya terjalin dengan keseluruhan game | Hanya angka saat itu yang berubah, sementara apa yang bisa dilakukan berikutnya tetap sama |
 
-Daftar Meier dan dua sifat ini saling melengkapi. Harga dan situasi membuat sebuah keputusan layak dipikirkan. Hasil yang bisa dikenali dan menyatu membuat pemikiran itu terbayar.
+Kriteria Meier dan dua syarat ini saling melengkapi.
+
+> Harga dan situasi membuat sebuah keputusan layak dipikirkan; hasil yang bisa dikenali dan terhubung membalas pemikiran itu.
 
 ## Contoh yang akrab: Civilization
 
-Meier memakai seri buatannya sendiri sebagai contoh. Di _Civilization_, membangun keajaiban dunia (wonder) memakan banyak giliran, tapi pengaruhnya terasa sepanjang sisa permainan. Kereta perang (chariot) selesai dengan cepat, tapi pengaruhnya jauh lebih kecil. Tak ada yang selalu benar. Kalau musuh sudah di perbatasan, sibuk membangun keajaiban bisa membuatmu kehilangan kota. Kalau keadaan aman, membuat unit cepat bisa jadi pemborosan produksi.
+Meier memakai seri buatannya sendiri sebagai contoh. Bayangkan sebuah kota di _Civilization_ yang sedang memilih apa yang akan dibangun.
 
-Satu keputusan ini memenuhi hampir semua syarat tadi. Ada harganya (produksi dan waktu), nilainya bergantung pada situasi, informasinya sebagian besar terlihat, dan akibatnya bertahan lama.
+| | Keajaiban dunia (wonder) | Kereta perang (chariot) |
+| --- | --- | --- |
+| Waktu membangun | Banyak giliran | Cepat |
+| Dampak | Membentuk peradabanmu sepanjang sisa permainan | Jauh lebih kecil |
+| Pilihan tepat saat | Sekitarmu aman | Musuh sudah di perbatasan |
+| Pilihan keliru saat | Musuh datang dan kota hilang saat masih membangun | Keadaan aman dan produksi terbuang |
+
+<mark>Tidak ada yang selalu benar.</mark> Karena itu, satu keputusan ini memenuhi hampir semua kriteria di atas.
+
+- **Harga**: kamu harus memutuskan ke mana produksi dan waktu dipakai.
+- **Situasi**: ada atau tidaknya musuh di perbatasan membalik nilainya.
+- **Informasi**: sebagian besar yang dibutuhkan untuk menilai terlihat di layar.
+- **Hasil yang bertahan**: keajaiban dunia terus berpengaruh sampai akhir permainan.
 
 ## Saat pilihan tidak berfungsi
 
 ### Strategi yang selalu menang
 
-Opsi yang terbaik dalam keadaan apa pun disebut strategi dominan (dominant strategy). Begitu pemain menemukannya, opsi lain hanya jadi hiasan. Tandanya biasanya dua: hampir semua pemain memilih hal yang sama, dan memilih yang lain terasa seperti kesalahan, bukan gaya bermain.
+Opsi yang paling baik dalam situasi apa pun disebut **strategi dominan** (dominant strategy). Begitu pemain menemukannya, opsi lain hanya jadi hiasan. Biasanya ada dua tanda:
 
-Batu-gunting-kertas adalah obat klasiknya. Setiap opsi mengalahkan satu dan kalah dari yang lain, jadi jawaban yang tepat bergantung pada lawan. Game sungguhan tidak harus seimbang sempurna seperti itu, tapi setiap opsi perlu punya situasi di mana ia bersinar.
+- Hampir semua pemain memilih hal yang sama.
+- Memilih yang lain terasa seperti kesalahan, bukan gaya pribadi.
+
+Suit atau gunting-batu-kertas adalah solusi klasiknya. Batu mengalahkan gunting, gunting mengalahkan kertas, kertas mengalahkan batu. Setiap opsi menang melawan satu dan kalah melawan yang lain, jadi pilihan terbaik bergantung pada lawan. Game sungguhan tidak perlu simetris sempurna, tapi <mark>setiap opsi sebaiknya punya setidaknya satu situasi tempat ia bersinar.</mark>
 
 ### Pilihan palsu
 
-Pilihan palsu terlihat seperti keputusan, padahal tidak ada yang benar-benar dipilih. Bentuk yang sering muncul:
+Kadang sesuatu terlihat seperti pilihan, padahal tidak ada yang benar-benar dipilih. Kalau bentuk-bentuk umumnya dijajarkan dengan kriteria tadi, terlihat apa yang hilang.
 
-- Dua opsi dengan hasil sama, hanya labelnya berbeda.
-- Satu opsi yang jelas merugikan sehingga tak ada yang memilihnya.
-- Pilihan yang hasilnya tersembunyi atau murni untung-untungan, sehingga pemain tidak bisa menalarnya.
-- Pilihan yang efeknya terlalu kecil untuk disadari. Ini gagal memenuhi syarat "bisa dikenali".
+| Bentuk umum | Contoh | Yang hilang |
+| --- | --- | --- |
+| Nama beda, hasil sama | Dua senjata dengan gambar berbeda tapi statistik sama persis | Harga dan perbedaan |
+| Jelas merugikan, jadi tak ada yang memilih | Item dengan harga sama tapi performa lebih buruk | Situasi tempat ia bersinar |
+| Tersembunyi atau murni untung-untungan | Memilih satu dari dua kotak tanpa petunjuk isinya | Informasi untuk menilai |
+| Terlalu kecil untuk terasa | Serangan +1% | Hasil yang bisa dikenali |
 
-Pilihan seperti ini tidak selalu buruk. Memilih warna rambut karakter tetap menyenangkan sebagai ekspresi diri. Masalahnya muncul saat sebuah pilihan disajikan sebagai keputusan strategis, padahal isinya kosong.
+Contoh di tabel adalah tambahan dari kami agar lebih mudah dibayangkan. Pilihan seperti ini tidak selalu buruk. Memilih warna rambut karakter sudah cukup menyenangkan sebagai ekspresi diri. <mark>Masalahnya muncul ketika sesuatu disajikan seperti pilihan strategis, tapi isinya kosong.</mark>
 
 ### Ritme keputusan
 
-Meier juga mengingatkan soal ritme. Keputusan berat yang datang beruntun bisa membuat pemain kewalahan, sedangkan keputusan remeh di saat santai bisa membuat bosan. Ini berkaitan dengan tulisan kita tentang [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/): keputusan juga bagian dari kurva tantangan.
+Meier juga menekankan cara keputusan diatur jaraknya. Keputusan berat yang datang tanpa henti membuat pemain lelah, sedangkan keputusan remeh di saat santai membuat bosan. Ini berkaitan dengan tulisan kami tentang [flow dan tingkat kesulitan](/id/blog/flow-and-difficulty/). <mark>Keputusan juga bagian dari kurva kesulitan.</mark> Sebaiknya beri jeda untuk bernapas setelah keputusan yang berat.
 
 ## Penerapan di game kami
 
-Kami paling sering memikirkan hal ini di [Get Well Soon, Zombies!](/id/games/zombie-care/), game tower defense kami. Sebelum setiap tahap, kamu memilih tiga santa. Roze menyerang dari dekat dengan sabetan pedang yang cepat, sihir Lumi bisa mengenai banyak zombi dari jauh, dan Riel memperlambat mereka sambil memperkuat rekan di sebelahnya. Kamu tidak bisa membawa semuanya, jadi sejak awal sudah ada harga yang dibayar.
+Kami paling sering memikirkan hal ini di [Get Well Soon, Zombies!](/id/games/zombie-care/), game tower defense kami. Sebelum setiap tahap, kamu memilih tiga santa untuk dibawa.
 
-Ini pertanyaan yang terus kami ajukan kepada diri sendiri:
+| Santa | Keahliannya |
+| --- | --- |
+| Roze | Menebas musuh di dekatnya dengan cepat memakai pedang |
+| Lumi | Melempar sihir yang mengenai banyak zombi dari jauh |
+| Riel | Memperlambat zombi dan memperkuat rekan di sebelahnya |
+
+Kamu tidak bisa membawa semuanya, jadi sejak awal sudah ada harga yang dibayar. Inilah pertanyaan yang terus kami ajukan pada diri sendiri:
 
 - **Apakah ada tim "jawaban benar"?** Kalau satu tim bisa menamatkan semua tahap, layar pemilihan tim hanya jadi formalitas. Kami ingin wilayah dan zombi yang berbeda menghargai kombinasi yang berbeda.
 - **Apakah informasinya terlihat?** Saat menempatkan santa di papan 4×4, lingkaran jangkauan menunjukkan seberapa jauh serangannya mencapai jalan. Itulah syarat "informasi cukup" dalam bentuk layar.
 - **Apakah sekarang dan nanti sama-sama penting?** Kristal dari zombi yang disembuhkan memperkuat santa hanya selama pertempuran itu, sedangkan emas dipakai untuk peningkatan permanen di antara pertempuran. Pakai sekarang atau tabung untuk nanti adalah salah satu jenis keputusan klasik menurut Meier.
 - **Apakah hasilnya bisa dikenali?** Kalau pemain memindahkan santa di tengah pertempuran, harus ada perubahan yang benar-benar terlihat. Kalau tidak, fitur memindahkan posisi itu kehilangan maknanya.
 
-Kami tidak mengklaim semuanya sudah terjawab. Menuliskannya seperti ini membantu kami lebih cepat menemukan pilihan yang hanya berpura-pura menjadi pilihan.
+Kami belum bisa bilang semua pertanyaan ini sudah terjawab. Tapi dengan menuliskannya, kami bisa sedikit lebih cepat menemukan <mark>pilihan yang hanya pura-pura menjadi pilihan</mark>.
 
 ## Daftar periksa untuk pilihan di game-mu
 
-1. Apakah setiap opsi punya harga yang dipedulikan pemain?
-2. Apakah setiap opsi punya situasi di mana ia menjadi yang terbaik?
-3. Apakah pemain bisa memahami opsi sebelum memilih?
-4. Apakah pemain bisa melihat apa yang berubah tepat setelah memilih?
-5. Apakah pilihan itu masih berpengaruh beberapa menit kemudian?
-6. Kalau sebagian besar pemain memilih hal yang sama, apakah itu memang disengaja?
-7. Apakah ada jeda untuk bernapas setelah keputusan yang berat?
+1. **Harga**: Apakah setiap opsi punya harga yang membuat pemain merasa sayang?
+2. **Situasi**: Apakah setiap opsi punya situasi tempat ia menjadi yang terbaik?
+3. **Informasi**: Apakah pemain bisa memahami opsi sebelum memilih?
+4. **Respons**: Apakah terlihat apa yang berubah tepat setelah memilih?
+5. **Hasil yang bertahan**: Apakah pilihan itu masih berpengaruh beberapa menit kemudian?
+6. **Kecenderungan**: Kalau sebagian besar pemain memilih hal yang sama, apakah itu memang disengaja?
+7. **Ritme**: Apakah ada jeda untuk bernapas setelah keputusan yang berat?
 
 Di tulisan berikutnya kita pindah dari kepala ke ujung jari: kenapa sekadar menekan tombol bisa terasa memuaskan, atau yang biasa disebut game feel.
+
+<LinkCard url="/id/blog/game-feel/" />
 
 ## Referensi
 
