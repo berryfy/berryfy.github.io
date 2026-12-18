@@ -1,7 +1,10 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Kenapa menekan tombol bisa terasa memuaskan: game feel dan juice",
   description:
     "Mengenal game feel menurut Steve Swink, juice yang ditambahkan di atasnya, dan trik kecil di balik kontrol yang terasa enak: respons, guncangan layar, hit-stop, squash and stretch, suara.",
+  coverAlt: "Bintang dan percikan muncul saat jari menekan tombol merah di samping tulisan GAME FEEL.",
 };
 
 Bayangkan dua game dengan aturan yang persis sama. Di game pertama, kamu mengetuk sebuah balok dan balok itu hilang begitu saja. Di game kedua, balok itu gepeng sesaat, pecah jadi percikan kecil, layar bergetar sedikit, dan bunyi "klik" yang renyah terdengar tepat saat jarimu menyentuh layar. <mark>Aturannya tidak berubah sama sekali, tapi kebanyakan orang akan bilang game kedua "lebih seru".</mark> Perbedaan itulah yang kita bahas kali ini.
@@ -13,6 +16,8 @@ Bayangkan dua game dengan aturan yang persis sama. Di game pertama, kamu mengetu
 | Suara | Tidak ada | "Klik" renyah tepat saat disentuh |
 | Aturan | Sama | Sama |
 
+<AiImage locale="id" src="/images/blog/feel-tap.webp" lightSrc="/images/blog/feel-tap-light.webp" width={1200} height={600} alt="Di kiri hanya tersisa bekas balok, di kanan balok memipih dan memercik" caption="Sama-sama satu ketukan. Mana yang lebih terasa di ujung jari?" />
+
 Ini tulisan keenam dalam seri "Belajar teori desain game untuk developer". Di [tulisan sebelumnya](/id/blog/meaningful-choices/) kita membahas sisi berpikir dalam bermain, yaitu keputusan. Sekarang kita turun ke ujung jari: rasa yang muncul dari detik ke detik saat mengendalikan sesuatu di layar.
 
 ## Apa itu game feel
@@ -21,6 +26,8 @@ Desainer Steve Swink benar-benar menulis satu buku tentang topik ini. Dalam _Gam
 
 > Kendali waktu nyata atas objek virtual di ruang simulasi, dengan interaksi yang ditonjolkan oleh polish.
 
+<AiImage locale="id" src="/images/blog/feel-swink.webp" lightSrc="/images/blog/feel-swink-light.webp" width={1200} height={600} alt="Steve Swink memegang tuas dengan latar pijakan melayang" caption="Potret Steve Swink, desainer game dan penulis Game Feel." />
+
 Awalnya terdengar rumit, tapi jadi mudah kalau dipecah menjadi tiga bagian.
 
 | Bagian | Artinya | Contoh |
@@ -28,6 +35,8 @@ Awalnya terdengar rumit, tapi jadi mudah kalau dipecah menjadi tiga bagian.
 | **Kendali waktu nyata** | Saat kamu bergerak, game langsung merespons tanpa putus | Karakter terus mengikuti selama kamu memiringkan stik. Menu berbasis giliran jarang menghasilkan rasa ini |
 | **Ruang simulasi** | Objek bergerak di dunia dengan aturannya sendiri, seperti kecepatan, berat, dan tabrakan | Peti yang berat terdorong pelan dan berhenti saat menabrak dinding. Itulah yang membuat input terasa "ada perlawanannya" |
 | **Polish** | Efek yang tidak mengubah simulasi, tapi memberi tahu indra apa yang baru saja terjadi | Animasi, partikel, suara, gerakan kamera |
+
+<AiImage locale="id" src="/images/blog/feel-weight.webp" lightSrc="/images/blog/feel-weight-light.webp" width={1200} height={600} alt="Petualang mengerahkan tenaga untuk mendorong peti besar" caption="Berat peti terasa saat dorongan kuat hanya menggesernya sedikit." />
 
 Swink memecah pengalaman ini lebih jauh lagi menjadi enam bagian. Kalau dilihat lewat satu lompatan di game platformer, hasilnya begini:
 
@@ -42,15 +51,23 @@ Swink memecah pengalaman ini lebih jauh lagi menjadi enam bagian. Kalau dilihat 
 
 Contoh lompatan di tabel adalah tambahan dari kami. Daftarnya tidak perlu dihafal. Yang penting, <mark>"rasa" bukan sihir, melainkan gabungan komponen yang bisa dibongkar satu per satu.</mark>
 
+<AiImage locale="id" src="/images/blog/feel-jump.webp" lightSrc="/images/blog/feel-jump-light.webp" width={1200} height={600} alt="Petualang melompati jurang dengan debu mengepul di kakinya" caption="Celah memberi alasan untuk melompat. Debu memberi tahu kapan kaki meninggalkan tanah." />
+
 Sebelumnya, dalam tulisan untuk Gamasutra (sekarang Game Developer), Swink menekankan **kesegeraan**: tanpa umpan balik instan, tidak akan ada rasa sedang mengendalikan sesuatu. <mark>Kalau karakter baru mulai bergerak satu ketukan setelah tombol ditekan, rasanya bukan seperti tanganmu sendiri, melainkan seperti sedang meminta tolong.</mark>
+
+<AiImage locale="id" src="/images/blog/feel-instant.webp" lightSrc="/images/blog/feel-instant-light.webp" width={1200} height={600} alt="Ibu jari menekan tombol saat karakter melompat di layar" caption="Gerakan pertama harus terlihat begitu tombol ditekan." />
 
 ## Juice: umpan balik yang diperbanyak
 
 Beberapa tahun kemudian, Martin Jonasson dan Petri Purho membawakan presentasi singkat berjudul "Juice it or lose it" (2012) yang sampai sekarang masih sering direkomendasikan untuk pengembang indie. Mereka mengambil game breakout yang polos lalu terus menambahkan efek.
 
+<AiImage locale="id" src="/images/blog/feel-speakers.webp" lightSrc="/images/blog/feel-speakers-light.webp" width={1200} height={600} alt="Dua pembicara berlatar bola dan batu bata" caption="Potret Martin Jonasson (kiri) dan Petri Purho (kanan), pembicara “Juice it or lose it”." />
+
 > Breakout polos + easing + squash and stretch + partikel + suara + … = **breakout yang nyaris tak dikenali lagi**
 
 Aturannya hampir tidak berubah, tapi makin banyak efek yang ditumpuk, bola dan papan yang sama terasa sangat berbeda.
+
+<AiImage locale="id" src="/images/blog/feel-bricks.webp" lightSrc="/images/blog/feel-bricks-light.webp" width={1200} height={600} alt="Game pemecah bata sederhana dan versi dengan jejak bola serta percikan" caption="Aturannya tetap memantulkan bola untuk memecahkan bata. Ilustrasi ini menggambarkan perubahan dalam demo mereka." />
 
 Deskripsi yang menyertai kode sumbernya merangkum gagasan ini dengan baik. Dengan kata-kata kami: game yang "juicy" terasa hidup, dan input sekecil apa pun memicu rentetan respons. Kalau dijajarkan dengan polish tadi, bedanya terlihat jelas.
 
@@ -59,6 +76,8 @@ Deskripsi yang menyertai kode sumbernya merangkum gagasan ini dengan baik. Denga
 | Fungsinya | Memberi tahu apa yang baru saja terjadi | Menumpuk respons itu dengan murah hati, berlapis-lapis |
 | Saat satu balok pecah | Animasi balok menghilang dan satu suara | Gepeng, percikan, guncangan layar, dan suara sekaligus |
 | Rasanya | Kamu tahu apa yang terjadi | Game terasa hidup |
+
+<AiImage locale="id" src="/images/blog/feel-sound.webp" lightSrc="/images/blog/feel-sound-light.webp" width={1200} height={600} alt="Gelombang suara dan not musik menyebar saat bola mengenai bet" caption="Coba mainkan bunyi pendek tepat saat bola memantul." />
 
 <mark>Juice adalah polish yang didorong sejauh-jauhnya ke arah kelimpahan.</mark> Cara tercepat memahaminya adalah menonton videonya sendiri.
 
@@ -76,7 +95,11 @@ Berikut teknik-teknik yang sering dipakai. Tidak ada yang baru, dan justru karen
 | **Partikel** | Menunjukkan di mana sesuatu terjadi dan seberapa besar | Percikan, debu, konfeti |
 | **Easing** | Memberi karakter pada gerakan | Percepat lalu perlambat, bukan kecepatan tetap. Bahkan menu yang meluncur masuk bisa terasa kenyal atau kaku |
 
+<AiImage locale="id" src="/images/blog/feel-bounce.webp" lightSrc="/images/blog/feel-bounce-light.webp" width={1200} height={600} alt="Tiga tahap bola jatuh, memipih, lalu memantul" caption="Bola terasa lentur saat memipih ketika mendarat dan memanjang ketika naik." />
+
 **Frame** di tabel adalah satu kali layar digambar ulang. Biasanya game menggambar 60 kali per detik, jadi satu frame sekitar 0,017 detik. Hit-stop "beberapa frame" berarti jeda kurang dari sepersepuluh detik.
+
+<AiImage locale="id" src="/images/blog/feel-hit.webp" lightSrc="/images/blog/feel-hit-light.webp" width={1200} height={600} alt="Palu menghantam tinju batu dengan serpihan tertahan di udara" caption="Tahan momen ini beberapa frame agar pukulan terasa berbobot." />
 
 ## Saat juice berubah jadi kebisingan
 
@@ -92,15 +115,21 @@ Lebih banyak tidak selalu lebih baik. Kami selalu mengingat tiga risiko.
 
 Di tulisan sebelumnya kita membahas hasil yang bisa dikenali: pemain perlu melihat apa yang diubah oleh aksinya. Kalau setiap aksi memicu ledakan efek yang sama hebohnya, peristiwa yang benar-benar penting jadi tenggelam. <mark>Simpan reaksi terbesar untuk momen yang paling penting.</mark>
 
+<AiImage locale="id" src="/images/blog/feel-noise.webp" lightSrc="/images/blog/feel-noise-light.webp" width={1200} height={600} alt="Tanda peringatan kecil di antara kembang api dan konfeti" caption="Langsung melihat peringatan di tengah? Efek meriah bisa menutupi isyarat penting." />
+
 ### Tidak bisa menyelamatkan inti yang lemah
 
 <mark>Juice hanya memperbesar keseruan yang sudah ada.</mark> Kalau [core loop](/id/blog/core-loop/) tidak berjalan, percikan sebanyak apa pun tidak akan menolong. Jadi urutannya penting:
 
 > Pastikan keseruannya dulu di **versi kasar tanpa hiasan** → baru tambahkan **rasa** di atasnya
 
+<AiImage locale="id" src="/images/blog/feel-prototype.webp" lightSrc="/images/blog/feel-prototype-light.webp" width={1200} height={600} alt="Pengembang menguji kotak kecil di atas pijakan abu-abu" caption="Pastikan melompat dengan kotak sederhana saja sudah menyenangkan." />
+
 ### Bisa membuat orang tidak nyaman
 
 Guncangan layar, kilatan, dan gerakan tanpa henti bisa terasa tidak nyaman atau bahkan berbahaya bagi sebagian pemain, misalnya orang yang mudah mabuk gerak atau peka terhadap cahaya. Panduan aksesibilitas Xbox dari Microsoft menyarankan untuk menghindari guncangan kamera, layar yang naik-turun, dan motion blur, atau menyediakan **opsi untuk mematikannya**. Panduan itu juga mencontohkan game yang membiarkan pemain mengatur kekuatan efek seperti guncangan layar dari nol sampai maksimal.
+
+<AiImage locale="id" src="/images/blog/feel-comfort.webp" lightSrc="/images/blog/feel-comfort-light.webp" width={1200} height={600} alt="Pemain melindungi mata dari gerakan intens di layar" caption="Efek yang seru bagi seseorang bisa membuat pemain lain ingin memalingkan wajah." />
 
 Di ponsel, Android dan iOS sama-sama punya pengaturan sistem untuk mengurangi atau menghilangkan animasi.
 
@@ -115,11 +144,15 @@ Nama dan letaknya bisa sedikit berbeda tergantung pabrikan dan versi. Singkatnya
 - Kalau bisa, **biarkan pemain mengatur kekuatan efek.**
 - **Ikuti pengaturan sistem untuk mengurangi gerakan.**
 
+<AiImage locale="id" src="/images/blog/feel-settings.webp" lightSrc="/images/blog/feel-settings-light.webp" width={1200} height={600} alt="Tangan mengatur penggeser di ponsel" caption="Contoh pengaturan agar pemain bisa memilih intensitas yang nyaman untuk tiap efek." />
+
 Ini usaha kecil yang membawa perbedaan besar.
 
 ## Penerapan di game kami
 
 Game yang paling membuat kami memikirkan soal rasa adalah [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), puzzle santai menyortir warna ramuan. Aksi utamanya sederhana: ambil ramuan, lalu tuang ke botol lain. Aksi ini diulang terus-menerus, jadi <mark>rasa dari satu kali menuang lebih penting daripada satu efek yang heboh.</mark>
+
+<AiImage locale="id" src="/images/blog/feel-pour.webp" lightSrc="/images/blog/feel-pour-light.webp" width={1200} height={600} alt="Ramuan hijau kebiruan mengalir tipis dari satu botol ke botol lain" caption="Setelah berkali-kali menuang, jeda antara memiringkan botol dan aliran pertama mulai terasa." />
 
 Inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung merujuk ke teknik dan risiko di atas.
 
@@ -128,7 +161,11 @@ Inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung meru
 - **Apakah umpan baliknya cocok dengan suasana?** Toko yang hangat bersama Lulu dan Mochi si kucing lebih cocok dengan reaksi yang lembut dan hangat daripada ledakan.
 - **Apakah gerakannya bisa dikurangi?** (Membuat orang tidak nyaman) Pemain yang lebih suka tampilan dengan sedikit gerakan tetap harus bisa menikmati puzzle dengan nyaman.
 
+<AiImage locale="id" src="/images/blog/feel-complete.webp" lightSrc="/images/blog/feel-complete-light.webp" width={1200} height={600} alt="Satu botol berwarna seragam bercahaya di antara botol berlapis warna" caption="Beri cahaya hanya saat satu warna terkumpul penuh agar botol yang selesai langsung terlihat." />
+
 Kami pun masih belajar di mana batas "pas". Merekam video pendek lalu menontonnya dengan mata orang yang baru pertama kali melihat, atau dengan suara dimatikan, mengajarkan lebih banyak daripada aturan mana pun.
+
+<AiImage locale="id" src="/images/blog/feel-review.webp" lightSrc="/images/blog/feel-review-light.webp" width={1200} height={600} alt="Pengembang menonton ulang rekaman puzzle tanpa suara" caption="Bisakah kamu mengenali saat botol selesai tanpa mendengar suaranya?" />
 
 ## Daftar periksa game feel
 
@@ -139,6 +176,8 @@ Kami pun masih belajar di mana batas "pas". Merekam video pendek lalu menontonny
 5. **Guncangan dan kilatan**: Apakah singkat, dan bisa dikurangi atau dimatikan?
 6. **Pengaturan sistem**: Apakah game mengikuti pengaturan sistem untuk mengurangi gerakan?
 7. **Urutan**: Sebelum menambahkan juice, apakah keseruan inti sudah dipastikan di versi polos?
+
+<AiImage locale="id" src="/images/blog/feel-lulu.webp" lightSrc="/images/blog/feel-lulu-light.webp" width={1200} height={600} alt="Lulu mengangkat ramuan sambil diperhatikan Mochi si kucing" caption="Di toko Lulu dan Mochi, sedikit kilau lembut sudah cukup untuk merayakannya." />
 
 Di tulisan berikutnya kita akan melihat apa yang terjadi setelah tombol ditekan dan usaha terbayar: hadiah, dan bagaimana hadiah membuat pemain ingin kembali lagi.
 

@@ -69,6 +69,12 @@ export const blogPosts = [
     publishedAt: "2026-12-11T09:14:00+09:00",
     tags: ["Game feel", "Juice", "Feedback", "Polish", "Accessibility"],
     series: series(6),
+    cover: {
+      src: "/images/blog/feel-cover.webp",
+      lightSrc: "/images/blog/feel-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     slug: "rewards-and-motivation",

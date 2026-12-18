@@ -1,7 +1,10 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "為什麼按個按鈕也這麼爽？遊戲手感與「果汁」",
   description:
     "Steve Swink 所說的遊戲手感、在手感之上加的「果汁」，以及打造手感的小技巧：反應速度、畫面震動、命中停頓、擠壓與伸展、音效。",
+  coverAlt: "在 GAME FEEL 字樣旁按下紅色街機按鈕，星星和火花四散。",
 };
 
 假設有兩款規則一模一樣的遊戲。第一款，點一下方塊，方塊就安靜地消失。第二款，方塊會先被壓扁一下，接著迸出一小團火花，畫面輕輕一震，清脆的音效剛好落在你點下去的那一刻。<mark>規則完全沒變，但大多數人都會說第二款「比較好玩」。</mark>這篇要聊的，就是這個差別。
@@ -13,6 +16,8 @@ export const meta = {
 | 音效 | 沒有 | 點下去的那一刻響起清脆音效 |
 | 規則 | 一樣 | 一樣 |
 
+<AiImage locale="zh-tw" src="/images/blog/feel-tap.webp" lightSrc="/images/blog/feel-tap-light.webp" width={1200} height={600} alt="左邊只剩方塊消失的痕跡，右邊的方塊被壓扁並迸出火花" caption="同樣只點一下，哪一邊更有手感？" />
+
 這是「給遊戲開發者的遊戲學入門」系列的第六篇。[上一篇](/zh-tw/blog/meaningful-choices/)談的是遊玩中「動腦」的部分：決定。這次我們移到指尖，看看操控畫面中某個東西時，每一瞬間的感覺。也就是大家常說的「手感」或「打擊感」。
 
 ## 什麼是遊戲手感
@@ -21,6 +26,8 @@ export const meta = {
 
 > 在模擬的空間裡即時操控虛擬物體，並以修飾（polish）強調這些互動。
 
+<AiImage locale="zh-tw" src="/images/blog/feel-swink.webp" lightSrc="/images/blog/feel-swink-light.webp" width={1200} height={600} alt="Steve Swink 手握搖桿，身後是漂浮的平台" caption="《Game Feel》作者、遊戲設計師 Steve Swink 的肖像畫。" />
+
 第一次讀會覺得拗口，拆成三塊就好懂了。
 
 | 組成 | 意思 | 例子 |
@@ -28,6 +35,8 @@ export const meta = {
 | **即時操控** | 你一動，遊戲立刻、不中斷地回應 | 推著搖桿時，角色一路跟著移動。回合制選單很難產生這種感覺 |
 | **模擬的空間** | 物體在有自己規則的世界裡移動，例如速度、重量、碰撞 | 重箱子推得很慢，撞到牆就停下。所以輸入才會有「推得動、有阻力」的手感 |
 | **修飾** | 不改變模擬本身，而是告訴感官剛剛發生了什麼的效果 | 動畫、粒子、音效、鏡頭移動 |
+
+<AiImage locale="zh-tw" src="/images/blog/feel-weight.webp" lightSrc="/images/blog/feel-weight-light.webp" width={1200} height={600} alt="冒險者使勁推動大木箱" caption="用盡力氣也只能推動一點點，箱子的重量就這樣傳到手上。" />
 
 Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一次跳躍來看，就是這樣：
 
@@ -42,15 +51,23 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 
 表中的跳躍例子是我們補上的。這份清單不用背。重點是，<mark>「手感」不是魔法，而是可以一個一個拆開來看的零件組合。</mark>
 
+<AiImage locale="zh-tw" src="/images/blog/feel-jump.webp" lightSrc="/images/blog/feel-jump-light.webp" width={1200} height={600} alt="冒險者揚起塵土，沿弧線躍過山谷" caption="平台間的缺口給了你跳躍的理由，腳下的塵土告訴你何時起跳。" />
+
 更早之前，Swink 在 Gamasutra（現在的 Game Developer）的文章裡強調了**即時性**：沒有即時回饋，就不會有「我在操控某個東西」的感覺。<mark>按下按鈕後慢一拍角色才開始動，感覺就不像自己的手，而像是在拜託它。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/feel-instant.webp" lightSrc="/images/blog/feel-instant-light.webp" width={1200} height={600} alt="拇指按下按鈕，畫面裡的角色跳起來" caption="按下去的那一刻，就該看得到動作的開頭。" />
 
 ## 果汁：把回饋開到最大
 
 幾年後，Martin Jonasson 和 Petri Purho 發表了一場簡短的演講「Juice it or lose it」（2012），至今仍常被推薦給獨立遊戲開發者。兩人拿一款平淡的打磚塊遊戲，一步一步加上各種效果。
 
+<AiImage locale="zh-tw" src="/images/blog/feel-speakers.webp" lightSrc="/images/blog/feel-speakers-light.webp" width={1200} height={600} alt="以磚塊和球為背景的兩位講者" caption="發表「Juice it or lose it」的 Martin Jonasson（左）和 Petri Purho（右）的肖像畫。" />
+
 > 平淡的打磚塊 + 緩動 + 擠壓與伸展 + 粒子 + 音效 + … = **認不出來的生動打磚塊**
 
 規則幾乎沒變，但效果越疊越多，同一顆球、同一塊板子就感覺完全不同。
+
+<AiImage locale="zh-tw" src="/images/blog/feel-bricks.webp" lightSrc="/images/blog/feel-bricks-light.webp" width={1200} height={600} alt="簡單的打磚塊畫面和加上拖尾與火花的版本" caption="把球彈回去打破磚塊，規則一樣。這幅插畫呈現演講中加上效果前後的差異。" />
 
 和原始碼一起公開的說明，把這個想法總結得很好。用我們的話來說：「多汁（juicy）」的遊戲感覺像是活的，就算只是一個小小的輸入，也會引發一連串反應。和前面的修飾放在一起比較，差別就很清楚。
 
@@ -59,6 +76,8 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 | 作用 | 告訴你剛剛發生了什麼 | 把這個反應做得很足，一層一層疊上去 |
 | 打破一塊磚時 | 磚塊消失的動畫和音效 | 壓扁、火花、畫面震動、音效一起來 |
 | 感覺 | 知道發生了什麼 | 遊戲像是活的 |
+
+<AiImage locale="zh-tw" src="/images/blog/feel-sound.webp" lightSrc="/images/blog/feel-sound-light.webp" width={1200} height={600} alt="球碰到球拍時散開的聲波和音符" caption="試著讓短促的音效剛好落在球彈回去的瞬間。" />
 
 <mark>果汁，就是把修飾一路推向豐富的極致。</mark>想最快理解，就直接去看那段影片。
 
@@ -76,7 +95,11 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 | **粒子** | 告訴玩家事情發生在哪裡、規模多大 | 火花、灰塵、彩帶 |
 | **緩動**（easing） | 讓動作有個性 | 不用固定速度，而是加速、減速。就連選單滑進來的動作，也可能輕快有彈性，或是生硬死板 |
 
+<AiImage locale="zh-tw" src="/images/blog/feel-bounce.webp" lightSrc="/images/blog/feel-bounce-light.webp" width={1200} height={600} alt="球落下、壓扁、彈起的三個階段" caption="落地時壓扁，彈起時拉長，球就有了彈性。" />
+
 表中的**影格**，是畫面畫一次的單位。一般每秒畫 60 次，所以一個影格大約是 0.017 秒。命中停頓的「幾個影格」，其實是不到 0.1 秒的極短停頓。
+
+<AiImage locale="zh-tw" src="/images/blog/feel-hit.webp" lightSrc="/images/blog/feel-hit-light.webp" width={1200} height={600} alt="鐵鎚擊中石拳，碎片停在半空中" caption="在這裡停住幾幀，這一擊就有了重量。" />
 
 ## 當果汁變成雜訊
 
@@ -92,15 +115,21 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 
 上一篇談過「看得出來的結果」：玩家要能看見自己的行動改變了什麼。如果每個行動都炸出一樣華麗的效果，真正重要的事件就會被淹沒。<mark>最大的反應，要留給最重要的時刻。</mark>
 
+<AiImage locale="zh-tw" src="/images/blog/feel-noise.webp" lightSrc="/images/blog/feel-noise-light.webp" width={1200} height={600} alt="彩帶與煙火中的小警告標誌" caption="你一眼就看到中間的警告了嗎？華麗的特效可能蓋過重要訊號。" />
+
 ### 救不了薄弱的核心
 
 <mark>果汁只能放大本來就有的樂趣。</mark>如果[核心循環](/zh-tw/blog/core-loop/)轉不起來，火花再多也沒用。所以順序很重要：
 
 > 先用**沒有修飾的粗糙版本**確認好玩 → 再把**手感**加上去
 
+<AiImage locale="zh-tw" src="/images/blog/feel-prototype.webp" lightSrc="/images/blog/feel-prototype-light.webp" width={1200} height={600} alt="開發者用灰色平台和小方塊測試遊戲" caption="先試試只用一個方塊跳躍好不好玩。" />
+
 ### 有些人會不舒服
 
 畫面震動、閃光和不停的動態，對某些玩家來說可能不舒服，甚至有害，例如容易暈的人或對光敏感的人。微軟的 Xbox 無障礙指南建議避免鏡頭晃動、畫面上下擺動和動態模糊，或提供**可以關掉的選項**。指南也舉例提到，有些遊戲讓玩家把畫面震動等效果的強度從 0 調到最大。
+
+<AiImage locale="zh-tw" src="/images/blog/feel-comfort.webp" lightSrc="/images/blog/feel-comfort-light.webp" width={1200} height={600} alt="玩家在快速變動的畫面前用手遮眼" caption="有人覺得刺激的演出，可能讓另一個人想移開視線。" />
 
 在手機上，Android 和 iOS 都有減少或關閉動畫的系統設定。
 
@@ -115,11 +144,15 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 - 可以的話，**讓玩家調整效果強度。**
 - **遵守系統的減少動態效果設定。**
 
+<AiImage locale="zh-tw" src="/images/blog/feel-settings.webp" lightSrc="/images/blog/feel-settings-light.webp" width={1200} height={600} alt="在手機上調整滑桿的手" caption="讓玩家分別調整各種效果強度的設定畫面示意圖。" />
+
 只要花一點工夫，就能帶來很大的差別。
 
 ## 套用到我們的遊戲
 
 最讓我們在意手感的，是療癒系顏色分類遊戲[露露的藥水店](/zh-tw/games/lulus-potion-shop/)。核心動作很單純：拿起一瓶藥水，倒進另一個瓶子。這個動作會一再重複，所以<mark>比起一個華麗的大特效，每一次「倒」的手感更重要。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/feel-pour.webp" lightSrc="/images/blog/feel-pour-light.webp" width={1200} height={600} alt="青綠色藥水從一個玻璃瓶流入另一個" caption="重複倒了幾次，就會察覺從傾斜瓶身到藥水流出之間的短暫間隔。" />
 
 以下是我們會問自己的問題。括號裡是前面提到的技巧或風險。
 
@@ -128,7 +161,11 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 - **回饋符合氣氛嗎？** 有露露和貓咪麻糬的溫馨小店，比起爆炸，更適合柔和溫暖的反應。
 - **動態效果可以調低嗎？**（有些人會不舒服）偏好畫面少一點動態的玩家，也應該能舒服地享受謎題。
 
+<AiImage locale="zh-tw" src="/images/blog/feel-complete.webp" lightSrc="/images/blog/feel-complete-light.webp" width={1200} height={600} alt="多層藥水瓶之間，裝滿單一顏色的瓶子發著光" caption="只讓湊齊一種顏色的瓶子發光，一眼就能認出哪瓶完成了。" />
+
 怎樣才算剛剛好，我們也還在學。錄一段短影片，用第一次看的人的眼光，或關掉聲音再看一次，學到的會比任何規則都多。
+
+<AiImage locale="zh-tw" src="/images/blog/feel-review.webp" lightSrc="/images/blog/feel-review-light.webp" width={1200} height={600} alt="開發者靜音重看藥水謎題的錄影" caption="關掉聲音，你還看得出哪一刻完成了一瓶嗎？" />
 
 ## 手感檢查清單
 
@@ -139,6 +176,8 @@ Swink 還把這種體驗拆成更細的六個組成。用平台遊戲裡的一�
 5. **震動與閃光**：夠短嗎？可以調弱或關掉嗎？
 6. **系統設定**：遊戲有遵守系統的減少動態效果設定嗎？
 7. **順序**：加果汁之前，有先用沒有修飾的版本確認核心樂趣嗎？
+
+<AiImage locale="zh-tw" src="/images/blog/feel-lulu.webp" lightSrc="/images/blog/feel-lulu-light.webp" width={1200} height={600} alt="露露舉起青綠色的藥水，貓咪麻糬在旁邊看著" caption="在露露和麻糬的店裡，幾點柔和的星光就足以慶祝。" />
 
 下一篇，我們要看按下按鈕之後的回報：獎勵，以及它如何讓玩家一再回來。
 

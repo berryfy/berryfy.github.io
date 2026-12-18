@@ -1,7 +1,10 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Why pressing a button can feel good: game feel and juice",
   description:
     "What Steve Swink calls game feel, what juice adds on top, and the small tricks behind satisfying input: response time, screen shake, hit-stop, squash and stretch, sound.",
+  coverAlt: "Stars and sparks fly as a finger presses a red arcade button beside the words GAME FEEL.",
 };
 
 Imagine two games with the exact same rules. In one, you tap and a block quietly disappears. In the other, the block squashes for a moment, pops into a little burst of sparks, the screen nudges, and a bright click lands right on your tap. <mark>Nothing about the rules changed, yet most people would say the second one is "more fun."</mark> That difference is what this post is about.
@@ -13,6 +16,8 @@ Imagine two games with the exact same rules. In one, you tap and a block quietly
 | Sound | None | A bright click right on your tap |
 | Rules | Same | Same |
 
+<AiImage locale="en" src="/images/blog/feel-tap.webp" lightSrc="/images/blog/feel-tap-light.webp" width={1200} height={600} alt="A block vanishes on the left while a squashed block sparks on the right" caption="One tap in each game. Which one can you almost feel in your fingertips?" />
+
 This is the sixth post in our series on game design theory. [Last time](/blog/meaningful-choices/) we looked at decisions, the thinking side of play. Today we move to the hands: the moment-to-moment sensation of controlling something on screen.
 
 ## What game feel means
@@ -21,6 +26,8 @@ Designer Steve Swink wrote the book on this, quite literally. In _Game Feel: A G
 
 > Real-time control of virtual objects in a simulated space, with interactions emphasized by polish.
 
+<AiImage locale="en" src="/images/blog/feel-swink.webp" lightSrc="/images/blog/feel-swink-light.webp" width={1200} height={600} alt="Steve Swink at a joystick surrounded by floating platforms" caption="A portrait of game designer Steve Swink, author of Game Feel." />
+
 It reads as dense at first, but it's easy once you split it into three pieces.
 
 | Piece | Meaning | Example |
@@ -28,6 +35,8 @@ It reads as dense at first, but it's easy once you split it into three pieces.
 | **Real-time control** | When you move, the game responds right away, without breaks | Your character keeps following while you tilt the stick. Turn-based menus rarely produce this sensation |
 | **Simulated space** | Objects move in a world with its own rules for speed, weight, and collision | A heavy crate slides slowly and stops at a wall. That gives your input something to push against |
 | **Polish** | Effects that don't change the simulation but tell your senses what just happened | Animation, particles, sound, camera motion |
+
+<AiImage locale="en" src="/images/blog/feel-weight.webp" lightSrc="/images/blog/feel-weight-light.webp" width={1200} height={600} alt="An adventurer leans into a huge wooden crate" caption="You feel the weight when a hard shove moves the crate just an inch." />
 
 Swink breaks the experience down further into six parts. Here they are, using a single jump in a platformer:
 
@@ -42,15 +51,23 @@ Swink breaks the experience down further into six parts. Here they are, using a 
 
 The jump examples are ours. You don't need to memorize the list. What matters is that <mark>"feel" isn't magic; it's a combination of parts you can take apart one by one.</mark>
 
+<AiImage locale="en" src="/images/blog/feel-jump.webp" lightSrc="/images/blog/feel-jump-light.webp" width={1200} height={600} alt="An adventurer kicks up dust and leaps across a ravine" caption="The gap gives you a reason to jump. The puff of dust tells you when you left the ground." />
+
 Earlier, in an article for Gamasutra (now Game Developer), Swink stressed **immediacy**: without instant feedback, there is no sense of controlling anything at all. <mark>If a character starts moving a beat after you press the button, it feels less like your hand and more like a request.</mark>
+
+<AiImage locale="en" src="/images/blog/feel-instant.webp" lightSrc="/images/blog/feel-instant-light.webp" width={1200} height={600} alt="A thumb presses a button as a character jumps on screen" caption="The first sign of movement should come the moment you press." />
 
 ## Juice: feedback, turned up
 
 A few years later, Martin Jonasson and Petri Purho gave a short talk called "Juice it or lose it" (2012). It's still one of the most recommended videos for indie developers. They take a plain breakout game and keep adding effects.
 
+<AiImage locale="en" src="/images/blog/feel-speakers.webp" lightSrc="/images/blog/feel-speakers-light.webp" width={1200} height={600} alt="Two speakers framed by bricks and a ball" caption="Portraits of Martin Jonasson (left) and Petri Purho (right), who presented “Juice it or lose it.”" />
+
 > Plain breakout + easing + squash and stretch + particles + sound + … = **a breakout game you'd hardly recognize**
 
 The rules barely change, yet as the effects pile up, the same ball and paddle feel completely different.
+
+<AiImage locale="en" src="/images/blog/feel-bricks.webp" lightSrc="/images/blog/feel-bricks-light.webp" width={1200} height={600} alt="A plain brick breaker beside one with a ball trail and sparks" caption="You still bounce the ball to break bricks. An illustration of the contrast in the talk." />
 
 The description that ships with their source code sums up the idea. In our words: a "juicy" game feels alive, and even a small input sets off a cascade of responses. Put next to polish from the previous section, the difference is clear.
 
@@ -59,6 +76,8 @@ The description that ships with their source code sums up the idea. In our words
 | What it does | Tells you what just happened | Stacks that response generously, in layers |
 | When you pop one block | An animation and a sound as it disappears | Squash, sparks, screen shake, and sound all at once |
 | How it feels | You can tell what happened | The game feels alive |
+
+<AiImage locale="en" src="/images/blog/feel-sound.webp" lightSrc="/images/blog/feel-sound-light.webp" width={1200} height={600} alt="Sound waves and notes radiate from a ball hitting a paddle" caption="Try a short sound timed to the instant the ball bounces." />
 
 <mark>Juice is polish pushed all the way toward abundance.</mark> The fastest way to get it is to watch the video yourself.
 
@@ -76,7 +95,11 @@ Here are techniques that show up again and again. None of them are new, which is
 | **Particles** | Show where something happened and how big it was | Sparks, dust, confetti |
 | **Easing** | Gives motion personality | Speed up and slow down instead of moving at a constant speed. Even a sliding menu can feel bouncy or stiff |
 
+<AiImage locale="en" src="/images/blog/feel-bounce.webp" lightSrc="/images/blog/feel-bounce-light.webp" width={1200} height={600} alt="Three stages of a ball falling, flattening and rebounding" caption="Squash on landing and stretch on the way up make the ball feel springy." />
+
 A **frame**, as used in the table, is one redraw of the screen. Games usually draw 60 per second, so one frame is about 0.017 seconds. A hit-stop of "a few frames" is a pause of less than a tenth of a second.
+
+<AiImage locale="en" src="/images/blog/feel-hit.webp" lightSrc="/images/blog/feel-hit-light.webp" width={1200} height={600} alt="A hammer strikes a stone fist, fragments suspended in midair" caption="Hold this moment for a few frames to give the blow some weight." />
 
 ## When juice turns into noise
 
@@ -92,15 +115,21 @@ More isn't always better. We keep three risks in mind.
 
 Last time we talked about discernable outcomes: players need to see what their action changed. If every action sets off the same big burst, the events that really matter get buried. <mark>Save the biggest reactions for the moments that matter most.</mark>
 
+<AiImage locale="en" src="/images/blog/feel-noise.webp" lightSrc="/images/blog/feel-noise-light.webp" width={1200} height={600} alt="A small warning sign among fireworks and confetti" caption="Did you spot the warning in the middle? Big effects can bury an important cue." />
+
 ### It can't fix a weak core
 
 <mark>Juice only amplifies fun that's already there.</mark> If the [core loop](/blog/core-loop/) doesn't work, no amount of sparks will save it. So order matters:
 
 > Check the fun in a **rough, unpolished version** first → then add **feel** on top
 
+<AiImage locale="en" src="/images/blog/feel-prototype.webp" lightSrc="/images/blog/feel-prototype-light.webp" width={1200} height={600} alt="A developer tests a small square on gray platforms" caption="First find out if jumping is fun with just a square." />
+
 ### It can make people sick
 
 Screen shake, flashes, and constant motion can be uncomfortable or harmful for some players, such as people prone to motion sickness or sensitive to light. Microsoft's Xbox accessibility guidelines recommend avoiding camera shake, screen bobbing, and motion blur, or offering **an option to turn them off**. They also point to games that let players set the strength of effects like screen shake anywhere from zero to full.
+
+<AiImage locale="en" src="/images/blog/feel-comfort.webp" lightSrc="/images/blog/feel-comfort-light.webp" width={1200} height={600} alt="A player shields his eyes from a screen full of motion" caption="A thrilling effect for one player can make another look away." />
 
 On mobile, both Android and iOS have system settings to reduce or remove animation.
 
@@ -115,11 +144,15 @@ The name and location can vary a little by manufacturer and version. In short, t
 - Where you can, **let them adjust effect strength.**
 - **Respect the system's reduce-motion setting.**
 
+<AiImage locale="en" src="/images/blog/feel-settings.webp" lightSrc="/images/blog/feel-settings-light.webp" width={1200} height={600} alt="A hand adjusts sliders on a phone" caption="An example of letting players set a comfortable level for each effect." />
+
 It's a small effort that makes a big difference.
 
 ## Applying it to our games
 
 We think about feel a lot in [Lulu’s Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle. The core action is simple: pick up a potion and pour it into another bottle. You do it over and over, so <mark>how that single pour feels matters more than any one flashy effect.</mark>
+
+<AiImage locale="en" src="/images/blog/feel-pour.webp" lightSrc="/images/blog/feel-pour-light.webp" width={1200} height={600} alt="A thin turquoise stream flows from one glass bottle to another" caption="After many pours, you notice how long it takes for the first drop to follow the tilt." />
 
 These are the questions we ask ourselves. The labels in parentheses point back to the techniques and risks above.
 
@@ -128,7 +161,11 @@ These are the questions we ask ourselves. The labels in parentheses point back t
 - **Does the feedback fit the mood?** A cozy shop with Lulu and Mochi the cat calls for soft, warm reactions rather than explosions.
 - **Can the motion be turned down?** (Making people sick) Players who prefer less motion should still be able to enjoy the puzzle comfortably.
 
+<AiImage locale="en" src="/images/blog/feel-complete.webp" lightSrc="/images/blog/feel-complete-light.webp" width={1200} height={600} alt="One glowing single-color bottle stands among bottles of layered liquids" caption="Save the glow for a full set of one color and the finished bottle stands out." />
+
 We're still learning where "just right" is. Recording a short clip and watching it with fresh eyes, or with the sound off, teaches us more than any rule.
+
+<AiImage locale="en" src="/images/blog/feel-review.webp" lightSrc="/images/blog/feel-review-light.webp" width={1200} height={600} alt="A developer watches muted footage of a potion puzzle" caption="Can you tell exactly when a bottle is complete with the sound off?" />
 
 ## A quick checklist for game feel
 
@@ -139,6 +176,8 @@ We're still learning where "just right" is. Recording a short clip and watching 
 5. **Shake and flashes**: Are they short, and can players reduce or turn them off?
 6. **System settings**: Do you respect the system's reduce-motion setting?
 7. **Order**: Did you confirm the core fun in a plain version before adding juice?
+
+<AiImage locale="en" src="/images/blog/feel-lulu.webp" lightSrc="/images/blog/feel-lulu-light.webp" width={1200} height={600} alt="Lulu holds up a turquoise potion as Mochi the cat watches" caption="In Lulu and Mochi’s shop, a few soft sparkles can be celebration enough." />
 
 Next time we look at the moment pressing the button pays off: rewards, and how they bring players back.
 
