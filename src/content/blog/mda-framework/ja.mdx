@@ -5,18 +5,21 @@ export const meta = {
   description:
     "メカニクス、ダイナミクス、エステティクス。ゲームの面白さを3つの層で捉えるMDAフレームワークと8種類の楽しさを整理し、私たちのゲームにも当てはめてみます。",
   coverAlt: "大きな青い疑問符の横に置かれた黒いゲームコントローラー",
-  coverCaption: "コントローラーはメカニクスにすぎない。面白さはその先にある。",
 };
 
 「これ、面白い？」ゲームを作る人なら毎日のように考える問いですが、答えるのはいちばん難しい問いでもあります。テストプレイで「面白くない」と言われても、何かがおかしいことは分かっても、どこがおかしいのかは分かりません。操作感でしょうか。レベル構成でしょうか。報酬でしょうか。それとも、最初に約束した楽しさと実際に届けた楽しさがずれていたのでしょうか。
 
+<Figure src="/images/blog/mda-framework.webp" alt="大きな青い疑問符の横に置かれた黒いゲームコントローラー" width={1200} height={630} caption="コントローラーはメカニクスにすぎない。面白さはその先にある。" credit={{ author: "Evan-Amos", source: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg", license: "public-domain" }} />
+
 私たちも小さなスタジオで、ゲームデザインを学んでいる途中です。そこで、デザインの講演や本でよく出てくる考え方を勉強し、自分たちのゲームに当てはめてみる全10回のシリーズ「ゲーム開発者のためのゲームデザイン入門」を始めます。第1回のテーマは、「面白さ」を言葉で説明するための枠組み、MDAです。
 
-<AiImage locale="ja" src="/images/blog/mda-sketch.webp" width={1774} height={887} alt="ノートに描いたポーションパズルと、同じ場面を再現したスマートフォンの画面" />
+<AiImage locale="ja" src="/images/blog/mda-sketch.webp" caption="ノートに描いたパズルを実際に遊ぶと、どんな楽しさがあるでしょうか。" width={1774} height={887} alt="ノートに描いたポーションパズルと、同じ場面を再現したスマートフォンの画面" />
 
 ## MDAをひとことで
 
 MDAは3つの言葉の頭文字です。**メカニクス（Mechanics）、ダイナミクス（Dynamics）、エステティクス（Aesthetics）**。ロビン・ハニキー、マーク・ルブラン、ロバート・ズーベックが2004年に発表した短い論文『MDA: A Formal Approach to Game Design and Game Research』にまとめられています。論文になる前の数年間、Game Developers Conference（GDC）のゲームデザインワークショップで教えられていた内容でもあります。
+
+<AiImage locale="ja" src="/images/blog/mda-authors.webp" width={1983} height={793} alt="MDA論文の著者3人の肖像画" caption="MDA論文の共著者を描いたイラスト。左からロビン・ハニキー、マーク・ルブラン、ロバート・ズーベック。" />
 
 論文では、ゲームを「別々だけれど因果でつながった」3つの層に分けて考えます。
 
@@ -79,6 +82,12 @@ MDA的な考え方を短くまとめるとこうなります。<mark>足りな�
 ## 私たちのゲームに当てはめると
 
 私たちの色分けパズル[Lulu’s Potion Shop](/ja/games/lulus-potion-shop/)を、このレンズでのぞいてみます。点数をつけるためではなく、問いを立てるための見方です。
+
+<Gallery>
+  <Figure src="/images/games/lulu-puzzle-ja.webp" alt="瓶から瓶へポーションを移して色をそろえるパズル画面" width={640} height={1138} caption="メカニクス：色をそろえるパズル" />
+  <Figure src="/images/games/lulu-story-ja.webp" alt="常連客のセラが店を訪れるストーリー画面" width={640} height={1138} caption="物語：常連客ごとのストーリー" />
+  <Figure src="/images/games/lulu-workshop-ja.webp" alt="強化カードが並ぶ工房画面" width={640} height={1138} caption="成長：工房を育てる" />
+</Gallery>
 
 - **メカニクス**：お客さんの注文ひとつひとつがパズルです。ポーションをびんからびんへ移して色をそろえます。封印されたびんや隠れた色が、見慣れたパズルを別物に変えます。パズルの外には、常連さん、レシピ、ルルのクローゼット、イラストのアルバムがあります。
 - **ダイナミクス**：プレイヤーは数手先を考え、行き詰まり、手を戻して別の順番を試します。隠れた色が見えると、途中で計画を立て直すことになります。常連さんとの物語は、ゲーム内の30日をかけて進みます。

@@ -4,16 +4,24 @@ import { aiImageNotice } from "@/features/blog/constants/ai-image";
 
 const AiImage = ({
   locale,
+  caption,
   ...props
-}: ImageProps & { locale: keyof typeof aiImageNotice }) => (
-  <figure className="relative mt-8">
-    <Image
-      {...props}
-      alt={props.alt}
-      unoptimized
-      className="h-auto w-full rounded-lg"
-    />
-    <ImageCredit aiNotice={aiImageNotice[locale]} />
+}: ImageProps & { caption?: string; locale: keyof typeof aiImageNotice }) => (
+  <figure className="mt-8">
+    <div className="relative">
+      <Image
+        {...props}
+        alt={props.alt}
+        unoptimized
+        className="h-auto w-full rounded-lg"
+      />
+      <ImageCredit aiNotice={aiImageNotice[locale]} />
+    </div>
+    {caption && (
+      <figcaption className="mt-3 text-center text-small text-muted-foreground">
+        {caption}
+      </figcaption>
+    )}
   </figure>
 );
 export default AiImage;

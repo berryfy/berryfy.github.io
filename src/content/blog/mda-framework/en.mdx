@@ -5,18 +5,21 @@ export const meta = {
   description:
     "Mechanics, dynamics, aesthetics: a beginner-friendly tour of the MDA framework, its eight kinds of fun, and how we use it to look at our own games.",
   coverAlt: "A black game controller beside a large blue question mark",
-  coverCaption: "The controller is only the mechanics. The fun lives somewhere beyond it.",
 };
 
 "Is it fun?" is the question every game developer asks, and the one that is hardest to answer. When a playtest goes badly, "it's not fun" tells you that something is wrong but not where. Is it the controls? The level layout? The rewards? Or did the game simply promise one kind of fun and deliver another?
 
+<Figure src="/images/blog/mda-framework.webp" alt="A black game controller beside a large blue question mark" width={1200} height={630} caption="The controller is only the mechanics. The fun lives somewhere beyond it." credit={{ author: "Evan-Amos", source: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg", license: "public-domain" }} />
+
 We are a small studio, and we are still learning game design ourselves. So we are starting a ten-part series, _Game design theory for game developers_, to study the ideas that come up again and again in design talks and books, and to try them on our own games. The first stop is a framework that gives "fun" a vocabulary: MDA.
 
-<AiImage locale="en" src="/images/blog/mda-sketch.webp" width={1774} height={887} alt="A potion puzzle sketched in a notebook and the same move on a smartphone screen" />
+<AiImage locale="en" src="/images/blog/mda-sketch.webp" caption="What makes a puzzle fun when it moves from a sketchbook to your phone?" width={1774} height={887} alt="A potion puzzle sketched in a notebook and the same move on a smartphone screen" />
 
 ## MDA in one sentence
 
 MDA stands for **Mechanics, Dynamics and Aesthetics**. It was described by Robin Hunicke, Marc LeBlanc and Robert Zubek in a short 2004 paper, _MDA: A Formal Approach to Game Design and Game Research_, after being taught for several years at the Game Design and Tuning Workshop at the Game Developers Conference.
+
+<AiImage locale="en" src="/images/blog/mda-authors.webp" width={1983} height={793} alt="Portraits of the three authors of the MDA paper" caption="Illustration of the MDA coauthors, from left to right: Robin Hunicke, Marc LeBlanc and Robert Zubek." />
 
 The paper splits a game into three layers that are separate but causally linked:
 
@@ -79,6 +82,12 @@ That is the MDA habit in a nutshell: <mark>describe the feeling that is missing,
 ## Applying it to our games
 
 Here is how we try to look at [Lulu's Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle, through this lens. This is a way of asking questions, not a scorecard.
+
+<Gallery>
+  <Figure src="/images/games/lulu-puzzle-en.webp" alt="Puzzle screen: pour potions between bottles to match colors" width={640} height={1138} caption="Mechanics: the sorting puzzle" />
+  <Figure src="/images/games/lulu-story-en.webp" alt="Story screen: Sera visits the shop" width={640} height={1138} caption="Narrative: a story for every regular" />
+  <Figure src="/images/games/lulu-workshop-en.webp" alt="Workshop screen with upgrade cards" width={640} height={1138} caption="Progress: upgrading the workshop" />
+</Gallery>
 
 - **Mechanics**: Each customer order is a puzzle where you pour potions from bottle to bottle until the colors are sorted. Sealed bottles and hidden colors change familiar puzzles. Around the puzzles there are regular customers, recipes, a wardrobe for Lulu and an album of illustrations.
 - **Dynamics**: Players plan a few pours ahead, get stuck, back up and try another order. A hidden color forces you to adapt a plan halfway through. Stories with the regulars unfold over 30 in-game days.

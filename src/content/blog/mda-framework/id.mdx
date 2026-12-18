@@ -5,18 +5,21 @@ export const meta = {
   description:
     "Mekanik, dinamika, estetika: pengantar kerangka MDA, delapan jenis keseruan yang dibahas di dalamnya, dan cara kami memakainya untuk melihat game kami sendiri.",
   coverAlt: "Kontroler game hitam di samping tanda tanya biru besar",
-  coverCaption: "Kontroler hanyalah mekanik. Keseruannya ada di baliknya.",
 };
 
 "Seru nggak?" Pertanyaan ini hampir setiap hari muncul di kepala pembuat game, tapi juga paling sulit dijawab. Saat playtest berakhir dengan komentar "kurang seru", kita tahu ada yang salah, tapi tidak tahu di mana. Kontrolnya? Desain levelnya? Hadiahnya? Atau jangan-jangan game ini menjanjikan satu jenis keseruan, lalu memberikan jenis yang lain?
 
+<Figure src="/images/blog/mda-framework.webp" alt="Kontroler game hitam di samping tanda tanya biru besar" width={1200} height={630} caption="Kontroler hanyalah mekanik. Keseruannya ada di baliknya." credit={{ author: "Evan-Amos", source: "Wikimedia Commons", url: "https://commons.wikimedia.org/wiki/File:Xbox-360-Controller-Black.jpg", license: "public-domain" }} />
+
 Kami studio kecil, dan kami sendiri masih belajar desain game. Karena itu kami memulai seri sepuluh tulisan, _Belajar teori desain game untuk developer_, untuk mempelajari konsep yang sering muncul di talk dan buku desain, lalu mencobanya di game kami sendiri. Tulisan pertama membahas kerangka yang memberi kita kosakata untuk "seru": MDA.
 
-<AiImage locale="id" src="/images/blog/mda-sketch.webp" width={1774} height={887} alt="Sketsa teka-teki ramuan di buku catatan dan langkah yang sama di layar ponsel" />
+<AiImage locale="id" src="/images/blog/mda-sketch.webp" caption="Apa yang membuat teka-teki di buku sketsa ini seru saat dimainkan di ponsel?" width={1774} height={887} alt="Sketsa teka-teki ramuan di buku catatan dan langkah yang sama di layar ponsel" />
 
 ## MDA dalam satu kalimat
 
 MDA adalah singkatan dari **Mechanics, Dynamics, Aesthetics** (mekanik, dinamika, estetika). Kerangka ini dijelaskan oleh Robin Hunicke, Marc LeBlanc, dan Robert Zubek dalam makalah pendek tahun 2004, _MDA: A Formal Approach to Game Design and Game Research_. Sebelum ditulis menjadi makalah, materi ini sudah diajarkan selama beberapa tahun di workshop desain game di Game Developers Conference (GDC).
+
+<AiImage locale="id" src="/images/blog/mda-authors.webp" width={1983} height={793} alt="Potret ketiga penulis makalah MDA" caption="Ilustrasi para penulis makalah MDA, dari kiri ke kanan: Robin Hunicke, Marc LeBlanc, dan Robert Zubek." />
 
 Makalah itu membagi game menjadi tiga lapisan yang terpisah, tapi saling terhubung sebagai sebab dan akibat:
 
@@ -79,6 +82,12 @@ Begitulah kebiasaan berpikir ala MDA: <mark>jelaskan dulu perasaan yang hilang, 
 ## Menerapkannya di game kami
 
 Mari kita lihat [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), game puzzle sortir warna buatan kami, lewat kacamata ini. Tujuannya bukan memberi nilai, tapi melatih cara bertanya.
+
+<Gallery>
+  <Figure src="/images/games/lulu-puzzle-en.webp" alt="Layar puzzle: tuang ramuan antarbotol untuk mencocokkan warna" width={640} height={1138} caption="Mekanik: puzzle menyortir warna" />
+  <Figure src="/images/games/lulu-story-en.webp" alt="Layar cerita: Sera mampir ke toko" width={640} height={1138} caption="Narasi: cerita tiap pelanggan" />
+  <Figure src="/images/games/lulu-workshop-en.webp" alt="Layar bengkel dengan kartu peningkatan" width={640} height={1138} caption="Progres: meningkatkan bengkel" />
+</Gallery>
 
 - **Mekanik**: Setiap pesanan pelanggan adalah teka-teki. Kamu menuang ramuan dari botol ke botol sampai warnanya tersusun. Botol tersegel dan warna tersembunyi membuat teka-teki yang familier terasa berbeda. Di luar teka-teki, ada pelanggan tetap, resep, lemari pakaian Lulu, dan album ilustrasi.
 - **Dinamika**: Pemain merencanakan beberapa tuangan ke depan, buntu, mundur, lalu mencoba urutan lain. Warna tersembunyi memaksa pemain mengubah rencana di tengah jalan. Cerita para pelanggan tetap terungkap selama 30 hari di dalam game.
