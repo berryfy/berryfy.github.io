@@ -4,7 +4,7 @@ export const meta = {
     "What flow is, why a difficulty curve should rise like a saw rather than a ramp, and the trade-offs of games that quietly adjust their own difficulty.",
 };
 
-Everyone who plays games knows two kinds of quitting. One is the sigh after the fifth failed attempt at a stage that feels unfair. The other is the yawn halfway through a stage that asks nothing of you. Both end the session the same way, and both come from the same problem: the challenge and the player's skill have drifted apart.
+Everyone who plays games knows two kinds of quitting. One is the sigh after the fifth failed attempt at a stage that feels unfair. The other is the yawn halfway through a stage that asks nothing of you. Both end the session the same way, and both come from the same problem: <mark>the challenge and the player's skill have drifted apart.</mark>
 
 This is the third post in our series on game design theory. In the [MDA framework](/blog/mda-framework/) post we talked about designing from the player's experience backward, and in the [core loop](/blog/core-loop/) post we looked at the actions players repeat. This time we look at how hard those actions should be, and how that should change over a whole game. We are still learning this ourselves, so treat it as study notes shared out loud.
 
@@ -14,28 +14,38 @@ Psychologist Mihaly Csikszentmihalyi spent years interviewing people about momen
 
 In a short 2007 article for _Communications of the ACM_, game designer Jenova Chen summarized the components Csikszentmihalyi identified:
 
-- a challenging activity that requires skill
-- action and awareness merging together
-- clear goals
-- direct, immediate feedback
-- concentration on the task at hand
-- a sense of control
-- loss of self-consciousness
-- an altered sense of time
+| Component of flow | What it looks like in games |
+|---|---|
+| A challenging activity that requires skill | A stage that is neither too easy nor too hard |
+| Merging action and awareness | Your hands move before you think |
+| Clear goals | The task is obvious, like "clear this stage" |
+| Immediate, direct feedback | Sound and effects burst the moment you get it right |
+| Concentration on the task at hand | You barely hear someone calling you |
+| A sense of control | The character moves exactly as you press |
+| Loss of self-consciousness | You stop caring how you look to others |
+| A changed sense of time | "Just one round" quietly becomes an hour |
 
-Chen also notes that an activity does not need every component to produce flow. Games are good at several of them almost by default. Goals are clear, feedback is instant, and the controls give a sense of control. The component that takes the most design work is the first one: a challenge that fits the skill.
+Chen adds that flow doesn't require every one of these. As the table shows, games come with several of them almost by default: clear goals, feedback, a sense of control. <mark>What takes the most design work is the first one: a challenge that fits the player's skill.</mark> The rest of this post is about exactly that.
 
 ## The flow channel
 
-The idea most game designers borrow from flow is a simple chart. Put challenge on one axis and the player's ability on the other. If the challenge is far above the ability, the player feels anxiety. If it is far below, the player feels boredom. Between the two runs a band, often called the flow channel or flow zone, where the challenge stretches the player without breaking them.
+What game designers borrow most from flow theory is a single graph. Put the player's skill on one axis and the size of the challenge on the other, then mark where the player is right now. In words, the graph says this:
 
-Two details make the chart more useful than it first looks.
+| Challenge vs. skill | How the player feels | What they usually do |
+|---|---|---|
+| Challenge far above skill | Anxious, frustrated | Say "this is unfair" and quit |
+| Challenge roughly equal to skill | In flow | Lose track of time: "one more round" |
+| Challenge far below skill | Bored | Yawn and quit |
 
-First, the channel moves. Every time players clear a stage, their skill grows a little, so a stage that was perfect yesterday is slightly boring today. A game has to keep raising the challenge just to stay in the same place.
+The middle row, the band where challenge and skill roughly match, is usually called the **flow channel** (or flow zone). <mark>It's where the challenge pulls the player along without breaking them.</mark>
 
-Second, the channel is different for every player. Chen points out that most games offer one narrow, fixed path of difficulty that suits a typical player, while beginners find it stressful and experienced players find it dull. The wider the audience, the harder it is for one path to fit everyone.
+Two things about this graph turn out to be useful.
 
-He also mentions something encouraging. People tolerate a short stretch of low stimulation, as long as they have reason to hope that something more interesting is coming. That small detail is the reason difficulty curves do not need to rise in a straight line.
+**The channel moves.** Players get a little better with every stage they clear, so a stage that fit yesterday feels a bit easy today. To keep players in the channel, the game has to keep raising the challenge.
+
+**The channel differs from person to person.** Chen points out that most games offer one narrow, fixed difficulty tuned for an average player. That path is too hard for beginners and too dull for experts, and the wider your audience, the harder it is for one path to fit everyone.
+
+There is some breathing room. Chen notes that people will put up with a short stretch of low stimulation as long as they expect something more exciting soon. That's why a difficulty curve doesn't have to climb in a straight line, which comes up again when we look at curves below.
 
 ## A well-known example: flOw
 
@@ -43,7 +53,7 @@ Chen tested his own ideas in _flOw_, a game he made for his master's thesis at t
 
 In flOw you guide a small water creature through stacked layers of an ocean. Each layer has a special organism that, when eaten, sends you one layer deeper or one layer up. Deeper layers hold tougher creatures. Nothing forces you to go down. You can stay and grow larger first, or dive straight to the bottom.
 
-The point is that difficulty selection is not a menu screen. It is part of play itself. A cautious player and a confident one have very different experiences, and neither has to stop and ask, "Which mode am I?" Chen's article recommends exactly this: offer choices that adapt to different players, and build those choices into the core activity so the flow is not interrupted.
+<mark>The point is that difficulty selection is not a menu screen. It is part of play itself.</mark> A cautious player and a confident one have very different experiences, and neither has to stop and ask, "Which mode am I?" Chen's article recommends exactly this: offer choices that adapt to different players, and build those choices into the core activity so the flow is not interrupted.
 
 ## Shaping the difficulty curve
 
@@ -57,7 +67,15 @@ The obvious design is a steady ramp: each stage a bit harder than the one before
 
 The fix Burfield settled on, after a lot of playtesting, was a curve that still climbs overall but drops back to an easier stage after a hard one. Designers often call this a sawtooth curve. The easy stage after a spike is not filler. It gives players room to breathe, lets them practice the technique they just learned, and lets them notice that they have improved. The hard stage that follows feels like a fair test, not a wall.
 
-In flow terms, the saw keeps players inside the channel by letting challenge and skill take turns. The challenge jumps ahead, skill catches up during the rest, then the challenge jumps ahead again.
+Side by side, the difference between the two curves is clear.
+
+| | Straight ramp | Sawtooth curve |
+|---|---|---|
+| Shape | Every stage is a little harder than the last | Climbs, then dips to an easier stage now and then |
+| How players feel | "I'm getting worse," and they tire out | "I'm improving," and they look forward to the next spike |
+| Room for skill to catch up | None | At every easier stage |
+
+In flow terms, the saw keeps players inside the channel by letting challenge and skill take turns. <mark>The challenge jumps ahead, skill catches up during the rest, then the challenge jumps ahead again.</mark>
 
 ## Dynamic difficulty adjustment: helpful or sneaky?
 
@@ -69,7 +87,16 @@ The appeal is obvious. One game can fit both the struggling beginner and the exp
 - **It can be gamed.** Players who know the rules may play badly on purpose to make later sections easier.
 - **It hides information.** When difficulty shifts silently, players lose a clear sense of their own progress, which is part of what makes improvement satisfying.
 
-An alternative is to let players adjust things openly. _Celeste_ (2018) has an Assist Mode with options such as slower game speed, infinite stamina and invincibility. The player chooses which ones to use. flOw's dive-or-stay design is another version of the same idea: the game adapts, but the player is the one steering.
+An alternative is to let players adjust things openly. _Celeste_ (2018) has an Assist Mode with options such as slower game speed, infinite stamina and invincibility, and the player chooses which ones to use. flOw's dive-or-stay design is another version of the same idea.
+
+| | Secret adjustment (DDA) | Open choice |
+|---|---|---|
+| Who decides | The game | The player |
+| Example | Resident Evil 4 (known from fan analysis) | Celeste's Assist Mode, flOw |
+| Strength | Fits everyone without a menu | Feels fair, and players can see their own progress |
+| Watch out for | Wins feel lighter once players notice | Choosing shouldn't interrupt play |
+
+> The game adapts, but the player is the one steering.
 
 ## How puzzle games pace their stages
 
@@ -81,7 +108,7 @@ Puzzle games make the flow channel especially visible, because each stage is a s
 4. **Combine** it with rules learned earlier.
 5. **Breathe** with an easier stage before the next new idea.
 
-Puzzledorf's developer also stresses teaching through level layout rather than text. The first stage with a new rule should make the rule obvious just by how it is arranged.
+Puzzledorf's developer also stresses <mark>teaching through level layout rather than text</mark>. The first stage with a new rule should make the rule obvious just by how it is arranged.
 
 ## Applying it to our games
 
@@ -97,12 +124,12 @@ We do not have perfect answers. The honest approach is to play the stages in ord
 
 ## A quick checklist
 
-- Plot the difficulty of every stage in order and look at the shape, not just the peak.
-- After each hard spike, follow up with a stage that lets players use what they just learned.
-- Introduce one new rule at a time, in a stage that teaches it through layout.
-- If you adjust difficulty automatically, decide whether players should know about it, and test how it feels when they find out.
-- Where you can, let players pick their own challenge inside normal play, not only in a settings menu.
-- Watch real players. A curve that looks smooth on paper can still feel like a wall.
+- **Look at the shape of the curve.** Plot every stage's difficulty in order, and look at the shape, not just the peak.
+- **Put a rest after each spike.** Follow a hard stage with one where players can use what they just learned.
+- **Introduce one new rule at a time.** Show it in a stage whose layout alone explains it.
+- **If difficulty adjusts itself, think about getting caught.** Decide whether to tell players, and test how it feels when they find out.
+- **Let players choose the challenge inside play.** Where you can, make it a choice in normal play rather than a settings menu.
+- **Watch real players.** A curve that looks smooth on paper can feel like a wall in the hand.
 
 Next time we will look at why players come back to a game at all, through Self-Determination Theory and Bartle's player types.
 
