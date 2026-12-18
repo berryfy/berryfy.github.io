@@ -10,7 +10,11 @@ Ini adalah tulisan ketiga dalam seri pengantar teori desain game kami. Di tulisa
 
 ## Apa itu flow
 
-Psikolog Mihaly Csikszentmihalyi bertahun-tahun mewawancarai orang-orang yang pernah benar-benar tenggelam dalam kegiatannya: pemanjat tebing, dokter bedah, pemain catur, seniman. Ia menyebut keadaan itu _flow_ dan menuliskannya dalam buku _Flow: The Psychology of Optimal Experience_ (1990). Orang yang sedang flow lupa waktu, tidak lagi memikirkan pandangan orang lain, dan merasa kegiatan itu layak dilakukan demi kegiatan itu sendiri.
+Psikolog Mihaly Csikszentmihalyi bertahun-tahun mewawancarai orang-orang yang pernah benar-benar tenggelam dalam kegiatannya: pemanjat tebing, dokter bedah, pemain catur, seniman. Ia menyebut keadaan itu **flow** dan menjelaskannya dalam bukunya tahun 1990, _Flow: The Psychology of Optimal Experience_. Orang yang sedang flow punya beberapa kesamaan:
+
+- **Lupa waktu.**
+- **Tidak peduli pandangan orang lain.**
+- **Merasa kegiatan itu layak dilakukan demi kegiatan itu sendiri.**
 
 Dalam artikel pendek di _Communications of the ACM_ tahun 2007, desainer game Jenova Chen merangkum komponen flow yang ditemukan Csikszentmihalyi:
 
@@ -51,7 +55,12 @@ Untungnya, masih ada ruang bernapas. Chen menyebut orang mau menahan bagian yang
 
 Chen menguji idenya sendiri lewat _flOw_, game yang ia buat untuk tesis magisternya di University of Southern California. Game ini dirilis sebagai game browser gratis pada 2006, lalu thatgamecompany merilis versi PlayStation 3 pada 2007.
 
-Di flOw, kita menggerakkan makhluk air kecil melewati lapisan-lapisan laut yang bertumpuk. Setiap lapisan punya makhluk khusus yang, kalau dimakan, membawa kita turun atau naik satu lapisan. Makin dalam, makin kuat lawannya. Namun tidak ada yang memaksa kita turun. Kita boleh tinggal dulu untuk membesarkan tubuh, atau langsung menyelam ke dasar.
+Aturan flOw sederhana.
+
+- Kamu menjadi makhluk air kecil yang berenang di lautan berlapis-lapis.
+- Setiap lapisan punya makhluk khusus, dan memakannya membuatmu pindah satu lapisan ke bawah atau ke atas.
+- Makin dalam kamu menyelam, makin kuat lawannya.
+- Tidak ada paksaan untuk turun. Kamu boleh tinggal dan tumbuh besar, atau langsung menyelam ke dasar.
 
 <mark>Intinya, memilih tingkat kesulitan bukan urusan layar menu, melainkan bagian dari permainan itu sendiri.</mark> Pemain yang hati-hati dan pemain yang percaya diri mendapat pengalaman yang sangat berbeda, tapi tidak ada yang perlu berhenti dan bertanya, "Aku harus pilih mode apa?" Inilah yang disarankan Chen dalam artikelnya: sediakan pilihan yang menyesuaikan diri dengan pemain yang berbeda-beda, lalu tanamkan pilihan itu di dalam aktivitas inti agar flow tidak terputus.
 
@@ -61,11 +70,23 @@ Kurva kesulitan adalah garis yang muncul kalau kita menandai tingkat kesulitan s
 
 ### Kenapa tanjakan lurus melelahkan
 
-Desain yang paling mudah terpikir adalah tanjakan yang stabil: setiap level sedikit lebih sulit daripada level sebelumnya. Dalam artikel di Game Developer tahun 2021, Stuart Burfield, pengembang game puzzle _Puzzledorf_, menceritakan reaksi para playtester terhadap kurva seperti itu. Setiap level memakan waktu lebih lama daripada sebelumnya, dan banyak pemain menganggapnya tanda bahwa mereka kurang jago, lalu berhenti. Bahkan pemain yang sebenarnya lancar pun merasa kelelahan.
+Desain pertama yang terlintas biasanya tanjakan yang stabil: setiap level dibuat sedikit lebih sulit dari sebelumnya. Tapi dalam artikel Game Developer tahun 2021, Stuart Burfield, developer game puzzle _Puzzledorf_, menceritakan bahwa kurva ini tidak berjalan baik dengan para playtester-nya. Karena tiap level makin lama diselesaikan, banyak dari mereka yang berhenti. Suara hati mereka mungkin kira-kira begini:
+
+> Levelnya makin lama makin makan waktu. Sepertinya aku memang tidak jago.
+
+<mark>Yang makin sulit adalah game-nya, tapi pemain malah menyalahkan diri sendiri.</mark> Burfield bilang, bahkan pemain yang sebenarnya bermain dengan baik pun ikut kelelahan.
 
 ### Istirahat dulu, lalu naik lagi
 
-Setelah banyak playtest, Burfield memilih kurva yang tetap naik secara keseluruhan, tapi menyisipkan level yang lebih mudah setelah level yang sulit. Bentuk ini sering disebut kurva gigi gergaji. Level mudah setelah puncak bukan sekadar pengisi. Level itu memberi ruang bernapas, kesempatan berlatih teknik yang baru dipelajari, dan momen untuk menyadari bahwa kita sudah makin mahir. Hasilnya, level sulit berikutnya terasa seperti ujian yang adil, bukan tembok.
+Setelah beberapa kali playtest, Burfield memilih kurva yang secara keseluruhan naik, tapi menyisipkan level yang lebih mudah setelah level yang sulit. Bentuk ini sering disebut **kurva gigi gergaji**.
+
+Level mudah setelah puncak bukan sekadar pengisi. Ia punya tiga tugas:
+
+- **Memberi pemain waktu bernapas.**
+- **Membiarkan pemain melatih keterampilan yang baru dipelajari.**
+- **Membuat pemain merasa dirinya makin jago.**
+
+Karena itu, level sulit berikutnya terasa seperti ujian yang adil, bukan tembok.
 
 Kalau dijejerkan, perbedaan kedua kurva itu jelas terlihat.
 
@@ -112,7 +133,7 @@ Burfield juga menekankan pentingnya <mark>mengajar lewat susunan level, bukan le
 
 ## Menerapkannya di game kami
 
-Game puzzle sortir warna kami, [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), adalah tempat yang pas untuk menguji ide-ide ini. Setiap pesanan adalah teka-teki memisahkan ramuan berdasarkan warna. Di tengah jalan, muncul botol yang tersegel dan warna yang tersembunyi, sehingga resep yang sudah dikenal pun terasa menantang lagi.
+Game puzzle sortir warna kami, [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), adalah tempat yang pas untuk menguji ide-ide ini. Setiap pesanan adalah teka-teki memisahkan ramuan berdasarkan warna. Di tengah jalan, muncul **botol yang tersegel** dan **warna yang tersembunyi**, sehingga resep yang sudah dikenal pun terasa menantang lagi.
 
 Elemen seperti inilah yang paling mudah merusak saluran flow. Jadi saat menggarap level, kami terus bertanya pada diri sendiri:
 
@@ -120,7 +141,7 @@ Elemen seperti inilah yang paling mudah merusak saluran flow. Jadi saat menggara
 - Setelah level yang membuat kami lama berpikir, apakah level berikutnya memberi kesempatan menikmati hal yang baru dipelajari?
 - Apakah variasi baru datang sebelum menyortir terasa seperti kerja rutin?
 
-Kami belum punya jawaban sempurna. Cara paling jujur menurut kami adalah memainkan level secara berurutan, berulang kali, dan mencari titik-titik yang membuat kami menghela napas atau menguap.
+Kami belum punya jawaban sempurna. Cara paling jujur menurut kami adalah memainkan level secara berurutan, berulang kali, dan <mark>mencari titik-titik yang membuat kami menghela napas atau menguap</mark>.
 
 ## Daftar periksa singkat
 

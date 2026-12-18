@@ -10,7 +10,11 @@ This is the third post in our series on game design theory. In the [MDA framewor
 
 ## What flow means
 
-Psychologist Mihaly Csikszentmihalyi spent years interviewing people about moments when they felt completely absorbed in what they were doing: climbers, surgeons, chess players, artists. He called that state _flow_ and described it in his 1990 book _Flow: The Psychology of Optimal Experience_. People in flow lose track of time, stop worrying about how they look, and feel that the activity is worth doing for its own sake.
+Psychologist Mihaly Csikszentmihalyi spent years interviewing people who knew what it was like to be completely absorbed in something: rock climbers, surgeons, chess players, artists. He called that state **flow** and described it in his 1990 book _Flow: The Psychology of Optimal Experience_. People in flow have a few things in common:
+
+- **They lose track of time.**
+- **They stop worrying about how others see them.**
+- **They feel the activity is worth doing for its own sake.**
 
 In a short 2007 article for _Communications of the ACM_, game designer Jenova Chen summarized the components Csikszentmihalyi identified:
 
@@ -51,7 +55,12 @@ There is some breathing room. Chen notes that people will put up with a short st
 
 Chen tested his own ideas in _flOw_, a game he made for his master's thesis at the University of Southern California. It was released as a free browser game in 2006, and thatgamecompany later brought it to PlayStation 3 in 2007.
 
-In flOw you guide a small water creature through stacked layers of an ocean. Each layer has a special organism that, when eaten, sends you one layer deeper or one layer up. Deeper layers hold tougher creatures. Nothing forces you to go down. You can stay and grow larger first, or dive straight to the bottom.
+The rules of flOw are simple.
+
+- You play a small aquatic creature swimming through an ocean made of stacked layers.
+- Each layer has a special creature, and eating it moves you one layer down or up.
+- The deeper you go, the stronger the other creatures get.
+- Nothing forces you down. You can stay and grow, or dive straight to the bottom.
 
 <mark>The point is that difficulty selection is not a menu screen. It is part of play itself.</mark> A cautious player and a confident one have very different experiences, and neither has to stop and ask, "Which mode am I?" Chen's article recommends exactly this: offer choices that adapt to different players, and build those choices into the core activity so the flow is not interrupted.
 
@@ -61,11 +70,23 @@ A difficulty curve is the line you would draw if you plotted how hard each stage
 
 ### Why a straight ramp tires players
 
-The obvious design is a steady ramp: each stage a bit harder than the one before. In a 2021 article on Game Developer, the developer of the puzzle game _Puzzledorf_ described what happened when playtesters met curves like that. Each stage took longer than the last, and many players read that as a sign they were not good enough, and stopped. Even players who were doing fine felt worn out.
+The first design that comes to mind is a steady climb: make each stage a little harder than the one before. But in a 2021 Game Developer article, Stuart Burfield, the developer of the puzzle game _Puzzledorf_, describes how poorly that curve worked with his playtesters. As stages took longer and longer, many of them quit. Their inner voice probably sounded like this:
+
+> These stages keep taking longer. I guess I'm just not good at this.
+
+<mark>The game was the one getting harder, but players blamed themselves.</mark> Burfield says even players who were doing well got worn out.
 
 ### Rest, then spike
 
-The fix Burfield settled on, after a lot of playtesting, was a curve that still climbs overall but drops back to an easier stage after a hard one. Designers often call this a sawtooth curve. The easy stage after a spike is not filler. It gives players room to breathe, lets them practice the technique they just learned, and lets them notice that they have improved. The hard stage that follows feels like a fair test, not a wall.
+After several rounds of playtesting, Burfield chose a curve that climbs overall but drops to an easier stage after each hard one. This shape is often called a **sawtooth curve**.
+
+The easy stage after a spike isn't filler. It does three jobs:
+
+- **It gives players a breather.**
+- **It lets them practice the skill they just learned.**
+- **It lets them feel that they've improved.**
+
+That's why the next hard stage feels like a fair test instead of a wall.
 
 Side by side, the difference between the two curves is clear.
 
@@ -112,7 +133,7 @@ Puzzledorf's developer also stresses <mark>teaching through level layout rather 
 
 ## Applying it to our games
 
-Our own color-sorting puzzle, [Lulu's Potion Shop](/games/lulus-potion-shop/), is a good place for us to test these ideas. Each order is a puzzle where you sort mixed potions by color. Along the way, sealed bottles and potions with hidden colors appear, and they turn a familiar recipe into a different puzzle.
+Our own color-sorting puzzle, [Lulu's Potion Shop](/games/lulus-potion-shop/), is a good place for us to test these ideas. Each order is a puzzle where you sort mixed potions by color. Along the way, **sealed bottles** and **potions with hidden colors** appear, and they turn a familiar recipe into a different puzzle.
 
 Elements like these are exactly where the flow channel can break. So when we work on stages, these are the questions we keep asking ourselves:
 
@@ -120,7 +141,7 @@ Elements like these are exactly where the flow channel can break. So when we wor
 - After a stage that made us stop and think hard, does the next one let players enjoy what they just learned?
 - Does a new twist arrive soon enough that sorting never turns into busywork?
 
-We do not have perfect answers. The honest approach is to play the stages in order, again and again, and watch for the spots where we sigh or yawn.
+We do not have perfect answers. The honest approach is to <mark>play the stages in order, again and again, and watch for the spots where we sigh or yawn</mark>.
 
 ## A quick checklist
 
