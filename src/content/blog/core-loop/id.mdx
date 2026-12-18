@@ -10,25 +10,41 @@ Di [tulisan sebelumnya](/id/blog/mda-framework/) kita membahas MDA: mekanik menc
 
 ## Apa itu core loop
 
-Core loop adalah rangkaian aksi yang paling sering diulang pemain, yaitu aktivitas inti yang menjadi pondasi bagi bagian lain dari game. Dokumentasi kreator Roblox membaginya menjadi tiga bagian:
+Core loop adalah **satu putaran tindakan yang paling sering diulang pemain dalam sebuah game**. Semua bagian lain dari game dibangun di sekitar putaran itu.
 
-- **Interaksi dari menit ke menit**: aksi dasar yang terus-menerus dilakukan, seperti bergerak, membidik, atau mencocokkan.
-- **Rangkaian aksi yang paling sering diulang**: hal yang paling sering dilakukan pemain, dan biasanya menjadi ciri khas game itu.
-- **Mesin progres**: sistem yang membuat pemain terus maju. Menurut dokumentasi itu, tanpa mesin progres game akan terasa repetitif dan dangkal.
+Mari ikuti satu putaran di game puzzle match-3.
 
-Desainer game Daniel Cook menjelaskan loop dari isi kepala pemain dalam esainya, _Loops and Arcs_. Pemain punya model mental tentang cara kerja game. Ia melakukan aksi, aturan game merespons, pemain menerima umpan balik, lalu umpan balik itu memperbarui model mentalnya. Kemudian ia mencoba lagi. Setiap putaran membuatnya sedikit lebih paham. Cook membandingkannya dengan **arc**, yaitu pengalaman yang dilalui sekali saja, seperti membaca cerita, yang nilainya sebagian besar ada pada kontennya. Ia juga menyebut loop bersifat fraktal: muncul di banyak tingkat dan kecepatan dalam satu game yang sama.
+1. **Tindakan**: kamu mencocokkan tiga balok berwarna sama.
+2. **Hadiah**: balok-balok itu pecah, lalu kamu mendapat poin dan koin. Itu tanda bahwa kamu baru saja berhasil.
+3. **Kemajuan**: koin dipakai untuk membeli booster, sehingga kamu bisa mencoba lagi level sulit yang tadi bikin buntu.
 
-Sederhananya, loop menghubungkan tiga hal:
+Lalu kamu kembali ke langkah 1 dan mencocokkan balok lagi. Putaran itu, diulang ratusan kali, adalah sebagian besar pengalaman memainkan game tersebut.
 
-1. **Aksi**: sesuatu yang dilakukan pemain.
-2. **Hadiah**: umpan balik bahwa aksinya berhasil, sering kali disertai sesuatu yang bisa disimpan.
-3. **Progres**: hadiah itu membuat aksi berikutnya lebih menarik, lebih kuat, atau lebih bermakna.
+> **Tindakan → hadiah → kemajuan →** tindakan lagi
 
-Kalau mata rantai ketiga hilang, loop tidak benar-benar tertutup. Kamu dapat hadiah, tapi hadiah itu tidak mengarah ke mana-mana.
+<mark>Kalau mata rantai ketiga, yaitu kemajuan, hilang, loop tidak tertutup.</mark> Kalau koin terus terkumpul tapi tidak ada yang bisa dibeli, hadiah memang didapat tapi tidak mengarah ke mana-mana. Pemain akan segera bertanya, "Buat apa aku mengumpulkan ini?" Dokumentasi kreator Roblox juga menyebut bahwa tanpa mesin kemajuan yang mendorong pemain maju, game jadi repetitif dan dangkal.
+
+**Setiap putaran mengajarkan sedikit hal baru.** Dalam esainya _Loops and Arcs_, desainer Daniel Cook menggambarkan loop sebagai sesuatu yang terjadi di kepala pemain. Di game puzzle yang sama, kira-kira begini:
+
+- Awalnya kamu mencocokkan balok mana saja yang terlihat.
+- Lalu kamu sadar bahwa mencocokkan balok di bagian bawah membuat balok di atasnya jatuh dan memicu reaksi berantai.
+- Mulai level berikutnya, kamu sengaja mulai dari bawah.
+
+Coba, lihat hasilnya, perbaiki gambaranmu tentang cara kerja game, lalu coba lagi. Setiap putaran, pemahamanmu tentang game bertambah sedikit, dan rasa "mulai paham" itulah yang membuat pengulangan tidak membosankan.
+
+Cook membandingkan loop dengan **arc**: pengalaman yang dilalui sekali saja, seperti cutscene cerita atau novel.
+
+| | Loop | Arc |
+|---|---|---|
+| Cara dialami | Tindakan yang sama diulang berkali-kali | Dilalui sekali dari awal sampai akhir |
+| Sumber keseruan | Keterampilan dan pemahaman yang bertambah tiap putaran | Kontennya sendiri, seperti cerita dan penyajian |
+| Contoh | Mencocokkan balok, bertani, bertarung | Cutscene ending, dialog cerita |
+
+Kebanyakan game memakai keduanya. Tulisan ini membahas loop, tempat pemain menghabiskan sebagian besar waktunya.
 
 ## Loop dalam tiga skala waktu
 
-Karena loop bersifat fraktal, ada gunanya melihatnya dalam beberapa skala waktu. Menurut kami, tiga skala sudah cukup untuk kebanyakan game mobile.
+Loop kecil berada di dalam loop yang lebih besar, jadi lebih mudah dipahami kalau dipisah menurut skala waktu. Loop beberapa detik untuk mencocokkan satu set balok terkumpul menjadi satu sesi, dan sesi-sesi itu terkumpul menjadi loop yang berlangsung berhari-hari. Untuk kebanyakan game mobile, tiga tingkat ini sudah cukup.
 
 ### Hitungan detik: loop dari momen ke momen
 
@@ -42,7 +58,15 @@ Dalam beberapa menit, aksi-aksi kecil itu terkumpul menjadi satu tujuan: menyele
 
 Dalam hitungan hari dan minggu, sesi-sesi itu terkumpul menjadi progres yang lebih besar: area baru, karakter baru, koleksi yang makin lengkap, cerita yang terus berjalan. Loop inilah yang menjawab pertanyaan "kenapa aku harus kembali besok?"
 
-Ketiga loop ini saling menghidupi. Ketukan yang memuaskan membuat sesi terasa menyenangkan. Sesi menghasilkan hadiah yang menggerakkan loop jangka panjang. Dan loop jangka panjang memberi tujuan pada ketukan hari ini.
+Berikut ketiga loop itu dalam satu tabel.
+
+| Skala | Yang dilakukan pemain | Pertanyaan yang harus dijawab |
+|---|---|---|
+| Hitungan detik | Mengetuk, menggeser, menuang | Apakah gerakan ini terasa enak sekarang? |
+| Satu sesi | Menyelesaikan level, mengalahkan bos | Adakah alasan untuk main satu ronde lagi? |
+| Berhari-hari | Area, karakter, koleksi baru | Adakah alasan untuk kembali besok? |
+
+Ketiga loop ini saling menopang. Ketukan yang memuaskan membuat sesi terasa seru, hadiah dari sesi menggerakkan kemajuan selama berhari-hari, dan kemajuan itu memberi tujuan pada ketukan hari ini. <mark>Kalau salah satu dari ketiganya kosong, dua lainnya ikut kehilangan daya tarik.</mark>
 
 ## Contoh terkenal: Stardew Valley
 
@@ -52,7 +76,11 @@ Stardew Valley adalah contoh yang bagus karena loop-nya mudah terlihat.
 - **Satu hari di dalam game**: energi dan jam membatasi apa yang bisa kamu lakukan, jadi setiap hari menjadi rencana kecil. Kamu memasukkan hasil panen dan barang ke kotak pengiriman, dan uangnya masuk setelah kamu tidur. Tidur mengakhiri hari dan memberi titik berhenti yang alami.
 - **Jangka lebih panjang**: tanaman butuh beberapa hari untuk tumbuh, dan musim menentukan apa yang bisa ditanam. Uang hasil pengiriman bisa dipakai membeli benih, alat, dan bangunan yang lebih baik, sehingga hari berikutnya terasa berbeda.
 
-Perhatikan betapa rapinya hadiah mengalir ke aksi berikutnya. Mengirim barang menghasilkan uang, uang dipakai membeli benih, dan benih memberimu sesuatu untuk ditanam besok. Tidak ada jalan buntu. Tentu saja, hari di Stardew Valley adalah hari di dalam game. Di game mobile, loop "berhari-hari" biasanya berarti hari sungguhan, dan itu tantangan desain yang sedikit berbeda.
+Perhatikan betapa rapinya setiap hadiah mengalir ke tindakan berikutnya.
+
+> Kirim hasil panen → uang masuk → uang dipakai membeli benih → ada yang bisa ditanam besok → kirim lagi
+
+<mark>Tidak ada jalan buntu.</mark> Satu catatan: hari di Stardew Valley adalah hari di dalam game. Di game mobile, loop "berhari-hari" biasanya berarti hari sungguhan, dan itu tantangan desain yang sedikit berbeda.
 
 ## Menerapkannya di game kami
 
@@ -62,7 +90,7 @@ Begini cara kami memikirkan loop di [Ratu Iblisku](/id/games/my-demon-queen/), g
 - **Satu sesi**: mana dipakai untuk membesarkan pasukan. Ada 15 pet dengan keahlian masing-masing yang bertarung otomatis melawan bos. Mengalahkan bos berikutnya adalah tujuan jangka pendeknya.
 - **Berhari-hari**: dalam jangka panjang, ada lemari berisi 40 kostum dan 20 latar yang bisa dipadukan, juga stage yang lebih jauh untuk dicapai.
 
-Pertanyaan yang terus kami ajukan pada diri sendiri: apakah setiap hadiah mengarah ke suatu tempat? Apakah mana terasa berguna begitu didapat? Apakah pet baru mengubah jalannya pertarungan bos berikutnya? Apakah kostum baru memberi alasan kecil untuk membuka game lagi? Kalau jawabannya kabur, biasanya di situlah loop perlu diperbaiki.
+<mark>Pertanyaan yang terus kami ajukan pada diri sendiri: apakah setiap hadiah mengarah ke suatu tempat?</mark> Apakah mana terasa berguna begitu didapat? Apakah pet baru mengubah jalannya pertarungan bos berikutnya? Apakah kostum baru memberi alasan kecil untuk membuka game lagi? Kalau jawabannya kabur, biasanya di situlah loop perlu diperbaiki.
 
 ## Tanda-tanda loop yang lemah
 
@@ -72,7 +100,7 @@ Inilah tanda peringatan yang kami perhatikan, baik di game kami sendiri maupun d
 - **Hadiah tidak mengarah ke mana-mana.** Mata uang tanpa barang yang layak dibeli, atau item yang tidak mengubah apa pun, memutus mata rantai ke progres.
 - **Hadiah pertama datang terlambat.** Kalau loop sesi terlalu lama tertutup, pemain baru keburu pergi sebelum merasakannya.
 - **Progres tidak terlihat.** Pemain tidak bisa merasakan loop yang tidak bisa mereka lihat. Bar, angka, dan perubahan yang kelihatan sangat membantu.
-- **Hanya loop luar yang penting.** Kalau pemain ingin melewati atau mengotomatiskan aksi momen ke momen secepat mungkin, berarti intinya tidak bekerja.
+- **Pemain ingin melewati loop kecil.** Kalau pemain ingin melewati atau mengotomatiskan aksi momen ke momen secepat mungkin, berarti intinya tidak bekerja.
 - **Ada loop yang hilang.** Ketukan yang enak tanpa tujuan sesi terasa hampa. Tujuan jangka panjang dengan ketukan yang membosankan terasa seperti kerja.
 
 ## Checklist core loop singkat
