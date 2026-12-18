@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Core loop: kenapa pemain terus mengetuk layar",
   description:
     "Apa itu core loop, bagaimana loop bertumpuk dari hitungan detik, satu sesi, sampai berhari-hari, bagaimana aksi berujung pada hadiah dan progres, dan tanda loop yang lemah.",
+  coverAlt: "Tulisan CORE LOOP dan dua panah yang mengitari koin emas",
 };
 
 Coba ingat game mobile terakhir yang bikin kamu susah berhenti. Kemungkinan besar kamu tidak melakukan seratus hal berbeda. Kamu melakukan satu hal, berulang-ulang, dan setiap kali rasanya sedikit lebih baik dari sebelumnya. Detak jantung yang berulang ini disebut desainer sebagai **core loop**.
+
+<AiImage locale="id" src="/images/blog/core-loop-play.webp" lightSrc="/images/blog/core-loop-play-light.webp" width={1240} height={620} alt="Pemain menikmati teka-teki di ponsel sambil duduk di sofa" caption="Dalam game terakhir yang membuatmu ingin main sekali lagi, aksi apa yang paling sering kamu ulangi?" />
 
 Di [tulisan sebelumnya](/id/blog/mda-framework/) kita membahas MDA: mekanik menciptakan dinamika, dan dinamika menciptakan perasaan. Loop adalah salah satu dinamika terpenting dalam game, karena di situlah pemain benar-benar menghabiskan waktunya. Tulisan kedua dalam seri _Belajar teori desain game untuk developer_ ini membahas apa itu core loop, bagaimana loop saling bersarang, dan bagaimana mengenali loop yang tidak bekerja dengan baik.
 
@@ -22,6 +27,8 @@ Lalu kamu kembali ke langkah 1 dan mencocokkan balok lagi. Putaran itu, diulang 
 
 > **Tindakan → hadiah → kemajuan →** tindakan lagi
 
+<AiImage locale="id" src="/images/blog/core-loop-cycle.webp" lightSrc="/images/blog/core-loop-cycle-light.webp" width={1240} height={620} alt="Panah menghubungkan tiga blok merah, koin, dan booster roket dalam satu putaran" caption="Koin layak dikumpulkan karena boosternya bisa dipakai pada percobaan berikutnya." />
+
 <mark>Kalau mata rantai ketiga, yaitu kemajuan, hilang, loop tidak tertutup.</mark> Kalau koin terus terkumpul tapi tidak ada yang bisa dibeli, hadiah memang didapat tapi tidak mengarah ke mana-mana. Pemain akan segera bertanya, "Buat apa aku mengumpulkan ini?" Dokumentasi kreator Roblox juga menyebut bahwa tanpa mesin kemajuan yang mendorong pemain maju, game jadi repetitif dan dangkal.
 
 **Setiap putaran mengajarkan sedikit hal baru.** Dalam esainya _Loops and Arcs_, desainer Daniel Cook menggambarkan loop sebagai sesuatu yang terjadi di kepala pemain. Di game puzzle yang sama, kira-kira begini:
@@ -29,6 +36,8 @@ Lalu kamu kembali ke langkah 1 dan mencocokkan balok lagi. Putaran itu, diulang 
 - Awalnya kamu mencocokkan balok mana saja yang terlihat.
 - Lalu kamu sadar bahwa mencocokkan balok di bagian bawah membuat balok di atasnya jatuh dan memicu reaksi berantai.
 - Mulai level berikutnya, kamu sengaja mulai dari bawah.
+
+<AiImage locale="id" src="/images/blog/core-loop-cascade.webp" lightSrc="/images/blog/core-loop-cascade-light.webp" width={1240} height={620} alt="Blok bintang di bawah pecah dan blok di atasnya jatuh" caption="Begitu tahu bahwa mencocokkan blok di bawah memicu reaksi berantai, langkahmu pun berubah." />
 
 Coba, lihat hasilnya, perbaiki gambaranmu tentang cara kerja game, lalu coba lagi. Setiap putaran, pemahamanmu tentang game bertambah sedikit, dan rasa "mulai paham" itulah yang membuat pengulangan tidak membosankan.
 
@@ -40,11 +49,15 @@ Cook membandingkan loop dengan **arc**: pengalaman yang dilalui sekali saja, sep
 | Sumber keseruan | Keterampilan dan pemahaman yang bertambah tiap putaran | Kontennya sendiri, seperti cerita dan penyajian |
 | Contoh | Mencocokkan balok, bertani, bertarung | Cutscene ending, dialog cerita |
 
+<AiImage locale="id" src="/images/blog/core-loop-arc.webp" lightSrc="/images/blog/core-loop-arc-light.webp" width={1240} height={620} alt="Mobil di lintasan melingkar dan jalan dari buku menuju kastel" caption="Setiap putaran loop mengasah keterampilan. Arc membawamu menuju akhir cerita." />
+
 Kebanyakan game memakai keduanya. Tulisan ini membahas loop, tempat pemain menghabiskan sebagian besar waktunya.
 
 ## Loop dalam tiga skala waktu
 
 Loop kecil berada di dalam loop yang lebih besar, jadi lebih mudah dipahami kalau dipisah menurut skala waktu. Loop beberapa detik untuk mencocokkan satu set balok terkumpul menjadi satu sesi, dan sesi-sesi itu terkumpul menjadi loop yang berlangsung berhari-hari. Untuk kebanyakan game mobile, tiga tingkat ini sudah cukup.
+
+<AiImage locale="id" src="/images/blog/core-loop-scales.webp" lightSrc="/images/blog/core-loop-scales-light.webp" width={1240} height={620} alt="Jari mengetuk permata, piala, dan pulau baru" caption="Berkali-kali mengetuk untuk menang, berkali-kali menang untuk membuka wilayah baru." />
 
 ### Hitungan detik: loop dari momen ke momen
 
@@ -72,6 +85,8 @@ Ketiga loop ini saling menopang. Ketukan yang memuaskan membuat sesi terasa seru
 
 Stardew Valley adalah contoh yang bagus karena loop-nya mudah terlihat.
 
+<AiImage locale="id" src="/images/blog/core-loop-farm.webp" lightSrc="/images/blog/core-loop-farm-light.webp" width={1240} height={620} alt="Petani menyiram tunas di ladang" caption="Menyiram hanya perlu sesaat, tetapi panen perlu berhari-hari." />
+
 - **Hitungan detik**: kamu mencangkul tanah, menanam benih, dan menyiramnya. Setiap aksi punya respons suara dan visual yang jelas.
 - **Satu hari di dalam game**: energi dan jam membatasi apa yang bisa kamu lakukan, jadi setiap hari menjadi rencana kecil. Kamu memasukkan hasil panen dan barang ke kotak pengiriman, dan uangnya masuk setelah kamu tidur. Tidur mengakhiri hari dan memberi titik berhenti yang alami.
 - **Jangka lebih panjang**: tanaman butuh beberapa hari untuk tumbuh, dan musim menentukan apa yang bisa ditanam. Uang hasil pengiriman bisa dipakai membeli benih, alat, dan bangunan yang lebih baik, sehingga hari berikutnya terasa berbeda.
@@ -80,11 +95,19 @@ Perhatikan betapa rapinya setiap hadiah mengalir ke tindakan berikutnya.
 
 > Kirim hasil panen → uang masuk → uang dipakai membeli benih → ada yang bisa ditanam besok → kirim lagi
 
+<AiImage locale="id" src="/images/blog/core-loop-harvest.webp" lightSrc="/images/blog/core-loop-harvest-light.webp" width={1240} height={620} alt="Panah dari peti wortel ke koin dan benih" caption="Hasil panen hari ini membayar benih untuk besok." />
+
 <mark>Tidak ada jalan buntu.</mark> Satu catatan: hari di Stardew Valley adalah hari di dalam game. Di game mobile, loop "berhari-hari" biasanya berarti hari sungguhan, dan itu tantangan desain yang sedikit berbeda.
 
 ## Menerapkannya di game kami
 
 Begini cara kami memikirkan loop di [Ratu Iblisku](/id/games/my-demon-queen/), game idle clicker kami tentang Ratu Iblis yang malah betah di sofamu, dengan pasukan yang baru berisi satu Slime kecil.
+
+<Gallery>
+  <Figure src="/images/games/queen-04-id.webp" width={640} height={1138} alt="Sang ratu membentuk hati dengan tangan" caption="Respons saat diketuk" />
+  <Figure src="/images/games/queen-06-id.webp" width={640} height={1138} alt="Para pet bertarung melawan bos" caption="Pertarungan bos" />
+  <Figure src="/images/games/queen-08-id.webp" width={640} height={1138} alt="Layar pemilihan kostum" caption="Koleksi kostum" />
+</Gallery>
 
 | Skala | Yang dilakukan pemain | Keseruan loop ini |
 |---|---|---|
@@ -106,6 +129,8 @@ Kalau jawabannya kabur, biasanya di situlah loop perlu diperbaiki.
 
 Inilah tanda peringatan yang kami perhatikan, baik di game kami sendiri maupun di game yang kami pelajari:
 
+<AiImage locale="id" src="/images/blog/core-loop-broken.webp" lightSrc="/images/blog/core-loop-broken-light.webp" width={1240} height={620} alt="Pemain yang bosan di samping rantai putus dan tumpukan koin" caption="Jika koin menumpuk tanpa ada yang bisa dilakukan, di mana loop terputus?" />
+
 - **Aksi intinya terasa seperti tugas.** Kalau pemain mengetuk hanya demi hadiah, loop-nya rapuh. John Hopson, yang memimpin riset pengguna di Bungie, berpendapat bahwa <mark>hadiah tidak bisa menggantikan keseruan</mark>, dan aksi maupun hadiahnya sama-sama harus benar-benar menyenangkan.
 - **Hadiah tidak mengarah ke mana-mana.** Mata uang tanpa barang yang layak dibeli, atau item yang tidak mengubah apa pun, memutus mata rantai ke progres.
 - **Hadiah pertama datang terlambat.** Kalau loop sesi terlalu lama tertutup, pemain baru keburu pergi sebelum merasakannya.
@@ -121,6 +146,8 @@ Mulailah dengan menulis core loop kamu dalam satu kalimat.
 
 Untuk game puzzle tadi, kalimatnya: "Pemain mencocokkan balok untuk mendapat koin, yang membuat mereka bisa memakai booster di level sulit." Kalau kalimat itu sulit diselesaikan, ada bagian loop yang hilang.
 
+<AiImage locale="id" src="/images/blog/core-loop-test.webp" lightSrc="/images/blog/core-loop-test-light.webp" width={1240} height={620} alt="Stopwatch di samping sketsa blok, koin, dan roket" caption="Ukur waktu dari aksi pertama hingga hadiah pertama." />
+
 - **Pastikan setiap hadiah punya aksi berikutnya.** Coret semua yang buntu.
 - **Tulis loop kamu dalam tiga skala.** Hitungan detik, satu sesi, berhari-hari.
 - **Poles aksi momen ke momen.** Aksi itu harus terasa enak bahkan tanpa hadiah.
@@ -128,6 +155,8 @@ Untuk game puzzle tadi, kalimatnya: "Pemain mencocokkan balok untuk mendapat koi
 - **Catat di mana pemain berhenti saat playtest.** Di situ sering ada loop yang tidak tertutup.
 
 Di tulisan berikutnya, kita akan membahas flow dan tingkat kesulitan: kenapa loop yang terlalu mudah jadi membosankan, kenapa loop yang terlalu sulit ditinggalkan, dan bagaimana menjaga pemain tetap di antara keduanya.
+
+<AiImage locale="id" src="/images/blog/core-loop-difficulty.webp" lightSrc="/images/blog/core-loop-difficulty-light.webp" width={1240} height={620} alt="Petualang mendaki bukit di antara dataran dan tebing terjal" caption="Seberapa curam tanjakan yang membuatmu ingin mencoba lagi?" />
 
 ## Referensi
 

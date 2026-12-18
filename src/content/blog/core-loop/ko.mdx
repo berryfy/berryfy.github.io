@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "코어 루프: 플레이어는 왜 계속 화면을 두드릴까",
   description:
     "코어 루프가 무엇인지, 초 단위부터 한 판, 며칠 단위까지 루프가 어떻게 겹치는지, 행동이 보상과 성장으로 이어지는 구조와 약한 루프를 알아보는 법을 정리합니다.",
+  coverAlt: "금화 주위를 도는 두 화살표와 CORE LOOP 글자",
 };
 
 손에서 놓지 못했던 모바일 게임을 하나 떠올려 보세요. 아마 백 가지 일을 하고 있지는 않았을 겁니다. 한 가지 행동을 몇 번이고 되풀이했고, 할 때마다 조금씩 더 나아지는 느낌이 들었을 겁니다. 이렇게 반복되는 게임의 심장 박동을 디자이너들은 **코어 루프**라고 부릅니다.
+
+<AiImage locale="ko" src="/images/blog/core-loop-play.webp" lightSrc="/images/blog/core-loop-play-light.webp" width={1240} height={620} alt="소파에서 스마트폰 퍼즐을 즐기는 플레이어" caption="마지막으로 한 판만 더 하려던 게임에서 무슨 행동을 가장 많이 반복했나요?" />
 
 [지난 글](/ko/blog/mda-framework/)에서는 MDA를 살펴봤습니다. 메커닉스가 다이내믹스를 만들고, 다이내믹스가 감정을 만든다는 이야기였습니다. 루프는 게임의 다이내믹스 중에서도 특히 중요합니다. 플레이어가 실제로 시간을 보내는 곳이 바로 루프이기 때문입니다. **게임 개발자를 위한 게임학 입문** 두 번째 글에서는 코어 루프가 무엇인지, 루프가 어떻게 겹겹이 쌓이는지, 제 역할을 못 하는 루프는 어떻게 알아보는지 정리합니다.
 
@@ -22,6 +27,8 @@ export const meta = {
 
 > **행동 → 보상 → 성장 →** 다시 행동
 
+<AiImage locale="ko" src="/images/blog/core-loop-cycle.webp" lightSrc="/images/blog/core-loop-cycle-light.webp" width={1240} height={620} alt="빨간 블록 세 개에서 코인과 로켓 부스터를 거쳐 다시 블록으로 이어지는 화살표" caption="부스터를 쓸 다음 판이 있기에 코인을 모을 이유가 생깁니다." />
+
 <mark>세 번째 고리인 성장이 빠지면 루프는 닫히지 않습니다.</mark> 코인을 모았는데 쓸 곳이 없다면, 보상은 받았지만 아무 데로도 이어지지 않는 셈입니다. 플레이어는 곧 "이걸 왜 모으지?" 하고 묻게 됩니다. 로블록스 크리에이터 문서도 플레이어를 앞으로 나아가게 하는 '성장 엔진'이 없으면 게임이 반복적이고 얕아진다고 지적합니다.
 
 **한 바퀴 돌 때마다 조금씩 배웁니다.** 게임 디자이너 대니얼 쿡은 에세이 「Loops and Arcs」에서 루프를 플레이어의 머릿속에서 일어나는 일로 설명합니다. 같은 퍼즐 게임으로 보면 이렇습니다.
@@ -29,6 +36,8 @@ export const meta = {
 - 처음에는 눈에 보이는 블록을 아무거나 맞춥니다.
 - 그러다 아래쪽 블록을 맞추면 위 블록이 떨어지면서 연쇄로 터진다는 걸 알게 됩니다.
 - 다음 판부터는 일부러 아래쪽부터 맞춥니다.
+
+<AiImage locale="ko" src="/images/blog/core-loop-cascade.webp" lightSrc="/images/blog/core-loop-cascade-light.webp" width={1240} height={620} alt="아래쪽 별 블록이 터지면서 위의 블록이 떨어지는 퍼즐판" caption="아래부터 맞추면 연쇄가 생긴다는 걸 알게 되면 다음 수가 달라집니다." />
 
 해 보고, 결과를 보고, "이렇게 하면 되는구나" 하고 생각을 고친 뒤 다시 해 봅니다. 한 바퀴 돌 때마다 게임을 조금 더 알게 되고, 그렇게 알아 가는 느낌 덕분에 반복이 지루하지 않습니다.
 
@@ -40,11 +49,15 @@ export const meta = {
 | 재미가 나오는 곳 | 할 때마다 조금씩 느는 실력과 이해 | 이야기·연출 같은 콘텐츠 자체 |
 | 예 | 블록 맞추기, 농사, 전투 | 엔딩 컷신, 스토리 대사 |
 
+<AiImage locale="ko" src="/images/blog/core-loop-arc.webp" lightSrc="/images/blog/core-loop-arc-light.webp" width={1240} height={620} alt="원형 트랙을 도는 자동차와 책 속의 성으로 이어지는 길" caption="루프는 다시 돌아 실력을 키우고, 아크는 결말을 향해 나아갑니다." />
+
 대부분의 게임은 둘을 섞어 씁니다. 이 글은 플레이 시간 대부분을 차지하는 루프를 다룹니다.
 
 ## 세 가지 시간 단위의 루프
 
 작은 루프 안에 큰 루프가 들어 있는 구조라서, 시간 단위로 나눠 보면 이해하기 쉽습니다. 블록 한 번 맞추는 몇 초짜리 루프가 모여 한 판이 되고, 한 판이 모여 며칠짜리 루프가 됩니다. 모바일 게임은 대부분 이 세 단계로 충분합니다.
+
+<AiImage locale="ko" src="/images/blog/core-loop-scales.webp" lightSrc="/images/blog/core-loop-scales-light.webp" width={1240} height={620} alt="보석을 누르는 손끝과 트로피, 새로운 섬" caption="몇 초의 손맛이 한 판의 성취로, 여러 판의 성취가 새 지역으로 이어집니다." />
 
 ### 몇 초: 순간순간의 루프
 
@@ -72,6 +85,8 @@ export const meta = {
 
 스타듀 밸리는 루프가 눈에 잘 보여서 좋은 예입니다.
 
+<AiImage locale="ko" src="/images/blog/core-loop-farm.webp" lightSrc="/images/blog/core-loop-farm-light.webp" width={1240} height={620} alt="새싹에 물을 주는 농부와 수확을 기다리는 밭" caption="물을 주는 데는 잠깐이면 되지만, 수확까지는 여러 날이 걸립니다." />
+
 - **몇 초**: 괭이로 땅을 갈고, 씨앗을 심고, 물을 줍니다. 행동마다 소리와 화면 반응이 또렷합니다.
 - **게임 속 하루**: 기력과 시계가 할 수 있는 일을 제한하니 하루하루가 작은 계획이 됩니다. 작물과 물건을 출하 상자에 넣으면 잠자리에 든 뒤에 골드가 들어옵니다. 잠을 자면 하루가 끝나고, 자연스럽게 쉬어 갈 지점이 생깁니다.
 - **더 긴 흐름**: 작물은 며칠에 걸쳐 자라고, 계절이 바뀌면 심을 수 있는 작물도 달라집니다. 출하로 번 돈으로 더 좋은 씨앗과 도구, 건물을 사면 다음 날의 모습이 달라집니다.
@@ -80,11 +95,19 @@ export const meta = {
 
 > 작물을 출하한다 → 골드가 들어온다 → 골드로 씨앗을 산다 → 내일 심을 것이 생긴다 → 다시 출하한다
 
+<AiImage locale="ko" src="/images/blog/core-loop-harvest.webp" lightSrc="/images/blog/core-loop-harvest-light.webp" width={1240} height={620} alt="당근 상자에서 금화와 씨앗으로 이어지는 화살표" caption="오늘의 수확이 내일 심을 씨앗이 됩니다." />
+
 <mark>어디에도 막다른 길이 없습니다.</mark> 다만 스타듀 밸리의 하루는 게임 속 하루입니다. 모바일 게임에서 "며칠" 루프라고 하면 보통 현실의 하루를 뜻해서, 고민할 거리가 조금 다릅니다.
 
 ## 저희 게임에 적용해 보면
 
 저희 방치형 클리커 [우리 집 마왕님](/ko/games/my-demon-queen/)을 예로 루프를 생각해 보겠습니다. 슬라임 한 마리가 마왕군의 전부인 마왕님이 우리 집 소파에 눌러앉은 이야기입니다.
+
+<Gallery>
+  <Figure src="/images/games/queen-04-ko.webp" width={640} height={1138} alt="손하트를 보내는 마왕님" caption="탭에 반응하는 마왕님" />
+  <Figure src="/images/games/queen-06-ko.webp" width={640} height={1138} alt="마왕군의 펫들이 보스와 싸우는 화면" caption="마왕군의 보스전" />
+  <Figure src="/images/games/queen-08-ko.webp" width={640} height={1138} alt="의상을 고르는 옷장 화면" caption="의상 수집" />
+</Gallery>
 
 | 단위 | 플레이어가 하는 일 | 이 루프의 재미 |
 |---|---|---|
@@ -106,6 +129,8 @@ export const meta = {
 
 저희 게임에서도, 공부하는 다른 게임에서도 눈여겨보는 경고 신호입니다.
 
+<AiImage locale="ko" src="/images/blog/core-loop-broken.webp" lightSrc="/images/blog/core-loop-broken-light.webp" width={1240} height={620} alt="끊어진 사슬과 쌓인 금화 옆에서 지루해하는 플레이어" caption="코인은 쌓이는데 다음에 할 일이 없다면 어디서 고리가 끊겼을까요?" />
+
 - **핵심 행동이 귀찮은 일이 됩니다.** 보상을 받으려고 억지로 탭하는 루프는 쉽게 무너집니다. 번지에서 사용자 연구를 이끈 존 홉슨은 <mark>보상이 재미를 대신할 수 없고</mark>, 행동과 보상이 모두 진짜로 즐거워야 한다고 말합니다.
 - **보상이 아무 데로도 이어지지 않습니다.** 살 만한 것이 없는 재화나 아무것도 바꾸지 않는 아이템은 성장으로 가는 고리를 끊습니다.
 - **첫 보상이 너무 늦게 옵니다.** 한 판의 루프가 닫히기까지 너무 오래 걸리면 신규 플레이어는 그 재미를 느끼기도 전에 떠납니다.
@@ -121,6 +146,8 @@ export const meta = {
 
 앞의 퍼즐 게임이라면 "플레이어는 블록을 맞춰 코인을 얻고, 그 덕분에 부스터로 어려운 스테이지에 도전할 수 있다"가 됩니다. 문장이 잘 써지지 않는다면 루프 어딘가가 비어 있다는 신호입니다.
 
+<AiImage locale="ko" src="/images/blog/core-loop-test.webp" lightSrc="/images/blog/core-loop-test-light.webp" width={1240} height={620} alt="블록과 코인, 로켓을 그린 노트 옆의 초시계" caption="첫 행동부터 첫 보상까지 직접 시간을 재 보세요." />
+
 - **보상마다 다음 행동이 있는지 봅니다.** 막다른 길은 지웁니다.
 - **루프를 세 단위로 적어 봅니다.** 몇 초, 한 판, 며칠입니다.
 - **순간순간의 행동을 다듬습니다.** 보상이 없어도 기분 좋아야 합니다.
@@ -128,6 +155,8 @@ export const meta = {
 - **플레이 테스트에서 멈추는 지점을 적습니다.** 그곳이 닫히지 않은 루프인 경우가 많습니다.
 
 다음 글에서는 몰입과 난이도를 다룹니다. 너무 쉬운 루프는 왜 지루해지고 너무 어려운 루프는 왜 버려지는지, 그 사이에 플레이어를 붙잡아 두려면 어떻게 해야 하는지 살펴보겠습니다.
+
+<AiImage locale="ko" src="/images/blog/core-loop-difficulty.webp" lightSrc="/images/blog/core-loop-difficulty-light.webp" width={1240} height={620} alt="평지와 가파른 절벽 사이의 언덕을 오르는 모험가" caption="한 번 더 도전하고 싶어지는 경사는 어느 정도일까요?" />
 
 ## 참고 자료
 

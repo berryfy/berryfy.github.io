@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "The core loop: why players keep tapping",
   description:
     "What a core loop is, how loops stack from seconds to a session to days, how action leads to reward and progress, and simple signs that a loop is weak.",
+  coverAlt: "CORE LOOP lettering and two arrows circling a gold coin",
 };
 
 Think about the last mobile game you couldn't put down. Chances are you weren't doing a hundred different things. You were doing one thing, over and over, and each time it felt slightly better than the last. That repeating heartbeat is what designers call the **core loop**.
+
+<AiImage locale="en" src="/images/blog/core-loop-play.webp" lightSrc="/images/blog/core-loop-play-light.webp" width={1240} height={620} alt="A player enjoying a phone puzzle on the sofa" caption="In the last game that kept you playing one more round, what did you do most often?" />
 
 In the [previous post](/blog/mda-framework/) we looked at MDA: mechanics create dynamics, and dynamics create feelings. A loop is one of the most important dynamics a game has, because it is the part players actually spend their time in. This post, the second in our _Game design theory for game developers_ series, is about what a core loop is, how loops nest inside each other, and how to tell when one isn't pulling its weight.
 
@@ -22,6 +27,8 @@ Then you're back at step 1, matching blocks again. That lap, repeated hundreds o
 
 > **Action → reward → progression →** action again
 
+<AiImage locale="en" src="/images/blog/core-loop-cycle.webp" lightSrc="/images/blog/core-loop-cycle-light.webp" width={1240} height={620} alt="Arrows connect three red tiles, coins and a rocket booster in a cycle" caption="Coins matter because you can use the booster on your next attempt." />
+
 <mark>If the third link, progression, is missing, the loop doesn't close.</mark> If you collect coins with nothing to spend them on, you got a reward that leads nowhere. Players soon start asking, "Why am I collecting these?" Roblox's creator documentation makes the same point: without a progression engine that moves players forward, a game becomes repetitive and shallow.
 
 **Each lap teaches you a little.** In his essay _Loops and Arcs_, designer Daniel Cook describes a loop as something that happens in the player's head. In the same puzzle game, it goes like this:
@@ -29,6 +36,8 @@ Then you're back at step 1, matching blocks again. That lap, repeated hundreds o
 - At first you match whatever blocks you see.
 - Then you notice that matching blocks near the bottom makes the ones above fall and set off chain reactions.
 - From the next level on, you start at the bottom on purpose.
+
+<AiImage locale="en" src="/images/blog/core-loop-cascade.webp" lightSrc="/images/blog/core-loop-cascade-light.webp" width={1240} height={620} alt="Star tiles burst near the bottom as other tiles fall" caption="Once you notice that low matches trigger cascades, your next move changes." />
 
 You try something, see what happens, adjust your idea of how the game works, and try again. Each lap you understand the game a bit better, and that feeling of figuring it out keeps the repetition from getting boring.
 
@@ -40,11 +49,15 @@ Cook contrasts loops with **arcs**: experiences you pass through once, like a st
 | Where the fun comes from | Skill and understanding that grow a little each time | The content itself, such as story and staging |
 | Examples | Matching blocks, farming, combat | Ending cutscenes, story dialogue |
 
+<AiImage locale="en" src="/images/blog/core-loop-arc.webp" lightSrc="/images/blog/core-loop-arc-light.webp" width={1240} height={620} alt="A circular racetrack beside a path from a book to a castle" caption="A loop gives you another lap to improve. An arc takes you toward an ending." />
+
 Most games mix the two. This post is about loops, where players spend most of their time.
 
 ## Loops at three time scales
 
 Small loops sit inside bigger ones, so it helps to split them by time scale. A few-second loop of matching one set of blocks adds up to a session, and sessions add up to a loop that spans days. Three levels are enough for most mobile games.
+
+<AiImage locale="en" src="/images/blog/core-loop-scales.webp" lightSrc="/images/blog/core-loop-scales-light.webp" width={1240} height={620} alt="A tap on a gem, a trophy and a new island" caption="Taps add up to a win. Wins add up to a new place to explore." />
 
 ### Seconds: the moment-to-moment loop
 
@@ -72,6 +85,8 @@ The three loops hold each other up. Satisfying taps make a session fun, rewards 
 
 Stardew Valley is a good example because its loops are easy to see.
 
+<AiImage locale="en" src="/images/blog/core-loop-farm.webp" lightSrc="/images/blog/core-loop-farm-light.webp" width={1240} height={620} alt="A farmer watering seedlings beside a field of crops" caption="Watering takes a moment. Getting to harvest takes days." />
+
 - **Seconds**: you hoe soil, plant seeds and water them. Each action has a clear sound and visual response.
 - **One in-game day**: your energy and the clock limit what you can do, so each day is a small plan. You put crops and goods in the shipping bin, and the gold arrives after you go to sleep. Sleeping ends the day and gives a natural stopping point.
 - **Longer**: crops take several days to grow, and seasons change what you can plant. Money from shipping buys better seeds, tools and buildings, which change what the next day looks like.
@@ -80,11 +95,19 @@ Notice how cleanly each reward feeds the next action.
 
 > Ship crops → gold comes in → gold buys seeds → you have something to plant tomorrow → ship again
 
+<AiImage locale="en" src="/images/blog/core-loop-harvest.webp" lightSrc="/images/blog/core-loop-harvest-light.webp" width={1240} height={620} alt="A crate of carrots leads to coins and a packet of seeds" caption="Today’s harvest pays for tomorrow’s seeds." />
+
 <mark>Nothing is a dead end.</mark> One caveat: Stardew's days are in-game days. On mobile, a loop of "days" usually means real days, which is a slightly different design problem.
 
 ## Applying it to our games
 
 Here's how we think about loops in [My Demon Queen](/games/my-demon-queen/), our idle clicker about a Demon Queen who moved onto your couch with an army of exactly one slime.
+
+<Gallery>
+  <Figure src="/images/games/queen-04-en.webp" width={640} height={1138} alt="The queen makes a heart with her hands" caption="A response to a tap" />
+  <Figure src="/images/games/queen-06-en.webp" width={640} height={1138} alt="Pets battling a boss" caption="A boss fight" />
+  <Figure src="/images/games/queen-08-en.webp" width={640} height={1138} alt="An outfit selection screen" caption="Collecting outfits" />
+</Gallery>
 
 | Scale | What the player does | Where the fun is |
 |---|---|---|
@@ -106,6 +129,8 @@ When the answer is unclear, that is usually where a loop needs work.
 
 Here are the warning signs we watch for, both in our own games and in games we study:
 
+<AiImage locale="en" src="/images/blog/core-loop-broken.webp" lightSrc="/images/blog/core-loop-broken-light.webp" width={1240} height={620} alt="A bored player beside a broken chain and a pile of coins" caption="If coins keep piling up but nothing changes, where did the loop break?" />
+
 - **The core action is a chore.** If players only tap to reach the reward, the loop is fragile. John Hopson, writing about reward design from his time at Bungie, argues that <mark>rewards can't replace fun</mark>, and that both the actions and the rewards should be genuinely enjoyable.
 - **Rewards go nowhere.** A currency with nothing worth buying, or an item that doesn't change anything, breaks the link to progression.
 - **The first reward comes too late.** If the session loop takes too long to close, new players leave before they ever feel it.
@@ -121,6 +146,8 @@ Start by writing your core loop as one sentence.
 
 For the puzzle game above, that's "Players match blocks to get coins, which lets them use boosters on hard levels." If you can't finish the sentence, part of your loop is missing.
 
+<AiImage locale="en" src="/images/blog/core-loop-test.webp" lightSrc="/images/blog/core-loop-test-light.webp" width={1240} height={620} alt="A stopwatch beside a sketch of blocks, coins and a rocket" caption="Time the gap between the first action and the first reward." />
+
 - **Check that each reward leads to a next action.** Cross out dead ends.
 - **Write out your loops at three scales.** Seconds, a session, days.
 - **Polish the moment-to-moment action.** It should feel good even with no reward attached.
@@ -128,6 +155,8 @@ For the puzzle game above, that's "Players match blocks to get coins, which lets
 - **Note where playtesters stop.** That spot is often a loop that didn't close.
 
 Next time, we'll look at flow and difficulty: why a loop that is too easy gets boring, why one that is too hard gets dropped, and how to keep players in between.
+
+<AiImage locale="en" src="/images/blog/core-loop-difficulty.webp" lightSrc="/images/blog/core-loop-difficulty-light.webp" width={1240} height={620} alt="An adventurer climbs a hill between flat land and a sheer cliff" caption="How steep a climb makes you want to try again?" />
 
 ## References
 

@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "核心循環：玩家為什麼會一直點下去",
   description:
     "什麼是核心循環？從幾秒、一局到好幾天，循環如何層層疊加；行動如何連到獎勵和成長；以及怎麼看出一個循環太弱。",
+  coverAlt: "環繞金幣的兩支箭頭和 CORE LOOP 字樣",
 };
 
 想想你最近一款放不下的手機遊戲。你大概不是在做一百件不同的事，而是把同一件事做了一遍又一遍，而且每一次都覺得比上一次更順手一點。這個不斷重複的遊戲心跳，設計師稱為**核心循環**（core loop）。
+
+<AiImage locale="zh-tw" src="/images/blog/core-loop-play.webp" lightSrc="/images/blog/core-loop-play-light.webp" width={1240} height={620} alt="玩家坐在沙發上玩手機益智遊戲" caption="想想上一款讓你忍不住再玩一局的遊戲，你最常重複什麼動作？" />
 
 [上一篇](/zh-tw/blog/mda-framework/)我們介紹了 MDA：機制產生動態，動態帶來感受。循環是遊戲裡最重要的動態之一，因為玩家真正花時間待著的地方就是循環。這是「給遊戲開發者的遊戲學入門」系列的第二篇，要來談什麼是核心循環、循環如何一層套一層，以及怎麼看出一個循環沒有發揮作用。
 
@@ -22,6 +27,8 @@ export const meta = {
 
 > **行動 → 獎勵 → 成長 →** 再次行動
 
+<AiImage locale="zh-tw" src="/images/blog/core-loop-cycle.webp" lightSrc="/images/blog/core-loop-cycle-light.webp" width={1240} height={620} alt="箭頭將三個紅方塊、金幣和火箭道具連成一圈" caption="下一局能用上火箭道具，就有了收集金幣的理由。" />
+
 <mark>少了第三環「成長」，循環就接不起來。</mark>金幣存了卻沒地方花，就等於拿到了獎勵，卻哪裡也去不了。玩家很快就會開始想：「我收集這些要幹嘛？」Roblox 的創作者文件也指出，少了推動玩家前進的「成長引擎」，遊戲就會變得重複又膚淺。
 
 **每轉一圈，就多懂一點。** 遊戲設計師 Daniel Cook 在文章〈Loops and Arcs〉中，把循環說成發生在玩家腦中的事。用同一款益智遊戲來看是這樣：
@@ -29,6 +36,8 @@ export const meta = {
 - 一開始看到哪裡能消就消哪裡。
 - 後來發現，消掉下方的方塊，上面的方塊會掉下來，引發連鎖消除。
 - 從下一關起，就會刻意從下面開始消。
+
+<AiImage locale="zh-tw" src="/images/blog/core-loop-cascade.webp" lightSrc="/images/blog/core-loop-cascade-light.webp" width={1240} height={620} alt="底部的星星方塊消除，上方的方塊落下" caption="發現從下方消除能觸發連鎖反應後，下一步就會不同。" />
 
 試試看、看結果、心想「原來要這樣」然後修正想法，再試一次。每轉一圈就更了解這款遊戲一點，而這種「越來越懂」的感覺，讓重複不會變得無聊。
 
@@ -40,11 +49,15 @@ Cook 拿來和循環對照的是**弧線（arc）**：像劇情動畫或小說�
 | 樂趣從哪來 | 每轉一圈都多一點的技術和理解 | 劇情、演出等內容本身 |
 | 例子 | 消方塊、種田、戰鬥 | 結局動畫、劇情對白 |
 
+<AiImage locale="zh-tw" src="/images/blog/core-loop-arc.webp" lightSrc="/images/blog/core-loop-arc-light.webp" width={1240} height={620} alt="在環形賽道上奔馳的車和從書中通往城堡的路" caption="循環讓人一圈圈進步，故事弧則帶人走向結局。" />
+
 大多數遊戲兩者都會用。這篇文章談的是占去大部分遊玩時間的循環。
 
 ## 三種時間尺度的循環
 
 小循環裝在大循環裡面，所以用時間尺度拆開來看會比較好懂。消一次方塊的幾秒鐘循環累積成一局，一局一局再累積成好幾天的循環。大多數手機遊戲用這三層就夠了。
+
+<AiImage locale="zh-tw" src="/images/blog/core-loop-scales.webp" lightSrc="/images/blog/core-loop-scales-light.webp" width={1240} height={620} alt="輕點寶石的手指、獎盃和新島嶼" caption="一次次點擊累積成一次過關，多次過關後便能探索新地區。" />
 
 ### 幾秒：每一瞬間的循環
 
@@ -72,6 +85,8 @@ Cook 拿來和循環對照的是**弧線（arc）**：像劇情動畫或小說�
 
 星露谷物語（Stardew Valley）的循環很容易看出來，是很好的例子。
 
+<AiImage locale="zh-tw" src="/images/blog/core-loop-farm.webp" lightSrc="/images/blog/core-loop-farm-light.webp" width={1240} height={620} alt="農夫在田裡為幼苗澆水" caption="澆水只要一瞬間，收成卻要等好幾天。" />
+
 - **幾秒**：用鋤頭翻土、播種、澆水，每個動作都有清楚的聲音和畫面回饋。
 - **遊戲裡的一天**：體力和時間限制了能做的事，所以每一天都是一個小計畫。把作物和物品放進出貨箱，睡一覺之後金幣就會入帳。睡覺代表一天結束，也自然形成一個可以停下來的地方。
 - **更長的週期**：作物要好幾天才會長成，季節不同能種的作物也不同。出貨賺來的錢可以買更好的種子、工具和建築，讓隔天的玩法跟著改變。
@@ -80,11 +95,19 @@ Cook 拿來和循環對照的是**弧線（arc）**：像劇情動畫或小說�
 
 > 出貨作物 → 拿到金幣 → 用金幣買種子 → 明天有東西可以種 → 再出貨
 
+<AiImage locale="zh-tw" src="/images/blog/core-loop-harvest.webp" lightSrc="/images/blog/core-loop-harvest-light.webp" width={1240} height={620} alt="從一箱胡蘿蔔連到金幣和種子的箭頭" caption="今天的收成換來明天要播的種子。" />
+
 <mark>沒有任何一條死路。</mark>不過，星露谷的「一天」是遊戲裡的一天。手機遊戲講到「好幾天」的循環，通常指的是現實中的日子，要煩惱的事情會有點不同。
 
 ## 套用到我們的遊戲
 
 我們用自己的放置點擊遊戲 [我家的魔王大人](/zh-tw/games/my-demon-queen/) 來想想循環。故事是一位魔王大人占領了你家的沙發，而她的魔王軍只有一隻小史萊姆。
+
+<Gallery>
+  <Figure src="/images/games/queen-04-zh-tw.webp" width={640} height={1138} alt="魔王用雙手比出愛心" caption="點擊後的反應" />
+  <Figure src="/images/games/queen-06-zh-tw.webp" width={640} height={1138} alt="寵物們挑戰頭目的畫面" caption="頭目戰" />
+  <Figure src="/images/games/queen-08-zh-tw.webp" width={640} height={1138} alt="選擇服裝的衣櫃" caption="收集服裝" />
+</Gallery>
 
 | 尺度 | 玩家在做什麼 | 這個循環的樂趣 |
 |---|---|---|
@@ -106,6 +129,8 @@ Cook 拿來和循環對照的是**弧線（arc）**：像劇情動畫或小說�
 
 不管是我們自己的遊戲，還是拿來研究的其他遊戲，我們都會留意這些警訊：
 
+<AiImage locale="zh-tw" src="/images/blog/core-loop-broken.webp" lightSrc="/images/blog/core-loop-broken-light.webp" width={1240} height={620} alt="玩家在斷裂的鎖鏈與成堆金幣旁感到無聊" caption="金幣越堆越高，卻沒有下一步可做，循環在哪裡斷了？" />
+
 - **核心動作變成苦差事。** 只為了拿獎勵才勉強點擊的循環很脆弱。曾在 Bungie 主持使用者研究的 John Hopson 認為，<mark>獎勵無法取代樂趣</mark>，行動和獎勵兩者都應該真正好玩。
 - **獎勵沒有去處。** 沒東西可買的貨幣、什麼都改變不了的道具，都會切斷通往成長的環節。
 - **第一個獎勵來得太晚。** 一局的循環如果要太久才接起來，新玩家還沒感受到樂趣就離開了。
@@ -121,6 +146,8 @@ Cook 拿來和循環對照的是**弧線（arc）**：像劇情動畫或小說�
 
 以前面的益智遊戲來說，就是「玩家消方塊得到金幣，因此能用道具挑戰困難關卡」。如果這句話寫不出來，就代表循環某處缺了一塊。
 
+<AiImage locale="zh-tw" src="/images/blog/core-loop-test.webp" lightSrc="/images/blog/core-loop-test-light.webp" width={1240} height={620} alt="畫有方塊、金幣與火箭的筆記本和碼錶" caption="實際測量從第一次行動到拿到第一份獎勵的時間。" />
+
 - **確認每個獎勵都有下一個行動。** 把死路劃掉。
 - **用三種尺度寫下循環。** 幾秒、一局、好幾天。
 - **打磨每一瞬間的動作。** 就算沒有獎勵也要很舒服。
@@ -128,6 +155,8 @@ Cook 拿來和循環對照的是**弧線（arc）**：像劇情動畫或小說�
 - **記下試玩時玩家停下來的地方。** 那裡常常就是沒接起來的循環。
 
 下一篇要談心流與難度：太簡單的循環為什麼會無聊，太難的循環為什麼會被放棄，以及怎麼讓玩家待在兩者之間。
+
+<AiImage locale="zh-tw" src="/images/blog/core-loop-difficulty.webp" lightSrc="/images/blog/core-loop-difficulty-light.webp" width={1240} height={620} alt="冒險者爬上平地與峭壁之間的小山" caption="多陡的坡會讓人想再挑戰一次？" />
 
 ## 參考資料
 
