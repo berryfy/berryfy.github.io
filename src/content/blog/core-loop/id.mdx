@@ -7,11 +7,11 @@ export const meta = {
   coverAlt: "Tulisan CORE LOOP dan dua panah yang mengitari koin emas",
 };
 
-Coba ingat game mobile terakhir yang bikin kamu susah berhenti. Kemungkinan besar kamu tidak melakukan seratus hal berbeda. Kamu melakukan satu hal, berulang-ulang, dan setiap kali rasanya sedikit lebih baik dari sebelumnya. Detak jantung yang berulang ini disebut desainer sebagai **core loop**.
+Coba ingat game mobile terakhir yang bikin kamu susah berhenti. Kemungkinan besar kamu tidak melakukan seratus hal berbeda. Kamu melakukan satu hal, berulang-ulang, dan setiap kali rasanya sedikit lebih baik dari sebelumnya. Para desainer menyebut detak jantung yang berulang ini **core loop**.
 
 <AiImage locale="id" src="/images/blog/core-loop-play.webp" lightSrc="/images/blog/core-loop-play-light.webp" width={1240} height={620} alt="Pemain menikmati teka-teki di ponsel sambil duduk di sofa" caption="Dalam game terakhir yang membuatmu ingin main sekali lagi, aksi apa yang paling sering kamu ulangi?" />
 
-Di [tulisan sebelumnya](/id/blog/mda-framework/) kita membahas MDA: mekanik menciptakan dinamika, dan dinamika menciptakan perasaan. Loop adalah salah satu dinamika terpenting dalam game, karena di situlah pemain benar-benar menghabiskan waktunya. Tulisan kedua dalam seri _Belajar teori desain game untuk developer_ ini membahas apa itu core loop, bagaimana loop saling bersarang, dan bagaimana mengenali loop yang tidak bekerja dengan baik.
+Di [tulisan sebelumnya](/id/blog/mda-framework/) kita membahas MDA: mekanik menciptakan dinamika, dan dinamika menciptakan perasaan. Loop adalah salah satu dinamika terpenting dalam game, karena di situlah pemain benar-benar menghabiskan waktunya. Tulisan kedua dalam seri _Belajar teori desain game untuk developer_ ini membahas apa itu core loop, bagaimana loop saling bersarang, dan cara mengenali loop yang tidak berjalan dengan baik.
 
 ## Apa itu core loop
 
@@ -23,13 +23,13 @@ Mari ikuti satu putaran di game puzzle match-3.
 2. **Hadiah**: balok-balok itu pecah, lalu kamu mendapat poin dan koin. Itu tanda bahwa kamu baru saja berhasil.
 3. **Kemajuan**: koin dipakai untuk membeli booster, sehingga kamu bisa mencoba lagi level sulit yang tadi bikin buntu.
 
-Lalu kamu kembali ke langkah 1 dan mencocokkan balok lagi. Putaran itu, diulang ratusan kali, adalah sebagian besar pengalaman memainkan game tersebut.
+Lalu kamu kembali ke langkah 1 dan mencocokkan balok lagi. Putaran yang diulang ratusan kali inilah yang mengisi sebagian besar pengalaman bermain game itu.
 
 > **Tindakan → hadiah → kemajuan →** tindakan lagi
 
 <AiImage locale="id" src="/images/blog/core-loop-cycle.webp" lightSrc="/images/blog/core-loop-cycle-light.webp" width={1240} height={620} alt="Panah menghubungkan tiga blok merah, koin, dan booster roket dalam satu putaran" caption="Koin layak dikumpulkan karena boosternya bisa dipakai pada percobaan berikutnya." />
 
-<mark>Kalau mata rantai ketiga, yaitu kemajuan, hilang, loop tidak tertutup.</mark> Kalau koin terus terkumpul tapi tidak ada yang bisa dibeli, hadiah memang didapat tapi tidak mengarah ke mana-mana. Pemain akan segera bertanya, "Buat apa aku mengumpulkan ini?" Dokumentasi kreator Roblox juga menyebut bahwa tanpa mesin kemajuan yang mendorong pemain maju, game jadi repetitif dan dangkal.
+<mark>Tanpa mata rantai ketiga, yaitu kemajuan, loop tidak akan tertutup.</mark> Kalau koin terus terkumpul tapi tidak ada yang bisa dibeli, hadiah memang didapat tapi tidak mengarah ke mana-mana. Pemain akan segera bertanya, "Buat apa aku mengumpulkan ini?" Dokumentasi kreator Roblox juga menyebut bahwa tanpa mesin kemajuan yang mendorong pemain maju, game jadi repetitif dan dangkal.
 
 <LinkCard url="https://create.roblox.com/docs/production/game-design/core-loops" />
 
@@ -65,7 +65,7 @@ Loop kecil berada di dalam loop yang lebih besar, jadi lebih mudah dipahami kala
 
 ### Hitungan detik: loop dari momen ke momen
 
-Ini adalah satu aksi dan umpan balik langsungnya: ketukan, usapan, tuangan, lompatan. Aksi ini harus terasa enak bahkan tanpa hadiah jangka panjang, karena pemain melakukannya ribuan kali. Kita akan membahasnya lebih dalam di tulisan tentang game feel nanti.
+Inilah satu aksi beserta umpan balik langsungnya: ketukan, usapan, tuangan, lompatan. Aksi ini harus terasa enak bahkan tanpa hadiah jangka panjang, karena pemain melakukannya ribuan kali. Kita akan membahasnya lebih dalam di tulisan tentang game feel nanti.
 
 ### Satu sesi: loop tujuan jangka pendek
 
@@ -119,7 +119,7 @@ Begini cara kami memikirkan loop di [Ratu Iblisku](/id/games/my-demon-queen/), g
 | Satu sesi | Membesarkan pasukan dengan mana | 15 pet dengan keahlian masing-masing bertarung otomatis melawan bos, dan kamu mengalahkan bos berikutnya |
 | Berhari-hari | Mengisi lemari dan mencapai stage yang lebih jauh | Memadukan 40 kostum dan 20 latar |
 
-Kami ingin satu ketukan pun punya kepribadian, karena itu sang Ratu bereaksi.
+Kami ingin setiap ketukan punya kepribadian, makanya sang Ratu selalu bereaksi.
 
 <mark>Pertanyaan yang terus kami ajukan pada diri sendiri: apakah setiap hadiah mengarah ke suatu tempat?</mark> Kalau dipecah per loop:
 
@@ -131,7 +131,7 @@ Kalau jawabannya kabur, biasanya di situlah loop perlu diperbaiki.
 
 ## Tanda-tanda loop yang lemah
 
-Inilah tanda peringatan yang kami perhatikan, baik di game kami sendiri maupun di game yang kami pelajari:
+Berikut tanda bahaya yang kami perhatikan, baik di game kami sendiri maupun di game yang kami pelajari:
 
 <AiImage locale="id" src="/images/blog/core-loop-broken.webp" lightSrc="/images/blog/core-loop-broken-light.webp" width={1240} height={620} alt="Pemain yang bosan di samping rantai putus dan tumpukan koin" caption="Jika koin menumpuk tanpa ada yang bisa dilakukan, di mana loop terputus?" />
 
@@ -139,7 +139,7 @@ Inilah tanda peringatan yang kami perhatikan, baik di game kami sendiri maupun d
 - **Hadiah tidak mengarah ke mana-mana.** Mata uang tanpa barang yang layak dibeli, atau item yang tidak mengubah apa pun, memutus mata rantai ke progres.
 - **Hadiah pertama datang terlambat.** Kalau loop sesi terlalu lama tertutup, pemain baru keburu pergi sebelum merasakannya.
 - **Progres tidak terlihat.** Pemain tidak bisa merasakan loop yang tidak bisa mereka lihat. Bar, angka, dan perubahan yang kelihatan sangat membantu.
-- **Pemain ingin melewati loop kecil.** Kalau pemain ingin melewati atau mengotomatiskan aksi momen ke momen secepat mungkin, berarti intinya tidak bekerja.
+- **Pemain ingin melewati loop kecil.** Kalau pemain ingin melewati atau mengotomatiskan aksi momen ke momen secepat mungkin, berarti aksi intinya belum berhasil.
 - **Ada loop yang hilang.** Ketukan yang enak tanpa tujuan sesi terasa hampa. Tujuan jangka panjang dengan ketukan yang membosankan terasa seperti kerja.
 
 ## Checklist core loop singkat

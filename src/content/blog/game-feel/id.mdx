@@ -22,7 +22,7 @@ Ini tulisan keenam dalam seri "Belajar teori desain game untuk developer". Di [t
 
 ## Apa itu game feel
 
-Desainer Steve Swink benar-benar menulis satu buku tentang topik ini. Dalam _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), ia mendefinisikan game feel seperti ini:
+Desainer Steve Swink bahkan menulis satu buku khusus tentang topik ini. Dalam _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), ia mendefinisikan game feel seperti ini:
 
 > Kendali waktu nyata atas objek virtual di ruang simulasi, dengan interaksi yang ditonjolkan oleh polish.
 
@@ -53,7 +53,7 @@ Contoh lompatan di tabel adalah tambahan dari kami. Daftarnya tidak perlu dihafa
 
 <AiImage locale="id" src="/images/blog/feel-jump.webp" lightSrc="/images/blog/feel-jump-light.webp" width={1200} height={600} alt="Petualang melompati jurang dengan debu mengepul di kakinya" caption="Celah memberi alasan untuk melompat. Debu memberi tahu kapan kaki meninggalkan tanah." />
 
-Sebelumnya, dalam tulisan untuk Gamasutra (sekarang Game Developer), Swink menekankan **kesegeraan**: tanpa umpan balik instan, tidak akan ada rasa sedang mengendalikan sesuatu. <mark>Kalau karakter baru mulai bergerak satu ketukan setelah tombol ditekan, rasanya bukan seperti tanganmu sendiri, melainkan seperti sedang meminta tolong.</mark>
+Sebelumnya, dalam tulisan untuk Gamasutra (sekarang Game Developer), Swink menekankan **kesegeraan**: tanpa umpan balik instan, tidak akan ada rasa sedang mengendalikan sesuatu. <mark>Kalau karakter baru mulai bergerak satu ketukan setelah tombol ditekan, rasanya bukan seperti menggerakkan tanganmu sendiri, melainkan seperti minta tolong ke orang lain.</mark>
 
 <AiImage locale="id" src="/images/blog/feel-instant.webp" lightSrc="/images/blog/feel-instant-light.webp" width={1200} height={600} alt="Ibu jari menekan tombol saat karakter melompat di layar" caption="Gerakan pertama harus terlihat begitu tombol ditekan." />
 
@@ -69,7 +69,7 @@ Aturannya hampir tidak berubah, tapi makin banyak efek yang ditumpuk, bola dan p
 
 <AiImage locale="id" src="/images/blog/feel-bricks.webp" lightSrc="/images/blog/feel-bricks-light.webp" width={1200} height={600} alt="Game pemecah bata sederhana dan versi dengan jejak bola serta percikan" caption="Aturannya tetap memantulkan bola untuk memecahkan bata. Ilustrasi ini menggambarkan perubahan dalam demo mereka." />
 
-Deskripsi yang menyertai kode sumbernya merangkum gagasan ini dengan baik. Dengan kata-kata kami: game yang "juicy" terasa hidup, dan input sekecil apa pun memicu rentetan respons. Kalau dijajarkan dengan polish tadi, bedanya terlihat jelas.
+Deskripsi yang menyertai kode sumbernya merangkum gagasan ini dengan baik. Dalam bahasa kami sendiri: game yang "juicy" terasa hidup, dan input sekecil apa pun memicu rentetan respons. Kalau dijajarkan dengan polish tadi, bedanya terlihat jelas.
 
 | | Polish | Juice |
 | --- | --- | --- |
@@ -103,7 +103,7 @@ Berikut teknik-teknik yang sering dipakai. Tidak ada yang baru, dan justru karen
 
 ## Saat juice berubah jadi kebisingan
 
-Lebih banyak tidak selalu lebih baik. Kami selalu mengingat tiga risiko.
+Lebih banyak tidak selalu lebih baik. Ada tiga risiko yang selalu kami ingat.
 
 | Risiko | Dalam satu kalimat |
 | --- | --- |
@@ -146,7 +146,7 @@ Nama dan letaknya bisa sedikit berbeda tergantung pabrikan dan versi. Singkatnya
 
 <AiImage locale="id" src="/images/blog/feel-settings.webp" lightSrc="/images/blog/feel-settings-light.webp" width={1200} height={600} alt="Tangan mengatur penggeser di ponsel" caption="Contoh pengaturan agar pemain bisa memilih intensitas yang nyaman untuk tiap efek." />
 
-Ini usaha kecil yang membawa perbedaan besar.
+Usahanya kecil, tapi dampaknya besar.
 
 ## Penerapan di game kami
 
@@ -154,7 +154,7 @@ Game yang paling membuat kami memikirkan soal rasa adalah [Lulu’s Potion Shop]
 
 <AiImage locale="id" src="/images/blog/feel-pour.webp" lightSrc="/images/blog/feel-pour-light.webp" width={1200} height={600} alt="Ramuan hijau kebiruan mengalir tipis dari satu botol ke botol lain" caption="Setelah berkali-kali menuang, jeda antara memiringkan botol dan aliran pertama mulai terasa." />
 
-Inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung merujuk ke teknik dan risiko di atas.
+Berikut pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung merujuk ke teknik dan risiko di atas.
 
 - **Apakah tuangan dimulai tepat saat diketuk?** (Waktu respons) Jeda sekecil apa pun bisa membuat puzzle yang tenang terasa lamban.
 - **Apakah menyelesaikan satu botol terasa berbeda dari tuangan biasa?** (Menutupi informasi) Kalau setiap tuangan dirayakan sama meriahnya, momen melengkapi satu warna kehilangan bobotnya.
@@ -163,7 +163,7 @@ Inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung meru
 
 <AiImage locale="id" src="/images/blog/feel-complete.webp" lightSrc="/images/blog/feel-complete-light.webp" width={1200} height={600} alt="Satu botol berwarna seragam bercahaya di antara botol berlapis warna" caption="Beri cahaya hanya saat satu warna terkumpul penuh agar botol yang selesai langsung terlihat." />
 
-Kami pun masih belajar di mana batas "pas". Merekam video pendek lalu menontonnya dengan mata orang yang baru pertama kali melihat, atau dengan suara dimatikan, mengajarkan lebih banyak daripada aturan mana pun.
+Kami pun masih belajar di mana batas "pas". Merekam video pendek lalu menontonnya seolah baru pertama kali melihat, atau dengan suara dimatikan, ternyata lebih banyak mengajari kami daripada aturan mana pun.
 
 <AiImage locale="id" src="/images/blog/feel-review.webp" lightSrc="/images/blog/feel-review-light.webp" width={1200} height={600} alt="Pengembang menonton ulang rekaman puzzle tanpa suara" caption="Bisakah kamu mengenali saat botol selesai tanpa mendengar suaranya?" />
 

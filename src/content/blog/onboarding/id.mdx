@@ -4,7 +4,7 @@ export const meta = {
     "Belajar sambil bermain, satu mekanik dalam satu waktu, tempat aman untuk gagal, dan lebih sedikit teks: pelajaran onboarding dari World 1-1 Super Mario Bros.",
 };
 
-Seorang pemain baru membuka game kamu. Dia belum tahu aturannya, tidak membaca halaman toko dengan teliti, dan ada puluhan aplikasi lain yang tinggal satu ketukan jauhnya. <mark>Bagi banyak orang, rasa beberapa menit pertama adalah rasa game itu secara keseluruhan.</mark> Kalau menit-menit itu penuh petunjuk panjang, mereka mungkin tidak pernah sampai ke bagian yang paling kamu banggakan.
+Seorang pemain baru membuka game kamu. Dia belum tahu aturannya, tidak membaca halaman toko dengan teliti, dan puluhan aplikasi lain siap dibuka hanya dengan satu ketukan. <mark>Bagi banyak orang, kesan beberapa menit pertama itulah kesan mereka terhadap seluruh game.</mark> Kalau menit-menit itu penuh petunjuk panjang, mereka mungkin tidak pernah sampai ke bagian yang paling kamu banggakan.
 
 Di bagian kedelapan seri _Belajar teori desain game untuk developer_, kita membahas **onboarding**: cara sebuah game mengajarkan dirinya sendiri kepada pemain baru. Kami sendiri masih mencari-cari jawabannya, jadi anggap ini catatan belajar, bukan resep pasti.
 
@@ -24,14 +24,14 @@ Dari cakupannya, tutorial paling sempit, onboarding membungkusnya, dan FTUE meny
 
 ## Contoh klasik: World 1-1
 
-Contoh paling terkenal adalah level pertama _Super Mario Bros._ (1985). Dalam wawancara video dengan Eurogamer pada 2015, Shigeru Miyamoto menjelaskan bahwa World 1-1 dirancang berisi semua yang dibutuhkan pemain untuk perlahan dan secara alami memahami apa yang sedang mereka lakukan, supaya setelah itu mereka bisa bermain dengan bebas. Hampir tidak ada teks di level itu. <mark>Yang mengajar adalah levelnya sendiri.</mark>
+Contoh paling terkenal adalah level pertama _Super Mario Bros._ (1985). Dalam wawancara video dengan Eurogamer pada 2015, Shigeru Miyamoto menjelaskan bahwa World 1-1 dirancang memuat semua yang dibutuhkan pemain agar pelan-pelan dan secara alami paham apa yang sedang mereka lakukan, supaya setelah itu mereka bisa bermain dengan bebas. Hampir tidak ada teks di level itu. <mark>Yang mengajar adalah levelnya sendiri.</mark>
 
 Beberapa momen memperlihatkan caranya:
 
 | Momen | Apa yang dilakukan level | Apa yang dipelajari pemain |
 | --- | --- | --- |
 | **Goomba pertama** | Satu musuh berjalan mendekat | Cara melompatinya, dan bahwa menginjaknya bisa mengalahkannya |
-| **Jamur pertama** | Keluar dari balok, meluncur, memantul di pipa, lalu kembali ke arah Mario | Walau mencoba menghindar, pemain tetap menyentuhnya, tubuh membesar, dan tahu itu hal baik |
+| **Jamur pertama** | Keluar dari balok, meluncur, memantul di pipa, lalu kembali ke arah Mario | Walau mencoba menghindar, pemain tetap menyentuhnya, Mario membesar, dan pemain tahu itu hal baik |
 | **Pipa dengan tinggi berbeda** | Tinggi pipa-pipanya berbeda-beda | Menahan tombol lompat lebih lama membuat lompatan lebih tinggi |
 | **Lubang yang punya dasar** | Beberapa lubang di awal bisa dipanjat keluar | Bisa berlatih melompat tanpa kehilangan nyawa |
 
@@ -53,7 +53,7 @@ Berikut lima prinsipnya sekilas:
 
 ### Belajar sambil bermain
 
-Membaca aturan tidak sama dengan memakainya. Daripada menjelaskan, <mark>ciptakan situasi saat tindakan paling alami adalah jawaban yang benar, lalu pastikan lewat umpan balik.</mark> Di World 1-1, Goomba berjalan mendekat dan pemain melompat. Tidak ada yang perlu bilang "Tekan A."
+Membaca aturan tidak sama dengan memakainya. Daripada menjelaskan, <mark>ciptakan situasi yang membuat tindakan paling alami sekaligus menjadi jawaban yang benar, lalu pastikan lewat umpan balik.</mark> Di World 1-1, Goomba berjalan mendekat dan pemain melompat. Tidak ada yang perlu bilang "Tekan A."
 
 Kalau dua cara mengajarkan "lompat" yang sama dijajarkan, bedanya kelihatan.
 
@@ -86,7 +86,7 @@ Di sini, "murah" punya dua arti:
 
 Di bidang UX, Jakob Nielsen menjelaskan **pengungkapan bertahap** (progressive disclosure) seperti ini: tampilkan dulu beberapa pilihan terpenting saja, lalu pindahkan fitur lanjutan atau yang jarang dipakai ke layar berikutnya. Menurutnya, cara ini membuat software lebih mudah dipelajari dan mengurangi kesalahan.
 
-Game juga bisa memakai cara yang sama untuk sistem, mata uang, dan menu. Game punya toko, layar crafting, atau panel pengaturan **bukan berarti semuanya harus terlihat di menit pertama.** Munculkan saat mulai berguna.
+Game juga bisa memakai cara yang sama untuk sistem, mata uang, dan menu. Meski game punya toko, layar crafting, atau panel pengaturan, **bukan berarti semuanya harus terlihat di menit pertama.** Munculkan saat mulai berguna.
 
 Misalnya, apa yang tampil di layar bisa dibagi menurut waktu seperti ini:
 
@@ -114,7 +114,7 @@ Kadang teks memang perlu, tapi setiap barisnya adalah waktu yang tidak dipakai b
 | Setelah terbiasa | Mencoba 64 kepingan dengan kaca pembesar untuk melihat motif kecil |
 | Saat butuh bantuan | Filter kepingan tepi dan pratinjau gambar utuh selama lima detik |
 
-Dilihat dari kacamata tulisan ini, inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung adalah prinsip di atas.
+Dengan kacamata tulisan ini, berikut pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung adalah prinsip di atas.
 
 - **Apakah tindakan pertama terjadi dalam beberapa detik setelah game dibuka?** (Belajar sambil bermain)
 - **Apakah setiap bantuan muncul saat pemain kemungkinan membutuhkannya, bukan sekaligus dalam satu daftar?** (Pengungkapan bertahap)
@@ -124,7 +124,7 @@ Kami belum punya jawaban sempurna, tapi menuliskan pertanyaannya saja sudah meng
 
 ## Daftar periksa onboarding
 
-- **Ukur waktu sampai tindakan pertama.** Waktu yang dibutuhkan pemain baru untuk melakukan sesuatu yang berarti hampir selalu lebih baik kalau lebih singkat.
+- **Ukur waktu sampai tindakan pertama.** Makin cepat pemain baru bisa melakukan sesuatu yang berarti, hampir selalu makin baik.
 - **Tulis mekanik sesuai urutan kemunculannya.** Apakah masing-masing diperkenalkan sendiri, dengan ruang untuk berlatih?
 - **Buat kegagalan di awal murah.** Biarkan pemain langsung mencoba lagi.
 - **Sembunyikan sistem yang belum dibutuhkan.** Tampilkan saat mulai berguna.

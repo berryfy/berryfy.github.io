@@ -12,7 +12,7 @@ Siapa pun yang suka main game pasti pernah berhenti main karena salah satu dari 
 
 <AiImage locale="id" src="/images/blog/flow-extremes.webp" lightSrc="/images/blog/flow-extremes-light.webp" width={1200} height={600} alt="Seorang pemain mengertakkan gigi sementara yang lain menguap di depan ponsel" caption="Yang satu sudah gagal lima kali. Yang lain bisa menang sambil memejamkan mata." />
 
-Ini adalah tulisan ketiga dalam seri pengantar teori desain game kami. Di tulisan [kerangka MDA](/id/blog/mda-framework/), kami membahas cara merancang game dengan bertolak dari pengalaman pemain. Di tulisan [core loop](/id/blog/core-loop/), kami melihat aksi yang diulang-ulang oleh pemain. Kali ini kita bahas seberapa sulit aksi itu seharusnya, dan bagaimana tingkat kesulitannya berubah sepanjang game. Kami sendiri juga masih belajar, jadi anggap saja ini catatan belajar yang kami bagikan.
+Ini tulisan ketiga dalam seri pengantar teori desain game kami. Di tulisan [kerangka MDA](/id/blog/mda-framework/), kami membahas cara merancang game dengan bertolak dari pengalaman pemain. Di tulisan [core loop](/id/blog/core-loop/), kami melihat aksi yang terus diulang pemain. Kali ini kita bahas seberapa sulit aksi itu seharusnya, dan bagaimana tingkat kesulitannya berubah sepanjang game. Kami sendiri juga masih belajar, jadi anggap saja ini catatan belajar yang kami bagikan.
 
 ## Apa itu flow
 
@@ -24,7 +24,7 @@ Psikolog Mihaly Csikszentmihalyi bertahun-tahun mewawancarai orang-orang yang pe
 
 <AiImage locale="id" src="/images/blog/flow-focus.webp" lightSrc="/images/blog/flow-focus-light.webp" width={1200} height={600} alt="Pemanjat tebing, pecatur, dan pelukis yang sedang berkonsentrasi" caption="Pikiran hanya tertuju pada pegangan, langkah, atau sapuan kuas berikutnya." />
 
-Dalam artikel pendek di _Communications of the ACM_ tahun 2007, desainer game Jenova Chen merangkum delapan komponen flow yang ditemukan Csikszentmihalyi. Di tabel berikut, kolom kiri berisi komponen tersebut, sedangkan kolom kanan adalah contoh dari kami tentang wujudnya di game.
+Dalam artikel pendek di _Communications of the ACM_ tahun 2007, desainer game Jenova Chen merangkum delapan komponen flow yang ditemukan Csikszentmihalyi. Kolom kiri tabel berikut memuat kedelapan komponen itu, sedangkan kolom kanan berisi contoh kami tentang wujudnya di game.
 
 | Komponen flow | Wujudnya di game |
 |---|---|
@@ -63,7 +63,7 @@ Ada dua hal yang berguna dari grafik ini.
 
 <AiImage locale="id" src="/images/blog/flow-practice.webp" lightSrc="/images/blog/flow-practice-light.webp" width={1200} height={600} alt="Pemain yang tegang dan pemain yang santai menghadapi pijakan yang sama" caption="Levelnya tetap sama, tetapi rasanya makin mudah saat keterampilan bertambah." />
 
-Untungnya, masih ada ruang bernapas. Chen menyebut orang mau menahan bagian yang kurang seru sebentar, asalkan mereka menunggu sesuatu yang lebih seru segera datang. Karena itu kurva kesulitan tidak harus naik lurus. Hal ini akan kita bahas lagi di bagian "Membentuk kurva kesulitan".
+Untungnya, masih ada ruang bernapas. Chen menyebut orang mau menahan bagian yang kurang seru sebentar, asalkan mereka menunggu sesuatu yang lebih seru segera datang. Karena itu kurva kesulitan tidak harus naik lurus. Soal ini akan kita bahas lagi di bagian "Membentuk kurva kesulitan".
 
 ## Contoh terkenal: flOw
 
@@ -88,7 +88,7 @@ Kurva kesulitan adalah garis yang muncul kalau kita menandai tingkat kesulitan s
 
 ### Kenapa tanjakan lurus melelahkan
 
-Desain pertama yang terlintas biasanya tanjakan yang stabil: setiap level dibuat sedikit lebih sulit dari sebelumnya. Tapi dalam artikel Game Developer tahun 2021, Stuart Burfield, developer game puzzle _Puzzledorf_, menceritakan bahwa kurva ini tidak berjalan baik dengan para playtester-nya. Karena tiap level makin lama diselesaikan, banyak dari mereka yang berhenti. Suara hati mereka mungkin kira-kira begini:
+Desain pertama yang terlintas biasanya tanjakan yang stabil: setiap level dibuat sedikit lebih sulit dari sebelumnya. Tapi dalam artikel Game Developer tahun 2021, Stuart Burfield, developer game puzzle _Puzzledorf_, bercerita bahwa kurva ini tidak cocok bagi para playtester-nya. Karena tiap level makin lama diselesaikan, banyak dari mereka yang berhenti. Suara hati mereka mungkin kira-kira begini:
 
 > Levelnya makin lama makin makan waktu. Sepertinya aku memang tidak jago.
 
@@ -169,7 +169,7 @@ Game puzzle sortir warna kami, [Lulu’s Potion Shop](/id/games/lulus-potion-sho
 
 Elemen seperti inilah yang paling mudah merusak saluran flow. Jadi saat menggarap level, kami terus bertanya pada diri sendiri:
 
-- Saat botol tersegel pertama kali muncul, apakah levelnya cukup sederhana sehingga pemain cukup fokus pada satu aturan baru itu?
+- Saat botol tersegel pertama kali muncul, apakah levelnya cukup sederhana agar pemain bisa fokus pada satu aturan baru itu?
 - Setelah level yang membuat kami lama berpikir, apakah level berikutnya memberi kesempatan menikmati hal yang baru dipelajari?
 - Apakah variasi baru datang sebelum menyortir terasa seperti kerja rutin?
 
@@ -180,7 +180,7 @@ Kami belum punya jawaban sempurna. Cara paling jujur menurut kami adalah memaink
 - **Lihat bentuk kurvanya.** Petakan tingkat kesulitan setiap level secara berurutan, lalu perhatikan bentuknya, bukan hanya puncaknya.
 - **Beri jeda setelah setiap puncak.** Sambung level sulit dengan level tempat pemain bisa memakai hal yang baru dipelajari.
 - **Perkenalkan satu aturan baru setiap kali.** Tunjukkan di level yang susunannya saja sudah menjelaskan aturan itu.
-- **Kalau kesulitan menyesuaikan diri, pikirkan saat ketahuan.** Tentukan apakah pemain perlu diberi tahu, dan uji bagaimana rasanya saat mereka tahu.
+- **Kalau kesulitannya menyesuaikan diri, pikirkan saat pemain menyadarinya.** Tentukan apakah pemain perlu diberi tahu, dan uji bagaimana rasanya saat mereka tahu.
 - **Biarkan pemain memilih tantangan di dalam permainan.** Kalau bisa, jadikan pilihan dalam permainan biasa, bukan di menu pengaturan.
 - **Amati pemain sungguhan.** Kurva yang mulus di atas kertas bisa terasa seperti tembok saat dimainkan.
 
