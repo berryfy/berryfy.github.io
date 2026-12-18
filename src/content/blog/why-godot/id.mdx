@@ -36,11 +36,25 @@ Bagi developer solo, ini lebih penting daripada kedengarannya. Waktu Unity mengu
 
 ### Ringan dan cepat dicoba
 
-Editornya kecil untuk diunduh dan cepat dibuka. Jarak antara mengubah satu scene dan langsung menjalankannya pendek, jadi bagian yang baru terasa saat dimainkan, seperti game feel, mudah disetel berkali-kali. Cara menyetel game feel sudah kami bahas di [Kenapa menekan tombol bisa terasa memuaskan](/id/blog/game-feel/).
+Hampir tidak ada yang perlu dipasang: unduh, jalankan, dan editornya cepat terbuka. Godot juga punya engine khusus 2D yang bekerja dalam satuan piksel layar, jadi praktis untuk game 2D. Jarak antara mengubah satu scene dan langsung menjalankannya pendek, jadi bagian yang baru terasa saat dimainkan, seperti game feel, mudah disetel berkali-kali. Cara menyetel game feel sudah kami bahas di [Kenapa menekan tombol bisa terasa memuaskan](/id/blog/game-feel/).
 
 ### Node dan scene cocok untuk game kecil
 
 Di Godot, semuanya adalah **node**, dan kumpulan node disebut **scene**. Satu botol ramuan, satu tombol, atau satu layar bisa menjadi scene sendiri, lalu game disusun dengan memasukkan scene ke dalam scene lain. Game puzzle kecil mudah dipecah menjadi bagian-bagian seperti ini, jadi strukturnya cepat terbentuk.
+
+Skrip biasanya ditulis dengan GDScript. Sintaksnya mirip Python, jadi mudah dibaca meski baru pertama kali melihatnya. Berikut contoh skrip yang dipasang di scene botol ramuan. Saat botol disentuh, ia mengirim **sinyal** bernama `tapped`, lalu layar tempat botol itu berada menerima dan menanganinya.
+
+```gdscript
+extends Area2D
+
+signal tapped
+
+func _input_event(_viewport, event, _shape_idx):
+    if event is InputEventScreenTouch and event.pressed:
+        tapped.emit()
+```
+
+Botol tidak perlu tahu siapa yang menunggunya, dan layar tidak perlu tahu isi botol. Karena bagian-bagiannya terhubung longgar seperti ini, memperbaiki satu bagian jarang merusak bagian lain.
 
 ### File teks biasa, mudah dikelola
 
@@ -67,12 +81,13 @@ Soal konsol, keadaannya mulai berubah. Pada 4 Desember 2026, Godot Foundation me
   - Anggota tim sudah terbiasa dengan Unity
 - **Flutter lebih cocok jika:**
   - Yang dibuat bukan game, melainkan aplikasi dengan banyak formulir dan daftar
-  - Semua aplikasi yang kami buat memakai Flutter.
-  - Game sederhana bisa dibuat dengan engine Flame, tetapi makin banyak fitur game yang dibutuhkan, makin terasa untungnya memakai game engine.
+  - Game yang sangat sederhana (bisa memakai engine Flame yang berjalan di atas Flutter)
+
+Semua aplikasi kami juga dibuat dengan Flutter. Namun makin banyak fitur game yang dibutuhkan, makin mudah kalau sejak awal memakai game engine.
 
 ## Di game kami
 
-Ketujuh game kami dibuat dengan Godot 4.7 dan GDScript. Lima di antaranya memakai renderer Compatibility yang lebih ringan supaya bisa berjalan di perangkat lama. Dari game puzzle seperti [Otter Logic](/id/games/otter-logic/) sampai game strategi seperti [Get Well Soon, Zombies!](/id/games/zombie-care/), genrenya berbeda, tetapi semuanya dibangun di atas add-on bersama yang sama.
+Ketujuh game kami dibuat dengan Godot 4.7 dan GDScript. Lima di antaranya memakai Compatibility, renderer paling ringan di Godot (bagian yang menggambar grafis), supaya bisa berjalan di perangkat lama. Dari game puzzle seperti [Otter Logic](/id/games/otter-logic/) sampai game strategi seperti [Get Well Soon, Zombies!](/id/games/zombie-care/), genrenya berbeda, tetapi semuanya dibangun di atas add-on bersama yang sama.
 
 Setelah memakai satu engine untuk semuanya, ada satu keuntungan lagi. <mark>Komponen yang kami perbaiki di satu game langsung bisa dipakai di game lain.</mark> Bagi kami yang membuat banyak game sendirian, ini lebih penting daripada fitur engine mana pun.
 

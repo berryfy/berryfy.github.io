@@ -36,11 +36,25 @@ For a solo developer, that matters more than it sounds. When Unity announced a p
 
 ### Light and quick to iterate
 
-The editor is a small download and opens fast. The loop of changing a scene and running it right away is short, which makes it easy to tweak things you can only judge by playing, like game feel. We covered tuning game feel in [Why pressing a button can feel good](/blog/game-feel/)
+There's nothing to install: you download it, run it, and the editor opens fast. It also has a dedicated 2D engine that works in screen pixels, which is handy for 2D games. The loop of changing a scene and running it right away is short, which makes it easy to tweak things you can only judge by playing, like game feel. We covered tuning game feel in [Why pressing a button can feel good](/blog/game-feel/)
 
 ### Nodes and scenes suit small games
 
 In Godot, everything is a **node**, and a group of nodes is a **scene**. A potion bottle, a button or a whole screen can each be a scene, and you build the game by putting scenes inside scenes. Small puzzle games break down neatly into pieces like this, so the structure comes together quickly.
+
+Scripts are mostly written in GDScript. Its syntax is close to Python, so it's easy to read even if you've never seen it. Here's an example script attached to a potion bottle scene. When the bottle is tapped, it sends a **signal** called `tapped`, and the screen the bottle sits on picks it up and handles it.
+
+```gdscript
+extends Area2D
+
+signal tapped
+
+func _input_event(_viewport, event, _shape_idx):
+    if event is InputEventScreenTouch and event.pressed:
+        tapped.emit()
+```
+
+The bottle doesn't need to know who's listening, and the screen doesn't need to know what's inside the bottle. Because the pieces are loosely connected like this, fixing one rarely breaks another.
 
 ### Plain text files are easy to manage
 
@@ -67,12 +81,13 @@ The console side is changing. On December 4, 2026, the Godot Foundation announce
   - Your team already knows Unity
 - **Flutter is better when:**
   - You're making an app full of forms and lists, not a game
-  - All of the apps we make are built with Flutter.
-  - Simple games are possible with the Flame engine, but the more game features you need, the more a game engine pays off.
+  - You're making a very simple game (the Flame engine runs on top of Flutter)
+
+We build all of our apps with Flutter too. But the more game features you need, the more a game engine pays off from day one.
 
 ## How this plays out in our games
 
-All seven of our games are built with Godot 4.7 and GDScript. Five of them use the lighter Compatibility renderer so they run on older devices too. From puzzle games like [Otter Logic](/games/otter-logic/) to strategy games like [Get Well Soon, Zombies!](/games/zombie-care/), the genres differ, but they all sit on the same shared add-on.
+All seven of our games are built with Godot 4.7 and GDScript. Five of them use Compatibility, the lightest of Godot's renderers (the part that draws the graphics), so they run on older devices too. From puzzle games like [Otter Logic](/games/otter-logic/) to strategy games like [Get Well Soon, Zombies!](/games/zombie-care/), the genres differ, but they all sit on the same shared add-on.
 
 Settling on one engine brought another benefit. <mark>A part we fix in one game carries straight over to the others.</mark> For us, making many games alone, that mattered more than any single engine feature.
 
