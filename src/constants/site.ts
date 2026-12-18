@@ -208,6 +208,15 @@ export const localizedRoutes = {
     englishAlias: "/en/apps/my-demon-queen/privacy/",
     indexable: false,
   },
+  girlsRushPrivacy: {
+    paths: {
+      en: "/apps/girls-rush/privacy/",
+      ko: "/ko/apps/girls-rush/privacy/",
+      ja: "/ja/apps/girls-rush/privacy/",
+    },
+    englishAlias: "/en/apps/girls-rush/privacy/",
+    indexable: false,
+  },
   musePiecePrivacy: {
     paths: {
       en: "/apps/musepiece/privacy/",
