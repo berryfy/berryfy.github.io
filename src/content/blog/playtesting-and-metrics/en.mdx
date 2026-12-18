@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import PlaytestChart from "@/features/blog/components/PlaytestChart";
+
 export const meta = {
   title: "Playtesting and metrics: checking fun with numbers",
   description:
     "How to watch a playtest without helping, what retention and funnels can and cannot tell you, and how to measure play without collecting personal data.",
+  coverAlt: "Play Test cover with a controller under a magnifying glass",
 };
 
 By the time a game is close to done, its developers know it far too well. We know where the hidden switch is, which enemy to avoid and what the tiny icon in the corner means. Then someone else picks up the phone, and within a minute they are stuck on a screen we thought was obvious. <mark>Five minutes of watching a real player can teach more than a week of staring at our own build.</mark>
+
+<AiImage locale="en" src="/images/blog/tester-handoff.webp" lightSrc="/images/blog/tester-handoff-light.webp" width={1200} height={600} alt="A developer handing a phone to a tester" caption="Where will a first-time player pause?" />
 
 This is the final part of our series on game design theory. Every earlier post ended with some version of "check whether it works." This one is about how to actually check, in three parts:
 
@@ -27,6 +33,8 @@ There are two broad kinds of evidence, and they answer different questions.
 
 Neither replaces the other. <mark>Numbers can point at a problem without explaining it, and a single playtest can explain a problem without telling you how common it is.</mark>
 
+<AiImage locale="en" src="/images/blog/tester-evidence.webp" lightSrc="/images/blog/tester-evidence-light.webp" width={1200} height={600} alt="A puzzled player beside tally marks and a bar chart" caption="Expressions suggest why. Counts tell us how often." />
+
 ## Running a playtest
 
 The basic setup is simple: find someone who has never seen the game, hand it over and watch.
@@ -35,19 +43,27 @@ The basic setup is simple: find someone who has never seen the game, hand it ove
 
 The hardest part is keeping quiet. When a player struggles, every developer wants to say "tap the button on the left." Resist it. <mark>If you need to explain something, that need is itself the finding.</mark> Write it down. Players who download your game won't have you sitting next to them.
 
+<AiImage locale="en" src="/images/blog/tester-quiet.webp" lightSrc="/images/blog/tester-quiet-light.webp" width={1200} height={600} alt="An observer covering his mouth as the tester plays" caption="When you feel like giving a hint, wait another moment." />
+
 It helps to give a task instead of instructions. Say something like this, and then let them work out the rest.
 
 > "Try to clear the first few stages."
 
+<AiImage locale="en" src="/images/blog/tester-task.webp" lightSrc="/images/blog/tester-task-light.webp" width={1200} height={600} alt="A red flag beyond floating islands" caption="Give players a goal and let them find the route." />
+
 ### Ask them to think aloud
 
 In a **think-aloud** session, you ask the player to say what they are thinking as they play: "I guess this is a shop?", "Why did that fail?" Usability expert Jakob Nielsen sums up the method in three steps.
+
+<AiImage locale="en" src="/images/blog/tester-think.webp" lightSrc="/images/blog/tester-think-light.webp" width={1200} height={600} alt="A player picturing a shop" caption="“Is that a shop?” Thinking aloud reveals expectations." />
 
 1. **People:** Recruit representative users.
 2. **Tasks:** Give them representative tasks.
 3. **Silence:** Stay quiet while they talk.
 
 He also warns that a facilitator who keeps interrupting can change how people behave, so the results stop reflecting real use.
+
+<AiImage locale="en" src="/images/blog/tester-nielsen.webp" lightSrc="/images/blog/tester-nielsen-light.webp" width={1200} height={600} alt="Jakob Nielsen in an observation room" caption="Jakob Nielsen described how to use thinking aloud in usability tests." />
 
 When a player goes silent, here is the difference between prompts that are fine and ones to avoid.
 
@@ -58,18 +74,26 @@ When a player goes silent, here is the difference between prompts that are fine 
 
 The questions on the right basically hand over the answer, so you lose the very thing you wanted to find out: whether they can figure it out on their own. The second row is our own example.
 
+<AiImage locale="en" src="/images/blog/tester-question.webp" lightSrc="/images/blog/tester-question-light.webp" width={1200} height={600} alt="A hand pointing down one branch of a fork" caption="A question can give away the route." />
+
 ### Talk after, not during
 
 Save your questions for the end. Ask what was confusing, what they enjoyed and what they would do next. Then compare what they say with what you saw. Someone who says "that was easy" may have gotten stuck in the same spot three times. <mark>The gap between what players say and what they do</mark> is often the most useful information you get.
+
+<AiImage locale="en" src="/images/blog/tester-debrief.webp" lightSrc="/images/blog/tester-debrief-light.webp" width={1200} height={600} alt="Two people talking with the phone set aside" caption="Compare “It was easy” with the three failed attempts in your notes." />
 
 ## A well-known example: Halo 3
 
 In 2007, Wired published a feature by Clive Thompson on how Microsoft's user research lab tested Halo 3. According to the article, the lab captured several kinds of records at once while a tester played.
 
+<AiImage locale="en" src="/images/blog/tester-thompson.webp" lightSrc="/images/blog/tester-thompson-light.webp" width={1200} height={600} alt="Clive Thompson taking notes beside a heat map" caption="Clive Thompson covered Halo 3 playtesting for Wired in 2007." />
+
 - **Cameras:** recorded the tester's face and controller input.
 - **Game logs:** captured everything that happened on screen.
 - **Quick surveys:** pop-up questions every few minutes asked how engaged or frustrated players felt.
 - **Thinking aloud:** players were asked to say what they were thinking as they played.
+
+<AiImage locale="en" src="/images/blog/tester-lab.webp" lightSrc="/images/blog/tester-lab-light.webp" width={1200} height={600} alt="A test room with cameras and monitors" caption="An imagined setup for recording gameplay and controller input together." />
 
 The researchers turned these records into maps showing where players died. Two scenes from the article show how the two kinds of evidence worked together.
 
@@ -78,7 +102,11 @@ The researchers turned these records into maps showing where players died. Two s
 | A multiplayer map | A heat map showed deaths piling up at one base | The designers adjusted the terrain to even things out |
 | Another level | Players wandered aimlessly | The designers reshaped the ground so players would keep moving forward |
 
+<AiImage locale="en" src="/images/blog/tester-heat.webp" lightSrc="/images/blog/tester-heat-light.webp" width={1200} height={600} alt="Red spots clustered around one base" caption="An illustrative heat map shows deaths concentrated near one base." />
+
 > The numbers show **where** the problem is, and observation explains **why**.
+
+<AiImage locale="en" src="/images/blog/tester-terrain.webp" lightSrc="/images/blog/tester-terrain-light.webp" width={1200} height={600} alt="A glowing path through a valley" caption="A change in terrain can make the next destination clear." />
 
 ## Basic metrics worth knowing
 
@@ -90,13 +118,19 @@ Once a game is out, a few numbers come up again and again.
 | **Session length** | How long one sitting lasts | Where the game fits into a player's day |
 | **Funnel and drop-off** | The share of players who reach each step, such as the tutorial, stage 1, stage 2 and so on. The name comes from the shape: fewer people make it through each step, like liquid narrowing through a funnel | Which step players leave at |
 
+<AiImage locale="en" src="/images/blog/tester-session.webp" lightSrc="/images/blog/tester-session-light.webp" width={1200} height={600} alt="A passenger playing a puzzle on a train" caption="A short session may fit a commute perfectly." />
+
 - **Retention:** For example, if 100 people play for the first time on day one and 40 of them come back the next day, D1 retention is 40%. Tools define it in slightly different ways. Google Analytics, for example, groups users by the day they first arrived and counts how many have returned by each point.
 - **Session length:** Longer is not always better. A puzzle game played in short breaks can be perfectly healthy with three-minute sessions.
 - **Funnel:** <mark>A sudden drop at one stage is the most actionable chart a small team can have,</mark> because it tells you exactly where to look.
 
+<PlaytestChart kind="retention" label="Day 1 retention" caption="The highlighted dots show the 40 of 100 players who returned the next day." />
+
 ## What numbers cannot tell you
 
 A funnel might show that many players stop at stage 12. But completely different reasons can hide behind the same chart.
+
+<PlaytestChart kind="funnel" labels={["Level 10", "Level 11", "Level 12", "Level 13"]} caption="In this fictional group of level 10 starters, the share reaching each level drops 38 percentage points from 12 to 13." />
 
 | Possible reason | How to tell |
 |---|---|
@@ -105,13 +139,19 @@ A funnel might show that many players stop at stage 12. But completely different
 | It's broken on certain phones | Break the numbers down by device, and play it on that device yourself |
 | It's where people go to bed | Check whether they pick it back up the next day |
 
+<AiImage locale="en" src="/images/blog/tester-stuck.webp" lightSrc="/images/blog/tester-stuck-light.webp" width={1200} height={600} alt="A frustrated player and a sleepy one" caption="Two players can stop at the same point for different reasons." />
+
 In the end, <mark>only watching someone play, or asking them, can separate those.</mark> The "How to tell" column is our own set of examples.
+
+<AiImage locale="en" src="/images/blog/tester-bug.webp" lightSrc="/images/blog/tester-bug-light.webp" width={1200} height={600} alt="One of three screens glitching" caption="A bug on one device model can drive players away." />
 
 A few other traps are worth remembering.
 
 - **Small numbers swing wildly.** If twenty people played, two players leaving is a 10% drop. Treat early numbers as hints, not verdicts.
 - **You only see what you logged.** If you never recorded when players open the settings menu, you will never notice that everyone is hunting for the mute button.
 - **A number is not the goal.** Pushing session length up with extra waiting screens makes the chart look better and the game worse.
+
+<PlaytestChart kind="sample" label="Drop-off" caption="Just two players leaving a group of 20 means a 10% drop-off." />
 
 ## Measuring without personal data
 
@@ -133,11 +173,15 @@ From this single event, you know that someone failed stage 12 after 94 seconds a
 | Number of hints or items used | Free-text input (nicknames, notes and so on) |
 | App version, device type | Precise location |
 
+<AiImage locale="en" src="/images/blog/tester-privacy.webp" lightSrc="/images/blog/tester-privacy-light.webp" width={1200} height={600} alt="A shield beside a portrait and a clock" caption="Timing a level requires no name." />
+
 Google's own Analytics guidance says not to send personally identifiable information and lists user-entered text and fine-grained location among the things to watch out for. For a small studio, this is also simply kinder to players: collect the least you need to answer the question you actually have.
 
 ## Applying it to our games
 
 [Otter Logic](/games/otter-logic/) has 100 logic puzzles that can all be played offline. A funnel by puzzle number is the kind of chart we find ourselves wanting for a game like this, since it would hint at which puzzles make people stop.
+
+<AiImage locale="en" src="/images/blog/tester-pond.webp" lightSrc="/images/blog/tester-pond-light.webp" width={1200} height={600} alt="An otter floating with a stone in a pond" caption="Where might players pause among the 100 puzzles in Otter Logic?" />
 
 But a dip in that chart can be read two ways.
 
@@ -147,6 +191,8 @@ But a dip in that chart can be read two ways.
 The numbers alone won't tell you which. So the question we ask ourselves is less "where do players stop?" and more like this:
 
 > When we watch someone stuck on that puzzle, do they look **curious** or **annoyed**?
+
+<AiImage locale="en" src="/images/blog/tester-faces.webp" lightSrc="/images/blog/tester-faces-light.webp" width={1200} height={600} alt="One player smiling and another holding his head" caption="Does the puzzle invite another try or make players want to quit?" />
 
 Because our games are designed to work offline, we also want any measurement to stay in the background and never get in the way of play.
 
@@ -159,6 +205,8 @@ Because our games are designed to work offline, we also want any measurement to 
 - **Question first:** Decide which question you want answered before adding an event.
 - **Read together:** Track retention, session length and a stage funnel, and read them alongside what you observed.
 - **Personal data:** Keep names, free text and precise location out of every event.
+
+<AiImage locale="en" src="/images/blog/tester-kit.webp" lightSrc="/images/blog/tester-kit-light.webp" width={1200} height={600} alt="A checklist and timer beside a phone" caption="Choose a task and leave room to note what players do." />
 
 ## Looking back on the series
 
@@ -177,9 +225,13 @@ Here is the whole series in one place.
 
 > The theory gives us better questions. Real players give us the answers.
 
+<AiImage locale="en" src="/images/blog/tester-finale.webp" lightSrc="/images/blog/tester-finale-light.webp" width={1200} height={600} alt="Two travelers looking back over a mountain trail" caption="Ten articles later, we come back to the player." />
+
 Thank you for studying along with us.
 
 ## References
+
+<AiImage locale="en" src="/images/blog/tester-fullerton.webp" lightSrc="/images/blog/tester-fullerton-light.webp" width={1200} height={600} alt="Tracy Fullerton building a tabletop prototype" caption="Tracy Fullerton, author of Game Design Workshop." />
 
 - Jakob Nielsen, [Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/) (Nielsen Norman Group, 2012).
 - Clive Thompson, [Halo 3: How Microsoft Labs Invented a New Science of Play](https://www.wired.com/2007/08/ff-halo-2/) (Wired, 2007).

@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import PlaytestChart from "@/features/blog/components/PlaytestChart";
+
 export const meta = {
   title: "Playtest dan Metrik: Mengecek Keseruan dengan Angka",
   description:
     "Cara mengamati playtest tanpa ikut membantu, apa yang bisa dan tidak bisa diceritakan retensi dan funnel, serta cara mengukur permainan tanpa data pribadi.",
+  coverAlt: "Sampul Play Test dengan kontroler di bawah kaca pembesar",
 };
 
 Saat sebuah game hampir rampung, pembuatnya sudah terlalu hafal dengan game itu. Kami tahu di mana tombol rahasianya, musuh mana yang harus dihindari, dan apa arti ikon kecil di pojok layar. Lalu ada orang lain yang memegang ponselnya, dan dalam satu menit mereka sudah tersangkut di layar yang menurut kami jelas sekali. <mark>Lima menit mengamati pemain sungguhan sering kali lebih berharga daripada seminggu menatap build kami sendiri.</mark>
+
+<AiImage locale="id" src="/images/blog/tester-handoff.webp" lightSrc="/images/blog/tester-handoff-light.webp" width={1200} height={600} alt="Pengembang menyerahkan ponsel kepada penguji" caption="Di mana pemain baru akan berhenti sejenak?" />
 
 Ini bagian terakhir dari seri pengantar teori desain game kami. Hampir semua tulisan sebelumnya ditutup dengan pesan "cek apakah ini berhasil". Kali ini kita membahas cara mengeceknya dalam tiga bagian:
 
@@ -27,6 +33,8 @@ Ada dua jenis bukti, dan masing-masing menjawab pertanyaan yang berbeda.
 
 Keduanya tidak bisa saling menggantikan. <mark>Angka bisa menunjuk letak masalah tanpa menjelaskannya, dan satu sesi playtest bisa menjelaskan masalah tanpa memberi tahu seberapa umum masalah itu.</mark>
 
+<AiImage locale="id" src="/images/blog/tester-evidence.webp" lightSrc="/images/blog/tester-evidence-light.webp" width={1200} height={600} alt="Pemain yang bingung di samping grafik batang" caption="Ekspresi memberi petunjuk tentang alasan. Catatan menunjukkan seberapa sering hal itu terjadi." />
+
 ## Menjalankan playtest
 
 Dasarnya sederhana: cari orang yang belum pernah melihat game kamu, serahkan ponselnya, lalu amati.
@@ -35,19 +43,27 @@ Dasarnya sederhana: cari orang yang belum pernah melihat game kamu, serahkan pon
 
 Bagian tersulit adalah menahan diri untuk tidak bicara. Begitu pemain kebingungan, setiap developer pasti ingin bilang, "Tekan tombol yang di kiri." Tahan. <mark>Kalau kamu merasa perlu menjelaskan sesuatu, dorongan itu sendiri sudah jadi temuan.</mark> Catat. Saat pemain mengunduh game kamu dari toko, kamu tidak akan ada di sebelahnya untuk menjelaskan.
 
+<AiImage locale="id" src="/images/blog/tester-quiet.webp" lightSrc="/images/blog/tester-quiet-light.webp" width={1200} height={600} alt="Pengamat menutup mulut saat pemain mencoba gim" caption="Saat ingin memberi petunjuk, tunggu sebentar lagi." />
+
 Lebih baik beri tugas daripada instruksi. Cukup katakan ini, lalu biarkan mereka mencari tahu sendiri.
 
 > "Coba tamatkan beberapa level pertama."
 
+<AiImage locale="id" src="/images/blog/tester-task.webp" lightSrc="/images/blog/tester-task-light.webp" width={1200} height={600} alt="Bendera merah di balik pulau terapung" caption="Berikan tujuan dan biarkan pemain mencari jalannya." />
+
 ### Minta mereka berpikir dengan suara keras
 
 Dalam sesi **_think-aloud_**, kamu meminta pemain mengucapkan apa yang sedang mereka pikirkan sambil bermain: "Ini toko, ya?", "Kok gagal?" Pakar usability Jakob Nielsen merangkum metode ini dalam tiga langkah.
+
+<AiImage locale="id" src="/images/blog/tester-think.webp" lightSrc="/images/blog/tester-think-light.webp" width={1200} height={600} alt="Pemain membayangkan sebuah toko" caption="“Apa itu toko?” Ucapan pemain mengungkap harapannya." />
 
 1. **Orang:** rekrut pengguna yang mewakili target.
 2. **Tugas:** beri tugas yang mewakili penggunaan nyata.
 3. **Diam:** fasilitator tidak bersuara selagi pengguna berbicara.
 
 Ia juga mengingatkan bahwa fasilitator yang terus menyela bisa mengubah perilaku orang, sehingga hasilnya tidak lagi mencerminkan penggunaan yang sebenarnya.
+
+<AiImage locale="id" src="/images/blog/tester-nielsen.webp" lightSrc="/images/blog/tester-nielsen-light.webp" width={1200} height={600} alt="Jakob Nielsen di ruang observasi" caption="Jakob Nielsen menjelaskan cara memakai metode berpikir lantang dalam uji kegunaan." />
 
 Kalau pemain mendadak diam, ini bedanya pertanyaan yang boleh dan yang sebaiknya dihindari.
 
@@ -58,18 +74,26 @@ Kalau pemain mendadak diam, ini bedanya pertanyaan yang boleh dan yang sebaiknya
 
 Pertanyaan di kolom kanan sama saja dengan memberi jawaban, sehingga kamu justru tidak bisa mengecek hal yang ingin diketahui: "bisakah mereka menemukannya sendiri?" Baris kedua tabel adalah contoh tambahan dari kami.
 
+<AiImage locale="id" src="/images/blog/tester-question.webp" lightSrc="/images/blog/tester-question-light.webp" width={1200} height={600} alt="Tangan menunjuk satu arah di persimpangan" caption="Satu pertanyaan bisa membocorkan arah yang benar." />
+
 ### Bertanya setelahnya, bukan selama bermain
 
 Simpan pertanyaan sampai akhir. Tanyakan apa yang membingungkan, apa yang menyenangkan, dan apa yang ingin mereka lakukan berikutnya. Setelah itu, bandingkan ucapan mereka dengan apa yang kamu lihat. Orang yang bilang "Gampang kok" bisa saja sebenarnya tersangkut tiga kali di tempat yang sama. <mark>Titik di mana ucapan dan tindakan tidak cocok</mark> sering kali justru informasi yang paling berguna.
+
+<AiImage locale="id" src="/images/blog/tester-debrief.webp" lightSrc="/images/blog/tester-debrief-light.webp" width={1200} height={600} alt="Dua orang berbincang setelah meletakkan ponsel" caption="Bandingkan jawaban “Mudah” dengan tiga kegagalan yang tercatat." />
 
 ## Contoh terkenal: Halo 3
 
 Pada 2007, Wired menerbitkan artikel karya Clive Thompson tentang cara laboratorium riset pengguna Microsoft menguji Halo 3. Menurut artikel itu, selama satu penguji bermain, laboratorium merekam beberapa hal sekaligus.
 
+<AiImage locale="id" src="/images/blog/tester-thompson.webp" lightSrc="/images/blog/tester-thompson-light.webp" width={1200} height={600} alt="Clive Thompson mencatat di depan peta panas" caption="Clive Thompson meliput pengujian Halo 3 untuk Wired pada 2007." />
+
 - **Kamera:** merekam wajah dan input kontroler penguji.
 - **Catatan game:** semua kejadian di layar ikut tercatat.
 - **Survei singkat:** setiap beberapa menit muncul pertanyaan tentang seberapa larut atau seberapa frustrasi mereka.
 - **Think-aloud:** pemain diminta mengucapkan pikiran mereka sambil bermain.
+
+<AiImage locale="id" src="/images/blog/tester-lab.webp" lightSrc="/images/blog/tester-lab-light.webp" width={1200} height={600} alt="Ruang pengujian dengan kamera dan monitor" caption="Ilustrasi imajiner cara merekam layar dan gerakan tangan secara bersamaan." />
 
 Dari catatan itu, para peneliti membuat peta yang menunjukkan di mana saja pemain tewas. Dua situasi dalam artikel itu memperlihatkan bagaimana kedua jenis bukti dipakai bersama.
 
@@ -78,7 +102,11 @@ Dari catatan itu, para peneliti membuat peta yang menunjukkan di mana saja pemai
 | Sebuah peta multipemain | Heatmap menunjukkan kematian menumpuk di salah satu markas | Medan diubah agar kedua pihak punya peluang yang sama |
 | Level lain | Pemain berkeliaran tanpa tahu harus ke mana | Medan dibentuk ulang supaya pemain terus bergerak maju |
 
+<AiImage locale="id" src="/images/blog/tester-heat.webp" lightSrc="/images/blog/tester-heat-light.webp" width={1200} height={600} alt="Titik merah berkumpul di satu markas" caption="Peta panas fiktif ini menunjukkan lokasi kematian yang terkonsentrasi di satu tempat." />
+
 > Angka menunjukkan **di mana** masalahnya, dan pengamatan menjelaskan **mengapa**.
+
+<AiImage locale="id" src="/images/blog/tester-terrain.webp" lightSrc="/images/blog/tester-terrain-light.webp" width={1200} height={600} alt="Jalur bercahaya melintasi lembah" caption="Perubahan medan bisa memperjelas tujuan berikutnya." />
 
 ## Metrik dasar yang perlu dikenal
 
@@ -90,13 +118,19 @@ Setelah game dirilis, ada beberapa angka yang akan terus kamu temui.
 | **Durasi sesi** | Berapa lama satu kali bermain | Tempat game itu dalam keseharian pemain |
 | **Funnel dan drop-off** | Persentase pemain yang mencapai setiap tahap, misalnya tutorial, level 1, level 2. Namanya diambil dari bentuknya: jumlah orang makin sedikit di tiap tahap, seperti corong (funnel) | Di tahap mana orang pergi |
 
+<AiImage locale="id" src="/images/blog/tester-session.webp" lightSrc="/images/blog/tester-session-light.webp" width={1200} height={600} alt="Penumpang kereta bermain teka-teki" caption="Sesi singkat mungkin pas untuk perjalanan ke kantor." />
+
 - **Retensi:** misalnya, kalau 100 orang bermain pertama kali di hari pertama dan 40 di antaranya kembali keesokan harinya, retensi D1-nya 40%. Setiap alat mendefinisikannya sedikit berbeda. Google Analytics, misalnya, mengelompokkan pengguna berdasarkan hari pertama mereka datang dan menghitung berapa yang sudah kembali sampai titik tertentu.
 - **Durasi sesi:** lebih lama belum tentu lebih baik. Game puzzle yang dimainkan di sela istirahat bisa sangat sehat dengan sesi tiga menit.
 - **Funnel:** <mark>grafik yang tiba-tiba anjlok di satu level adalah grafik paling berguna bagi tim kecil,</mark> karena langsung menunjukkan ke mana harus melihat.
 
+<PlaytestChart kind="retention" label="Retensi D1" caption="Titik yang disorot menunjukkan 40 dari 100 pemain yang kembali keesokan harinya." />
+
 ## Hal yang tidak bisa diceritakan angka
 
 Funnel bisa menunjukkan bahwa banyak pemain berhenti di level 12. Tapi di balik grafik yang sama bisa tersembunyi alasan yang sama sekali berbeda.
+
+<PlaytestChart kind="funnel" labels={["Level 10", "Level 11", "Level 12", "Level 13"]} caption="Contoh fiktif ini memakai pemain yang memulai level 10 sebagai acuan. Persentase yang mencapai level 13 turun 38 poin persentase dari level 12." />
 
 | Kemungkinan alasan | Cara membedakannya |
 |---|---|
@@ -105,13 +139,19 @@ Funnel bisa menunjukkan bahwa banyak pemain berhenti di level 12. Tapi di balik 
 | Bermasalah di ponsel tertentu | Pisahkan angka per perangkat, lalu coba sendiri di perangkat itu |
 | Banyak orang kebetulan pergi tidur di titik itu | Cek apakah mereka melanjutkan keesokan harinya |
 
+<AiImage locale="id" src="/images/blog/tester-stuck.webp" lightSrc="/images/blog/tester-stuck-light.webp" width={1200} height={600} alt="Pemain yang buntu dan pemain yang mengantuk" caption="Dua pemain bisa berhenti di titik yang sama karena alasan berbeda." />
+
 Untuk tahu yang mana, pada akhirnya <mark>kamu tetap harus melihat orang bermain, atau bertanya langsung.</mark> Kolom "cara membedakannya" adalah contoh yang kami susun sendiri.
+
+<AiImage locale="id" src="/images/blog/tester-bug.webp" lightSrc="/images/blog/tester-bug-light.webp" width={1200} height={600} alt="Satu dari tiga layar mengalami gangguan" caption="Gangguan pada model tertentu bisa membuat pemain pergi." />
 
 Ada beberapa jebakan lain yang patut diingat.
 
 - **Angka dari sampel kecil gampang naik-turun.** Kalau hanya dua puluh orang yang bermain, dua orang yang berhenti saja sudah berarti turun 10%. Anggap angka awal sebagai petunjuk, bukan vonis.
 - **Kamu hanya melihat apa yang kamu catat.** Kalau kamu tidak pernah mencatat kapan pemain membuka menu pengaturan, kamu tidak akan sadar bahwa semua orang sedang mencari tombol bisu.
 - **Angka bukan tujuan.** Memperpanjang durasi sesi dengan menambah layar tunggu memang membuat grafik lebih bagus, tapi game-nya jadi lebih buruk.
+
+<PlaytestChart kind="sample" label="Tingkat keluar" caption="Jika 2 dari 20 pemain pergi, tingkat keluar mencapai 10%." />
 
 ## Mengukur tanpa data pribadi
 
@@ -133,11 +173,15 @@ Dari satu event ini saja kamu tahu bahwa "pemain gagal di level 12 setelah 94 de
 | Jumlah pemakaian petunjuk dan item | Teks bebas yang diketik pengguna (nama panggilan, catatan, dan sebagainya) |
 | Versi aplikasi, jenis perangkat | Lokasi yang presisi |
 
+<AiImage locale="id" src="/images/blog/tester-privacy.webp" lightSrc="/images/blog/tester-privacy-light.webp" width={1200} height={600} alt="Perisai di dekat foto dan jam" caption="Mengukur waktu penyelesaian level tidak memerlukan nama." />
+
 Panduan Google Analytics sendiri meminta agar informasi identitas pribadi tidak dikirim, dan menyebut teks yang diketik pengguna serta lokasi yang terlalu detail sebagai hal yang perlu diwaspadai. Bagi studio kecil, ini juga cara sederhana untuk menghormati pemain: kumpulkan seperlunya saja untuk menjawab pertanyaan yang benar-benar ingin kamu jawab.
 
 ## Menerapkannya di game kami
 
 [Otter Logic](/id/games/otter-logic/) punya 100 teka-teki logika yang bisa dimainkan tanpa internet. Untuk game seperti ini, kami jadi membayangkan sebuah funnel berdasarkan nomor teka-teki, karena grafik itu bisa memberi petunjuk di teka-teki mana orang berhenti.
+
+<AiImage locale="id" src="/images/blog/tester-pond.webp" lightSrc="/images/blog/tester-pond-light.webp" width={1200} height={600} alt="Berang-berang mengapung sambil memeluk batu" caption="Di antara 100 teka-teki Otter Logic, di mana pemain akan berhenti?" />
 
 Tapi cekungan di grafik bisa dibaca dengan dua cara.
 
@@ -147,6 +191,8 @@ Tapi cekungan di grafik bisa dibaca dengan dua cara.
 Angka saja tidak akan memberi tahu yang mana. Karena itu, pertanyaan yang kami ajukan pada diri sendiri bukan sekadar "di mana pemain berhenti?", melainkan yang ini.
 
 > Saat melihat seseorang tersangkut di teka-teki itu, apakah wajahnya **penasaran** atau **kesal**?
+
+<AiImage locale="id" src="/images/blog/tester-faces.webp" lightSrc="/images/blog/tester-faces-light.webp" width={1200} height={600} alt="Satu pemain tersenyum dan satu lagi memegang dahi" caption="Amati ekspresi mereka. Ingin mencoba lagi atau menyerah?" />
 
 Game kami dirancang agar tetap jalan tanpa internet, jadi kami juga ingin pengukuran apa pun berjalan diam-diam di latar belakang dan tidak pernah mengganggu permainan.
 
@@ -159,6 +205,8 @@ Game kami dirancang agar tetap jalan tanpa internet, jadi kami juga ingin penguk
 - **Pertanyaan dulu:** tentukan pertanyaan yang ingin dijawab sebelum menambahkan event.
 - **Baca bersama:** pantau retensi, durasi sesi, dan funnel per level, lalu baca bersama hasil pengamatanmu.
 - **Data pribadi:** jangan masukkan nama, teks bebas, atau lokasi presisi ke event mana pun.
+
+<AiImage locale="id" src="/images/blog/tester-kit.webp" lightSrc="/images/blog/tester-kit-light.webp" width={1200} height={600} alt="Daftar periksa dan pewaktu di samping ponsel" caption="Tentukan tugas dan sisakan ruang untuk mencatat tindakan pemain." />
 
 ## Menengok kembali seri ini
 
@@ -177,9 +225,13 @@ Berikut seluruh seri dalam satu daftar.
 
 > Teori memberi kita pertanyaan yang lebih baik. Jawabannya datang dari pemain sungguhan.
 
+<AiImage locale="id" src="/images/blog/tester-finale.webp" lightSrc="/images/blog/tester-finale-light.webp" width={1200} height={600} alt="Dua pengelana menengok kembali jalur pegunungan" caption="Setelah sepuluh artikel, perhatian kita kembali ke pemain." />
+
 Terima kasih sudah belajar bersama kami.
 
 ## Referensi
+
+<AiImage locale="id" src="/images/blog/tester-fullerton.webp" lightSrc="/images/blog/tester-fullerton-light.webp" width={1200} height={600} alt="Tracy Fullerton merancang prototipe permainan papan" caption="Tracy Fullerton, penulis Game Design Workshop." />
 
 - Jakob Nielsen, [Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/) (Nielsen Norman Group, 2012).
 - Clive Thompson, [Halo 3: How Microsoft Labs Invented a New Science of Play](https://www.wired.com/2007/08/ff-halo-2/) (Wired, 2007).

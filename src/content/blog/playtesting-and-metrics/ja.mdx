@@ -1,10 +1,16 @@
+import AiImage from "@/features/blog/components/AiImage";
+import PlaytestChart from "@/features/blog/components/PlaytestChart";
+
 export const meta = {
   title: "プレイテストと指標：面白さを数字で確かめる",
   description:
     "口を出さずにプレイテストを見守るコツ、リテンションやファネルでわかること・わからないこと、個人情報を集めずにプレイを測る方法をまとめ、シリーズを振り返ります。",
+  coverAlt: "虫眼鏡でコントローラーを調べるプレイテストの表紙",
 };
 
 ゲームが完成に近づくころには、作った本人はそのゲームを知りすぎています。隠しスイッチの場所も、避けるべき敵も、隅にある小さなアイコンの意味も、全部わかっています。ところが誰かにスマホを渡すと、こちらが当たり前だと思っていた画面で、1分もしないうちに手が止まります。<mark>実際のプレイヤーを5分見るだけで、自分たちでビルドを1週間眺めるよりも多くのことがわかる、ということも珍しくありません。</mark>
+
+<AiImage locale="ja" src="/images/blog/tester-handoff.webp" lightSrc="/images/blog/tester-handoff-light.webp" width={1200} height={600} alt="テスターにスマホを渡す開発者" caption="初めて遊ぶ人はどこで手を止めるでしょうか。" />
 
 「ゲーム開発者のためのゲーム学入門」シリーズの最終回です。これまでの記事は、たいてい「うまくいっているか確かめよう」で締めくくってきました。今回は、その確かめ方そのものを3つに分けて取り上げます。
 
@@ -27,6 +33,8 @@ export const meta = {
 
 どちらかがもう一方の代わりになることはありません。<mark>数字は問題の場所を指し示しても理由までは説明してくれませんし、1回のプレイテストは理由を説明してくれても、その問題がどれくらいよくあることなのかまではわかりません。</mark>
 
+<AiImage locale="ja" src="/images/blog/tester-evidence.webp" lightSrc="/images/blog/tester-evidence-light.webp" width={1200} height={600} alt="戸惑う表情と集計表" caption="表情から理由を探り、記録で頻度を確かめます。" />
+
 ## プレイテストのやり方
 
 基本はシンプルです。ゲームを初めて見る人を見つけて、スマホを渡し、見守ります。
@@ -35,19 +43,27 @@ export const meta = {
 
 いちばん難しいのは、黙っていることです。プレイヤーが迷っていると、開発者なら誰でも「左のボタンを押してください」と言いたくなります。ぐっとこらえましょう。<mark>説明したくなったこと自体が、ひとつの発見です。</mark>すぐにメモしてください。ストアからダウンロードしてくれた人の隣で、私たちが説明することはできないのですから。
 
+<AiImage locale="ja" src="/images/blog/tester-quiet.webp" lightSrc="/images/blog/tester-quiet-light.webp" width={1200} height={600} alt="口を押さえて見守る進行役" caption="ヒントを出したくなったら、もう少し待ちます。" />
+
 やり方を教えるより、課題を渡すほうがうまくいきます。これだけ伝えて、あとは本人に任せます。
 
 > 「最初の何ステージかをクリアしてみてください」
 
+<AiImage locale="ja" src="/images/blog/tester-task.webp" lightSrc="/images/blog/tester-task-light.webp" width={1200} height={600} alt="浮島の先の赤い旗" caption="目標を伝え、道順はプレイヤーに任せます。" />
+
 ### 考えていることを声に出してもらう
 
 **思考発話法(think-aloud)** では、プレイしながら頭に浮かんだことをそのまま口に出してもらいます。「ここはお店かな?」「なんで失敗したんだろう」といった具合です。ユーザビリティの専門家ヤコブ・ニールセンは、この方法を3つのステップにまとめています。
+
+<AiImage locale="ja" src="/images/blog/tester-think.webp" lightSrc="/images/blog/tester-think-light.webp" width={1200} height={600} alt="店を思い浮かべる人" caption="「ここがお店かな？」声に出すと期待が伝わります。" />
 
 1. **人：** 代表的なユーザーを集める。
 2. **課題：** 代表的な課題を渡す。
 3. **沈黙：** ユーザーが話している間、進行役は黙っている。
 
 進行役が何度も口をはさむと人の行動が変わり、結果が実際の使われ方を反映しなくなる、という注意点も挙げています。
+
+<AiImage locale="ja" src="/images/blog/tester-nielsen.webp" lightSrc="/images/blog/tester-nielsen-light.webp" width={1200} height={600} alt="観察室のヤコブ・ニールセン" caption="ヤコブ・ニールセンはユーザビリティテストでの思考発話法を紹介しました。" />
 
 プレイヤーが黙り込んだときにかけてよい声と、避けたい声はこう違います。
 
@@ -58,18 +74,26 @@ export const meta = {
 
 右側の質問は答えを教えているのと同じなので、本当に知りたかった「ひとりでも見つけられるか」を確かめられなくなります。表の2行目は私たちが加えた例です。
 
+<AiImage locale="ja" src="/images/blog/tester-question.webp" lightSrc="/images/blog/tester-question-light.webp" width={1200} height={600} alt="分かれ道で片方を指す手" caption="質問が道順を教えてしまうこともあります。" />
+
 ### 質問は終わってから
 
 聞きたいことは最後まで取っておきます。何がわかりにくかったか、何が楽しかったか、次に何をしたいか。そのうえで、プレイヤーの言葉と、私たちが見た様子を比べます。「簡単でした」と言った人が、実は同じところで3回つまずいていたということもあります。<mark>言葉と行動が食い違うところ</mark>こそ、いちばん役に立つ情報であることが多いのです。
+
+<AiImage locale="ja" src="/images/blog/tester-debrief.webp" lightSrc="/images/blog/tester-debrief-light.webp" width={1200} height={600} alt="スマホを置いて話す二人" caption="「簡単でした」という感想と、3回失敗した記録を照らし合わせます。" />
 
 ## よく知られた例：Halo 3
 
 2007年、Wiredはクライヴ・トンプソンによる記事で、マイクロソフトのユーザーリサーチラボがHalo 3をどうテストしたかを紹介しました。記事によると、ラボはテスター1人がプレイする間に、いくつもの記録を同時に取っていました。
 
+<AiImage locale="ja" src="/images/blog/tester-thompson.webp" lightSrc="/images/blog/tester-thompson-light.webp" width={1200} height={600} alt="ヒートマップの前でメモを取るクライヴ・トンプソン" caption="2007年に『Wired』で Halo 3 のテストを紹介したクライヴ・トンプソン。" />
+
 - **カメラ：** テスターの表情とコントローラーの入力を録画した。
 - **ゲームのログ：** 画面上の出来事をすべて記録した。
 - **短いアンケート：** 数分おきに質問を表示し、どれくらい夢中になっているか、どれくらいイライラしているかを答えてもらった。
 - **思考発話：** プレイしながら考えを声に出してもらった。
+
+<AiImage locale="ja" src="/images/blog/tester-lab.webp" lightSrc="/images/blog/tester-lab-light.webp" width={1200} height={600} alt="カメラとモニターのあるテスト室" caption="画面と手元を同時に記録する様子を描いた想像図です。" />
 
 研究チームはこうした記録から、プレイヤーがどこで倒れたかを示すマップを作りました。記事に出てくる2つの場面から、2種類の手がかりがどう組み合わされたのかがわかります。
 
@@ -78,7 +102,11 @@ export const meta = {
 | あるマルチプレイのマップ | ヒートマップで一方の拠点に死亡が集中していた | 地形を調整して公平にした |
 | 別のレベル | プレイヤーが目的もなくさまよっていた | 前へ進み続けるように地形を作り変えた |
 
+<AiImage locale="ja" src="/images/blog/tester-heat.webp" lightSrc="/images/blog/tester-heat-light.webp" width={1200} height={600} alt="一方の拠点に赤い点が集まる地図" caption="死亡地点の偏りを示す架空のヒートマップです。" />
+
 > 数字は問題が **どこに** あるかを示し、観察は **なぜ** そうなるのかを説明してくれます。
+
+<AiImage locale="ja" src="/images/blog/tester-terrain.webp" lightSrc="/images/blog/tester-terrain-light.webp" width={1200} height={600} alt="谷を抜ける光の道" caption="地形を変えると次の目的地が見えてきます。" />
 
 ## 知っておきたい基本の指標
 
@@ -90,13 +118,19 @@ export const meta = {
 | **セッション時間** | 1回あたりのプレイ時間 | ゲームが1日のどんな時間に収まっているか |
 | **ファネルと離脱** | チュートリアル、ステージ1、ステージ2のように、各段階まで到達したプレイヤーの割合。段階を進むごとに人数が細っていく形がじょうご（funnel）に似ていることからこう呼ばれます | どの段階でプレイヤーが離れていくか |
 
+<AiImage locale="ja" src="/images/blog/tester-session.webp" lightSrc="/images/blog/tester-session-light.webp" width={1200} height={600} alt="電車でパズルを解く乗客" caption="通勤中には短いプレイ時間がちょうどいいこともあります。" />
+
 - **リテンション：** たとえば初日に100人が初めて遊び、そのうち40人が翌日も戻ってきたなら、D1リテンションは40%です。定義はツールによって少しずつ違います。たとえばGoogleアナリティクスでは、最初に訪れた日ごとにユーザーをまとめ、それぞれの時点までに何人が戻ってきたかを数えます。
 - **セッション時間：** 長ければいいとは限りません。休憩時間にさっと遊ぶパズルゲームなら、3分のセッションでも十分健全です。
 - **ファネル：** <mark>あるステージで急にがくんと落ちるグラフは、小さなチームにとっていちばん次の手を打ちやすいグラフです。</mark>どこを見ればいいかがはっきりしているからです。
 
+<PlaytestChart kind="retention" label="翌日継続率" caption="初日の100人のうち翌日戻った40人を示しています。" />
+
 ## 数字が教えてくれないこと
 
 ファネルを見れば、多くのプレイヤーがステージ12で止まっていることはわかります。でも、同じグラフの裏に、まったく違う理由が隠れていることがあります。
+
+<PlaytestChart kind="funnel" labels={["ステージ10", "ステージ11", "ステージ12", "ステージ13"]} caption="ステージ10を始めた人を基準にした架空の例です。12から13で到達率が38ポイント下がります。" />
 
 | 考えられる理由 | 見分け方 |
 |---|---|
@@ -105,13 +139,19 @@ export const meta = {
 | 特定の機種で不具合が出ている | 機種ごとに数字を分けて見て、その機種で実際に遊んでみる |
 | ちょうどそのあたりで寝る | 翌日に続きを遊んでいるかを確かめる |
 
+<AiImage locale="ja" src="/images/blog/tester-stuck.webp" lightSrc="/images/blog/tester-stuck-light.webp" width={1200} height={600} alt="行き詰まった人と眠い人" caption="同じ場所でやめても理由は違います。" />
+
 どれなのかを見分けるには、結局<mark>誰かが遊ぶ様子を見るか、直接聞くしかありません。</mark>表の「見分け方」は私たちがまとめた例です。
+
+<AiImage locale="ja" src="/images/blog/tester-bug.webp" lightSrc="/images/blog/tester-bug-light.webp" width={1200} height={600} alt="3台のうち1台だけ乱れた画面" caption="特定の機種の不具合も離脱につながります。" />
 
 ほかにも覚えておきたい落とし穴があります。
 
 - **人数が少ないと数字は大きくぶれます。** 20人なら、2人やめただけで10%減ります。初期の数字は判決ではなくヒントとして扱います。
 - **記録したものしか見えません。** 設定メニューを開いたタイミングを記録していなければ、みんながミュートボタンを探し回っていることに気づけません。
 - **数字そのものは目標ではありません。** 待ち画面を増やしてセッション時間を延ばせば、グラフはよくなってもゲームは悪くなります。
+
+<PlaytestChart kind="sample" label="離脱率" caption="20人中2人が離れるだけで離脱率は10%です。" />
 
 ## 個人情報なしで測る
 
@@ -133,11 +173,15 @@ hints_used: 1
 | ヒントやアイテムの使用回数 | 自由入力のテキスト(ニックネーム、メモなど) |
 | アプリのバージョン、端末の種類 | 細かい位置情報 |
 
+<AiImage locale="ja" src="/images/blog/tester-privacy.webp" lightSrc="/images/blog/tester-privacy-light.webp" width={1200} height={600} alt="顔写真と時計のそばにある盾" caption="クリア時間の計測に名前は不要です。" />
+
 Googleアナリティクスのヘルプでも、個人を特定できる情報を送らないよう案内していて、ユーザーが入力したテキストや細かい位置情報を特に注意すべきものとして挙げています。小さなスタジオにとっては、これがプレイヤーへの思いやりでもあります。いま本当に知りたい問いに答えるのに必要な分だけ集めればいいのです。
 
 ## 私たちのゲームに当てはめると
 
 [カワウソロジック](/ja/games/otter-logic/)には、オフラインで遊べるロジックパズルが100問あります。こういうゲームだと、問題番号ごとのファネルがほしくなります。どの問題でプレイヤーが止まるのか、見当がつくからです。
+
+<AiImage locale="ja" src="/images/blog/tester-pond.webp" lightSrc="/images/blog/tester-pond-light.webp" width={1200} height={600} alt="石を抱えて池に浮かぶカワウソ" caption="100問のうち、どのパズルで手が止まるでしょうか。" />
 
 けれども、グラフのくぼみは2通りに読めます。
 
@@ -147,6 +191,8 @@ Googleアナリティクスのヘルプでも、個人を特定できる情報�
 数字だけではどちらかわかりません。だから私たちが自問しているのは、「プレイヤーはどこで止まるか」よりも、こちらのほうです。
 
 > その問題で手が止まった人を見ていると、**楽しそうに悩んでいる**のか、**うんざりしている**のか。
+
+<AiImage locale="ja" src="/images/blog/tester-faces.webp" lightSrc="/images/blog/tester-faces-light.webp" width={1200} height={600} alt="笑顔の人と頭を抱える人" caption="もう一度挑みたいのか、やめたいのか、表情を見ます。" />
 
 私たちのゲームはオフラインでも動くように作っているので、どんな計測も裏側で静かに行い、プレイの邪魔にならないようにしたいと考えています。
 
@@ -159,6 +205,8 @@ Googleアナリティクスのヘルプでも、個人を特定できる情報�
 - **問いが先：** イベントを追加する前に、何を知りたいのかを決める。
 - **合わせて読む：** リテンション、セッション時間、ステージごとのファネルを、観察結果と合わせて読む。
 - **個人情報：** どのイベントにも、名前、自由入力のテキスト、細かい位置情報を入れない。
+
+<AiImage locale="ja" src="/images/blog/tester-kit.webp" lightSrc="/images/blog/tester-kit-light.webp" width={1200} height={600} alt="スマホとチェックリストとタイマー" caption="課題を決め、行動を記録する余白を用意します。" />
 
 ## シリーズを振り返って
 
@@ -177,9 +225,13 @@ Googleアナリティクスのヘルプでも、個人を特定できる情報�
 
 > 理論は、よりよい問いをくれます。答えをくれるのは、実際のプレイヤーです。
 
+<AiImage locale="ja" src="/images/blog/tester-finale.webp" lightSrc="/images/blog/tester-finale-light.webp" width={1200} height={600} alt="山道を振り返る二人の旅人" caption="全10回の最後に、もう一度プレイヤーに目を向けます。" />
+
 一緒に学んでくださって、ありがとうございました。
 
 ## 参考資料
+
+<AiImage locale="ja" src="/images/blog/tester-fullerton.webp" lightSrc="/images/blog/tester-fullerton-light.webp" width={1200} height={600} alt="ボードゲームを試作するトレイシー・フラートン" caption="『Game Design Workshop』の著者トレイシー・フラートン。" />
 
 - Jakob Nielsen「[Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/)」(Nielsen Norman Group、2012年)。
 - Clive Thompson「[Halo 3: How Microsoft Labs Invented a New Science of Play](https://www.wired.com/2007/08/ff-halo-2/)」(Wired、2007年)。

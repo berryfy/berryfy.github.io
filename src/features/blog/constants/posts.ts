@@ -121,5 +121,11 @@ export const blogPosts = [
     publishedAt: "2026-11-15T19:56:00+09:00",
     tags: ["Playtesting", "Analytics", "Retention", "UX"],
     series: series(10),
+    cover: {
+      src: "/images/blog/tester-cover.webp",
+      lightSrc: "/images/blog/tester-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
 ] as const satisfies readonly BlogPost[];
