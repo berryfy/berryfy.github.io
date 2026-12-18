@@ -4,7 +4,7 @@ export const meta = {
     "Faucets, sinks, inflation, soft and hard currency, and a simple spreadsheet model. A beginner-friendly look at how coins flow through a game.",
 };
 
-Picture a game that hands out coins for every cleared stage. At first, each coin matters. You save up, you think about what to buy, and the purchase feels like an event. A few weeks later the counter reads 99,999, there is nothing left worth buying, and a fresh pile of coins on the results screen means nothing at all. No single number was wrong. The problem is how the coins flow through the game as a whole, and that is what this post is about.
+Picture a game that hands out coins for every cleared stage. At first, each coin matters. You save up, you think about what to buy, and the purchase feels like an event. A few weeks later the counter reads 99,999, there is nothing left worth buying, and a fresh pile of coins on the results screen means nothing at all. No single number was wrong. <mark>The problem is how the coins flow through the game as a whole</mark>, and that is what this post is about.
 
 This is part 9 of our series on game design theory. We are a small studio still learning this ourselves, so treat it as study notes shared out loud.
 
@@ -12,7 +12,9 @@ This is part 9 of our series on game design theory. We are a small studio still 
 
 A game economy is the set of resources a game creates, stores, converts and removes, plus the rules that move them around. Ernest Adams and Joris Dormans call this the _internal economy_ in their book _Game Mechanics: Advanced Game Design_. Their point is that the word "economy" covers far more than money. Lives, ammo, energy, experience points, building materials and even time can all behave like currencies.
 
-Once you see your game this way, many balance questions turn into one question: _how fast does each resource come in, and how fast does it go out?_
+Once you see your game this way, many balance questions turn into one question:
+
+> **how fast does each resource come in, and how fast does it go out?**
 
 ## Faucets and sinks
 
@@ -23,13 +25,25 @@ The two most useful words in economy design are simple.
 
 Between them sits the **stock**: the amount a player is holding right now. Adams and Dormans use the same idea in Machinations, a diagram language where resources flow from sources into pools and out through drains. You do not need the tool to use the idea. A pencil sketch with arrows works fine.
 
+A bathtub makes this easy to picture. Water comes in through the faucet, drains out through the sink, and the water in the tub is the stock.
+
+> **Faucet** (comes in) → **Stock** (builds up) → **Sink** (goes out)
+
 ### When faucets outrun sinks
 
-If more comes in than goes out, the stock keeps growing. Prices that felt meaningful start to feel cheap, and rewards lose their pull. That is inflation in a game. It is less about prices rising, the way it works in a real economy, and more about each coin being worth less to the player.
+If more comes in than goes out, the stock keeps growing. Prices that felt meaningful start to feel cheap, and rewards lose their pull. That is inflation in a game. It is less about prices rising, the way it works in a real economy, and more about <mark>each coin being worth less to the player</mark>.
 
 The opposite problem is just as real. If sinks are much stronger than faucets, players hit a wall where every goal costs more than they can earn in a reasonable time. The game starts to feel like a grind.
 
 A healthy economy is not perfectly balanced at every moment. It is fine for coins to pile up for a while before a big purchase. What matters is that over the long run, there is still something worth saving for.
+
+Here are the three cases side by side:
+
+| State | Stock | How it feels to the player |
+| --- | --- | --- |
+| Faucets > sinks | Grows forever | Rewards feel cheap. Each coin is worth less (inflation) |
+| Sinks > faucets | Always near empty | Goals feel too far away. It turns into a grind |
+| Roughly even over time | Rises and falls | **There's always a reason to save** |
 
 ## Soft currency and hard currency
 
@@ -38,13 +52,13 @@ Many games split money into two kinds.
 - **Soft currency** is earned often through normal play. It pays for everyday things such as small upgrades and retries.
 - **Hard currency** is scarce. It is earned slowly, through milestones or special rewards, and in many free-to-play games it can also be bought.
 
-The split exists so that each currency can have its own pace. Soft currency can flow freely without breaking long-term goals, while hard currency guards the rare, exciting things. The risk is confusion. If players cannot tell which currency to save and which to spend, two currencies feel like a puzzle nobody asked for. A good rule of thumb: give each currency one clear job you could explain in a single sentence.
+The split exists so that each currency can have its own pace. Soft currency can flow freely without breaking long-term goals, while hard currency guards the rare, exciting things. The risk is confusion. If players cannot tell which currency to save and which to spend, two currencies feel like a puzzle nobody asked for. A good rule of thumb: <mark>give each currency one clear job you could explain in a single sentence</mark>.
 
 ## A well-known example: EVE Online
 
 EVE Online is famous for its player-driven economy, and its developer, CCP Games, publishes a Monthly Economic Report. Among other things, the report charts how much ISK, the in-game currency, entered the game through faucets and how much left through sinks. In-game rewards create ISK, while things like market fees and taxes remove it.
 
-Most of us will never build a universe that size, but the habit is worth copying. CCP does not only watch how rich players are. It watches the _flow_: what is coming in, what is going out, and which side is growing. The same view works for a small puzzle game with one currency.
+Most of us will never build a universe that size, but the habit is worth copying. CCP does not only watch how rich players are. <mark>It watches the **flow**: what is coming in, what is going out, and which side is growing</mark>. The same view works for a small puzzle game with one currency.
 
 ## Pricing unlocks without guessing
 
@@ -53,6 +67,8 @@ A common mistake is to pick prices because they look nice, such as 100, 500 or 1
 1. Decide how much play an unlock should cost. For example, "about one evening" or "roughly ten stages."
 2. Estimate the average earn rate per stage or per session.
 3. Multiply, then round to a friendly number.
+
+> **Unlock price ≈ average earned per stage × stages you want it to take**
 
 If a typical stage pays around 50 coins and an unlock should take about ten stages, the price lands near 500. Now the number has a reason behind it, and when you change the earn rate later you know which prices need to move with it.
 
@@ -76,18 +92,26 @@ When the model grows past a few columns, a visual tool like Machinations can hel
 
 In [Get Well Soon, Zombies!](/games/zombie-care/), our tower defense game, players deal with three resources: crystals earned by curing zombies power up saints for the rest of that battle, gold buys permanent upgrades between stages, and gems recruit new saints. Thinking in faucets and sinks helps us see why that split exists. Crystals reset after every battle, so the battle itself works as a sink and they can flow generously. Gold sticks around, so its prices have to keep up with how much players collect across many stages. The question we keep asking ourselves is whether each of the three still has a clear job when a player is many stages in.
 
+| Resource | What it's for | Through faucets and sinks |
+| --- | --- | --- |
+| **Crystals** | Powering up saints for that battle | They reset after every battle, so the battle itself is the sink. They can flow generously |
+| **Gold** | Permanent upgrades between stages | It sticks around, so prices have to keep up with what players collect across many stages |
+| **Gems** | Recruiting new saints | A clear goal, new saints, gives them somewhere to go |
+
 MusePiece poses a similar question in a quieter form: four pictures are open from the start, and the rest are unlocked with coins earned from puzzles. How many puzzles should feel "about right" before the next picture opens up?
 
 ## Checklist for your own economy
 
-- List every resource in your game, including the ones that do not look like money.
-- For each one, write down its faucets and its sinks. A resource with no sink is a warning sign.
-- Give each currency one job you can explain in a single sentence.
-- Price unlocks from "how much play should this cost?" and not from round numbers.
-- Model a casual player and a heavy player in a spreadsheet for the first two weeks.
-- Make sure there is still something worth saving for after the first big purchases.
+- **List every resource in your game.** Include the ones that do not look like money.
+- **Write down each resource's faucets and sinks.** A resource with no sink is a warning sign.
+- **Give each currency one job.** You should be able to explain it in a single sentence.
+- **Price unlocks from play time.** Start from "how much play should this cost?", not from round numbers.
+- **Model the first two weeks in a spreadsheet.** Do it separately for a casual player and a heavy player.
+- **Check there's still something worth saving for.** Even after the first big purchases.
 
 In the final part of the series, we look at how to check whether all this theory actually works: [playtesting and metrics](/blog/playtesting-and-metrics/).
+
+<LinkCard url="/blog/playtesting-and-metrics/" />
 
 ## References
 
