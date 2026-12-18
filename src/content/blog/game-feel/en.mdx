@@ -4,84 +4,112 @@ export const meta = {
     "What Steve Swink calls game feel, what juice adds on top, and the small tricks behind satisfying input: response time, screen shake, hit-stop, squash and stretch, sound.",
 };
 
-Imagine two games with the exact same rules. In one, you tap and a block quietly disappears. In the other, the block squashes for a moment, pops into a little burst of sparks, the screen nudges, and a bright click lands right on your tap. Nothing about the rules changed, yet most people would say the second one is "more fun." That difference is what this post is about.
+Imagine two games with the exact same rules. In one, you tap and a block quietly disappears. In the other, the block squashes for a moment, pops into a little burst of sparks, the screen nudges, and a bright click lands right on your tap. <mark>Nothing about the rules changed, yet most people would say the second one is "more fun."</mark> That difference is what this post is about.
 
 This is the sixth post in our series on game design theory. [Last time](/blog/meaningful-choices/) we looked at decisions, the thinking side of play. Today we move to the hands: the moment-to-moment sensation of controlling something on screen.
 
 ## What game feel means
 
-Designer Steve Swink wrote the book on this, quite literally. In _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), he defines game feel as real-time control of virtual objects in a simulated space, with interactions emphasized by polish. Each part of that sentence does work.
+Designer Steve Swink wrote the book on this, quite literally. In _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), he defines game feel like this:
 
-- **Real-time control.** You act, and the game responds right away, continuously. A turn-based menu doesn't produce this sensation in the same way.
-- **Simulated space.** The object moves in a world with its own rules: speed, weight, collisions. That world gives your input something to push against.
-- **Polish.** Effects that don't change the simulation but tell your senses what just happened: animation, particles, sound, camera movement.
+> Real-time control of virtual objects in a simulated space, with interactions emphasized by polish.
 
-Swink breaks the experience into building blocks such as input, response, context, polish, metaphor and rules. You don't need to memorize the list. The useful takeaway is that "feel" isn't magic. It is a set of parts you can inspect one at a time.
+It reads as dense at first, but it's easy once you split it into three pieces.
 
-In an earlier article for Gamasutra (now Game Developer), Swink stressed immediacy: without immediate feedback there is no sense of controlling something. If your character starts moving a beat after you press the button, it stops feeling like your hand and starts feeling like a request.
+| Piece | Meaning | Example |
+| --- | --- | --- |
+| **Real-time control** | When you move, the game responds right away, without breaks | Your character keeps following while you tilt the stick. Turn-based menus rarely produce this sensation |
+| **Simulated space** | Objects move in a world with its own rules for speed, weight, and collision | A heavy crate slides slowly and stops at a wall. That gives your input something to push against |
+| **Polish** | Effects that don't change the simulation but tell your senses what just happened | Animation, particles, sound, camera motion |
+
+Swink breaks the experience down further into parts such as input, response, context, polish, metaphor, and rules. You don't need to memorize the list. What matters is that <mark>"feel" isn't magic; it's a combination of parts you can take apart one by one.</mark>
+
+Earlier, in an article for Gamasutra (now Game Developer), Swink stressed **immediacy**: without instant feedback, there is no sense of controlling anything at all. <mark>If a character starts moving a beat after you press the button, it feels less like your hand and more like a request.</mark>
 
 ## Juice: feedback, turned up
 
-A few years later, Martin Jonasson and Petri Purho gave a short talk called "Juice it or lose it" (2012) that is still often recommended to indie developers. They took a plain Breakout-style game and, step by step, added easing, stretching and squeezing, particles, sound and other effects. The rules barely changed. The game went from flat to lively.
+A few years later, Martin Jonasson and Petri Purho gave a short talk called "Juice it or lose it" (2012). It's still one of the most recommended videos for indie developers. They take a plain breakout game and keep adding effects.
 
-The source code they released describes the goal well, in our paraphrase: a juicy game feels alive and answers everything you do, with a cascade of reactions for very little input. Juice is polish pushed toward abundance.
+> Plain breakout + easing + squash and stretch + particles + sound + … = **a breakout game you'd hardly recognize**
 
-Watching the talk is the fastest way to understand the idea. Each new effect sounds trivial on its own. Together they change how the same ball and the same paddle feel.
+The rules barely change, yet as the effects pile up, the same ball and paddle feel completely different.
+
+The description that ships with their source code sums up the idea. In our words: a "juicy" game feels alive, and even a small input sets off a cascade of responses. Put next to polish from the previous section, the difference is clear.
+
+| | Polish | Juice |
+| --- | --- | --- |
+| What it does | Tells you what just happened | Stacks that response generously, in layers |
+| When you pop one block | An animation and a sound as it disappears | Squash, sparks, screen shake, and sound all at once |
+| How it feels | You can tell what happened | The game feels alive |
+
+<mark>Juice is polish pushed all the way toward abundance.</mark> The fastest way to get it is to watch the video yourself.
 
 ## A small toolbox
 
-These are the techniques that come up again and again. None of them is new, and that is part of why they work.
+Here are techniques that show up again and again. None of them are new, which is part of why they're reliable.
 
-- **Response time.** The first frame matters most. Start the animation or sound on the frame of the input, even if the full action takes longer.
-- **Screen shake.** A brief camera jolt sells impact. Short, small and decaying quickly works better than long and strong.
-- **Hit-stop.** Freezing the action for a few frames when a hit lands. It gives the brain a moment to register the impact and makes attacks feel heavy.
-- **Squash and stretch.** A classic animation principle. Objects flatten when they land and stretch when they move fast, which makes them look elastic and alive.
-- **Sound.** Often the cheapest, strongest feedback. A short sound that lands exactly on the action does more than a long, elaborate one that arrives late.
-- **Particles.** Sparks, dust and confetti show where something happened and how big it was.
-- **Easing.** Instead of moving at a constant speed, UI and objects speed up and slow down. Even a menu sliding in can feel springy or stiff.
+| Technique | What it does | Tip |
+| --- | --- | --- |
+| **Response time** | Shows right away that the input registered | Even if the full action is long, start the animation or sound on the frame the input arrives. The first frame matters most |
+| **Screen shake** | Sells impact | Short, small, and quick to settle beats long and strong |
+| **Hit-stop** | Makes attacks feel heavy | Freeze the action for a few frames on impact so the brain can register the hit |
+| **Squash and stretch** | Makes objects look bouncy and alive | Flatten on landing, stretch when moving fast. A classic animation principle |
+| **Sound** | Often the cheapest and strongest feedback | A short sound right on the action beats a long, fancy one that arrives late |
+| **Particles** | Show where something happened and how big it was | Sparks, dust, confetti |
+| **Easing** | Gives motion personality | Speed up and slow down instead of moving at a constant speed. Even a sliding menu can feel bouncy or stiff |
 
 ## When juice turns into noise
 
-More is not automatically better. We find it helps to keep three risks in mind.
+More isn't always better. We keep three risks in mind.
+
+| Risk | In one line |
+| --- | --- |
+| It can hide information | When everything is flashy, the important thing disappears |
+| It can't fix a weak core | Juice amplifies fun that's already there; it can't create fun that isn't |
+| It can make people sick | Shake and flashes can cause motion sickness or discomfort |
 
 ### It can hide information
 
-In our post on choices we talked about discernable outcomes: players need to see what their action did. If every action triggers the same explosion of effects, the important events stop standing out. Save the biggest reactions for the moments that matter.
+Last time we talked about discernable outcomes: players need to see what their action changed. If every action sets off the same big burst, the events that really matter get buried. <mark>Save the biggest reactions for the moments that matter most.</mark>
 
 ### It can't fix a weak core
 
-Juice amplifies what is already there. If the [core loop](/blog/core-loop/) isn't working, sparks won't save it. It is worth testing a rough version without polish first, then adding feel on top.
+<mark>Juice only amplifies fun that's already there.</mark> If the [core loop](/blog/core-loop/) doesn't work, no amount of sparks will save it. So order matters:
+
+> Check the fun in a **rough, unpolished version** first → then add **feel** on top
 
 ### It can make people sick
 
-Screen shake, flashing and constant motion are uncomfortable or even harmful for some players, including people prone to motion sickness and people with photosensitive conditions. Microsoft's Xbox Accessibility Guidelines recommend avoiding camera shake, camera bobbing and motion blur, or offering a way to turn them off. Their examples include games that let players scale screen shake and other effects from zero to full.
+Screen shake, flashes, and constant motion can be uncomfortable or harmful for some players, such as people prone to motion sickness or sensitive to light. Microsoft's Xbox accessibility guidelines recommend avoiding camera shake, screen bobbing, and motion blur, or offering **an option to turn them off**. They also point to games that let players set the strength of effects like screen shake anywhere from zero to full.
 
-On mobile, both Android and iOS also offer system settings to reduce or remove animations. Respecting those, or offering an in-game toggle, is a small amount of work for a real difference.
+On mobile, both Android and iOS have system settings to reduce or remove animation. **Respecting that setting, or adding an in-game toggle,** is a small effort that makes a big difference.
 
 ## Applying it to our games
 
-We think about feel a lot in [Lulu’s Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle. The core action is simple: pick up a potion and pour it into another bottle. You do it over and over, so how that single pour feels matters more than any one big effect.
+We think about feel a lot in [Lulu’s Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle. The core action is simple: pick up a potion and pour it into another bottle. You do it over and over, so <mark>how that single pour feels matters more than any one flashy effect.</mark>
 
-Here are questions we ask ourselves:
+These are the questions we ask ourselves. The labels in parentheses point back to the techniques and risks above.
 
-- **Does the pour start on the tap?** Even a short delay makes a calm puzzle feel sluggish.
-- **Is finishing a bottle different from an ordinary pour?** If every pour gets the same celebration, the moment you complete a color loses its weight.
-- **Does the feedback fit the mood?** A cozy shop with Lulu and Mochi the cat calls for soft, warm reactions, not explosions.
-- **Can the motion be turned down?** Players who prefer less motion should still be able to enjoy the puzzle comfortably.
+- **Does the pour start on the tap?** (Response time) Even a short delay makes a calm puzzle feel sluggish.
+- **Is finishing a bottle different from an ordinary pour?** (Hiding information) If every pour gets the same celebration, completing a color loses its weight.
+- **Does the feedback fit the mood?** A cozy shop with Lulu and Mochi the cat calls for soft, warm reactions rather than explosions.
+- **Can the motion be turned down?** (Making people sick) Players who prefer less motion should still be able to enjoy the puzzle comfortably.
 
-We are still learning where the line is. Recording a short clip and watching it with fresh eyes, or with the sound off, tells us more than any rule.
+We're still learning where "just right" is. Recording a short clip and watching it with fresh eyes, or with the sound off, teaches us more than any rule.
 
 ## A quick checklist for game feel
 
-1. Does every input get a visible or audible response on the same frame?
-2. Is the strongest feedback saved for the most important moments?
-3. Does the game still read clearly when lots of effects fire at once?
-4. Does it feel good with the sound off? With the sound on?
-5. Are screen shake and flashing short, and can they be reduced or turned off?
-6. Does the game respect the system's reduced motion setting?
-7. Did you test the core without polish before adding juice?
+1. **Response time**: Does every input get a visible or audible response on the same frame?
+2. **Saving it up**: Are the strongest effects saved for the most important moments?
+3. **Readability**: Is the screen still easy to read when effects fire at once?
+4. **Sound**: Does it feel good with the sound off? And with it on?
+5. **Shake and flashes**: Are they short, and can players reduce or turn them off?
+6. **System settings**: Do you respect the system's reduce-motion setting?
+7. **Order**: Did you confirm the core fun in a plain version before adding juice?
 
-Next time we look at what happens after the button press pays off: rewards, and how they shape why players keep coming back.
+Next time we look at the moment pressing the button pays off: rewards, and how they bring players back.
+
+<LinkCard url="/blog/rewards-and-motivation/" />
 
 ## References
 

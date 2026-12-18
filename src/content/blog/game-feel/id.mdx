@@ -4,84 +4,112 @@ export const meta = {
     "Mengenal game feel menurut Steve Swink, juice yang ditambahkan di atasnya, dan trik kecil di balik kontrol yang terasa enak: respons, guncangan layar, hit-stop, squash and stretch, suara.",
 };
 
-Bayangkan dua game dengan aturan yang persis sama. Di game pertama, kamu mengetuk sebuah balok dan balok itu hilang begitu saja. Di game kedua, balok itu gepeng sesaat, pecah jadi percikan kecil, layar bergetar sedikit, dan bunyi "klik" yang renyah terdengar tepat saat jarimu menyentuh layar. Aturannya tidak berubah sama sekali, tapi kebanyakan orang akan bilang game kedua "lebih seru". Perbedaan itulah yang kita bahas kali ini.
+Bayangkan dua game dengan aturan yang persis sama. Di game pertama, kamu mengetuk sebuah balok dan balok itu hilang begitu saja. Di game kedua, balok itu gepeng sesaat, pecah jadi percikan kecil, layar bergetar sedikit, dan bunyi "klik" yang renyah terdengar tepat saat jarimu menyentuh layar. <mark>Aturannya tidak berubah sama sekali, tapi kebanyakan orang akan bilang game kedua "lebih seru".</mark> Perbedaan itulah yang kita bahas kali ini.
 
 Ini tulisan keenam dalam seri "Belajar teori desain game untuk developer". Di [tulisan sebelumnya](/id/blog/meaningful-choices/) kita membahas sisi berpikir dalam bermain, yaitu keputusan. Sekarang kita turun ke ujung jari: rasa yang muncul dari detik ke detik saat mengendalikan sesuatu di layar.
 
 ## Apa itu game feel
 
-Desainer Steve Swink benar-benar menulis satu buku tentang topik ini. Dalam _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), ia mendefinisikan game feel sebagai kendali waktu nyata atas objek virtual di ruang simulasi, dengan interaksi yang ditonjolkan oleh polish. Setiap bagian kalimat itu punya peran.
+Desainer Steve Swink benar-benar menulis satu buku tentang topik ini. Dalam _Game Feel: A Game Designer's Guide to Virtual Sensation_ (2008), ia mendefinisikan game feel seperti ini:
 
-- **Kendali waktu nyata.** Kamu bergerak, game langsung merespons tanpa jeda. Menu berbasis giliran sulit menghasilkan sensasi yang sama.
-- **Ruang simulasi.** Objek bergerak di dunia yang punya aturannya sendiri: kecepatan, bobot, tabrakan. Dunia itulah yang membuat input-mu terasa "mendorong" sesuatu.
-- **Polish.** Efek yang tidak mengubah simulasinya, tapi memberi tahu indra kita apa yang baru saja terjadi: animasi, partikel, suara, gerakan kamera.
+> Kendali waktu nyata atas objek virtual di ruang simulasi, dengan interaksi yang ditonjolkan oleh polish.
 
-Swink memecah pengalaman ini menjadi beberapa komponen, seperti input, respons, konteks, polish, metafora, dan aturan. Daftarnya tidak perlu dihafal. Yang penting, "rasa" itu bukan sihir. Ia tersusun dari bagian-bagian yang bisa diperiksa satu per satu.
+Awalnya terdengar rumit, tapi jadi mudah kalau dipecah menjadi tiga bagian.
 
-Dalam artikel yang lebih awal di Gamasutra (sekarang Game Developer), Swink menekankan pentingnya kesegeraan: tanpa umpan balik yang langsung, tidak akan ada rasa sedang mengendalikan sesuatu. Kalau karakter baru bergerak sesaat setelah tombol ditekan, rasanya bukan lagi seperti tangan sendiri, melainkan seperti menitip permintaan.
+| Bagian | Artinya | Contoh |
+| --- | --- | --- |
+| **Kendali waktu nyata** | Saat kamu bergerak, game langsung merespons tanpa putus | Karakter terus mengikuti selama kamu memiringkan stik. Menu berbasis giliran jarang menghasilkan rasa ini |
+| **Ruang simulasi** | Objek bergerak di dunia dengan aturannya sendiri, seperti kecepatan, berat, dan tabrakan | Peti yang berat terdorong pelan dan berhenti saat menabrak dinding. Itulah yang membuat input terasa "ada perlawanannya" |
+| **Polish** | Efek yang tidak mengubah simulasi, tapi memberi tahu indra apa yang baru saja terjadi | Animasi, partikel, suara, gerakan kamera |
+
+Swink memecah pengalaman ini lebih jauh lagi menjadi bagian-bagian seperti input, respons, konteks, polish, metafora, dan aturan. Daftarnya tidak perlu dihafal. Yang penting, <mark>"rasa" bukan sihir, melainkan gabungan komponen yang bisa dibongkar satu per satu.</mark>
+
+Sebelumnya, dalam tulisan untuk Gamasutra (sekarang Game Developer), Swink menekankan **kesegeraan**: tanpa umpan balik instan, tidak akan ada rasa sedang mengendalikan sesuatu. <mark>Kalau karakter baru mulai bergerak satu ketukan setelah tombol ditekan, rasanya bukan seperti tanganmu sendiri, melainkan seperti sedang meminta tolong.</mark>
 
 ## Juice: umpan balik yang diperbanyak
 
-Beberapa tahun kemudian, Martin Jonasson dan Petri Purho membawakan presentasi singkat berjudul "Juice it or lose it" (2012) yang sampai sekarang masih sering direkomendasikan untuk pengembang indie. Mereka mengambil game ala Breakout yang datar, lalu sedikit demi sedikit menambahkan easing, efek gepeng dan memanjang, partikel, suara, dan efek lainnya. Aturannya nyaris tidak berubah, tapi game itu jadi terasa hidup.
+Beberapa tahun kemudian, Martin Jonasson dan Petri Purho membawakan presentasi singkat berjudul "Juice it or lose it" (2012) yang sampai sekarang masih sering direkomendasikan untuk pengembang indie. Mereka mengambil game breakout yang polos lalu terus menambahkan efek.
 
-Kode sumber yang mereka rilis merangkum idenya dengan baik. Dengan kata-kata kami: game yang "juicy" terasa hidup dan menanggapi semua yang kamu lakukan, dengan rentetan reaksi untuk input yang sangat kecil. Juice pada dasarnya adalah polish yang didorong sampai melimpah.
+> Breakout polos + easing + squash and stretch + partikel + suara + … = **breakout yang nyaris tak dikenali lagi**
 
-Cara tercepat memahaminya adalah menonton videonya langsung. Setiap efek terlihat sepele kalau berdiri sendiri, tapi begitu digabung, bola dan papan pemantul yang sama terasa sangat berbeda.
+Aturannya hampir tidak berubah, tapi makin banyak efek yang ditumpuk, bola dan papan yang sama terasa sangat berbeda.
+
+Deskripsi yang menyertai kode sumbernya merangkum gagasan ini dengan baik. Dengan kata-kata kami: game yang "juicy" terasa hidup, dan input sekecil apa pun memicu rentetan respons. Kalau dijajarkan dengan polish tadi, bedanya terlihat jelas.
+
+| | Polish | Juice |
+| --- | --- | --- |
+| Fungsinya | Memberi tahu apa yang baru saja terjadi | Menumpuk respons itu dengan murah hati, berlapis-lapis |
+| Saat satu balok pecah | Animasi balok menghilang dan satu suara | Gepeng, percikan, guncangan layar, dan suara sekaligus |
+| Rasanya | Kamu tahu apa yang terjadi | Game terasa hidup |
+
+<mark>Juice adalah polish yang didorong sejauh-jauhnya ke arah kelimpahan.</mark> Cara tercepat memahaminya adalah menonton videonya sendiri.
 
 ## Kotak perkakas kecil
 
-Berikut teknik yang paling sering muncul. Tidak ada yang baru, dan justru itu sebabnya teknik-teknik ini bisa diandalkan.
+Berikut teknik-teknik yang sering dipakai. Tidak ada yang baru, dan justru karena itu bisa diandalkan.
 
-- **Waktu respons.** Frame pertama paling penting. Walaupun aksinya panjang, mulailah animasi atau suara di frame saat input masuk.
-- **Guncangan layar.** Kamera yang bergetar sebentar membuat benturan terasa. Pendek, kecil, dan cepat mereda lebih baik daripada panjang dan keras.
-- **Hit-stop.** Menghentikan aksi selama beberapa frame saat serangan mengenai sasaran. Otak punya waktu untuk mencerna benturan, sehingga serangan terasa berat.
-- **Squash and stretch.** Prinsip animasi klasik. Objek gepeng saat mendarat dan memanjang saat bergerak cepat, sehingga terlihat lentur dan hidup.
-- **Suara.** Sering kali umpan balik yang paling murah sekaligus paling kuat. Suara pendek yang pas dengan aksi lebih baik daripada suara panjang dan megah yang datang terlambat.
-- **Partikel.** Percikan, debu, dan konfeti menunjukkan di mana sesuatu terjadi dan seberapa besar.
-- **Easing.** Alih-alih bergerak dengan kecepatan tetap, objek dan UI berakselerasi lalu melambat. Menu yang meluncur masuk pun bisa terasa kenyal atau kaku.
+| Teknik | Fungsinya | Tips |
+| --- | --- | --- |
+| **Waktu respons** | Langsung menunjukkan bahwa input diterima | Walaupun aksinya panjang, mulai animasi atau suara di frame saat input masuk. Frame pertama paling penting |
+| **Guncangan layar** | Menyampaikan benturan | Pendek, kecil, dan cepat reda lebih baik daripada panjang dan keras |
+| **Hit-stop** | Membuat serangan terasa berat | Hentikan aksi beberapa frame saat serangan mengenai sasaran, supaya otak sempat menangkap benturannya |
+| **Squash and stretch** | Membuat objek tampak kenyal dan hidup | Gepeng saat mendarat, memanjang saat bergerak cepat. Prinsip animasi klasik |
+| **Suara** | Sering kali umpan balik yang paling murah sekaligus paling kuat | Suara pendek yang pas dengan aksi lebih baik daripada suara panjang dan megah yang datang terlambat |
+| **Partikel** | Menunjukkan di mana sesuatu terjadi dan seberapa besar | Percikan, debu, konfeti |
+| **Easing** | Memberi karakter pada gerakan | Percepat lalu perlambat, bukan kecepatan tetap. Bahkan menu yang meluncur masuk bisa terasa kenyal atau kaku |
 
 ## Saat juice berubah jadi kebisingan
 
-Lebih banyak belum tentu lebih baik. Kami biasanya mengingat tiga risiko.
+Lebih banyak tidak selalu lebih baik. Kami selalu mengingat tiga risiko.
+
+| Risiko | Dalam satu kalimat |
+| --- | --- |
+| Bisa menutupi informasi | Kalau semuanya heboh, hal yang penting malah tidak terlihat |
+| Tidak bisa menyelamatkan inti yang lemah | Juice hanya memperbesar keseruan yang sudah ada, tidak bisa menciptakan yang tidak ada |
+| Bisa membuat orang tidak nyaman | Guncangan dan kilatan bisa memicu mabuk gerak atau rasa tidak nyaman |
 
 ### Bisa menutupi informasi
 
-Di tulisan tentang pilihan, kita membahas hasil yang bisa dikenali: pemain perlu melihat apa yang diubah oleh tindakannya. Kalau setiap aksi memicu ledakan efek yang sama, kejadian penting jadi tenggelam. Simpan reaksi terbesar untuk momen yang paling berarti.
+Di tulisan sebelumnya kita membahas hasil yang bisa dikenali: pemain perlu melihat apa yang diubah oleh aksinya. Kalau setiap aksi memicu ledakan efek yang sama hebohnya, peristiwa yang benar-benar penting jadi tenggelam. <mark>Simpan reaksi terbesar untuk momen yang paling penting.</mark>
 
 ### Tidak bisa menyelamatkan inti yang lemah
 
-Juice hanya memperbesar apa yang sudah ada. Kalau [core loop](/id/blog/core-loop/)-nya tidak berjalan, percikan sebanyak apa pun tidak akan menolong. Lebih aman menguji versi kasar tanpa polish dulu, baru menambahkan rasa di atasnya.
+<mark>Juice hanya memperbesar keseruan yang sudah ada.</mark> Kalau [core loop](/id/blog/core-loop/) tidak berjalan, percikan sebanyak apa pun tidak akan menolong. Jadi urutannya penting:
+
+> Pastikan keseruannya dulu di **versi kasar tanpa hiasan** → baru tambahkan **rasa** di atasnya
 
 ### Bisa membuat orang tidak nyaman
 
-Guncangan layar, kilatan, dan gerakan terus-menerus bisa membuat sebagian pemain tidak nyaman, bahkan berbahaya bagi mereka, misalnya orang yang mudah mabuk gerak atau yang peka terhadap cahaya. Xbox Accessibility Guidelines dari Microsoft menyarankan untuk menghindari guncangan kamera, kamera yang naik-turun, dan motion blur, atau menyediakan opsi untuk mematikannya. Salah satu contohnya adalah game yang membiarkan pemain mengatur kekuatan guncangan layar dan efek lain dari nol sampai penuh.
+Guncangan layar, kilatan, dan gerakan tanpa henti bisa terasa tidak nyaman atau bahkan berbahaya bagi sebagian pemain, misalnya orang yang mudah mabuk gerak atau peka terhadap cahaya. Panduan aksesibilitas Xbox dari Microsoft menyarankan untuk menghindari guncangan kamera, layar yang naik-turun, dan motion blur, atau menyediakan **opsi untuk mematikannya**. Panduan itu juga mencontohkan game yang membiarkan pemain mengatur kekuatan efek seperti guncangan layar dari nol sampai maksimal.
 
-Di ponsel, Android dan iOS juga punya pengaturan sistem untuk mengurangi atau menghapus animasi. Mengikuti pengaturan itu, atau menyediakan tombol matikan di dalam game, hanya butuh sedikit usaha tapi dampaknya nyata.
+Di ponsel, Android dan iOS sama-sama punya pengaturan sistem untuk mengurangi atau menghilangkan animasi. **Mengikuti pengaturan itu, atau menyediakan opsi mati di dalam game,** adalah usaha kecil yang membawa perbedaan besar.
 
 ## Penerapan di game kami
 
-Game yang paling membuat kami memikirkan soal rasa adalah [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), puzzle santai menyortir warna ramuan. Aksi utamanya sederhana: ambil ramuan, lalu tuang ke botol lain. Aksi ini diulang terus-menerus, jadi rasa dari satu kali menuang lebih penting daripada satu efek besar yang megah.
+Game yang paling membuat kami memikirkan soal rasa adalah [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), puzzle santai menyortir warna ramuan. Aksi utamanya sederhana: ambil ramuan, lalu tuang ke botol lain. Aksi ini diulang terus-menerus, jadi <mark>rasa dari satu kali menuang lebih penting daripada satu efek yang heboh.</mark>
 
-Ini pertanyaan yang sering kami ajukan kepada diri sendiri:
+Inilah pertanyaan yang kami ajukan pada diri sendiri. Label di dalam kurung merujuk ke teknik dan risiko di atas.
 
-- **Apakah tuangan dimulai tepat saat diketuk?** Jeda sekecil apa pun bisa membuat puzzle yang tenang terasa lamban.
-- **Apakah menyelesaikan satu botol terasa berbeda dari tuangan biasa?** Kalau setiap tuangan dirayakan sama meriahnya, momen saat satu warna lengkap jadi kehilangan bobot.
-- **Apakah umpan baliknya cocok dengan suasana?** Toko yang hangat bersama Lulu dan Mochi si kucing lebih cocok dengan reaksi yang lembut, bukan ledakan.
-- **Apakah gerakannya bisa dikurangi?** Pemain yang lebih suka tampilan dengan sedikit gerakan tetap harus bisa menikmati puzzle dengan nyaman.
+- **Apakah tuangan dimulai tepat saat diketuk?** (Waktu respons) Jeda sekecil apa pun bisa membuat puzzle yang tenang terasa lamban.
+- **Apakah menyelesaikan satu botol terasa berbeda dari tuangan biasa?** (Menutupi informasi) Kalau setiap tuangan dirayakan sama meriahnya, momen melengkapi satu warna kehilangan bobotnya.
+- **Apakah umpan baliknya cocok dengan suasana?** Toko yang hangat bersama Lulu dan Mochi si kucing lebih cocok dengan reaksi yang lembut dan hangat daripada ledakan.
+- **Apakah gerakannya bisa dikurangi?** (Membuat orang tidak nyaman) Pemain yang lebih suka tampilan dengan sedikit gerakan tetap harus bisa menikmati puzzle dengan nyaman.
 
-Kami pun masih belajar di mana batasnya. Merekam klip pendek lalu menontonnya dengan mata orang yang baru pertama kali melihat, atau dengan suara dimatikan, sering kali lebih banyak memberi tahu daripada aturan apa pun.
+Kami pun masih belajar di mana batas "pas". Merekam video pendek lalu menontonnya dengan mata orang yang baru pertama kali melihat, atau dengan suara dimatikan, mengajarkan lebih banyak daripada aturan mana pun.
 
 ## Daftar periksa game feel
 
-1. Apakah setiap input mendapat respons yang terlihat atau terdengar di frame yang sama?
-2. Apakah umpan balik terkuat disimpan untuk momen paling penting?
-3. Apakah layar tetap mudah dibaca saat banyak efek muncul bersamaan?
-4. Apakah tetap terasa enak saat suara dimatikan? Bagaimana saat suara dinyalakan?
-5. Apakah guncangan layar dan kilatan cukup singkat, dan bisa dikurangi atau dimatikan?
-6. Apakah game mengikuti pengaturan sistem untuk mengurangi gerakan?
-7. Apakah inti permainan sudah diuji tanpa polish sebelum juice ditambahkan?
+1. **Waktu respons**: Apakah setiap input mendapat respons yang terlihat atau terdengar di frame yang sama?
+2. **Menyimpan yang terbesar**: Apakah umpan balik terkuat disimpan untuk momen terpenting?
+3. **Mudah dibaca**: Apakah layar tetap mudah dibaca saat efek muncul bersamaan?
+4. **Suara**: Apakah tetap terasa enak saat suara dimatikan? Bagaimana saat dinyalakan?
+5. **Guncangan dan kilatan**: Apakah singkat, dan bisa dikurangi atau dimatikan?
+6. **Pengaturan sistem**: Apakah game mengikuti pengaturan sistem untuk mengurangi gerakan?
+7. **Urutan**: Sebelum menambahkan juice, apakah keseruan inti sudah dipastikan di versi polos?
 
 Di tulisan berikutnya kita akan melihat apa yang terjadi setelah tombol ditekan dan usaha terbayar: hadiah, dan bagaimana hadiah membuat pemain ingin kembali lagi.
+
+<LinkCard url="/id/blog/rewards-and-motivation/" />
 
 ## Referensi
 
