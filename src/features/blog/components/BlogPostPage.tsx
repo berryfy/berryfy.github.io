@@ -1,4 +1,4 @@
-import { ArrowLeft, FolderOpen, Hash } from "lucide-react";
+import { ArrowLeft, Hash } from "lucide-react";
 import Link from "next/link";
 
 import Badge from "@/components/atoms/Badge";
@@ -6,6 +6,7 @@ import Button from "@/components/atoms/Button";
 import SiteFooter from "@/components/widgets/SiteFooter";
 import SiteHeader from "@/components/widgets/SiteHeader";
 import { homeLocalePaths, mainContentId } from "@/constants/site";
+import PostEyebrow from "@/features/blog/components/PostEyebrow";
 import PostHero from "@/features/blog/components/PostHero";
 import PostMeta from "@/features/blog/components/PostMeta";
 import PostPager from "@/features/blog/components/PostPager";
@@ -14,14 +15,12 @@ import PostStructuredData from "@/features/blog/components/PostStructuredData";
 import BackToTopButton from "@/features/blog/components/BackToTopButton";
 import PostToc from "@/features/blog/components/PostToc";
 import { blogCopy } from "@/features/blog/constants/copy";
-import { blogCategories } from "@/features/blog/constants/taxonomy";
 import type { BlogPost } from "@/features/blog/types/blog";
 import { viewerLocale } from "@/features/blog/constants/viewer";
 import { postComponents } from "@/features/blog/utils/mdx-components";
 import {
   adjacentPosts,
   blogIndexPaths,
-  categoryPaths,
   loadPost,
   postPaths,
   seriesPosts,
@@ -89,13 +88,7 @@ const BlogPostPage = async ({
           <header
             className={`max-w-(--container-prose) ${post.cover ? "mt-4" : "mt-12"}`}
           >
-            <Link
-              href={categoryPaths(post.category)[locale]}
-              className="-my-3 inline-flex min-h-11 items-center gap-1.5 rounded-xs font-mono text-caption text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/60"
-            >
-              <FolderOpen aria-hidden="true" className="size-3.5 shrink-0" />
-              {blogCategories[post.category][locale]}
-            </Link>
+            <PostEyebrow post={post} locale={locale} />
             <div className="mt-3">
               <PostMeta
                 post={post}

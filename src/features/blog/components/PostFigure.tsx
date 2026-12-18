@@ -1,8 +1,7 @@
 import type { ReactNode } from "react";
 
-import ImageCaption from "@/features/blog/components/ImageCaption";
+import FigureFrame from "@/features/blog/components/FigureFrame";
 import ImageCredit from "@/features/blog/components/ImageCredit";
-import ZoomableImage from "@/features/blog/components/ZoomableImage";
 import type { ViewerLocale } from "@/features/blog/constants/viewer";
 import type { PostCoverCredit } from "@/features/blog/types/blog";
 
@@ -12,6 +11,7 @@ export interface PostFigureProps {
   width: number;
   height: number;
   caption?: string;
+  lightSrc?: string;
   credit?: PostCoverCredit;
 }
 
@@ -24,34 +24,23 @@ interface PostFigureLabels {
 // 본문 이미지와 가운데 정렬 캡션. MDX에서 `<Figure src alt width height caption />`로 쓴다.
 // 누르면 크게 보는 뷰어가 열린다. 크기를 받아 자리를 미리 잡는다.
 export const PostFigure = ({
-  src,
-  alt,
-  width,
-  height,
-  caption,
   credit,
   labels,
+  ...image
 }: PostFigureProps & { labels: PostFigureLabels }) => (
-  <figure className="mt-8">
-    <div className="relative">
-      <ZoomableImage
-        src={src}
-        alt={alt}
-        width={width}
-        height={height}
-        caption={caption}
-        locale={labels.locale}
-      />
-      {credit ? (
+  <FigureFrame
+    {...image}
+    locale={labels.locale}
+    badge={
+      credit ? (
         <ImageCredit
           credit={credit}
           label={labels.imageCredit}
           publicDomain={labels.publicDomain}
         />
-      ) : null}
-    </div>
-    {caption ? <ImageCaption>{caption}</ImageCaption> : null}
-  </figure>
+      ) : null
+    }
+  />
 );
 
 export const PostGallery = ({
