@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "獎勵如何變成動機？又在什麼時候適得其反",
   description:
     "內在動機與外在動機、過度合理化效應、增強時制和黑暗模式。整理我們在學習設計「尊重玩家的獎勵」時讀到的研究與心得。",
+  coverAlt: "REWARDS 字樣旁，一顆星星從滿是金幣的寶箱裡升起。",
 };
 
 金幣、星星、寶箱、每日登入獎勵。覺得遊戲有點平淡的時候，最省事的做法就是再加一點閃閃發亮的東西。老實說，我們也不只一次差點這麼做。可是獎勵越堆越多，一個讓人不太自在的問題就冒出來了：獎勵會不會反而讓遊戲變得 _沒那麼好玩_？
+
+<AiImage locale="zh-tw" src="/images/blog/reward-intro.webp" lightSrc="/images/blog/reward-intro-light.webp" width={1200} height={600} alt="玩家隔著成堆的金幣看手機" caption="金幣越多，就越想多解幾道題嗎？" />
 
 心理學已經研究這個問題超過五十年。「給遊戲開發者的遊戲學入門」第七篇，我們要看三件事：
 
@@ -21,11 +26,15 @@ export const meta = {
 | 意思 | 因為這件事本身就很有樂趣而去做 | 為了這件事以外的結果而去做 |
 | 用解謎來說 | 喜歡「原來如此！」的那一刻而解題 | 為了拿到 50 枚金幣而解題 |
 
+<AiImage locale="zh-tw" src="/images/blog/reward-puzzle.webp" lightSrc="/images/blog/reward-puzzle-light.webp" width={1200} height={600} alt="金幣旁，一隻手放上風景拼圖的最後一片" caption="填補空缺和賺到金幣的快樂可以同時出現在一局裡。" />
+
 大部分遊戲兩者都有，這本身不是問題。有意思的是，<mark>在人們本來就喜歡做的事情上加上外在獎勵時，會發生什麼事</mark>。
 
 ## 過度合理化效應
 
 1973 年，馬克・雷普（Mark Lepper）、大衛・格林（David Greene）和理查・尼斯貝特（Richard Nisbett）找來一群本來就喜歡用彩色筆畫畫的幼兒園孩子，做了一個經典實驗。他們把孩子分成三組，大約兩週後，在沒有任何獎勵的自由活動時間裡，觀察孩子們多常拿起彩色筆。
+
+<AiImage locale="zh-tw" src="/images/blog/reward-markers.webp" lightSrc="/images/blog/reward-markers-light.webp" width={1200} height={600} alt="以兒童畫為背景的三位研究者" caption="1973 年繪畫實驗作者的肖像畫。由左至右為馬克・雷普、大衛・格林、理查・尼斯貝特。" />
 
 | 組別 | 怎麼拿到獎狀 | 兩週後的自由活動時間 |
 | --- | --- | --- |
@@ -33,13 +42,19 @@ export const meta = {
 | 驚喜組 | 意外收到同樣的獎狀 | 沒有出現同樣的下降 |
 | 沒有獎勵 | 什麼都沒拿到 | 用來比較的組別 |
 
+<AiImage locale="zh-tw" src="/images/blog/reward-drawing.webp" lightSrc="/images/blog/reward-drawing-light.webp" width={1200} height={600} alt="三個孩子用彩色筆畫畫" caption="大約兩週後，自由遊戲時孩子還會拿起彩色筆嗎？這是想像中的實驗場景。" />
+
 差別不在獎狀本身，而在於孩子是不是**為了拿到**獎狀而畫。這就是所謂的**過度合理化效應**（overjustification effect）。
 
 把孩子腦中發生的事說出來，大概是這樣：原本**「因為喜歡畫畫」**而畫的孩子，在被承諾獎狀之後，開始把自己理解成**「為了拿獎狀」**才畫。於是到了沒有獎狀的自由時間，就好像少了畫畫的理由。
 
+<AiImage locale="zh-tw" src="/images/blog/reward-award.webp" lightSrc="/images/blog/reward-award-light.webp" width={1200} height={600} alt="房子的畫和繫著紅緞帶的獎狀" caption="同一張獎狀，事先承諾和事後驚喜送出，結果卻不同。" />
+
 > 做一件事有了明顯的外在理由後，人可能會開始覺得自己是為了那個理由才做，原本的興趣就跟著淡了。
 
 1999 年，愛德華・德西（Edward Deci）、理查・柯斯納（Richard Koestner）和理查・萊恩（Richard Ryan）彙整了 128 項實驗做統合分析。統合分析是把許多研究的結果放在一起、看整體趨勢的方法。結論比「獎勵不好」細緻得多：
+
+<AiImage locale="zh-tw" src="/images/blog/reward-meta.webp" lightSrc="/images/blog/reward-meta-light.webp" width={1200} height={600} alt="三位心理學家身邊堆著研究資料" caption="1999 年分析 128 項實驗的研究者肖像畫。由左至右為愛德華・德西、理查・柯斯納、理查・萊恩。" />
 
 | 獎勵的種類 | 之後自發繼續做的意願 |
 | --- | --- |
@@ -48,16 +63,24 @@ export const meta = {
 
 實物獎勵對兒童的負面影響，也往往比對大學生更明顯。
 
+<AiImage locale="zh-tw" src="/images/blog/reward-feedback.webp" lightSrc="/images/blog/reward-feedback-light.webp" width={1200} height={600} alt="老師指著孩子畫的蝴蝶" caption="「兩邊翅膀的花紋都畫得一樣耶！」這句話具體指出孩子做到了什麼。" />
+
 也要說明，這個主題在學界有過爭論。茱蒂・卡麥隆（Judy Cameron）和大衛・皮爾斯（David Pierce）等研究者認為負面影響其實更小、更有限。所以我們把它當成提醒，而不是定律：<mark>感覺像是「付錢請你玩」的獎勵，可能會擠掉玩的樂趣；而告訴你「你進步了」的獎勵，通常是有幫助的。</mark>
+
+<AiImage locale="zh-tw" src="/images/blog/reward-debate.webp" lightSrc="/images/blog/reward-debate-light.webp" width={1200} height={600} alt="書本和天平前的兩位研究者" caption="茱蒂・卡麥隆（左）與大衛・皮爾斯（右）的肖像畫。他們認為負面影響更有限。" />
 
 ## 慢慢看懂增強時制
 
 故事的另一半來自行為主義。查爾斯・佛斯特（Charles Ferster）和史金納（B. F. Skinner）在 1957 年的著作 _Schedules of Reinforcement_ 裡，非常仔細地研究了獎勵的時機如何改變行為。**增強時制**可以想成「什麼時候給獎勵」的規則。
 
+<AiImage locale="zh-tw" src="/images/blog/reward-schedule.webp" lightSrc="/images/blog/reward-schedule-light.webp" width={1200} height={600} alt="兩位研究者身後是記錄儀器" caption="1957 年合著《Schedules of Reinforcement》的查爾斯・佛斯特（左）與史金納（右）肖像畫。" />
+
 首先分成兩大類：
 
 - **連續增強**：每次反應都給獎勵。這是教會新行為最快的方法，就像每做對一步就為你喝采的新手教學。
 - **部分增強**：只有部分反應會得到獎勵。
+
+<AiImage locale="zh-tw" src="/images/blog/reward-steps.webp" lightSrc="/images/blog/reward-steps-light.webp" width={1200} height={600} alt="上排每個平台都有金幣，下排只有部分平台有" caption="每次落地都有金幣，還是偶爾才有？" />
 
 部分增強再用兩個問題分成四格：**依據什麼給獎勵**（行動次數，還是時間），以及**這個依據是固定的，還是無法預測**。
 
@@ -65,6 +88,8 @@ export const meta = {
 | --- | --- | --- |
 | **比率**（行動次數） | 每打倒 10 隻怪就開一個寶箱 | 每隻怪都有一點機率掉落稀有道具 |
 | **時距**（時間） | 每 24 小時領一次免費禮物 | 流浪商人隨時可能出現 |
+
+<AiImage locale="zh-tw" src="/images/blog/reward-merchant.webp" lightSrc="/images/blog/reward-merchant-light.webp" width={1200} height={600} alt="旅人在鐘塔旁遇到流浪商人" caption="商人每次隔多久回來都不一樣，就是變動時距的例子。" />
 
 心理學入門教科書整理的各時制行為模式如下：
 
@@ -79,13 +104,19 @@ export const meta = {
 
 為什麼變動比率這麼強，直覺上也能理解。因為不知道獎勵什麼時候出現，<mark>每一次行動都成了「這次說不定會中」的一次</mark>。它不像固定比率那樣，有「剛拿過，接下來一陣子不會有」的自然停頓點，所以很難找到停手的時機。這段說明是我們對教科書行為模式的白話解讀。
 
+<AiImage locale="zh-tw" src="/images/blog/reward-chance.webp" lightSrc="/images/blog/reward-chance-light.webp" width={1200} height={600} alt="冒險者在一排空箱後看見最後一個關著的寶箱" caption="「說不定就是這次。」不知道要試幾次，下一次就格外誘人。" />
+
 ## 變動獎勵什麼時候變成操弄
 
 無法預測本身不是壞事。意料之外的爆擊、難得一見的稀有魚、第一次聽到的台詞，這些小驚喜正是遊戲讓人覺得有生命力的原因。<mark>問題出在把這種不確定性對準玩家的錢包或行事曆</mark>，而且用的是玩家看清楚之後不會同意的方式。
 
+<AiImage locale="zh-tw" src="/images/blog/reward-fish.webp" lightSrc="/images/blog/reward-fish-light.webp" width={1200} height={600} alt="金色的魚在釣線旁躍出水面" caption="在熟悉的釣點遇見沒見過的魚，也是意想不到的獎勵。" />
+
 荷西・薩加爾（José Zagal）、史塔凡・比約克（Staffan Björk）和克里斯・路易斯（Chris Lewis）在 2013 年的論文 _Dark Patterns in the Design of Games_ 裡替這件事取了名字。用我們的話轉述論文最後的定義：
 
 > 黑暗遊戲設計模式：創作者刻意使用、會讓玩家在很可能沒有同意的情況下，經歷違反自身利益的負面體驗的設計模式。
+
+<AiImage locale="zh-tw" src="/images/blog/reward-patterns.webp" lightSrc="/images/blog/reward-patterns-light.webp" width={1200} height={600} alt="迷宮棋盤後的三位作者" caption="2013 年探討遊戲黑暗模式的論文作者肖像畫。由左至右為荷西・薩加爾、史塔凡・比約克、克里斯・路易斯。" />
 
 把定義拆成條件，就是以下三點同時成立的時候：
 
@@ -105,14 +136,20 @@ export const meta = {
 | **社交資本** | 社交老鼠會 | 要拉朋友進來才能推進 |
 | | 冒名 | 遊戲用玩家的名義發文 |
 
+<AiImage locale="zh-tw" src="/images/blog/reward-cost.webp" lightSrc="/images/blog/reward-cost-light.webp" width={1200} height={600} alt="沙漏、錢袋和三個人形棋子" caption="除了時間與金錢，也要看看玩家的人際關係承受了什麼代價。" />
+
 論文裡有兩點讓我們印象深刻：
 
 1. **同一個機制，可能偏亮也可能偏暗。** 作者強調，這取決於做法和對象。
 2. **不赴約也沒關係，就不黑暗。** 他們寫到，<mark>如果不赴約也不影響遊戲進度，「定時赴約」的黑暗面就會消失</mark>。這句話後來成了我們做決定時很好用的檢驗標準。
 
+<AiImage locale="zh-tw" src="/images/blog/reward-crops.webp" lightSrc="/images/blog/reward-crops-light.webp" width={1200} height={600} alt="鬧鐘兩旁分別是茂盛和枯萎的作物" caption="無法準時回來，就得失去收成嗎？" />
+
 ## 套用到我們的遊戲
 
 以池塘邏輯解謎遊戲 [Otter Logic](/zh-tw/games/otter-logic/) 為例，解謎沒有時間限制。三顆星是留給想重玩熟悉的關卡、刷新自己紀錄的玩家。借用統合分析的說法，我們希望星星像**正面回饋**一樣運作，是「你變快了」的訊號，而不是把解謎變成作業的報酬。所以我們會問自己一個簡單的問題：
+
+<AiImage locale="zh-tw" src="/images/blog/reward-otter.webp" lightSrc="/images/blog/reward-otter-light.webp" width={1200} height={600} alt="水獺抱著石頭漂在三顆星星旁" caption="Otter Logic 的星星是留給想挑戰個人紀錄的玩家的目標。" />
 
 > 如果星星消失了，玩家還會想解下一題嗎？
 
@@ -125,6 +162,8 @@ export const meta = {
 | 能不能拒絕 | 不能。不看就卡關 | 能。不看也能破關 |
 | 對玩家來說 | 沒有同意過的成本 | 看得見、也能拒絕的交易 |
 
+<AiImage locale="zh-tw" src="/images/blog/reward-ads.webp" lightSrc="/images/blog/reward-ads-light.webp" width={1200} height={600} alt="通往城堡的主路旁有影片螢幕和禮物" caption="即使不繞路看廣告，也應該走得到終點。" />
+
 ## 獎勵設計檢查清單
 
 - **每個獎勵都問一次它的目的。** 是在告訴玩家「你進步了」，還是在付錢要玩家繼續？
@@ -133,6 +172,8 @@ export const meta = {
 - **逐一檢查每個計時器。** 錯過的時候，玩家失去的是進度，還是只是一點額外獎勵？
 - **獎勵廣告保持自由選擇。** 確認不看廣告也能破關。
 - **用論文提出的問題檢視設計。** 玩家會不會覺得浪費了時間或金錢，或事後感到後悔？
+
+<AiImage locale="zh-tw" src="/images/blog/reward-closing.webp" lightSrc="/images/blog/reward-closing-light.webp" width={1200} height={600} alt="旅人走過寶箱，朝瀑布所在的山谷前進" caption="就算略過寶箱，你還會好奇前面有什麼嗎？" />
 
 獎勵只是第一印象的一部分。下一篇我們要聊**新手引導**（onboarding）：怎麼在最初幾分鐘讓玩家明白這是什麼遊戲，而且最好不要用一整面文字牆。
 

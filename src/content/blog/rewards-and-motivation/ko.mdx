@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "보상은 어떻게 동기가 될까? 그리고 언제 독이 될까",
   description:
     "내적 동기와 외적 동기, 과잉정당화 효과, 강화 계획, 다크 패턴까지. 플레이어를 존중하는 보상을 설계하려고 저희가 공부한 내용을 정리합니다.",
+  coverAlt: "REWARDS 글자 옆에서 금화가 가득한 상자 위로 별이 떠오릅니다.",
 };
 
 코인, 별, 상자, 출석 보상. 게임이 조금 밋밋하다 싶을 때 가장 손쉬운 처방은 반짝이는 무언가를 더 얹어 주는 것입니다. 저희도 그 유혹에 몇 번이나 넘어갈 뻔했습니다. 그런데 보상이 쌓일수록 불편한 질문이 하나 떠오릅니다. 보상 때문에 오히려 게임이 _덜_ 재미있어질 수도 있을까요?
+
+<AiImage locale="ko" src="/images/blog/reward-intro.webp" lightSrc="/images/blog/reward-intro-light.webp" width={1200} height={600} alt="금화 더미 너머로 휴대폰을 바라보는 플레이어" caption="코인이 쌓일수록 퍼즐도 더 풀고 싶어질까요?" />
 
 심리학은 이 질문을 50년 넘게 붙들고 있습니다. **게임 개발자를 위한 게임학 입문** 일곱 번째 글에서는 세 가지를 살펴봅니다.
 
@@ -21,11 +26,15 @@ export const meta = {
 | 뜻 | 행동 자체가 즐거워서 한다 | 행동 바깥의 결과를 얻으려고 한다 |
 | 퍼즐로 보면 | "아하!" 하는 순간이 좋아서 푼다 | 코인 50개를 받으려고 푼다 |
 
+<AiImage locale="ko" src="/images/blog/reward-puzzle.webp" lightSrc="/images/blog/reward-puzzle-light.webp" width={1200} height={600} alt="풍경 퍼즐의 마지막 조각을 맞추는 손과 옆에 쌓인 금화" caption="빈칸을 채우는 즐거움과 코인을 받는 즐거움은 한 판 안에 함께 있을 수 있습니다." />
+
 대부분의 게임에는 둘이 섞여 있고, 그 자체는 문제가 아닙니다. 흥미로운 건 <mark>사람들이 이미 즐기는 일에 외적 보상을 얹었을 때 벌어지는 일</mark>입니다.
 
 ## 과잉정당화 효과
 
 1973년 마크 레퍼, 데이비드 그린, 리처드 니스벳은 사인펜으로 그림 그리기를 좋아하는 유치원생들을 대상으로 고전적인 실험을 했습니다. 아이들을 세 집단으로 나누고, 2주쯤 뒤 보상이 전혀 없는 자유 놀이 시간에 아이들이 사인펜을 얼마나 집어 드는지 지켜봤습니다.
+
+<AiImage locale="ko" src="/images/blog/reward-markers.webp" lightSrc="/images/blog/reward-markers-light.webp" width={1200} height={600} alt="아이들의 그림을 배경으로 한 연구자 세 명의 초상" caption="1973년 그림 실험의 연구자들입니다. 왼쪽부터 마크 레퍼, 데이비드 그린, 리처드 니스벳입니다." />
 
 | 집단 | 상장을 어떻게 받았나 | 2주 뒤 자유 놀이에서 |
 | --- | --- | --- |
@@ -33,13 +42,19 @@ export const meta = {
 | 깜짝 집단 | 같은 상장을 뜻밖의 선물로 받았다 | 이런 감소가 나타나지 않았다 |
 | 보상 없음 | 아무것도 받지 않았다 | 비교를 위한 집단 |
 
+<AiImage locale="ko" src="/images/blog/reward-drawing.webp" lightSrc="/images/blog/reward-drawing-light.webp" width={1200} height={600} alt="사인펜으로 그림을 그리는 세 아이" caption="연구진은 약 2주 뒤 자유 놀이 시간에 아이들이 다시 사인펜을 집는지 살폈습니다. 실험을 상상해 그린 장면입니다." />
+
 차이는 상장 자체가 아니라, 상장을 **받으려고** 그렸느냐였습니다. 이 현상을 **과잉정당화 효과**라고 부릅니다.
 
 아이의 머릿속에서 일어난 일을 풀어 보면 이렇습니다. 원래는 **"그림이 좋아서"** 그리던 아이가, 상장을 약속받은 뒤에는 **"상장을 받으려고"** 그린다고 스스로를 이해하게 됩니다. 그러면 상장이 없는 자유 시간에는 그릴 이유가 사라진 것처럼 느껴집니다.
 
+<AiImage locale="ko" src="/images/blog/reward-award.webp" lightSrc="/images/blog/reward-award-light.webp" width={1200} height={600} alt="아이의 집 그림과 붉은 리본이 달린 상장" caption="같은 상장도 그리기 전에 약속했을 때와 다 그린 뒤 깜짝 선물로 줬을 때 결과가 달랐습니다." />
+
 > 어떤 일을 할 뚜렷한 외부 이유가 생기면, 사람은 그 이유 때문에 이 일을 한다고 여기게 되고 원래 있던 흥미가 옅어질 수 있다.
 
 1999년 에드워드 데시, 리처드 코스트너, 리처드 라이언은 실험 128건을 모아 메타 분석을 했습니다. 메타 분석은 여러 연구의 결과를 한데 모아 전체 경향을 보는 방법입니다. 결론은 "보상은 나쁘다"보다 훨씬 섬세합니다.
+
+<AiImage locale="ko" src="/images/blog/reward-meta.webp" lightSrc="/images/blog/reward-meta-light.webp" width={1200} height={600} alt="연구 자료를 앞에 둔 심리학자 세 명의 초상" caption="1999년 실험 128건을 분석한 연구자들입니다. 왼쪽부터 에드워드 데시, 리처드 코스트너, 리처드 라이언입니다." />
 
 | 보상의 종류 | 그 뒤 스스로 계속하려는 마음 |
 | --- | --- |
@@ -48,16 +63,24 @@ export const meta = {
 
 물질적 보상은 대학생보다 어린이에게 더 해로운 경향이 있었습니다.
 
+<AiImage locale="ko" src="/images/blog/reward-feedback.webp" lightSrc="/images/blog/reward-feedback-light.webp" width={1200} height={600} alt="아이가 그린 나비를 가리키며 이야기하는 선생님" caption="“나비 날개 양쪽에 같은 무늬를 그렸네!” 아이가 해낸 일을 구체적으로 짚어 주는 예입니다." />
+
 이 주제를 두고 학계 논쟁이 있었다는 점도 밝혀 둡니다. 주디 캐머런과 데이비드 피어스 같은 연구자들은 부정적 효과가 더 작거나 제한적이라고 주장했습니다. 그래서 저희는 이 연구를 법칙보다는 경고로 읽습니다. <mark>놀이의 대가처럼 느껴지는 보상은 놀이의 즐거움을 밀어낼 수 있고, "실력이 늘었다"고 알려 주는 보상은 대체로 도움이 됩니다.</mark>
+
+<AiImage locale="ko" src="/images/blog/reward-debate.webp" lightSrc="/images/blog/reward-debate-light.webp" width={1200} height={600} alt="책과 저울이 놓인 책상 앞의 연구자 두 명" caption="보상의 부정적 효과가 더 제한적이라고 본 주디 캐머런(왼쪽)과 데이비드 피어스(오른쪽)의 초상화입니다." />
 
 ## 강화 계획 차근차근 보기
 
 이야기의 나머지 절반은 행동주의 심리학에서 나옵니다. 찰스 퍼스터와 B. F. 스키너는 1957년 책 _Schedules of Reinforcement_ 에서 보상의 타이밍이 행동을 어떻게 바꾸는지 아주 자세히 연구했습니다. 여기서 **강화 계획**은 "언제 보상을 주느냐"의 규칙이라고 보면 됩니다.
 
+<AiImage locale="ko" src="/images/blog/reward-schedule.webp" lightSrc="/images/blog/reward-schedule-light.webp" width={1200} height={600} alt="기록 장치를 배경으로 한 두 연구자의 초상" caption="1957년 『Schedules of Reinforcement』를 함께 쓴 찰스 퍼스터(왼쪽)와 B. F. 스키너(오른쪽)입니다." />
+
 먼저 큰 갈래는 둘입니다.
 
 - **연속 강화**는 반응할 때마다 빠짐없이 보상합니다. 새로운 행동을 가르치는 가장 빠른 방법입니다. 올바르게 움직일 때마다 축하해 주는 튜토리얼을 떠올리면 됩니다.
 - **부분 강화**는 일부 반응에만 보상합니다.
+
+<AiImage locale="ko" src="/images/blog/reward-steps.webp" lightSrc="/images/blog/reward-steps-light.webp" width={1200} height={600} alt="모든 발판에 코인이 있는 윗길과 일부에만 있는 아랫길" caption="발판을 밟을 때마다 한 개씩 받을까요, 가끔씩만 받을까요?" />
 
 부분 강화는 두 가지 질문으로 네 칸이 나뉩니다. **무엇을 기준으로 주나**(행동 횟수인가, 시간인가), 그리고 **그 기준이 정해져 있나, 예측할 수 없나**입니다.
 
@@ -65,6 +88,8 @@ export const meta = {
 | --- | --- | --- |
 | **비율** (행동 횟수) | 적 10마리마다 상자 하나 | 적마다 희귀 아이템이 나올 확률이 조금씩 있다 |
 | **간격** (시간) | 24시간마다 무료 선물 | 떠돌이 상인이 아무 때나 나타난다 |
+
+<AiImage locale="ko" src="/images/blog/reward-merchant.webp" lightSrc="/images/blog/reward-merchant-light.webp" width={1200} height={600} alt="시계탑 근처에서 떠돌이 상인을 만난 여행자" caption="상인이 다시 올 때까지 걸리는 시간이 매번 다르다면 변동 간격의 예가 됩니다." />
 
 심리학 입문 교과서가 정리한 각 계획의 행동 패턴은 이렇습니다.
 
@@ -79,13 +104,19 @@ export const meta = {
 
 변동 비율이 왜 이렇게 강력한지는 직관적으로도 이해할 수 있습니다. 보상이 언제 나올지 모르니 <mark>매번의 행동이 "이번엔 나올지도 모르는" 한 번</mark>이 됩니다. 고정 비율처럼 "방금 받았으니 한동안은 안 나온다"는 자연스러운 쉼표가 없어서, 그만둘 때를 찾기 어렵습니다. 이 설명은 교과서의 행동 패턴을 저희가 풀어 쓴 것입니다.
 
+<AiImage locale="ko" src="/images/blog/reward-chance.webp" lightSrc="/images/blog/reward-chance-light.webp" width={1200} height={600} alt="빈 상자들 끝에 닫힌 상자 하나를 남겨 둔 모험가" caption="“이번엔 나올지도 몰라.” 몇 번 만에 보상이 나올지 모르면 다음 한 번이 더 궁금해집니다." />
+
 ## 변동 보상이 조작으로 바뀌는 순간
 
 예측할 수 없다는 것 자체는 나쁘지 않습니다. 뜻밖의 치명타, 희귀한 물고기, 처음 보는 대사 한 줄. 이런 작은 기쁨이 게임을 살아 있게 만듭니다. <mark>문제는 예측 불가능성이 플레이어의 지갑이나 일정을 겨냥할 때 시작됩니다.</mark> 플레이어가 구조를 똑똑히 봤다면 동의하지 않았을 방식으로 말입니다.
 
+<AiImage locale="ko" src="/images/blog/reward-fish.webp" lightSrc="/images/blog/reward-fish-light.webp" width={1200} height={600} alt="낚싯줄 옆에서 물 위로 튀어 오르는 금빛 물고기" caption="늘 찾던 낚시터에서 처음 보는 물고기를 만나는 것도 예측할 수 없는 보상입니다." />
+
 호세 자갈, 스타판 비에르크, 크리스 루이스는 2013년 논문 _Dark Patterns in the Design of Games_ 에서 여기에 이름을 붙였습니다. 논문의 최종 정의를 저희 말로 풀면 이렇습니다.
 
 > 다크 게임 디자인 패턴: 만든 사람이 의도적으로 사용해, 플레이어의 이익에 반하는 부정적 경험을 플레이어의 동의 없이 일어나기 쉽게 만드는 패턴.
+
+<AiImage locale="ko" src="/images/blog/reward-patterns.webp" lightSrc="/images/blog/reward-patterns-light.webp" width={1200} height={600} alt="미로 모양 게임판을 앞에 둔 세 저자의 초상" caption="2013년 게임의 다크 패턴을 연구한 저자들입니다. 왼쪽부터 호세 자갈, 스타판 비에르크, 크리스 루이스입니다." />
 
 정의를 조건으로 나눠 보면 세 가지가 모두 겹칠 때입니다.
 
@@ -105,14 +136,20 @@ export const meta = {
 | **사회적 자본** | 소셜 피라미드 | 친구를 끌어와야 진행된다 |
 | | 사칭 | 게임이 플레이어 이름으로 글을 올린다 |
 
+<AiImage locale="ko" src="/images/blog/reward-cost.webp" lightSrc="/images/blog/reward-cost-light.webp" width={1200} height={600} alt="모래시계와 금화 주머니, 사람 모양 말 세 개" caption="플레이어가 쓰게 되는 시간과 돈, 그리고 친구 관계까지 살펴봅니다." />
+
 논문에서 기억에 남은 대목이 두 가지 있습니다.
 
 1. **같은 메커닉도 밝을 수도 어두울 수도 있습니다.** 어떻게 만들고 누구를 위한 것이냐에 따라 달라진다고 저자들은 강조합니다.
 2. **약속을 어겨도 괜찮다면 어둡지 않습니다.** 저자들은 <mark>약속된 시간에 플레이하기도 그 약속을 지키지 않아도 진행에 지장이 없다면 어두움이 사라진다</mark>고 씁니다. 이 문장은 저희가 결정을 내릴 때 쓸모 있는 시험대가 됐습니다.
 
+<AiImage locale="ko" src="/images/blog/reward-crops.webp" lightSrc="/images/blog/reward-crops-light.webp" width={1200} height={600} alt="알람 시계 양옆으로 무성한 작물과 시든 작물이 놓인 밭" caption="정해진 시간에 돌아오지 못하면 기른 작물을 잃게 되나요?" />
+
 ## 저희 게임에 적용해 보기
 
 연못 논리 퍼즐 [수달 자리 퍼즐](/ko/games/otter-logic/)에는 제한 시간이 없습니다. 별 세 개는 익숙해진 스테이지를 다시 풀며 내 기록을 깨고 싶은 사람을 위한 것입니다. 메타 분석의 말을 빌리면, 저희는 별이 대가가 아니라 **긍정적인 피드백**으로 작동하길 바랍니다. 퍼즐을 숙제로 만드는 보수가 아니라 "더 빨라졌다"는 신호로요. 그래서 스스로에게 단순한 질문을 던집니다.
+
+<AiImage locale="ko" src="/images/blog/reward-otter.webp" lightSrc="/images/blog/reward-otter-light.webp" width={1200} height={600} alt="별 세 개 옆에서 돌을 안고 물에 뜬 수달" caption="수달 자리 퍼즐에서 별은 기록에 도전하고 싶은 사람을 위한 목표입니다." />
 
 > 별이 사라져도 플레이어가 다음 퍼즐을 풀까?
 
@@ -125,6 +162,8 @@ export const meta = {
 | 거절할 수 있나 | 없다. 안 보면 진행이 막힌다 | 있다. 안 봐도 게임을 끝낼 수 있다 |
 | 플레이어에게는 | 동의한 적 없는 비용 | 눈에 보이고 거절할 수도 있는 거래 |
 
+<AiImage locale="ko" src="/images/blog/reward-ads.webp" lightSrc="/images/blog/reward-ads-light.webp" width={1200} height={600} alt="성으로 가는 큰길 옆에 놓인 재생 화면과 선물" caption="광고를 보러 옆길로 빠지지 않아도 끝까지 갈 수 있어야 합니다." />
+
 ## 보상 설계 체크리스트
 
 - **보상마다 무엇을 위한 것인지 묻습니다.** 실력이 늘었다고 알려 주는가, 계속하라고 돈을 쥐여 주는가?
@@ -133,6 +172,8 @@ export const meta = {
 - **타이머를 하나씩 점검합니다.** 놓쳤을 때 진행을 잃는가, 보너스만 놓치는가?
 - **보상형 광고는 선택으로 둡니다.** 광고 없이도 게임을 끝낼 수 있는지 확인합니다.
 - **논문의 질문으로 설계를 비춰 봅니다.** 플레이어가 시간이나 돈을 낭비했다고 느끼거나 나중에 후회하지 않을까?
+
+<AiImage locale="ko" src="/images/blog/reward-closing.webp" lightSrc="/images/blog/reward-closing-light.webp" width={1200} height={600} alt="닫힌 보물 상자를 뒤로하고 폭포가 보이는 계곡으로 향하는 여행자" caption="보물 상자를 지나쳐도 다음 길이 궁금한가요?" />
 
 보상은 첫인상의 일부일 뿐입니다. 다음 글에서는 **온보딩**을 다룹니다. 처음 몇 분 동안 게임이 무엇인지 어떻게 가르칠지, 그것도 글자 벽 없이 가르칠 수 있을지 살펴봅니다.
 

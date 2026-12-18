@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "How rewards become motivation, and when they backfire",
   description:
     "Intrinsic vs. extrinsic motivation, the overjustification effect, reinforcement schedules and dark patterns: what we are learning about designing rewards that respect players.",
+  coverAlt: "A star rises from a chest of coins beside the word REWARDS.",
 };
 
 Coins, stars, chests, daily bonuses. When a game feels a little flat, the easiest fix is to hand out something shiny. We have been tempted by that fix more than once. But a growing pile of rewards raises an uncomfortable question: can a reward make players enjoy a game _less_?
+
+<AiImage locale="en" src="/images/blog/reward-intro.webp" lightSrc="/images/blog/reward-intro-light.webp" width={1200} height={600} alt="A player studies her phone behind a mound of coins" caption="Do more coins make you want to solve more puzzles?" />
 
 Psychology has been asking that question for more than fifty years. In this seventh part of _Game design theory for game developers_, we look at three things:
 
@@ -21,11 +26,15 @@ In [part 4](/blog/player-motivation/) we looked at what drives players in genera
 | Meaning | You do it because the activity itself is satisfying | You do it for a separate outcome |
 | With a puzzle | You solve it because the "aha" feels good | You solve it because it pays out 50 coins |
 
+<AiImage locale="en" src="/images/blog/reward-puzzle.webp" lightSrc="/images/blog/reward-puzzle-light.webp" width={1200} height={600} alt="A hand fits the last piece of a landscape puzzle beside a stack of coins" caption="Filling the gap and earning coins can both feel good in the same round." />
+
 Most games mix both, and that is fine. The interesting part is <mark>what happens when you add an extrinsic reward to something people already enjoy</mark>.
 
 ## The overjustification effect
 
 A classic study by Mark Lepper, David Greene and Richard Nisbett, published in 1973, worked with preschool children who already liked drawing with markers. The children were split into three groups. About two weeks later, during free play with no rewards on offer, the researchers watched how often each child picked up the markers.
+
+<AiImage locale="en" src="/images/blog/reward-markers.webp" lightSrc="/images/blog/reward-markers-light.webp" width={1200} height={600} alt="Three researchers against a backdrop of children’s drawings" caption="Portraits of the 1973 drawing study’s authors. From left, Mark Lepper, David Greene and Richard Nisbett." />
 
 | Group | How they got the award | Two weeks later, in free play |
 | --- | --- | --- |
@@ -33,13 +42,19 @@ A classic study by Mark Lepper, David Greene and Richard Nisbett, published in 1
 | Surprise | Got the same award unexpectedly | Showed no such drop |
 | No reward | Got nothing | The comparison group |
 
+<AiImage locale="en" src="/images/blog/reward-drawing.webp" lightSrc="/images/blog/reward-drawing-light.webp" width={1200} height={600} alt="Three children draw with felt-tip pens" caption="About two weeks later, would the children pick up the pens again during free play? An imagined scene from the study." />
+
 The difference wasn't the award itself. It was whether the children drew **in order to get** it. This became known as the **overjustification effect**.
 
 Here is what happened in the children's heads. A child who used to draw **"because I like drawing"** came to see themselves as drawing **"to get the award."** So in free time with no award on offer, it felt as if the reason to draw had disappeared.
 
+<AiImage locale="en" src="/images/blog/reward-award.webp" lightSrc="/images/blog/reward-award-light.webp" width={1200} height={600} alt="A drawing of a house beside a certificate with a red ribbon" caption="The same certificate had different effects depending on whether it was promised beforehand or came as a surprise." />
+
 > When there is an obvious external reason for doing something, people may start to see that reason as why they do it, and the original interest can fade.
 
 In 1999, Edward Deci, Richard Koestner and Richard Ryan pulled together 128 experiments in a meta-analysis, a method that combines the results of many studies to see the overall trend. Their findings are more nuanced than "rewards are bad":
+
+<AiImage locale="en" src="/images/blog/reward-meta.webp" lightSrc="/images/blog/reward-meta-light.webp" width={1200} height={600} alt="Three psychologists surrounded by research papers" caption="Portraits of the researchers who analyzed 128 experiments in 1999. From left, Edward Deci, Richard Koestner and Richard Ryan." />
 
 | Kind of reward | Willingness to keep going on your own afterwards |
 | --- | --- |
@@ -48,16 +63,24 @@ In 1999, Edward Deci, Richard Koestner and Richard Ryan pulled together 128 expe
 
 Tangible rewards also tended to hurt children more than college students.
 
+<AiImage locale="en" src="/images/blog/reward-feedback.webp" lightSrc="/images/blog/reward-feedback-light.webp" width={1200} height={600} alt="A teacher points to a butterfly drawn by a child" caption="“You matched the patterns on both wings!” A way to notice exactly what the child accomplished." />
+
 It is fair to say this topic has been debated. Other researchers, notably Judy Cameron and David Pierce, have argued that the negative effects are smaller or more limited. So we read it as a caution, not a law: <mark>rewards that feel like payment for play can crowd out the joy of play, while rewards that tell you "you got better" tend to help.</mark>
+
+<AiImage locale="en" src="/images/blog/reward-debate.webp" lightSrc="/images/blog/reward-debate-light.webp" width={1200} height={600} alt="Two researchers at a desk with books and scales" caption="Portraits of Judy Cameron (left) and David Pierce (right), who argued that the negative effects were more limited." />
 
 ## Reinforcement schedules, carefully
 
 The other half of the story comes from behaviorism. In _Schedules of Reinforcement_ (1957), Charles Ferster and B. F. Skinner studied in great detail how the timing of rewards shapes behavior. Think of a **reinforcement schedule** as the rule for when a reward is given.
 
+<AiImage locale="en" src="/images/blog/reward-schedule.webp" lightSrc="/images/blog/reward-schedule-light.webp" width={1200} height={600} alt="Two researchers with recording equipment behind them" caption="Portraits of Charles Ferster (left) and B. F. Skinner (right), coauthors of Schedules of Reinforcement in 1957." />
+
 There are two broad branches:
 
 - **Continuous reinforcement** rewards every single response. It is the fastest way to teach a new behavior. Think of a tutorial that celebrates every correct move.
 - **Partial reinforcement** rewards only some responses.
+
+<AiImage locale="en" src="/images/blog/reward-steps.webp" lightSrc="/images/blog/reward-steps-light.webp" width={1200} height={600} alt="Coins above every upper platform but only some lower ones" caption="Do you earn a coin every time you land or just sometimes?" />
 
 Partial reinforcement splits into four cells along two questions: **what is the reward based on** (a number of actions, or time), and **is that fixed or unpredictable**?
 
@@ -65,6 +88,8 @@ Partial reinforcement splits into four cells along two questions: **what is the 
 | --- | --- | --- |
 | **Ratio** (number of actions) | Every 10 enemies, open a chest | Each enemy has a small chance to drop a rare item |
 | **Interval** (time) | A free gift every 24 hours | A wandering merchant shows up at random |
+
+<AiImage locale="en" src="/images/blog/reward-merchant.webp" lightSrc="/images/blog/reward-merchant-light.webp" width={1200} height={600} alt="A traveler meets a wandering merchant near a clock tower" caption="If the wait for the merchant changes each time, that illustrates a variable interval." />
 
 Introductory psychology textbooks describe the behavior each schedule tends to produce like this:
 
@@ -79,13 +104,19 @@ The game examples in the table are our own mapping, not from the textbooks, and 
 
 You can feel why variable ratio is so strong. Since you never know when the reward will come, <mark>every action becomes the one that "might pay out this time."</mark> There's no natural pause like the one after a fixed-ratio reward ("I just got one, so the next is a while off"), which makes it hard to find a moment to stop. This explanation is our own reading of the textbook pattern.
 
+<AiImage locale="en" src="/images/blog/reward-chance.webp" lightSrc="/images/blog/reward-chance-light.webp" width={1200} height={600} alt="An adventurer faces one last closed chest after several empty ones" caption="“Maybe this time.” When the number of tries varies, the next one is tempting." />
+
 ## When variable rewards become manipulative
 
 Unpredictability isn't evil. A surprise critical hit, a rare fish, an unexpected line of dialogue: these are small delights, and they are part of why games feel alive. <mark>The problem starts when unpredictability is pointed at the player's wallet or calendar</mark>, in ways the player wouldn't agree to if they saw it clearly.
 
+<AiImage locale="en" src="/images/blog/reward-fish.webp" lightSrc="/images/blog/reward-fish-light.webp" width={1200} height={600} alt="A golden fish leaps out of the water beside a fishing line" caption="A fish you’ve never seen at your favorite spot can be an unexpected reward." />
+
 José Zagal, Staffan Björk and Chris Lewis gave this a name in their 2013 paper _Dark Patterns in the Design of Games_. Here is their final definition, in our own words:
 
 > A dark game design pattern is one a creator uses on purpose to cause negative experiences that go against players' best interests and are likely to happen without their consent.
+
+<AiImage locale="en" src="/images/blog/reward-patterns.webp" lightSrc="/images/blog/reward-patterns-light.webp" width={1200} height={600} alt="Three authors behind a maze board" caption="Portraits of the authors of the 2013 paper on dark game design patterns. From left, José Zagal, Staffan Björk and Chris Lewis." />
 
 Split into conditions, it takes all three at once:
 
@@ -105,14 +136,20 @@ They group the patterns they found by what players are tricked into spending.
 | **Social capital** | Social Pyramid Schemes | Progress tied to recruiting friends |
 | | Impersonation | The game posts in your name |
 
+<AiImage locale="en" src="/images/blog/reward-cost.webp" lightSrc="/images/blog/reward-cost-light.webp" width={1200} height={600} alt="An hourglass, a coin purse and three wooden figures" caption="Look at what players spend in time, money and relationships." />
+
 Two details in the paper stuck with us.
 
 1. **The same mechanic can be light or dark.** The authors stress that it depends on how it is built and who it is for.
 2. **If missing the appointment is fine, it isn't dark.** They write that <mark>Playing by Appointment loses its darkness when the appointments are not required for progress</mark>. That turned out to be a useful test for our own decisions.
 
+<AiImage locale="en" src="/images/blog/reward-crops.webp" lightSrc="/images/blog/reward-crops-light.webp" width={1200} height={600} alt="A clock between thriving and wilted crops" caption="Will you lose the harvest if you can’t return on schedule?" />
+
 ## Applying it to our games
 
 Take [Otter Logic](/games/otter-logic/), our pond logic puzzle. There is no time limit on solving a puzzle. Three stars are there for players who want to revisit a stage and beat their best time. In the language of the meta-analysis, we want the stars to work like **positive feedback**, a sign that you got faster, rather than a payment that makes the puzzle feel like a chore. So we ask ourselves a simple question:
+
+<AiImage locale="en" src="/images/blog/reward-otter.webp" lightSrc="/images/blog/reward-otter-light.webp" width={1200} height={600} alt="An otter floats with a stone beside three stars" caption="In Otter Logic, stars are a goal for players who want to beat their own time." />
 
 > Would a player still solve the next puzzle if the stars disappeared?
 
@@ -125,6 +162,8 @@ Ads are where this matters most. Our rule is that <mark>rewarded ads are always 
 | Can you refuse it? | No. Skip it and progress stops | Yes. You can finish the game without it |
 | For the player, it is | A cost they never agreed to | A trade they can see and refuse |
 
+<AiImage locale="en" src="/images/blog/reward-ads.webp" lightSrc="/images/blog/reward-ads-light.webp" width={1200} height={600} alt="A video screen and gift off the main path to a castle" caption="Players should be able to reach the end without taking the detour to watch an ad." />
+
 ## A reward design checklist
 
 - **Ask what each reward is for.** Does it tell players they got better, or does it pay them to keep going?
@@ -133,6 +172,8 @@ Ads are where this matters most. Our rule is that <mark>rewarded ads are always 
 - **Check every timer.** If a player misses it, do they lose progress, or just a bonus?
 - **Keep rewarded ads optional.** Make sure the game can be finished without them.
 - **Run your design through the paper's guiding questions.** Would players feel their time or money was wasted, or regret it afterwards?
+
+<AiImage locale="en" src="/images/blog/reward-closing.webp" lightSrc="/images/blog/reward-closing-light.webp" width={1200} height={600} alt="A traveler leaves a chest behind and walks toward waterfalls" caption="Would you still want to see what’s ahead if you walked past the treasure?" />
 
 Rewards are only one part of the first impression. Next time we look at **onboarding**: how the first few minutes teach players what the game is, ideally without a wall of text.
 

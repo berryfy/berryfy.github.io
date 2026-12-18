@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "ごほうびはどうやってやる気になるのか、そして逆効果になるとき",
   description:
     "内発的動機と外発的動機、アンダーマイニング効果、強化スケジュール、ダークパターン。プレイヤーを大切にする報酬設計について、私たちが学んだことをまとめました。",
+  coverAlt: "REWARDSの文字の横で、金貨が詰まった宝箱から星が浮かびます。",
 };
 
 コイン、星、宝箱、ログインボーナス。ゲームが少し物足りないと感じたとき、いちばん手軽なのはキラキラしたごほうびを足すことです。私たちも、その誘惑に何度も負けそうになりました。けれど、ごほうびが増えるほど気になる疑問があります。ごほうびのせいで、かえってゲームが _楽しくなくなる_ ことはあるのでしょうか。
+
+<AiImage locale="ja" src="/images/blog/reward-intro.webp" lightSrc="/images/blog/reward-intro-light.webp" width={1200} height={600} alt="山積みの金貨の向こうでスマホを見つめるプレイヤー" caption="コインが増えるほど、もっとパズルを解きたくなるでしょうか。" />
 
 心理学は、この問いに50年以上向き合ってきました。「ゲーム開発者のためのゲーム学入門」第7回では、次の3つを見ていきます。
 
@@ -21,11 +26,15 @@ export const meta = {
 | 意味 | 行動そのものが楽しいからする | 行動の外にある結果を得るためにする |
 | パズルで言うと | 「なるほど！」の瞬間が好きで解く | コイン50枚がもらえるから解く |
 
+<AiImage locale="ja" src="/images/blog/reward-puzzle.webp" lightSrc="/images/blog/reward-puzzle-light.webp" width={1200} height={600} alt="風景パズルの最後のピースをはめる手と金貨" caption="空白を埋める楽しさとコインを得る喜びは、一度のプレイで両方味わえます。" />
+
 ほとんどのゲームには両方が混ざっていて、それ自体は問題ではありません。面白いのは、<mark>人がすでに楽しんでいることに外発的なごほうびを乗せたとき、何が起きるか</mark>です。
 
 ## アンダーマイニング効果
 
 1973年、マーク・レッパー、デヴィッド・グリーン、リチャード・ニスベットは、マーカーでお絵かきするのが好きな幼稚園児を対象に、有名な実験を行いました。子どもたちを3つのグループに分け、約2週間後、ごほうびのない自由遊びの時間に、マーカーをどれくらい手に取るかを観察しました。
+
+<AiImage locale="ja" src="/images/blog/reward-markers.webp" lightSrc="/images/blog/reward-markers-light.webp" width={1200} height={600} alt="子どもの絵を背にした三人の研究者" caption="1973年のお絵かき実験の著者の肖像画です。左からマーク・レッパー、デヴィッド・グリーン、リチャード・ニスベットです。" />
 
 | グループ | 賞状のもらい方 | 2週間後の自由遊びでは |
 | --- | --- | --- |
@@ -33,13 +42,19 @@ export const meta = {
 | サプライズグループ | 同じ賞状を思いがけずもらった | 同じような低下は見られなかった |
 | ごほうびなし | 何ももらわなかった | 比べるためのグループ |
 
+<AiImage locale="ja" src="/images/blog/reward-drawing.webp" lightSrc="/images/blog/reward-drawing-light.webp" width={1200} height={600} alt="マーカーで絵を描く三人の子ども" caption="約2週間後の自由時間にまたマーカーを手に取るかを調べました。実験をイメージした場面です。" />
+
 違いは賞状そのものではなく、賞状を**もらうために**描いたかどうかでした。これは**アンダーマイニング効果**（英語圏では過剰正当化効果とも）と呼ばれます。
 
 子どもの頭の中で起きたことを言葉にすると、こうなります。もともと**「絵が好きだから」**描いていた子が、賞状を約束されたあとは**「賞状をもらうために」**描いているのだと自分を理解するようになります。すると賞状のない自由時間には、描く理由がなくなったように感じてしまうのです。
 
+<AiImage locale="ja" src="/images/blog/reward-award.webp" lightSrc="/images/blog/reward-award-light.webp" width={1200} height={600} alt="家の絵と赤いリボンのついた賞状" caption="同じ賞状でも、先に約束した場合と後で思いがけず渡した場合で結果が違いました。" />
+
 > ある行動に分かりやすい外的な理由ができると、人はその理由のために行動していると考えるようになり、もともとの興味が薄れることがある。
 
 1999年には、エドワード・デシ、リチャード・コストナー、リチャード・ライアンが128件の実験をまとめてメタ分析を行いました。メタ分析とは、多くの研究の結果をひとつにまとめて全体の傾向を見る方法です。結論は「ごほうびは悪い」という単純なものではありません。
+
+<AiImage locale="ja" src="/images/blog/reward-meta.webp" lightSrc="/images/blog/reward-meta-light.webp" width={1200} height={600} alt="研究資料に囲まれた三人の心理学者" caption="1999年に128件の実験を分析した研究者の肖像画です。左からエドワード・デシ、リチャード・コストナー、リチャード・ライアンです。" />
 
 | ごほうびの種類 | その後、自分から続けようとする気持ち |
 | --- | --- |
@@ -48,16 +63,24 @@ export const meta = {
 
 物のごほうびは、大学生より子どもに対してより悪影響が出やすい傾向もありました。
 
+<AiImage locale="ja" src="/images/blog/reward-feedback.webp" lightSrc="/images/blog/reward-feedback-light.webp" width={1200} height={600} alt="子どもが描いたチョウを指さす先生" caption="「両方の羽に同じ模様が描けたね！」できたことを具体的に伝える例です。" />
+
 なお、このテーマには学術的な論争もあります。ジュディ・キャメロンやデヴィッド・ピアスらは、悪影響はもっと小さく限定的だと主張しています。だから私たちはこの研究を法則ではなく注意書きとして受け止めています。<mark>遊びへの報酬のように感じられるごほうびは遊びの楽しさを押しのけることがあり、「上達したね」と伝えるごほうびはたいてい助けになります。</mark>
+
+<AiImage locale="ja" src="/images/blog/reward-debate.webp" lightSrc="/images/blog/reward-debate-light.webp" width={1200} height={600} alt="本と天秤が並ぶ机の前の二人" caption="悪影響はもっと限定的だと考えたジュディ・キャメロン（左）とデヴィッド・ピアス（右）の肖像画です。" />
 
 ## 強化スケジュールをていねいに
 
 もう半分の話は行動主義心理学から来ています。チャールズ・ファースターとB・F・スキナーは1957年の著書 _Schedules of Reinforcement_ で、ごほうびのタイミングが行動をどう変えるかを非常に細かく調べました。**強化スケジュール**とは「いつごほうびを与えるか」のルールだと考えてください。
 
+<AiImage locale="ja" src="/images/blog/reward-schedule.webp" lightSrc="/images/blog/reward-schedule-light.webp" width={1200} height={600} alt="記録装置を背にした二人の研究者" caption="1957年に『Schedules of Reinforcement』を共著したチャールズ・ファースター（左）とB・F・スキナー（右）の肖像画です。" />
+
 まず、大きく2つに分かれます。
 
 - **連続強化**は、反応するたびに毎回ごほうびを与えます。新しい行動を教えるいちばん早い方法です。正しく操作するたびにほめてくれるチュートリアルを思い浮かべてください。
 - **部分強化**は、一部の反応にだけごほうびを与えます。
+
+<AiImage locale="ja" src="/images/blog/reward-steps.webp" lightSrc="/images/blog/reward-steps-light.webp" width={1200} height={600} alt="上段はすべての足場、下段は一部にだけコインがある" caption="着地するたびにコインをもらえますか。それとも時々でしょうか。" />
 
 部分強化は、2つの問いで4つのマスに分かれます。**何を基準に与えるか**（行動の回数か、時間か）、そして**その基準が決まっているか、予測できないか**です。
 
@@ -65,6 +88,8 @@ export const meta = {
 | --- | --- | --- |
 | **比率**（行動の回数） | 敵を10体倒すごとに宝箱 | 敵を倒すたびに、低い確率でレアアイテム |
 | **間隔**（時間） | 24時間ごとに無料プレゼント | 旅の商人がいつ現れるか分からない |
+
+<AiImage locale="ja" src="/images/blog/reward-merchant.webp" lightSrc="/images/blog/reward-merchant-light.webp" width={1200} height={600} alt="時計塔のそばで行商人に出会う旅人" caption="行商人が戻るまでの時間が毎回違えば、変動する間隔の例になります。" />
 
 心理学の入門教科書がまとめている、それぞれの行動パターンは次のとおりです。
 
@@ -79,13 +104,19 @@ export const meta = {
 
 変率がなぜこれほど強いのかは、直感的にも分かります。ごほうびがいつ出るか分からないので、<mark>毎回の行動が「今度こそ出るかもしれない」一回</mark>になります。定率のように「さっきもらったから、しばらくは出ない」という自然な区切りがないため、やめどきが見つけにくいのです。この説明は、教科書の行動パターンを私たちがかみくだいたものです。
 
+<AiImage locale="ja" src="/images/blog/reward-chance.webp" lightSrc="/images/blog/reward-chance-light.webp" width={1200} height={600} alt="空の宝箱が続いた先に最後の閉じた箱を見つけた冒険者" caption="「今度こそ」。何回目に出るかわからないと、次の一回が気になります。" />
+
 ## 変動するごほうびが操作になるとき
 
 予測できないこと自体は悪ではありません。思いがけないクリティカルヒット、珍しい魚、初めて聞くセリフ。こうした小さな喜びがゲームを生き生きとさせます。<mark>問題は、予測できなさがプレイヤーの財布や予定に向けられるときに始まります。</mark>仕組みをはっきり知っていたら、プレイヤーが同意しなかったようなやり方で。
 
+<AiImage locale="ja" src="/images/blog/reward-fish.webp" lightSrc="/images/blog/reward-fish-light.webp" width={1200} height={600} alt="釣り糸のそばで跳ねる金色の魚" caption="いつもの釣り場で初めて見る魚に出会うのも、予想外のごほうびです。" />
+
 ホセ・サガル、スタファン・ビョーク、クリス・ルイスは、2013年の論文 _Dark Patterns in the Design of Games_ でこれに名前をつけました。論文の最終的な定義を私たちの言葉で言い換えると、こうなります。
 
 > ダークゲームデザインパターン：作り手が意図的に使い、プレイヤーの利益に反する不快な体験を、本人の同意なしに起こしやすくするパターン。
+
+<AiImage locale="ja" src="/images/blog/reward-patterns.webp" lightSrc="/images/blog/reward-patterns-light.webp" width={1200} height={600} alt="迷路の盤を前にした三人の著者" caption="ゲームのダークパターンを扱った2013年の論文の著者の肖像画です。左からホセ・サガル、スタファン・ビョーク、クリス・ルイスです。" />
 
 定義を条件に分けると、次の3つがすべて重なるときです。
 
@@ -105,14 +136,20 @@ export const meta = {
 | **社会的な信用** | ソーシャル・ねずみ講 | 友達を勧誘しないと進めない |
 | | なりすまし | ゲームがプレイヤーの名前で投稿する |
 
+<AiImage locale="ja" src="/images/blog/reward-cost.webp" lightSrc="/images/blog/reward-cost-light.webp" width={1200} height={600} alt="砂時計と金貨の袋、人形のコマ三つ" caption="時間やお金だけでなく、友人との関係にどんな負担がかかるかも考えます。" />
+
 論文で印象に残った点が2つあります。
 
 1. **同じメカニクスでも明るくも暗くもなります。** 作り方や対象によって変わる、と著者たちは強調しています。
 2. **約束を守らなくても大丈夫なら、ダークではありません。** 著者たちは、<mark>予約制プレイも、その約束を守らなくても進行に支障がなければダークさが消える</mark>と書いています。この一文は、私たちが判断するときの便利な物差しになりました。
 
+<AiImage locale="ja" src="/images/blog/reward-crops.webp" lightSrc="/images/blog/reward-crops-light.webp" width={1200} height={600} alt="目覚まし時計を挟んで実った作物と枯れた作物が並ぶ畑" caption="決められた時刻に戻れないと、収穫を失うのでしょうか。" />
+
 ## 私たちのゲームでは
 
 池を舞台にしたロジックパズル[カワウソロジック](/ja/games/otter-logic/)には、制限時間がありません。星3つは、慣れたステージにもう一度挑んで自己ベストを更新したい人のためのものです。メタ分析の言葉を借りれば、私たちは星が報酬ではなく**ポジティブなフィードバック**として働くことを願っています。パズルを宿題に変える見返りではなく、「速くなったね」というサインとして。だから自分たちにシンプルな問いを投げかけます。
+
+<AiImage locale="ja" src="/images/blog/reward-otter.webp" lightSrc="/images/blog/reward-otter-light.webp" width={1200} height={600} alt="三つの星のそばで石を抱いて浮かぶカワウソ" caption="カワウソロジックの星は、自己記録に挑みたい人のための目標です。" />
 
 > 星がなくなっても、プレイヤーは次のパズルを解くだろうか？
 
@@ -125,6 +162,8 @@ export const meta = {
 | 断れるか | 断れない。見ないと進めない | 断れる。見なくてもゲームを最後まで遊べる |
 | プレイヤーにとっては | 同意していないコスト | 目に見えていて断ることもできる取引 |
 
+<AiImage locale="ja" src="/images/blog/reward-ads.webp" lightSrc="/images/blog/reward-ads-light.webp" width={1200} height={600} alt="城への本道の脇にある動画の画面と贈り物" caption="広告を見るために寄り道しなくても、最後まで進めるようにします。" />
+
 ## 報酬設計のチェックリスト
 
 - **ごほうびごとに、何のためのものかを問います。** 上達を伝えているのか、続けさせるためにお金を握らせているのか。
@@ -133,6 +172,8 @@ export const meta = {
 - **タイマーをひとつずつ確認します。** 逃したとき失うのは進行か、それともボーナスだけか。
 - **リワード広告は任意にします。** 広告なしでもゲームを最後まで遊べるか確かめます。
 - **論文の問いで設計を見直します。** プレイヤーが時間やお金を無駄にしたと感じたり、あとで後悔したりしないか。
+
+<AiImage locale="ja" src="/images/blog/reward-closing.webp" lightSrc="/images/blog/reward-closing-light.webp" width={1200} height={600} alt="宝箱を後にして滝のある谷へ歩く旅人" caption="宝箱を通り過ぎても、この先が気になりますか。" />
 
 ごほうびは第一印象の一部にすぎません。次回は**オンボーディング**を取り上げます。最初の数分でゲームが何なのかをどう伝えるか、それも文字の壁なしで伝えられるかを考えます。
 

@@ -82,6 +82,12 @@ export const blogPosts = [
     publishedAt: "2026-12-13T10:20:00+09:00",
     tags: ["Rewards", "Ethics", "Psychology", "Dark patterns", "Monetization"],
     series: series(7),
+    cover: {
+      src: "/images/blog/reward-cover.webp",
+      lightSrc: "/images/blog/reward-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     slug: "onboarding",

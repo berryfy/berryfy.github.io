@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Bagaimana hadiah menjadi motivasi, dan kapan justru jadi bumerang",
   description:
     "Motivasi intrinsik dan ekstrinsik, efek overjustifikasi, jadwal penguatan, dan dark pattern: catatan belajar kami tentang merancang hadiah yang menghargai pemain.",
+  coverAlt: "Bintang muncul dari peti penuh koin di samping tulisan REWARDS.",
 };
 
 Koin, bintang, peti harta, bonus login harian. Saat game terasa agak hambar, cara termudah adalah menambahkan sesuatu yang berkilau. Jujur saja, kami pun beberapa kali tergoda melakukannya. Tapi makin banyak hadiah yang ditumpuk, makin mengganjal satu pertanyaan: mungkinkah hadiah justru membuat pemain _kurang_ menikmati game?
+
+<AiImage locale="id" src="/images/blog/reward-intro.webp" lightSrc="/images/blog/reward-intro-light.webp" width={1200} height={600} alt="Pemain menatap ponsel di balik tumpukan koin" caption="Apakah makin banyak koin membuatmu ingin memecahkan makin banyak puzzle?" />
 
 Psikologi sudah meneliti pertanyaan ini selama lebih dari lima puluh tahun. Di bagian ketujuh seri _Belajar teori desain game untuk developer_, kita akan melihat tiga hal:
 
@@ -21,11 +26,15 @@ Di [bagian 4](/id/blog/player-motivation/) kita sudah membahas apa yang menggera
 | Artinya | Melakukan sesuatu karena kegiatannya sendiri menyenangkan | Melakukan sesuatu demi hasil di luar kegiatan itu |
 | Dalam teka-teki | Memecahkannya karena momen "aha!" terasa enak | Memecahkannya karena dapat 50 koin |
 
+<AiImage locale="id" src="/images/blog/reward-puzzle.webp" lightSrc="/images/blog/reward-puzzle-light.webp" width={1200} height={600} alt="Tangan memasang keping terakhir puzzle di samping koin" caption="Menutup celah terakhir dan mendapat koin bisa sama-sama menyenangkan dalam satu ronde." />
+
 Kebanyakan game memadukan keduanya, dan itu tidak masalah. Yang menarik adalah <mark>apa yang terjadi saat hadiah ekstrinsik ditambahkan pada sesuatu yang sudah dinikmati orang</mark>.
 
 ## Efek overjustifikasi
 
 Pada 1973, Mark Lepper, David Greene, dan Richard Nisbett melakukan studi klasik dengan anak-anak prasekolah yang memang suka menggambar dengan spidol. Anak-anak dibagi menjadi tiga kelompok. Sekitar dua minggu kemudian, saat bermain bebas tanpa hadiah apa pun, para peneliti mengamati seberapa sering anak-anak mengambil spidol.
+
+<AiImage locale="id" src="/images/blog/reward-markers.webp" lightSrc="/images/blog/reward-markers-light.webp" width={1200} height={600} alt="Tiga peneliti berlatar gambar anak-anak" caption="Potret penulis studi menggambar tahun 1973. Dari kiri, Mark Lepper, David Greene, dan Richard Nisbett." />
 
 | Kelompok | Cara mendapat sertifikat | Dua minggu kemudian, saat bermain bebas |
 | --- | --- | --- |
@@ -33,13 +42,19 @@ Pada 1973, Mark Lepper, David Greene, dan Richard Nisbett melakukan studi klasik
 | Kejutan | Mendapat sertifikat yang sama tanpa diduga | Tidak menunjukkan penurunan serupa |
 | Tanpa hadiah | Tidak mendapat apa-apa | Kelompok pembanding |
 
+<AiImage locale="id" src="/images/blog/reward-drawing.webp" lightSrc="/images/blog/reward-drawing-light.webp" width={1200} height={600} alt="Tiga anak menggambar dengan spidol" caption="Sekitar dua minggu kemudian, apakah mereka kembali memilih spidol saat bebas bermain? Ilustrasi suasana penelitian." />
+
 Perbedaannya bukan pada sertifikat itu, melainkan apakah anak menggambar **demi mendapatkannya**. Fenomena ini dikenal sebagai **efek overjustifikasi**.
 
 Kalau apa yang terjadi di kepala anak-anak itu diuraikan, kira-kira begini. Anak yang awalnya menggambar **"karena suka menggambar"** mulai memahami dirinya menggambar **"demi sertifikat"**. Akibatnya, di waktu bebas tanpa sertifikat, alasan untuk menggambar seolah ikut hilang.
 
+<AiImage locale="id" src="/images/blog/reward-award.webp" lightSrc="/images/blog/reward-award-light.webp" width={1200} height={600} alt="Gambar rumah di samping piagam berpita merah" caption="Hasilnya berbeda ketika piagam yang sama dijanjikan di awal atau diberikan sebagai kejutan setelahnya." />
+
 > Ketika ada alasan eksternal yang jelas untuk melakukan sesuatu, orang bisa mulai menganggap alasan itulah yang membuat mereka melakukannya, dan minat awalnya bisa memudar.
 
 Pada 1999, Edward Deci, Richard Koestner, dan Richard Ryan menggabungkan 128 eksperimen dalam sebuah meta-analisis, yaitu cara menggabungkan hasil banyak penelitian untuk melihat kecenderungan keseluruhannya. Temuannya jauh lebih bernuansa daripada sekadar "hadiah itu buruk":
+
+<AiImage locale="id" src="/images/blog/reward-meta.webp" lightSrc="/images/blog/reward-meta-light.webp" width={1200} height={600} alt="Tiga psikolog di antara tumpukan makalah" caption="Potret peneliti yang menganalisis 128 eksperimen pada 1999. Dari kiri, Edward Deci, Richard Koestner, dan Richard Ryan." />
 
 | Jenis hadiah | Keinginan melanjutkan atas kemauan sendiri setelahnya |
 | --- | --- |
@@ -48,16 +63,24 @@ Pada 1999, Edward Deci, Richard Koestner, dan Richard Ryan menggabungkan 128 eks
 
 Hadiah berwujud juga cenderung lebih merugikan anak-anak dibanding mahasiswa.
 
+<AiImage locale="id" src="/images/blog/reward-feedback.webp" lightSrc="/images/blog/reward-feedback-light.webp" width={1200} height={600} alt="Guru menunjuk kupu-kupu yang digambar seorang anak" caption="“Pola kedua sayapnya sama persis!” Ini contoh menyebutkan secara spesifik apa yang berhasil dilakukan anak." />
+
 Perlu dicatat, topik ini pernah diperdebatkan. Peneliti lain, seperti Judy Cameron dan David Pierce, berpendapat bahwa efek negatifnya lebih kecil atau lebih terbatas. Jadi kami membacanya sebagai peringatan, bukan hukum: <mark>hadiah yang terasa seperti bayaran untuk bermain bisa menggeser kesenangan bermain, sedangkan hadiah yang memberi tahu "kamu makin jago" biasanya membantu.</mark>
+
+<AiImage locale="id" src="/images/blog/reward-debate.webp" lightSrc="/images/blog/reward-debate-light.webp" width={1200} height={600} alt="Dua peneliti di meja dengan buku dan timbangan" caption="Potret Judy Cameron (kiri) dan David Pierce (kanan), yang berpendapat bahwa dampak negatifnya lebih terbatas." />
 
 ## Memahami jadwal penguatan pelan-pelan
 
 Separuh cerita lainnya datang dari behaviorisme. Dalam buku _Schedules of Reinforcement_ (1957), Charles Ferster dan B. F. Skinner meneliti dengan sangat rinci bagaimana waktu pemberian hadiah membentuk perilaku. Anggap saja **jadwal penguatan** sebagai aturan tentang kapan hadiah diberikan.
 
+<AiImage locale="id" src="/images/blog/reward-schedule.webp" lightSrc="/images/blog/reward-schedule-light.webp" width={1200} height={600} alt="Dua peneliti berlatar alat perekam" caption="Potret Charles Ferster (kiri) dan B. F. Skinner (kanan), penulis Schedules of Reinforcement pada 1957." />
+
 Pertama, ada dua cabang besar:
 
 - **Penguatan berkelanjutan** memberi hadiah untuk setiap respons. Ini cara tercepat mengajarkan perilaku baru. Bayangkan tutorial yang merayakan setiap langkah yang benar.
 - **Penguatan parsial** hanya memberi hadiah untuk sebagian respons.
+
+<AiImage locale="id" src="/images/blog/reward-steps.webp" lightSrc="/images/blog/reward-steps-light.webp" width={1200} height={600} alt="Semua pijakan atas punya koin, hanya sebagian di bawah yang punya" caption="Setiap mendarat dapat koin atau hanya sesekali?" />
 
 Penguatan parsial terbagi menjadi empat kotak lewat dua pertanyaan: **hadiah diberikan berdasarkan apa** (jumlah tindakan, atau waktu), dan **apakah patokannya tetap atau tidak bisa ditebak**?
 
@@ -65,6 +88,8 @@ Penguatan parsial terbagi menjadi empat kotak lewat dua pertanyaan: **hadiah dib
 | --- | --- | --- |
 | **Rasio** (jumlah tindakan) | Setiap 10 musuh, buka satu peti | Setiap musuh punya peluang kecil menjatuhkan item langka |
 | **Interval** (waktu) | Hadiah gratis setiap 24 jam | Pedagang keliling muncul kapan saja |
+
+<AiImage locale="id" src="/images/blog/reward-merchant.webp" lightSrc="/images/blog/reward-merchant-light.webp" width={1200} height={600} alt="Pengembara bertemu pedagang keliling dekat menara jam" caption="Jika waktu tunggu sampai pedagang kembali selalu berubah, itu contoh interval variabel." />
 
 Buku teks psikologi dasar merangkum pola perilaku tiap jadwal seperti ini:
 
@@ -79,13 +104,19 @@ Contoh game di tabel adalah padanan buatan kami, bukan dari buku teks, dan siste
 
 Kenapa rasio variabel begitu kuat juga bisa dipahami secara intuitif. Karena tidak tahu kapan hadiah datang, <mark>setiap tindakan menjadi satu kali yang "mungkin kali ini dapat"</mark>. Tidak ada jeda alami seperti pada rasio tetap ("barusan dapat, jadi yang berikutnya masih lama"), sehingga sulit menemukan saat untuk berhenti. Penjelasan ini adalah tafsiran kami atas pola dalam buku teks.
 
+<AiImage locale="id" src="/images/blog/reward-chance.webp" lightSrc="/images/blog/reward-chance-light.webp" width={1200} height={600} alt="Petualang menghadapi satu peti tertutup setelah beberapa peti kosong" caption="“Mungkin kali ini.” Kalau jumlah percobaan tak menentu, mencoba sekali lagi terasa menggoda." />
+
 ## Saat hadiah acak berubah jadi manipulasi
 
 Ketidakpastian itu sendiri tidak jahat. Serangan kritis yang tak terduga, ikan langka, dialog yang belum pernah kamu dengar: kejutan kecil seperti ini yang membuat game terasa hidup. <mark>Masalahnya muncul saat ketidakpastian diarahkan ke dompet atau jadwal pemain</mark>, dengan cara yang tidak akan mereka setujui kalau mereka melihatnya dengan jelas.
 
+<AiImage locale="id" src="/images/blog/reward-fish.webp" lightSrc="/images/blog/reward-fish-light.webp" width={1200} height={600} alt="Ikan emas melompat di samping tali pancing" caption="Menemukan ikan baru di tempat memancing langganan juga bisa jadi hadiah tak terduga." />
+
 José Zagal, Staffan Björk, dan Chris Lewis memberi nama untuk hal ini dalam makalah tahun 2013, _Dark Patterns in the Design of Games_. Kalau definisi akhir mereka kami ungkapkan dengan kata-kata sendiri:
 
 > Dark game design pattern adalah pola yang sengaja dipakai pembuat game untuk menimbulkan pengalaman negatif yang merugikan kepentingan pemain dan kemungkinan besar terjadi tanpa persetujuan mereka.
+
+<AiImage locale="id" src="/images/blog/reward-patterns.webp" lightSrc="/images/blog/reward-patterns-light.webp" width={1200} height={600} alt="Tiga penulis di depan papan labirin" caption="Potret penulis makalah tahun 2013 tentang pola gelap dalam game. Dari kiri, José Zagal, Staffan Björk, dan Chris Lewis." />
 
 Kalau definisinya dipecah menjadi syarat, pola ini muncul saat ketiganya terpenuhi sekaligus:
 
@@ -105,14 +136,20 @@ Para penulis mengelompokkan pola yang mereka temukan berdasarkan apa yang tanpa 
 | **Modal sosial** | _Social Pyramid Schemes_ | Kemajuan yang bergantung pada mengajak teman |
 | | _Impersonation_ | Game memposting atas nama pemain |
 
+<AiImage locale="id" src="/images/blog/reward-cost.webp" lightSrc="/images/blog/reward-cost-light.webp" width={1200} height={600} alt="Jam pasir, kantong koin, dan tiga pion berbentuk orang" caption="Perhatikan biaya bagi pemain dalam bentuk waktu, uang, dan hubungan pertemanan." />
+
 Ada dua hal dari makalah itu yang terus kami ingat:
 
 1. **Mekanik yang sama bisa terang atau gelap.** Para penulis menekankan bahwa itu tergantung cara membuatnya dan untuk siapa.
 2. **Kalau melewatkan janji tidak apa-apa, berarti tidak gelap.** Mereka menulis bahwa <mark>_Playing by Appointment_ kehilangan sisi gelapnya kalau janji temu itu tidak wajib untuk maju</mark>. Kalimat ini jadi alat uji yang berguna untuk keputusan kami sendiri.
 
+<AiImage locale="id" src="/images/blog/reward-crops.webp" lightSrc="/images/blog/reward-crops-light.webp" width={1200} height={600} alt="Jam weker di antara tanaman subur dan layu" caption="Apakah hasil panen hilang jika kamu tidak bisa kembali tepat waktu?" />
+
 ## Menerapkannya pada game kami
 
 Ambil contoh [Otter Logic](/id/games/otter-logic/), game teka-teki logika kami yang berlatar kolam. Tidak ada batas waktu untuk memecahkan teka-teki. Tiga bintang disediakan bagi pemain yang ingin mengulang tahap favorit dan memecahkan rekornya sendiri. Dalam bahasa meta-analisis tadi, kami ingin bintang bekerja seperti **umpan balik positif**, tanda bahwa kamu makin cepat, bukan bayaran yang membuat teka-teki terasa seperti PR. Jadi kami bertanya pada diri sendiri:
+
+<AiImage locale="id" src="/images/blog/reward-otter.webp" lightSrc="/images/blog/reward-otter-light.webp" width={1200} height={600} alt="Berang-berang mengapung sambil memeluk batu di dekat tiga bintang" caption="Bintang di Otter Logic adalah target bagi pemain yang ingin memecahkan rekor sendiri." />
 
 > Kalau bintangnya hilang, apakah pemain masih mau memecahkan teka-teki berikutnya?
 
@@ -125,6 +162,8 @@ Prinsip ini paling penting untuk iklan. Aturan kami: <mark>iklan berhadiah selal
 | Bisa ditolak? | Tidak. Kalau dilewati, permainan berhenti | Bisa. Game tetap bisa ditamatkan tanpanya |
 | Bagi pemain | Biaya yang tidak pernah disetujui | Pertukaran yang terlihat jelas dan boleh ditolak |
 
+<AiImage locale="id" src="/images/blog/reward-ads.webp" lightSrc="/images/blog/reward-ads-light.webp" width={1200} height={600} alt="Layar video dan hadiah di samping jalan utama ke kastel" caption="Pemain harus bisa mencapai tujuan tanpa memutar untuk menonton iklan." />
+
 ## Daftar periksa desain hadiah
 
 - **Tanyakan apa tujuan setiap hadiah.** Memberi tahu pemain bahwa mereka makin jago, atau membayar mereka supaya terus bermain?
@@ -133,6 +172,8 @@ Prinsip ini paling penting untuk iklan. Aturan kami: <mark>iklan berhadiah selal
 - **Periksa setiap timer.** Kalau terlewat, apakah pemain kehilangan kemajuan, atau hanya bonus?
 - **Jadikan iklan berhadiah opsional.** Pastikan game bisa ditamatkan tanpanya.
 - **Uji desainmu dengan pertanyaan dari makalah tadi.** Apakah pemain akan merasa waktu atau uangnya terbuang, atau menyesal setelahnya?
+
+<AiImage locale="id" src="/images/blog/reward-closing.webp" lightSrc="/images/blog/reward-closing-light.webp" width={1200} height={600} alt="Pengembara melewati peti dan menuju lembah air terjun" caption="Kalau kamu melewati peti itu, apakah kamu masih penasaran dengan jalan di depan?" />
 
 Hadiah hanyalah salah satu bagian dari kesan pertama. Lain kali kita akan membahas **onboarding**: bagaimana beberapa menit pertama mengajarkan pemain tentang game ini, sebisa mungkin tanpa dinding teks.
 
