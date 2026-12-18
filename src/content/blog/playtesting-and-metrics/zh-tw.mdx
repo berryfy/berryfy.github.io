@@ -4,7 +4,7 @@ export const meta = {
     "怎麼在不插手的情況下觀察遊戲測試、留存率和漏斗能說明什麼又說明不了什麼，以及如何不蒐集個人資料也能衡量遊玩情況。最後回顧整個系列。",
 };
 
-遊戲快做完的時候，開發者對自己的遊戲往往熟到不行：隱藏開關在哪裡、哪隻敵人要躲、角落那個小圖示代表什麼，全都一清二楚。可是把手機交給別人，對方不到一分鐘就卡在我們覺得「這還用說」的畫面。看真正的玩家玩五分鐘，常常比我們自己盯著版本看一個禮拜還有收穫。
+遊戲快做完的時候，開發者對自己的遊戲往往熟到不行：隱藏開關在哪裡、哪隻敵人要躲、角落那個小圖示代表什麼，全都一清二楚。可是把手機交給別人，對方不到一分鐘就卡在我們覺得「這還用說」的畫面。看真正的玩家玩五分鐘，常常比我們自己盯著測試版看一個禮拜還有收穫。
 
 這是「給遊戲開發者的遊戲學入門」系列的最後一篇。前面幾篇大多以「記得確認有沒有效」作結，這一篇就來談實際上要怎麼確認。我們自己也還在學。
 
@@ -17,7 +17,7 @@ export const meta = {
 
 兩者無法互相取代。數字能指出問題在哪，卻說不出原因；一次遊戲測試能說明原因，卻無法告訴你這個問題有多普遍。
 
-## 進行遊戲測試
+## 動手做遊戲測試
 
 基本做法很單純：找一個從沒看過這款遊戲的人，把手機交給他，然後在旁邊看。
 
@@ -29,7 +29,7 @@ export const meta = {
 
 ### 請玩家把想法說出來
 
-放聲思考(think-aloud)測試，是請玩家一邊玩、一邊把腦中的想法直接說出來，像是「這裡是商店嗎？」「怎麼又失敗了？」。易用性專家 Jakob Nielsen 把這個方法濃縮成三個步驟：找具代表性的使用者、給具代表性的任務、在使用者說話時保持安靜。他也提醒，主持人如果一直插話，會改變受測者的行為，結果就無法反映真實的使用情況。
+放聲思考（think-aloud）測試，是請玩家一邊玩、一邊把腦中的想法直接說出來，像是「這裡是商店嗎？」「怎麼又失敗了？」。易用性專家 Jakob Nielsen 把這個方法濃縮成三個步驟：找具代表性的使用者、給具代表性的任務、在使用者說話時保持安靜。他也提醒，主持人如果一直插話，會改變受測者的行為，結果就無法反映真實的使用情況。
 
 玩家安靜下來時，用「你現在在想什麼？」這種中性的問題提醒一下沒關係。要避免「你有看到提示按鈕嗎？」這類引導答案的問題。
 
@@ -39,7 +39,7 @@ export const meta = {
 
 ## 知名例子：Halo 3
 
-2007 年，Wired 刊出 Clive Thompson 撰寫的專題，介紹微軟的使用者研究實驗室如何測試 Halo 3。根據報導，測試者在玩的時候，攝影機會錄下他們的表情和手把操作，畫面上發生的事也全都被記錄下來；每隔幾分鐘還會跳出問題，詢問玩家現在有多投入、有多挫折。研究人員也請玩家把想法說出來，並把這些紀錄整理成顯示玩家在哪裡陣亡的地圖。
+2007 年，Wired 刊出 Clive Thompson 撰寫的專題，介紹微軟的使用者研究實驗室如何測試 Halo 3。根據報導，測試者在玩的時候，攝影機會錄下他們的表情和手把操作，畫面上發生的事也全都留下紀錄；每隔幾分鐘還會跳出問題，詢問玩家現在有多投入、有多挫折。研究人員也請玩家把想法說出來，並把這些紀錄整理成顯示玩家在哪裡陣亡的地圖。
 
 這個故事值得參考的地方，在於兩種證據是搭配使用的。報導提到一張多人對戰地圖：熱度圖顯示陣亡集中在其中一方的基地，設計師就調整地形讓雙方更公平。在另一個關卡裡，玩家漫無目的地亂走，設計師便修改地形，讓玩家持續往前推進。數字指出了問題在哪裡，觀察則幫助他們理解原因。
 
@@ -47,9 +47,9 @@ export const meta = {
 
 遊戲上架之後，有幾個數字會一再出現。
 
-- **留存率(D1、D7、D30)**：玩家第一次遊玩後，第 1、7、30 天回來的比例。不同工具的定義略有差異，例如 Google Analytics 會依使用者第一次造訪的日期分組，計算到每個時間點為止有多少人回來。D1 比較反映第一印象，D30 則更能看出玩家有沒有繼續玩下去的理由。
+- **留存率（D1、D7、D30）**：玩家第一次遊玩後，第 1、7、30 天回來的比例。不同工具的定義略有差異，例如 Google Analytics 會依使用者第一次造訪的日期分組，計算到每個時間點為止有多少人回來。D1 比較反映第一印象，D30 則更能看出玩家有沒有繼續玩下去的理由。
 - **單次遊玩時間**：一次打開遊戲會玩多久。不是越長越好。適合在休息時間玩一下的益智遊戲，一次三分鐘也完全健康。
-- **漏斗與流失**：抵達每個階段的玩家比例，例如教學、第 1 關、第 2 關。某一關突然大幅下滑的圖表，是小團隊最能直接採取行動的圖表，因為它清楚告訴你該往哪裡看。
+- **漏斗與流失**：抵達每個階段的玩家比例，例如教學、第 1 關、第 2 關。某一關突然大幅下滑的圖表，是小團隊最能馬上拿來改進的圖表，因為它清楚告訴你該往哪裡看。
 
 ## 數字說不出來的事
 
@@ -57,7 +57,7 @@ export const meta = {
 
 還有幾個陷阱值得記住。
 
-- **樣本少，數字就會大幅擺盪。** 只有二十個人玩的話，走掉兩個就少了 10%。早期的數字只能當提示，不能當判決。
+- **樣本少，數字就會大幅擺盪。** 如果只有二十個人玩，走掉兩個就少了 10%。早期的數字只能當提示，不能當判決。
 - **你只看得到自己有記錄的東西。** 如果沒記錄玩家打開設定選單的時機，就永遠不會發現大家都在找靜音按鈕。
 - **數字本身不是目標。** 為了拉長遊玩時間而加更多等待畫面，圖表會變好看，遊戲卻會變難玩。
 
@@ -77,7 +77,7 @@ hints_used: 1
 
 ## 套用到我們的遊戲
 
-[Otter Logic](/zh-tw/games/otter-logic/) 有 100 道離線也能玩的邏輯謎題。這類遊戲會讓我們很想要一張依題號排列的漏斗圖，因為它能暗示玩家在哪一題停下來。可是圖上的凹陷，可能代表「這題難得剛好、很過癮」，也可能代表「這題不公平」，光看數字分不出來。所以我們問自己的問題，與其說是「玩家在哪裡停下來？」，不如說是「看著卡在那一題的人，他的表情是好奇，還是不耐煩？」。我們的遊戲都設計成離線也能玩，所以我們也希望任何測量都安靜地在背景進行，絕不打擾遊玩。
+[Otter Logic](/zh-tw/games/otter-logic/) 有 100 道離線也能玩的邏輯謎題。這類遊戲會讓我們很想要一張依題號排列的漏斗圖，因為它能暗示玩家在哪一題停下來。可是圖上的凹陷，可能代表「這題難得剛好、很過癮」，也可能代表「這題不公平」，光看數字分不出來。所以我們問自己的問題，與其說是「玩家在哪裡停下來？」，不如說是「看著卡在那一題的人，他的表情是好奇，還是不耐煩？」。我們的遊戲都設計成離線也能玩，所以我們也希望任何測量都在背景安靜運作，絕不打擾遊玩。
 
 ## 遊戲測試檢查清單
 
@@ -108,8 +108,8 @@ hints_used: 1
 
 ## 參考資料
 
-- Jakob Nielsen，〈[Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/)〉(Nielsen Norman Group，2012)。
-- Clive Thompson，〈[Halo 3: How Microsoft Labs Invented a New Science of Play](https://www.wired.com/2007/08/ff-halo-2/)〉(Wired，2007)。
-- Tracy Fullerton，《[Game Design Workshop: A Playcentric Approach to Creating Innovative Games](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009)》第 5 版(CRC Press，2024)。可參考遊戲測試的章節。
+- Jakob Nielsen，〈[Thinking Aloud: The #1 Usability Tool](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/)〉（Nielsen Norman Group，2012）。
+- Clive Thompson，〈[Halo 3: How Microsoft Labs Invented a New Science of Play](https://www.wired.com/2007/08/ff-halo-2/)〉（Wired，2007）。
+- Tracy Fullerton，《[Game Design Workshop: A Playcentric Approach to Creating Innovative Games](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games/Fullerton/p/book/9781032607009)》第 5 版（CRC Press，2024）。可參考遊戲測試的章節。
 - Google Analytics 說明中心，〈[User retention by cohort](https://support.google.com/analytics/answer/11004084)〉。
 - Google Analytics 說明中心，〈[Best practices to avoid sending Personally Identifiable Information (PII)](https://support.google.com/analytics/answer/6366371)〉。

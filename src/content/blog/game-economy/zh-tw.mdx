@@ -4,7 +4,7 @@ export const meta = {
     "水龍頭與排水孔、通貨膨脹、軟貨幣與硬貨幣，再加上用試算表做的簡單模型。從頭整理金幣在遊戲裡是怎麼流動的。",
 };
 
-想像一款每過一關就發金幣的遊戲。一開始，每一枚金幣都很珍貴：存起來、煩惱要買什麼，真的買下去的那一刻就像一個小活動。可是幾週後，持有數停在 99,999，已經沒有什麼值得買的東西，結算畫面跳出再多金幣也毫無感覺。問題不在哪一個數字設錯了，<mark>而是金幣在整個遊戲裡的流動方式出了狀況</mark>。這篇就來聊這件事。
+想像一款每過一關就發金幣的遊戲。一開始，每一枚金幣都很珍貴：存起來、煩惱要買什麼，真的買下去的那一刻就像一件小小的大事。可是幾週後，持有數停在 99,999，已經沒有什麼值得買的東西，結算畫面跳出再多金幣也毫無感覺。問題不在哪一個數字設錯了，<mark>而是金幣在整個遊戲裡的流動方式出了狀況</mark>。這篇就來聊這件事。
 
 這是「給遊戲開發者的遊戲學入門」系列的第 9 篇。我們是一間邊做邊學的小工作室，請把這篇當成我們分享出來的讀書筆記。
 
@@ -62,7 +62,7 @@ export const meta = {
 
 ## 知名例子：EVE Online
 
-EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月經濟報告(Monthly Economic Report)，裡面有圖表呈現遊戲貨幣 ISK 從水龍頭流入多少、從排水孔流出多少。遊戲內的獎勵會產生 ISK，交易手續費和稅金等項目則會把 ISK 移除。
+EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月經濟報告（Monthly Economic Report），裡面有圖表呈現遊戲貨幣 ISK 從水龍頭流入多少、從排水孔流出多少。遊戲內的獎勵會產生 ISK，交易手續費和稅金等項目則會把 ISK 移除。
 
 我們大概不會做出那麼大的宇宙，但這個習慣很值得學。CCP 不只看玩家有多富有，<mark>而是看**流向**：什麼在進來、什麼在出去、哪一邊在變大</mark>。只有一種貨幣的小型益智遊戲，也能用同樣的眼光檢視。
 
@@ -105,7 +105,7 @@ EVE Online 以玩家主導的經濟聞名。開發商 CCP Games 會公開每月�
 
 ## 套用到我們的遊戲
 
-我們的塔防遊戲 [Get Well Soon, Zombies!](/zh-tw/games/zombie-care/) 裡有三種資源：淨化殭屍得到的淨化石，能讓聖女在這場戰鬥中變強；過關後可以用金幣永久提升能力；寶石則用來招募新夥伴。用水龍頭和排水孔來看，就更容易理解為什麼要這樣分。淨化石在戰鬥結束後就會消失，戰鬥本身就扮演排水孔，所以可以發得大方一點。金幣會一直留著，價格就必須跟得上玩家跨越許多關卡累積的數量。我們一直在問自己的問題是：玩到很後面的關卡時，這三種資源是不是仍然各有明確的用途？
+我們的塔防遊戲 [Get Well Soon, Zombies!](/zh-tw/games/zombie-care/) 裡有三種資源：淨化殭屍得到的淨化石，能讓聖女在這場戰鬥中變強；過關後可以用金幣永久提升能力；寶石則用來招募新夥伴。用水龍頭和排水孔來看，就更容易理解為什麼要這樣分。淨化石在戰鬥結束後就會消失，戰鬥本身就扮演排水孔，所以可以發得大方一點。金幣會一直留著，價格就必須跟得上玩家跨越許多關卡累積的數量。我們一直反問自己：玩到很後面的關卡時，這三種資源是不是仍然各有明確的用途？
 
 | 資源 | 用途 | 用水龍頭和排水孔來看 |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ MusePiece 裡也有類似的問題，只是比較安靜：一開始有 4 幅插�
 
 ## 參考資料
 
-- Ernest Adams、Joris Dormans，《[Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704)》(New Riders，2012)。可參考內部經濟與 Machinations 的章節。
-- [Machinations](https://machinations.io/)：用來建立遊戲經濟模型並進行模擬的工具。
-- Vili Lehdonvirta、Edward Castronova，《[Virtual Economies: Design and Analysis](https://www.oii.ox.ac.uk/research/publications/virtual-economies-design-and-analysis/)》(MIT Press，2014)。
+- Ernest Adams、Joris Dormans，《[Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946704)》（New Riders，2012）。可參考內部經濟與 Machinations 的章節。
+- [Machinations](https://machinations.io/)：用來建立遊戲經濟模型、跑模擬的工具。
+- Vili Lehdonvirta、Edward Castronova，《[Virtual Economies: Design and Analysis](https://www.oii.ox.ac.uk/research/publications/virtual-economies-design-and-analysis/)》（MIT Press，2014）。
 - CCP Games，〈[EVE Online Monthly Economic Report, March 2026](https://www.eveonline.com/news/view/monthly-economic-report-march-2026)〉。
