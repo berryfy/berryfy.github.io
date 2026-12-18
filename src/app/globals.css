@@ -303,3 +303,12 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* 블로그 코드 블록 색. @shikijs/rehype가 글자마다 넣은 테마별 CSS 변수 중 지금 테마의 값을 쓴다.
+   바탕색은 쓰지 않고 카드 색을 그대로 둔다. */
+pre span[style*="--shiki-light"] {
+  color: var(--shiki-light);
+}
+.dark pre span[style*="--shiki-dark"] {
+  color: var(--shiki-dark);
+}
