@@ -43,6 +43,12 @@ export const blogPosts = [
     publishedAt: "2026-12-07T10:04:00+09:00",
     tags: ["Motivation", "SDT"],
     series: series(4),
+    cover: {
+      src: "/images/blog/sdt-cover.webp",
+      lightSrc: "/images/blog/sdt-cover-light.webp",
+      width: 1200,
+      height: 630,
+    },
   },
   {
     slug: "meaningful-choices",

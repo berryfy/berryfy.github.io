@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "Why do players come back? Self-Determination Theory and player types",
   description:
     "Competence, autonomy and relatedness: what a 2006 study found about why games pull us back, plus Bartle's player types and why to use them with care.",
+  coverAlt: "A smiling adventurer in a red scarf holds a compass beside the letters SDT.",
 };
 
 Nobody has to open a mobile game again. There is no homework, no boss, no subscription reminding you that you paid for it. Most players try a game once and never return, and <mark>the ones who do come back are making a free choice every single time.</mark> So what are they choosing?
+
+<AiImage locale="en" src="/images/blog/sdt-return.webp" lightSrc="/images/blog/sdt-return-light.webp" width={1200} height={600} alt="A player watches a tiny castle rise from her phone" caption="What makes us want to open this world again after a round ends?" />
 
 This is the fourth post in our game design theory series. [Last time](/blog/flow-and-difficulty/) we looked at keeping challenge and skill in balance. That explains why a single session feels good. This time we step back and ask why someone comes back for the next session at all. We'll look at two answers:
 
@@ -17,11 +22,15 @@ As always, we are learning alongside you.
 
 Self-Determination Theory (SDT) is a theory of motivation developed by psychologists Edward Deci and Richard Ryan. The core idea is simple. People have three basic psychological needs, and <mark>when an activity satisfies them, people come back to it without being told to.</mark> When an activity thwarts them, motivation fades fast.
 
+<AiImage locale="en" src="/images/blog/sdt-founders.webp" lightSrc="/images/blog/sdt-founders-light.webp" width={1200} height={600} alt="Two psychologists against a library backdrop" caption="Portraits of Edward Deci (left) and Richard Ryan (right), who developed Self-Determination Theory." />
+
 | Need | In plain words | When you feel it in a game (example) |
 | --- | --- | --- |
 | **Competence** | "I'm getting good at this" | You finally clear the level that beat you yesterday |
 | **Autonomy** | "I'm doing this because I want to" | You decide where to go and what to do first |
 | **Relatedness** | "I'm connected to someone" | You team up with a friend, or a guildmate calls you by name |
+
+<AiImage locale="en" src="/images/blog/sdt-needs.webp" lightSrc="/images/blog/sdt-needs-light.webp" width={1200} height={600} alt="A trophy, a compass and a heart in a row" caption="I did it. I chose my path. I belong here." />
 
 The right-hand column is our own set of examples, added to make the ideas concrete. These concepts weren't made for games. They have been studied for decades in schools, workplaces, sports, and healthcare. What makes them interesting for game developers is that someone tested them directly on players.
 
@@ -30,6 +39,8 @@ The right-hand column is our own set of examples, added to make the ideas concre
 In 2006, Richard Ryan, C. Scott Rigby, and Andrew Przybylski published "The Motivational Pull of Video Games: A Self-Determination Theory Approach" in the journal _Motivation and Emotion_. It asked one question:
 
 > Does a game's pull on people depend on how well play satisfies those three needs?
+
+<AiImage locale="en" src="/images/blog/sdt-authors.webp" lightSrc="/images/blog/sdt-authors-light.webp" width={1200} height={600} alt="Three researchers against a backdrop of game controllers" caption="Portraits of the 2006 paper’s authors, from left to right: Richard Ryan, C. Scott Rigby and Andrew Przybylski." />
 
 The researchers checked this across four studies.
 
@@ -40,15 +51,21 @@ The researchers checked this across four studies.
 | 3 | The same people played a different Nintendo 64 game on each visit (four in total) | Enjoyment varied between people, and for the same person between games. Either way, the better the three needs were met, the more people enjoyed it |
 | 4 | Online survey of 730 MMO players | **Relatedness**, feeling connected to other players, was also linked to enjoyment and to wanting to keep playing |
 
+<AiImage locale="en" src="/images/blog/sdt-study.webp" lightSrc="/images/blog/sdt-study-light.webp" width={1200} height={600} alt="A researcher observes a participant playing a game" caption="Would the player want to keep going after the session? An imagined scene from a playtest." />
+
 One more result is worth remembering. The researchers also measured how intuitive the controls felt. Easy controls clearly helped. But the controls didn't create the fun themselves. Because the controls were easy, players found it easier to feel "I'm doing well" and "I'm moving the way I want," and that feeling is what turned into fun.
 
 > **Easy controls** → competence and autonomy → **fun**
 
 The researchers compared controls to a kind of entry fee. <mark>Easy controls are the ticket you need to get in, but they don't create the fun on their own.</mark>
 
+<AiImage locale="en" src="/images/blog/sdt-controls.webp" lightSrc="/images/blog/sdt-controls-light.webp" width={1200} height={600} alt="A glider follows the joystick through a series of hoops" caption="Once the controls feel natural, you can fly the route you had in mind." />
+
 ## A well-known example: Zelda versus A Bug's Life
 
 Study 2 is the easiest to picture. Each participant played two games, one on each of two visits.
+
+<AiImage locale="en" src="/images/blog/sdt-compare.webp" lightSrc="/images/blog/sdt-compare-light.webp" width={1200} height={600} alt="Two cartridges depicting a castle and an ant" caption="In Study 2, each participant tried the two games on separate days. Illustrative artwork." />
 
 | | _The Legend of Zelda: Ocarina of Time_ | _A Bug's Life_ (licensed movie game) |
 | --- | --- | --- |
@@ -66,6 +83,8 @@ In other words, the "good game" in this study wasn't good because of some myster
 
 The paper links competence to chances to learn new skills, challenges that fit just right, and positive feedback. This is where last post's topic, flow, meets motivation. A well-shaped difficulty curve and clear feedback aren't polish you add at the end. <mark>They are the core tools that let players feel themselves improving.</mark>
 
+<AiImage locale="en" src="/images/blog/sdt-mastery.webp" lightSrc="/images/blog/sdt-mastery-light.webp" width={1200} height={600} alt="An archer hits the bullseye" caption="Yesterday you missed. Today you hit dead center. You can see yourself improving." />
+
 ### Autonomy
 
 In SDT, autonomy isn't about **how many** options you have. It's about **whether you act because you want to**. The paper names three things that tend to support it:
@@ -73,6 +92,8 @@ In SDT, autonomy isn't about **how many** options you have. It's about **whether
 - **Choice**: players can pick what to do and in what order.
 - **Rewards that inform**: a reward says "here's how well you did," not "you have to do this."
 - **Guidance without pressure**: show the way without pushing.
+
+<AiImage locale="en" src="/images/blog/sdt-choice.webp" lightSrc="/images/blog/sdt-choice-light.webp" width={1200} height={600} alt="A traveler at a fork leading to an observatory or the sea" caption="The traveler decides which place to visit first." />
 
 So every time you add a reward or a notification, you can ask:
 
@@ -88,13 +109,19 @@ The same reward or notification feels different depending on how it's worded. Fo
 
 These lines are our own examples. The left column pushes players; the right column just tells them where they stand. We'll come back to rewards later in the series.
 
+<AiImage locale="en" src="/images/blog/sdt-reward.webp" lightSrc="/images/blog/sdt-reward-light.webp" width={1200} height={600} alt="A chained gift beside an open box with a glowing star" caption="Does the gift make you worry about losing it or celebrate what you achieved today?" />
+
 ### Relatedness
 
 Study 4 measured relatedness through relationships with real players. The researchers wondered in writing whether computer-controlled characters might also meet this need, but they didn't test it. When a single-player game gives you a character you want to care for, it's natural to see a link to relatedness, but **that's our interpretation, not a conclusion of the paper.**
 
+<AiImage locale="en" src="/images/blog/sdt-friends.webp" lightSrc="/images/blog/sdt-friends-light.webp" width={1200} height={600} alt="An adventurer pulls a companion up a ledge" caption="Getting over a tough ledge together can give you a reason to meet again." />
+
 ## Bartle's player types
 
 If SDT asks "what does every player need?", Bartle's model asks "how are players different from each other?" In 1996, game designer Richard Bartle published "Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs." MUDs were text-based multiplayer virtual worlds, and the essay grew out of a long discussion among experienced players of one MUD.
+
+<AiImage locale="en" src="/images/blog/sdt-mud.webp" lightSrc="/images/blog/sdt-mud-light.webp" width={1200} height={600} alt="A glowing castle rises from a vintage computer" caption="In a MUD, players imagined a shared world from words on a screen." />
 
 Bartle sorted play styles into four groups and named them after playing-card suits.
 
@@ -105,6 +132,8 @@ Bartle sorted play styles into four groups and named them after playing-card sui
 | **Socializers** | Hearts ♥ | Talk to and build relationships with other players |
 | **Killers** | Clubs ♣ | Have an impact on other players, usually at their expense |
 
+<AiImage locale="en" src="/images/blog/sdt-roles.webp" lightSrc="/images/blog/sdt-roles-light.webp" width={1200} height={600} alt="Diamond, spade, heart and club playing cards" caption="Bartle paired the four suits with achievers, explorers, socializers and killers." />
+
 The four types come from two questions: **Is your interest in other players or in the world?** And **do you want to act on things, or interact with them?**
 
 | | Other players | The world |
@@ -114,11 +143,15 @@ The four types come from two questions: **Is your interest in other players or i
 
 Here's how to read the table. Killers want to affect other players one-sidedly, while Socializers want a back-and-forth with them. Achievers act on the world to earn points and treasure, while Explorers poke at the world to see how it responds. It's an easy model to remember, which is why it's still taught everywhere.
 
+<AiImage locale="en" src="/images/blog/sdt-bartle.webp" lightSrc="/images/blog/sdt-bartle-light.webp" width={1200} height={600} alt="Richard Bartle beside card suits and a dungeon" caption="A portrait of Richard Bartle, who described four styles of play in MUDs." />
+
 ## Why to be careful with player types
 
 Bartle himself was modest about the model. In the essay he said he was describing archetypes, not individuals, noted that he wasn't a psychologist, and wrote that many players drift between styles. The model was meant to help understand the mix of players inside a multiplayer world, not to classify every player of every game.
 
 Later research raised more questions. Researcher Nick Yee pointed out that the model came **from a discussion, not from data**. In a 2006 study he surveyed about 3,000 online role-playing game players and checked it with factor analysis, a statistical method that groups survey answers by which ones tend to move together.
+
+<AiImage locale="en" src="/images/blog/sdt-yee.webp" lightSrc="/images/blog/sdt-yee-light.webp" width={1200} height={600} alt="Nick Yee beside a network of survey responses" caption="A portrait of Nick Yee, who studied motivation in online RPGs. The dots symbolize survey responses." />
 
 | | Bartle's assumption | Nick Yee's data |
 | --- | --- | --- |
@@ -133,6 +166,8 @@ Here are the three components Yee found:
 
 <mark>A high achievement score didn't mean a low social score.</mark> Even earlier, Yee had argued that tests forcing players to choose one option over another can create distinctions that aren't really there. It's like asking whether you prefer pizza or ice cream: someone who loves both still has to pick one.
 
+<AiImage locale="en" src="/images/blog/sdt-mix.webp" lightSrc="/images/blog/sdt-mix-light.webp" width={1200} height={600} alt="A smiling diner with pizza and ice cream" caption="Leave out “I like both” and the question itself forces a preference." />
+
 So here is how we've decided to use player types:
 
 - As an **idea list** for kinds of fun, not as labels for real people.
@@ -146,6 +181,8 @@ SDT and player types aren't rivals.
 ## Applying it to our games
 
 Let's look at one of our own games through the three needs: [Otter Logic](/games/otter-logic/), our offline logic puzzle about finding lily pads for otters. The number on each stone is how many otters sit next to it.
+
+<AiImage locale="en" src="/images/blog/sdt-otter.webp" lightSrc="/images/blog/sdt-otter-light.webp" width={1200} height={600} alt="One otter on a lily pad between two stones" caption="An illustration of the moment one placement solves two clues." />
 
 | Need | In Otter Logic | How well we think it's met |
 | --- | --- | --- |

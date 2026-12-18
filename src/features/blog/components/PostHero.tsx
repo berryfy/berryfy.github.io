@@ -1,6 +1,7 @@
 "use client";
 
-import Image from "next/image";
+import { cn } from "@/lib/utils";
+import CoverImage from "@/features/blog/components/CoverImage";
 import { useEffect, useRef } from "react";
 
 import type { PostCover } from "@/features/blog/types/blog";
@@ -52,13 +53,21 @@ const PostHero = ({ cover, alt }: { cover: PostCover; alt: string }) => {
       <div ref={layer} className="absolute inset-0 bg-cobalt-950">
         <div
           aria-hidden="true"
-          className="absolute inset-0 scale-110 bg-cover bg-center opacity-20 blur-3xl"
+          className={cn(
+            "absolute inset-0 scale-110 bg-cover bg-center opacity-20 blur-3xl",
+            cover.lightSrc && "hidden dark:block",
+          )}
           style={{ backgroundImage: `url("${cover.src}")` }}
         />
-        <Image
-          src={cover.src}
-          width={cover.width}
-          height={cover.height}
+        {cover.lightSrc && (
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 scale-110 bg-cover bg-center opacity-20 blur-3xl dark:hidden"
+            style={{ backgroundImage: `url("${cover.lightSrc}")` }}
+          />
+        )}
+        <CoverImage
+          cover={cover}
           alt={alt}
           preload
           sizes="100vw"

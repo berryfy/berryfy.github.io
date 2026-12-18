@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "玩家為什麼會回來？自我決定理論與玩家類型",
   description:
     "勝任感、自主性、關聯感。一份 2006 年的研究如何解釋遊戲吸引人回來的原因，以及 Bartle 玩家類型為什麼好記、卻要小心使用。",
+  coverAlt: "一位圍著紅圍巾的冒險者在 SDT 字樣旁，手拿指南針微笑。",
 };
 
 沒有人非得再打開一款手機遊戲不可。沒有作業、沒有老闆，也沒有月費提醒你「錢都付了」。大多數人試玩一次就再也不打開了。<mark>所以，每一位回來的玩家，每次都是自己做出的選擇。</mark>那他們選的究竟是什麼？
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-return.webp" lightSrc="/images/blog/sdt-return-light.webp" width={1200} height={600} alt="玩家望著手機上浮現的小城堡" caption="一局結束後，什麼讓人想再次打開這個世界？" />
 
 這是「給遊戲開發者的遊戲學入門」系列的第四篇。[上一篇](/zh-tw/blog/flow-and-difficulty/) 我們談了挑戰與實力的平衡，它說明了為什麼「一局」玩起來很愉快。這次我們退一步，問一個更根本的問題：人為什麼會回來玩下一局？我們會看兩個答案：
 
@@ -17,11 +22,15 @@ export const meta = {
 
 自我決定理論（Self-Determination Theory，SDT）是心理學家 Edward Deci 和 Richard Ryan 發展出來的動機理論。核心概念很簡單：人有三種基本心理需求，<mark>當一項活動滿足了這些需求，人不用被要求也會再回來做。</mark>反過來，需求一旦受挫，動機很快就會消退。
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-founders.webp" lightSrc="/images/blog/sdt-founders-light.webp" width={1200} height={600} alt="以書房為背景的兩位心理學家" caption="發展自我決定理論的 Edward Deci（左）和 Richard Ryan（右）的肖像畫。" />
+
 | 需求 | 簡單來說 | 在遊戲裡感受到的時刻（例） |
 | --- | --- | --- |
 | **勝任感**（competence） | 「我做得不錯」 | 昨天過不了的關卡，今天終於過了 |
 | **自主性**（autonomy） | 「是我自己想做」 | 要去哪裡、先做什麼，由自己決定 |
 | **關聯感**（relatedness） | 「我和別人連在一起」 | 和朋友合作，或公會夥伴叫出你的名字 |
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-needs.webp" lightSrc="/images/blog/sdt-needs-light.webp" width={1200} height={600} alt="獎盃、指南針和愛心並排在一起" caption="我做到了。我能自己選路。我和別人有連結。" />
 
 表格右欄是我們為了幫助理解補上的例子。這些概念原本不是為遊戲設計的，而是在學校、職場、運動和醫療領域研究了很多年。對遊戲開發者來說，有趣的是有人直接拿玩家來驗證這套理論。
 
@@ -30,6 +39,8 @@ export const meta = {
 2006 年，Richard Ryan、C. Scott Rigby 和 Andrew Przybylski 在學術期刊 *Motivation and Emotion* 發表了〈The Motivational Pull of Video Games: A Self-Determination Theory Approach〉。他們只問一個問題：
 
 > 遊戲吸引人的力量，是否取決於遊玩能多大程度滿足這三種需求？
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-authors.webp" lightSrc="/images/blog/sdt-authors-light.webp" width={1200} height={600} alt="以遊戲控制器為背景的三位研究者" caption="2006 年論文作者的肖像畫，由左至右是 Richard Ryan、C. Scott Rigby 和 Andrew Przybylski。" />
 
 研究團隊用四項研究來確認這一點。
 
@@ -40,15 +51,21 @@ export const meta = {
 | 3 | 同一批人每次來都玩不同的任天堂 64 遊戲（共四款） | 樂趣因人而異，同一個人也會因遊戲而異；不論哪種差異，三種需求滿足得越好，玩得越開心 |
 | 4 | 對 730 名 MMO 玩家做線上問卷 | 和其他玩家連在一起的**關聯感**，也和樂趣以及想繼續玩的心情有關 |
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-study.webp" lightSrc="/images/blog/sdt-study-light.webp" width={1200} height={600} alt="研究人員在一旁觀察參與者玩遊戲" caption="測試結束後，玩家還想繼續嗎？這是想像中的研究場景。" />
+
 關於操作的結果也值得記住。研究團隊也測量了操作有多直覺。好上手的操作確實有幫助。但樂趣不是操作本身帶來的。因為操作好上手，玩家更容易覺得「我做得不錯」「我能照自己的意思行動」，而這種感受才轉化成樂趣。
 
 > **好上手的操作** → 勝任感與自主性 → **樂趣**
 
 研究團隊把操作比喻成一種入場費。<mark>好上手的操作是良好體驗不可少的門票，但光靠它並不會產生樂趣。</mark>
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-controls.webp" lightSrc="/images/blog/sdt-controls-light.webp" width={1200} height={600} alt="滑翔機隨搖桿的操作穿過光圈" caption="操作順手，就能沿著自己想要的路線飛行。" />
+
 ## 知名例子：薩爾達與蟲蟲危機
 
 研究二最容易想像。受試者分兩次來，每次玩一款遊戲。
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-compare.webp" lightSrc="/images/blog/sdt-compare-light.webp" width={1200} height={600} alt="兩片遊戲卡匣分別畫著城堡和螞蟻" caption="研究二讓同一位參與者分兩天體驗兩款遊戲。卡匣為示意圖。" />
 
 | | *薩爾達傳說 時之笛* | *蟲蟲危機*（電影改編遊戲） |
 | --- | --- | --- |
@@ -66,6 +83,8 @@ export const meta = {
 
 論文把勝任感和學習新技能的機會、剛剛好的挑戰、正面的回饋連在一起。這正是上一篇談的心流與動機交會的地方。設計良好的難度曲線和清楚的回饋，不是最後才加上的收尾工作。<mark>它們是讓玩家感覺自己正在進步的核心機制。</mark>
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-mastery.webp" lightSrc="/images/blog/sdt-mastery-light.webp" width={1200} height={600} alt="弓箭手射中靶心" caption="昨天還射偏，今天正中靶心。進步看得見。" />
+
 ### 自主性
 
 在 SDT 裡，自主性的重點不是選項**有幾個**，而是**是不是出於自己的意願**。論文列出三種通常能支持自主性的做法：
@@ -73,6 +92,8 @@ export const meta = {
 - **選擇權**：玩家可以決定做什麼、按什麼順序做。
 - **提供資訊的獎勵**：獎勵告訴玩家「你剛剛做得多好」，而不是「你必須做這個」。
 - **不強迫的引導**：指出方向，但不硬推。
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-choice.webp" lightSrc="/images/blog/sdt-choice-light.webp" width={1200} height={600} alt="旅人站在通往天文台和海邊的岔路口" caption="先去哪裡，由旅人自己決定。" />
 
 所以每加一個獎勵或通知，都可以問自己：
 
@@ -88,13 +109,19 @@ export const meta = {
 
 表中的文字是我們做的例子。左欄在催促玩家，右欄只是告訴玩家現在的狀況。獎勵的話題會在系列後面再談。
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-reward.webp" lightSrc="/images/blog/sdt-reward-light.webp" width={1200} height={600} alt="被鎖鏈纏住的禮物和打開後冒出星星的禮盒" caption="這份禮物讓你擔心錯過，還是為你今天的成果喝采？" />
+
 ### 關聯感
 
 研究四是用玩家與真實其他玩家的關係來測量關聯感。研究團隊寫到，他們好奇電腦控制的角色是否也能滿足這種需求，但沒有直接驗證。當單人遊戲給你一個想好好珍惜的角色時，把它看成和關聯感有關很自然，但**這是我們的解讀，不是論文的結論。**
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-friends.webp" lightSrc="/images/blog/sdt-friends-light.webp" width={1200} height={600} alt="冒險者把同伴拉上岩壁" caption="一起越過難關的回憶，也能成為再次相聚的理由。" />
+
 ## Bartle 的玩家類型
 
 如果說 SDT 問的是「每位玩家需要什麼」，Bartle 的模型問的就是「玩家彼此有什麼不同」。1996 年，遊戲設計師 Richard Bartle 發表了〈Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs〉。MUD 是用文字遊玩的多人虛擬世界，這篇文章源自某個 MUD 的資深玩家們長期的討論。
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-mud.webp" lightSrc="/images/blog/sdt-mud-light.webp" width={1200} height={600} alt="老電腦上浮現一座發光的城堡" caption="在 MUD 裡，玩家透過螢幕上的文字想像同一個世界。" />
 
 Bartle 把遊玩方式分成四種，並用撲克牌花色命名。
 
@@ -105,6 +132,8 @@ Bartle 把遊玩方式分成四種，並用撲克牌花色命名。
 | **社交者** | 紅心 ♥ | 和其他玩家聊天、建立關係 |
 | **殺手** | 梅花 ♣ | 影響其他玩家，代價通常由對方承擔 |
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-roles.webp" lightSrc="/images/blog/sdt-roles-light.webp" width={1200} height={600} alt="方塊、黑桃、紅心和梅花四張牌" caption="Bartle 用四種花色代表成就者、探索者、社交者和殺手。" />
+
 四種類型由兩個問題分出來：**關注的是其他玩家，還是世界？**以及**想單方面對對象採取行動，還是彼此互動？**
 
 | | 對其他玩家 | 對世界 |
@@ -114,11 +143,15 @@ Bartle 把遊玩方式分成四種，並用撲克牌花色命名。
 
 表格這樣讀：殺手想單方面影響其他玩家，社交者想和其他玩家你來我往；成就者單方面對世界採取行動，賺取分數和寶物，探索者則想東戳戳西碰碰，看看世界會有什麼反應。這個模型好記，所以到現在仍到處有人教。
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-bartle.webp" lightSrc="/images/blog/sdt-bartle-light.webp" width={1200} height={600} alt="撲克牌花色和地城旁的 Richard Bartle" caption="Richard Bartle 的肖像畫。他將 MUD 裡的玩法歸納為四種類型。" />
+
 ## 為什麼使用玩家類型要小心
 
 Bartle 本人對這個模型也很謙虛。他在文中說明自己描述的是典型而不是個人，表示自己不是心理學家，也寫到很多玩家會在不同玩法之間游移。這個模型原本是為了理解多人世界裡的玩家組成，不是要替所有遊戲的所有玩家分類。
 
 之後的研究提出了更多疑問。研究者 Nick Yee 指出，這個模型**來自討論，而不是來自數據**。他在 2006 年的研究中調查了約 3,000 名線上角色扮演遊戲玩家，用因素分析直接檢驗。因素分析是一種統計方法，會把許多問題的回答中，傾向一起變動的歸成一組。
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-yee.webp" lightSrc="/images/blog/sdt-yee-light.webp" width={1200} height={600} alt="連線圖旁的 Nick Yee" caption="研究線上 RPG 玩家動機的 Nick Yee 肖像畫。背景的點象徵問卷回覆。" />
 
 | | Bartle 的假設 | Nick Yee 的數據 |
 | --- | --- | --- |
@@ -133,6 +166,8 @@ Yee 找到的三個要素如下：
 
 <mark>成就分數高，並不代表社交分數就低。</mark>Yee 更早之前也指出，只能二選一的測驗，可能會製造出實際上不存在的區分。就像問你比較喜歡披薩還是冰淇淋，兩樣都愛的人也只能挑一個。
 
+<AiImage locale="zh-tw" src="/images/blog/sdt-mix.webp" lightSrc="/images/blog/sdt-mix-light.webp" width={1200} height={600} alt="一個人面對披薩和冰淇淋開懷大笑" caption="少了「兩個都喜歡」這個選項，題目本身就迫使你選邊。" />
+
 所以我們決定這樣看待玩家類型：
 
 - 當作想出各種樂趣的**點子清單**，而不是貼在真人身上的標籤。
@@ -146,6 +181,8 @@ SDT 和玩家類型不是競爭關係。
 ## 套用到我們的遊戲
 
 我們用三種需求來看看自己的一款遊戲：幫小水獺找葉子坐的離線邏輯解謎遊戲 [Otter Logic](/zh-tw/games/otter-logic/)。石頭上的數字，代表旁邊要坐幾隻水獺。
+
+<AiImage locale="zh-tw" src="/images/blog/sdt-otter.webp" lightSrc="/images/blog/sdt-otter-light.webp" width={1200} height={600} alt="一隻水獺坐在兩塊石頭之間的荷葉上" caption="這幅插畫描繪了找到一個位置、同時解開兩條線索的瞬間。" />
 
 | 需求 | 在 Otter Logic 裡 | 我們的判斷 |
 | --- | --- | --- |

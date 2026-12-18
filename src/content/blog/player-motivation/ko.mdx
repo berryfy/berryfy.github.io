@@ -1,10 +1,15 @@
+import AiImage from "@/features/blog/components/AiImage";
+
 export const meta = {
   title: "플레이어는 왜 다시 돌아올까: 자기결정성 이론과 플레이어 유형",
   description:
     "유능감, 자율성, 관계성. 게임이 사람을 다시 부르는 이유를 다룬 2006년 연구와 바틀의 플레이어 유형, 그리고 유형론을 조심해서 써야 하는 이유를 정리합니다.",
+  coverAlt: "SDT 글자 옆에서 빨간 목도리를 두른 모험가가 나침반을 들고 웃습니다.",
 };
 
 모바일 게임은 누구도 다시 켜라고 강요하지 않습니다. 숙제도, 상사도, 돈 낸 게 아깝다고 알려 주는 구독료도 없습니다. 대부분은 한 번 해 보고 다시는 열지 않습니다. <mark>그래서 다시 돌아오는 플레이어는 매번 스스로 고른 것입니다.</mark> 그렇다면 그들은 무엇을 고르는 걸까요?
+
+<AiImage locale="ko" src="/images/blog/sdt-return.webp" lightSrc="/images/blog/sdt-return-light.webp" width={1200} height={600} alt="휴대폰에서 피어오른 작은 성을 바라보는 플레이어" caption="한 판이 끝난 뒤, 무엇이 이 세계를 다시 열게 할까요?" />
 
 게임학 입문 시리즈의 네 번째 글입니다. [지난 글](/ko/blog/flow-and-difficulty/)에서는 도전과 실력의 균형을 다뤘습니다. 그건 한 판이 왜 즐거운지를 설명해 줍니다. 이번에는 한 걸음 물러서서, 애초에 사람이 왜 다음 판을 하러 돌아오는지 묻습니다. 답으로 두 가지를 살펴봅니다.
 
@@ -17,11 +22,15 @@ export const meta = {
 
 자기결정성 이론(Self-Determination Theory, SDT)은 심리학자 에드워드 데시와 리처드 라이언이 발전시킨 동기 이론입니다. 핵심은 간단합니다. 사람에게는 세 가지 기본 심리 욕구가 있고, <mark>어떤 활동이 이 욕구를 채워 주면 사람은 시키지 않아도 그 일을 다시 합니다.</mark> 반대로 욕구를 꺾으면 동기는 금방 사그라듭니다.
 
+<AiImage locale="ko" src="/images/blog/sdt-founders.webp" lightSrc="/images/blog/sdt-founders-light.webp" width={1200} height={600} alt="서재를 배경으로 한 두 심리학자의 초상" caption="자기결정성 이론을 발전시킨 에드워드 데시(왼쪽)와 리처드 라이언(오른쪽)의 초상화입니다." />
+
 | 욕구 | 쉽게 말하면 | 게임에서 느끼는 순간 (예) |
 | --- | --- | --- |
 | **유능감** (competence) | "나 잘하고 있어" | 어제 못 깬 스테이지를 오늘 깼을 때 |
 | **자율성** (autonomy) | "내가 하고 싶어서 해" | 어디로 갈지, 무엇부터 할지 내가 정할 때 |
 | **관계성** (relatedness) | "누군가와 이어져 있어" | 친구와 협동하거나, 길드원이 내 이름을 불러 줄 때 |
+
+<AiImage locale="ko" src="/images/blog/sdt-needs.webp" lightSrc="/images/blog/sdt-needs-light.webp" width={1200} height={600} alt="나란히 놓인 트로피와 나침반, 하트" caption="해냈다는 감각, 내 길을 고르는 자유, 누군가와 이어지는 마음." />
 
 표의 오른쪽 칸은 이해를 돕기 위해 저희가 붙인 예입니다. 이 개념들은 원래 게임을 위해 만든 것이 아니라 학교, 직장, 스포츠, 의료 현장에서 오랫동안 연구됐습니다. 게임 개발자에게 흥미로운 점은 누군가 이 이론을 플레이어에게 직접 시험해 봤다는 사실입니다.
 
@@ -30,6 +39,8 @@ export const meta = {
 2006년 리처드 라이언, C. 스콧 릭비, 앤드루 프시빌스키는 학술지 *Motivation and Emotion*에 「The Motivational Pull of Video Games: A Self-Determination Theory Approach」를 발표했습니다. 질문은 하나였습니다.
 
 > 게임이 사람을 끌어당기는 힘은, 플레이가 세 가지 욕구를 얼마나 채워 주느냐에 달려 있을까?
+
+<AiImage locale="ko" src="/images/blog/sdt-authors.webp" lightSrc="/images/blog/sdt-authors-light.webp" width={1200} height={600} alt="게임패드를 배경으로 한 논문 저자 세 명의 초상" caption="2006년 논문 저자들의 초상화입니다. 왼쪽부터 리처드 라이언, C. 스콧 릭비, 앤드루 프시빌스키입니다." />
 
 연구진은 네 번의 연구로 이 질문을 확인했습니다.
 
@@ -40,15 +51,21 @@ export const meta = {
 | 3 | 같은 사람이 방문할 때마다 다른 닌텐도 64 게임을 플레이 (모두 네 편) | 즐거움은 사람마다, 같은 사람이라도 게임마다 달랐다. 어느 쪽 차이든 세 욕구가 잘 채워질수록 더 즐거웠다 |
 | 4 | MMO 플레이어 730명 온라인 설문 | 다른 플레이어와 이어져 있다는 **관계성**도 즐거움, 앞으로도 계속하고 싶은 마음과 관련이 있었다 |
 
+<AiImage locale="ko" src="/images/blog/sdt-study.webp" lightSrc="/images/blog/sdt-study-light.webp" width={1200} height={600} alt="연구자가 지켜보는 가운데 게임을 하는 참가자" caption="플레이가 끝난 뒤에도 계속하고 싶은지 물었습니다. 연구 장면을 상상해 그렸습니다." />
+
 조작 이야기도 기억해 둘 만합니다. 연구진은 조작이 얼마나 직관적인지도 쟀습니다. 조작이 편하면 확실히 도움이 됐습니다. 다만 조작 자체가 재미를 만든 건 아니었습니다. 조작이 편하니 플레이어가 "잘하고 있다", "내 뜻대로 움직인다"고 느끼기 쉬워졌고, 그 느낌이 재미로 이어졌습니다.
 
 > **편한 조작** → 유능감과 자율성 → **재미**
 
 연구진은 조작을 일종의 입장료에 비유했습니다. <mark>쉬운 조작은 좋은 경험에 꼭 필요한 입장권이지만, 그것만으로 재미가 생기지는 않습니다.</mark>
 
+<AiImage locale="ko" src="/images/blog/sdt-controls.webp" lightSrc="/images/blog/sdt-controls-light.webp" width={1200} height={600} alt="조이스틱의 움직임을 따라 고리 사이를 나는 글라이더" caption="조작이 손에 익으면 원하는 궤적으로 날 수 있습니다." />
+
 ## 잘 알려진 예: 젤다와 벅스 라이프
 
 연구 2가 가장 떠올리기 쉽습니다. 참가자들은 두 번 방문해 게임 두 편을 한 편씩 했습니다.
+
+<AiImage locale="ko" src="/images/blog/sdt-compare.webp" lightSrc="/images/blog/sdt-compare-light.webp" width={1200} height={600} alt="성 그림과 개미 그림이 그려진 게임 카트리지 두 개" caption="연구 2에서는 같은 사람이 두 게임을 각각 다른 날에 해 봤습니다. 비교를 위한 삽화입니다." />
 
 | | *젤다의 전설 시간의 오카리나* | *벅스 라이프* (영화 원작 게임) |
 | --- | --- | --- |
@@ -66,6 +83,8 @@ export const meta = {
 
 논문은 유능감을 새 기술을 익힐 기회, 딱 알맞은 도전, 긍정적인 피드백과 연결합니다. 지난 글에서 다룬 몰입이 동기와 만나는 지점입니다. 잘 짜인 난이도 곡선과 분명한 피드백은 마지막에 덧붙이는 마감 작업이 아닙니다. <mark>플레이어가 스스로 늘고 있다고 느끼게 만드는 핵심 장치입니다.</mark>
 
+<AiImage locale="ko" src="/images/blog/sdt-mastery.webp" lightSrc="/images/blog/sdt-mastery-light.webp" width={1200} height={600} alt="과녁 한가운데에 화살을 맞힌 궁수" caption="어제 빗나간 화살이 오늘 한가운데 꽂히면, 실력이 늘었다는 걸 압니다." />
+
 ### 자율성
 
 SDT에서 자율성은 선택지가 **몇 개냐**가 아니라 **스스로 원해서 하느냐**의 문제입니다. 논문은 자율성을 북돋는 경향이 있는 것으로 세 가지를 듭니다.
@@ -73,6 +92,8 @@ SDT에서 자율성은 선택지가 **몇 개냐**가 아니라 **스스로 원�
 - **선택권**: 무엇을, 어떤 순서로 할지 플레이어가 고를 수 있습니다.
 - **정보가 되는 보상**: 보상이 "이걸 해야 해"가 아니라 "지금 이만큼 잘했어"를 알려 줍니다.
 - **강요하지 않는 안내**: 길을 알려 주되 등을 떠밀지 않습니다.
+
+<AiImage locale="ko" src="/images/blog/sdt-choice.webp" lightSrc="/images/blog/sdt-choice-light.webp" width={1200} height={600} alt="천문대와 바다로 갈라지는 길에 선 여행자" caption="어느 쪽을 먼저 볼지는 여행자가 정합니다." />
 
 그래서 보상이나 알림을 하나 넣을 때마다 이렇게 물어볼 수 있습니다.
 
@@ -88,13 +109,19 @@ SDT에서 자율성은 선택지가 **몇 개냐**가 아니라 **스스로 원�
 
 표의 문구는 저희가 만든 예입니다. 왼쪽은 플레이어를 몰아붙이고, 오른쪽은 지금 상태를 알려 주기만 합니다. 보상 이야기는 시리즈 뒤쪽에서 다시 다룹니다.
 
+<AiImage locale="ko" src="/images/blog/sdt-reward.webp" lightSrc="/images/blog/sdt-reward-light.webp" width={1200} height={600} alt="사슬에 묶인 선물과 별이 빛나는 열린 선물" caption="선물을 놓칠까 걱정하게 하나요, 오늘 해낸 일을 기념해 주나요?" />
+
 ### 관계성
 
 연구 4는 실제 다른 플레이어와의 관계로 관계성을 측정했습니다. 연구진은 컴퓨터가 만든 캐릭터도 이 욕구를 채울 수 있을지 궁금하다고 적었지만, 직접 검증하지는 않았습니다. 1인용 게임이 아끼고 싶은 캐릭터를 건넬 때 관계성과 닿아 있다고 보는 건 자연스럽지만, **이건 저희의 해석이지 논문의 결론은 아닙니다.**
 
+<AiImage locale="ko" src="/images/blog/sdt-friends.webp" lightSrc="/images/blog/sdt-friends-light.webp" width={1200} height={600} alt="절벽 위에서 동료의 손을 잡아 끌어 올리는 모험가" caption="혼자 넘기 힘든 턱을 함께 넘은 기억도 다시 만날 이유가 됩니다." />
+
 ## 바틀의 플레이어 유형
 
 SDT가 "모든 플레이어에게 무엇이 필요한가"를 묻는다면, 바틀의 모델은 "플레이어는 서로 어떻게 다른가"를 묻습니다. 1996년 게임 디자이너 리처드 바틀은 「Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs」를 발표했습니다. MUD는 텍스트로 즐기는 다중 접속 가상 세계였고, 이 글은 한 MUD의 숙련 플레이어들이 오랫동안 나눈 토론에서 출발했습니다.
+
+<AiImage locale="ko" src="/images/blog/sdt-mud.webp" lightSrc="/images/blog/sdt-mud-light.webp" width={1200} height={600} alt="오래된 컴퓨터에서 빛으로 펼쳐지는 성" caption="MUD에서는 화면에 뜬 글을 읽으며 같은 세계를 상상했습니다." />
 
 바틀은 플레이 방식을 네 가지로 나누고 트럼프 카드 무늬를 붙였습니다.
 
@@ -105,6 +132,8 @@ SDT가 "모든 플레이어에게 무엇이 필요한가"를 묻는다면, 바�
 | **사교가** | 하트 ♥ | 다른 플레이어와 대화하고 관계를 맺기 |
 | **킬러** | 클럽 ♣ | 다른 플레이어에게 영향을 미치기 (그 대가는 대개 상대가 치릅니다) |
 
+<AiImage locale="ko" src="/images/blog/sdt-roles.webp" lightSrc="/images/blog/sdt-roles-light.webp" width={1200} height={600} alt="다이아몬드, 스페이드, 하트, 클럽 카드" caption="바틀은 성취가, 탐험가, 사교가, 킬러를 네 가지 카드 무늬에 빗댔습니다." />
+
 네 유형은 두 가지 질문으로 갈립니다. **관심이 다른 플레이어에게 있나, 세계에 있나?** 그리고 **대상에게 일방적으로 행동하고 싶나, 주고받고 싶나?**
 
 | | 다른 플레이어에게 | 세계에 |
@@ -114,11 +143,15 @@ SDT가 "모든 플레이어에게 무엇이 필요한가"를 묻는다면, 바�
 
 표는 이렇게 읽습니다. 킬러는 다른 플레이어에게 일방적으로 영향을 미치고 싶어 하고, 사교가는 다른 플레이어와 주고받고 싶어 합니다. 성취가는 세계에 일방적으로 행동해 점수와 보물을 얻고, 탐험가는 세계를 이리저리 두드려 보며 반응을 알아내고 싶어 합니다. 기억하기 쉬운 모델이라 지금도 곳곳에서 가르칩니다.
 
+<AiImage locale="ko" src="/images/blog/sdt-bartle.webp" lightSrc="/images/blog/sdt-bartle-light.webp" width={1200} height={600} alt="카드 무늬와 던전을 배경으로 한 리처드 바틀" caption="MUD에서 관찰한 플레이 방식을 네 가지 유형으로 정리한 리처드 바틀의 초상화입니다." />
+
 ## 플레이어 유형을 조심해서 써야 하는 이유
 
 바틀 자신도 모델에 대해 겸손했습니다. 그는 글에서 개인이 아니라 전형을 묘사한다고 밝히고, 자신은 심리학자가 아니라고 말하며, 많은 플레이어가 여러 방식 사이를 오간다고 적었습니다. 이 모델은 애초에 다중 접속 세계 안의 플레이어 구성을 이해하려고 쓴 것이지, 모든 게임의 모든 플레이어를 분류하려고 쓴 것이 아닙니다.
 
 이후 연구는 더 많은 질문을 던졌습니다. 연구자 닉 이는 이 모델이 **데이터가 아니라 토론에서 나왔다**는 점을 짚었습니다. 그리고 2006년 연구에서 온라인 롤플레잉 게임 플레이어 약 3,000명을 설문하고 요인 분석으로 직접 확인했습니다. 요인 분석은 여러 질문의 답이 어떤 덩어리로 함께 움직이는지 묶어 보는 통계 방법입니다.
+
+<AiImage locale="ko" src="/images/blog/sdt-yee.webp" lightSrc="/images/blog/sdt-yee-light.webp" width={1200} height={600} alt="여러 점이 연결된 설문 자료 옆의 닉 이" caption="온라인 RPG 플레이어들의 동기를 조사한 닉 이의 초상화입니다. 배경은 설문을 상징합니다." />
 
 | | 바틀의 가정 | 닉 이의 데이터 |
 | --- | --- | --- |
@@ -133,6 +166,8 @@ SDT가 "모든 플레이어에게 무엇이 필요한가"를 묻는다면, 바�
 
 <mark>성취 점수가 높다고 해서 사회적 교류 점수가 낮지는 않았습니다.</mark> 닉 이는 그보다 앞서, 둘 중 하나만 고르게 하는 테스트가 실제로는 없는 구분을 만들어 낼 수 있다고도 지적했습니다. 피자와 아이스크림 중 무엇이 더 좋으냐고 물으면, 둘 다 좋아하는 사람도 하나를 골라야 하는 것과 같습니다.
 
+<AiImage locale="ko" src="/images/blog/sdt-mix.webp" lightSrc="/images/blog/sdt-mix-light.webp" width={1200} height={600} alt="피자와 아이스크림을 앞에 두고 웃는 사람" caption="둘 다 좋아한다는 답을 빼면, 질문이 취향을 갈라놓습니다." />
+
 그래서 저희는 플레이어 유형을 이렇게 다루기로 했습니다.
 
 - 실제 사람에게 붙이는 꼬리표가 아니라, 재미의 종류를 떠올리는 **아이디어 목록**으로 씁니다.
@@ -146,6 +181,8 @@ SDT와 플레이어 유형은 경쟁 관계가 아닙니다.
 ## 우리 게임에 적용하기
 
 저희 게임 하나를 세 가지 욕구로 들여다보겠습니다. 수달이 앉을 연잎을 찾는 오프라인 논리 퍼즐 [수달 자리 퍼즐](/ko/games/otter-logic/)입니다. 돌에 적힌 숫자는 그 옆에 앉을 수달의 수입니다.
+
+<AiImage locale="ko" src="/images/blog/sdt-otter.webp" lightSrc="/images/blog/sdt-otter-light.webp" width={1200} height={600} alt="두 돌 사이 연잎에 앉은 수달 한 마리" caption="한 자리를 찾아 두 단서를 동시에 푸는 순간을 그렸습니다." />
 
 | 욕구 | 수달 자리 퍼즐에서 | 저희가 보기에 |
 | --- | --- | --- |

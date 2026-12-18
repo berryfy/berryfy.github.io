@@ -1,4 +1,4 @@
-import Image from "next/image";
+import CoverImage from "@/features/blog/components/CoverImage";
 
 import Wordmark from "@/components/atoms/Wordmark";
 import type { PostCover } from "@/features/blog/types/blog";
@@ -27,11 +27,9 @@ const PostThumbnail = ({
     )}
   >
     {cover ? (
-      <Image
-        src={cover.src}
+      <CoverImage
+        cover={cover}
         alt={alt}
-        width={cover.width}
-        height={cover.height}
         sizes={sizes}
         preload={preload}
         className="size-full object-cover"

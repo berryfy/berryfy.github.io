@@ -1,4 +1,5 @@
 import { publicLocales, siteConfig } from "@/constants/site";
+import type { PostCover } from "@/features/blog/types/blog";
 import linkCards from "@/content/link-cards.json";
 import { blogEyebrow } from "@/features/blog/constants/copy";
 import {
@@ -11,7 +12,7 @@ export interface LinkPreview {
   title: string;
   description: string;
   siteName: string;
-  image: { src: string; width: number; height: number } | null;
+  image: PostCover | null;
   /** 우리 사이트 안의 주소면 true. 같은 탭에서 연다. */
   internal: boolean;
 }
@@ -42,13 +43,7 @@ export const resolveLinkPreview = async (
     title: meta.title,
     description: meta.description,
     siteName: `${siteConfig.name} ${blogEyebrow}`,
-    image: post.cover
-      ? {
-          src: post.cover.src,
-          width: post.cover.width,
-          height: post.cover.height,
-        }
-      : null,
+    image: post.cover ?? null,
     internal: true,
   };
 };

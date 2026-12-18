@@ -1,4 +1,4 @@
-import Image from "next/image";
+import CoverImage from "@/features/blog/components/CoverImage";
 
 import Wordmark from "@/components/atoms/Wordmark";
 import type { LinkPreview } from "@/features/blog/utils/link-preview";
@@ -25,11 +25,9 @@ const PreviewImage = ({
       className={cn("relative block overflow-hidden bg-secondary", className)}
     >
       {preview.image ? (
-        <Image
-          src={preview.image.src}
+        <CoverImage
+          cover={preview.image}
           alt=""
-          width={preview.image.width}
-          height={preview.image.height}
           sizes={sizes}
           className="absolute inset-0 size-full object-cover"
         />

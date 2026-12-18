@@ -26,6 +26,7 @@ export interface PostCoverCredit {
 }
 
 export interface PostCover {
+  lightSrc?: string;
   src: string;
   width: number;
   height: number;
