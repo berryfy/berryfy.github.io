@@ -1,0 +1,83 @@
+import type { BlogPost } from "@/features/blog/types/blog";
+
+// 글을 추가하면 `src/content/blog/<slug>/`에 언어별 MDX 다섯 개를 두고 여기에 한 항목 추가한다.
+// 순서는 상관없다. 목록은 발행 시각 내림차순으로 정렬한다.
+const series = (order: number) => ({ id: "game-design-101", order }) as const;
+
+export const blogPosts = [
+  {
+    slug: "mda-framework",
+    category: "game-design",
+    publishedAt: "2026-12-01T10:57:00+09:00",
+    tags: ["MDA"],
+    series: series(1),
+    cover: {
+      src: "/images/blog/mda-cover.webp",
+      width: 1200,
+      height: 630,
+    },
+  },
+  {
+    slug: "core-loop",
+    category: "game-design",
+    publishedAt: "2026-12-03T11:09:00+09:00",
+    tags: ["Core loop"],
+    series: series(2),
+  },
+  {
+    slug: "flow-and-difficulty",
+    category: "game-design",
+    publishedAt: "2026-12-05T11:12:00+09:00",
+    tags: ["Flow", "Difficulty"],
+    series: series(3),
+  },
+  {
+    slug: "player-motivation",
+    category: "game-design",
+    publishedAt: "2026-12-07T10:04:00+09:00",
+    tags: ["Motivation", "SDT"],
+    series: series(4),
+  },
+  {
+    slug: "meaningful-choices",
+    category: "game-design",
+    publishedAt: "2026-12-09T22:59:00+09:00",
+    tags: ["Decisions"],
+    series: series(5),
+  },
+  {
+    slug: "game-feel",
+    category: "game-design",
+    publishedAt: "2026-12-11T09:14:00+09:00",
+    tags: ["Game feel", "Juice"],
+    series: series(6),
+  },
+  {
+    slug: "rewards-and-motivation",
+    category: "game-design",
+    publishedAt: "2026-12-13T10:20:00+09:00",
+    tags: ["Rewards", "Ethics"],
+    series: series(7),
+  },
+  {
+    slug: "onboarding",
+    category: "game-design",
+    publishedAt: "2026-12-15T22:02:00+09:00",
+    tags: ["Onboarding", "Tutorial"],
+    series: series(8),
+  },
+  {
+    slug: "game-economy",
+    category: "game-design",
+    publishedAt: "2026-12-17T21:29:00+09:00",
+    tags: ["Economy"],
+    series: series(9),
+  },
+  {
+    slug: "playtesting-and-metrics",
+    category: "game-design",
+    publishedAt: "2026-12-19T21:11:00+09:00",
+    tags: ["Playtesting", "Analytics"],
+    series: series(10),
+  },
+] as const satisfies readonly BlogPost[];
