@@ -52,6 +52,8 @@ Missing this gap leads to a common mistake: adding a feature because it sounds g
 
 Because the layers are connected, a small change to one rule shifts the play and the feelings too. Cutting the time limit from 30 seconds to 20 can be enough to turn tension into frustration.
 
+<AiImage locale="en" src="/images/blog/mda-timer.webp" lightSrc="/images/blog/mda-timer-light.webp" width={1440} height={576} alt="The same player smiles beside a 30-second timer and grits her teeth beside a 20-second timer." caption="Take ten seconds off the clock. Does the same puzzle still feel like a thrilling close call?" />
+
 ## The eight kinds of fun
 
 "Fun" is too broad a word. The fun of cracking a puzzle and the fun of goofing around with friends are completely different things. So the paper suggests naming eight kinds of fun instead. It is not a complete list, just a place to start.
@@ -105,6 +107,8 @@ Late in the game, it starts to feel like "this is already decided." The thrill o
 
 Players with lots of property collect more rent and use that money to buy even more. Players short on cash sell property to pay rent and get poorer. The leader snowballs while the last-place player shrinks, so by the middle of the game only one or two people still care about the outcome.
 
+<AiImage locale="en" src="/images/blog/mda-gap.webp" lightSrc="/images/blog/mda-gap-light.webp" width={1440} height={576} alt="One player adds a house to a growing collection while the other rests her chin on her hand beside a single coin." caption="As one player buys another house, the other already feels the game is over." />
+
 ### Which rules to change (mechanics)
 
 The paper suggests a few options:
@@ -113,13 +117,15 @@ The paper suggests a few options:
 - **Hold back the leader:** the richer you are, the more tax you pay.
 - **End sooner:** add a time limit so the game wraps up before a lopsided match turns boring.
 
+<AiImage locale="en" src="/images/blog/mda-rules.webp" lightSrc="/images/blog/mda-rules-light.webp" width={1440} height={576} alt="A pawn with a bonus coin, a tax box and an hourglass beside a finish flag." caption="Bonuses and taxes narrow the gap. A time limit shortens the wait once the outcome feels certain." />
+
 After changing the rules, you play it yourself (playtesting) and tune the numbers. The paper also adds a warning. If the tax math gets complicated, nobody can tell at a glance who is winning, and the tension you were trying to save can disappear anyway. Even a well-meant rule has to be checked against how players actually feel.
 
 Look at the order again. We started from the feeling (it's not fun), found the pattern behind it (the gap keeps growing), and only then changed the rules (taxes and subsidies). That is the MDA habit in a nutshell: <mark>describe the feeling that is missing, find the dynamic that kills it, and only then change the rules</mark>.
 
 ## Applying it to our games
 
-Here is how we try to look at [Lulu's Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle, through this lens. This is a way of asking questions, not a scorecard.
+Let's take the three layers and apply them directly to [Lulu's Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle. The point isn't to grade ourselves. It's to find the questions we should be asking while we build.
 
 <Gallery>
   <Figure src="/images/games/lulu-puzzle-en.webp" alt="Puzzle screen: pour potions between bottles to match colors" width={640} height={1138} caption="Mechanics: the sorting puzzle" />
@@ -127,11 +133,11 @@ Here is how we try to look at [Lulu's Potion Shop](/games/lulus-potion-shop/), o
   <Figure src="/images/games/lulu-workshop-en.webp" alt="Workshop screen with upgrade cards" width={640} height={1138} caption="Progress: upgrading the workshop" />
 </Gallery>
 
-- **Mechanics**: Each customer order is a puzzle where you pour potions from bottle to bottle until the colors are sorted. Sealed bottles and hidden colors change familiar puzzles. Around the puzzles there are regular customers, recipes, a wardrobe for Lulu and an album of illustrations.
-- **Dynamics**: Players plan a few pours ahead, get stuck, back up and try another order. A hidden color forces you to adapt a plan halfway through. Stories with the regulars unfold over 30 in-game days.
-- **Aesthetics we hope for**: some **Challenge**, but mostly **Submission**, the calm "just one more order" feeling, with **Narrative** from the regulars and a little **Discovery** when a new twist appears.
+- **Rules (mechanics)**: Every customer order is one puzzle. You pour potions from bottle to bottle until each bottle holds a single color. Now and then a sealed bottle or a hidden color shows up, so even a familiar puzzle feels fresh. Outside the puzzles there are stories with regular customers, recipes, Lulu's wardrobe and an illustration album.
+- **How play unfolds (dynamics)**: Players plan a few moves ahead: "this goes there, then that..." When they get stuck, they undo and try a different order. When a hidden color is revealed, they rework their plan halfway through. The regulars' stories continue a little at a time over 30 in-game days.
+- **The feelings we want (aesthetics)**: There is some **Challenge** that makes you think, but the heart of it is **Submission**, the relaxed "just one more order" feeling. On top of that we want **Narrative** from the regulars' stories and a small spark of **Discovery** when you meet a new kind of bottle.
 
-Writing it down this way helps us ask sharper questions. If a new bottle type makes the puzzle harder, does it add the good kind of challenge, or does it break the relaxed mood that the rest of the game is built for? MDA doesn't answer that for us, but it makes sure we ask.
+Writing it out like this makes it clear what to ask as we develop. Say we add a new kind of bottle that makes puzzles harder. Is that welcome challenge, or does it break the calm mood this game is built around? MDA won't answer that for us. But it stops us from shrugging "harder is probably better" and makes sure we ask the question.
 
 ## How we'll use MDA in this series
 
@@ -140,15 +146,19 @@ MDA works like a map for the rest of the series. Each upcoming post zooms into o
 - The next post looks at the **core loop**, the repeating dynamics that keep players tapping.
 - Later posts cover flow and difficulty (Challenge), player motivation, meaningful choices, game feel (Sensation), rewards, onboarding, game economies and, finally, playtesting and metrics.
 
-Whenever a later topic feels abstract, we'll come back to the same question: which mechanic, producing which dynamic, leads to which feeling?
+<AiImage locale="en" src="/images/blog/mda-loop.webp" lightSrc="/images/blog/mda-loop-light.webp" width={1440} height={576} alt="Arrows lead from an order to a potion puzzle, then to a cat receiving a potion and back to the order." caption="Take an order, sort the colors and hand over the potion. The next order starts the loop again." />
+
+Whenever a topic feels hard to pin down, we'll come back to the same question: how does this rule make players act, and what do those actions make them feel?
 
 ## A quick MDA checklist
 
-- Write down the two or three aesthetics you want, using the eight words above rather than "fun".
-- For each feature, name the dynamic it creates and the aesthetic it serves. If you can't, question the feature.
-- When a playtest feels flat, describe the missing feeling first, then look for the dynamic that kills it.
-- Change one mechanic at a time and watch how the dynamics shift.
-- Remember the player meets your game from the aesthetics side. Judge first impressions by feelings, not feature lists.
+Run through these five checks when you build or fix a game.
+
+- **Pick only two or three kinds of fun.** Don't write "make it fun." Use the eight names from earlier, for example "Challenge + Submission."
+- **Before adding a feature, write one sentence.** "With this feature, players will ___, so they'll feel ___." If you can't finish that sentence, ask whether you really need the feature.
+- **When testers say "it's fine, I guess," find the missing feeling first.** Name it, whether it's tension or a sense of achievement, then look for the part of play that blocks it.
+- **Change one rule at a time.** If you change several at once, you can't tell which one changed how the game plays.
+- **Players form first impressions through feelings.** What they feel in the first few minutes matters more than how many features you have.
 
 ## References
 
