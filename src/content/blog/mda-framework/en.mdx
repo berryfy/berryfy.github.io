@@ -1,0 +1,109 @@
+import AiImage from "@/features/blog/components/AiImage";
+
+export const meta = {
+  title: "What makes a game fun? A first look at the MDA framework",
+  description:
+    "Mechanics, dynamics, aesthetics: a beginner-friendly tour of the MDA framework, its eight kinds of fun, and how we use it to look at our own games.",
+  coverAlt: "A black game controller beside a large blue question mark",
+  coverCaption: "The controller is only the mechanics. The fun lives somewhere beyond it.",
+};
+
+"Is it fun?" is the question every game developer asks, and the one that is hardest to answer. When a playtest goes badly, "it's not fun" tells you that something is wrong but not where. Is it the controls? The level layout? The rewards? Or did the game simply promise one kind of fun and deliver another?
+
+We are a small studio, and we are still learning game design ourselves. So we are starting a ten-part series, _Game design theory for game developers_, to study the ideas that come up again and again in design talks and books, and to try them on our own games. The first stop is a framework that gives "fun" a vocabulary: MDA.
+
+<AiImage locale="en" src="/images/blog/mda-sketch.webp" width={1774} height={887} alt="A potion puzzle sketched in a notebook and the same move on a smartphone screen" />
+
+## MDA in one sentence
+
+MDA stands for **Mechanics, Dynamics and Aesthetics**. It was described by Robin Hunicke, Marc LeBlanc and Robert Zubek in a short 2004 paper, _MDA: A Formal Approach to Game Design and Game Research_, after being taught for several years at the Game Design and Tuning Workshop at the Game Developers Conference.
+
+The paper splits a game into three layers that are separate but causally linked:
+
+- **Mechanics** are the rules and building blocks: the actions a player can take, the data and the algorithms behind them.
+- **Dynamics** are what happens when those mechanics run, reacting to player input and to each other over time.
+- **Aesthetics** are the emotional responses the game evokes in the player. This is the "fun" part, described more precisely.
+
+One idea from the paper sticks with us: a game is more like an artifact than a piece of media. Its content is its _behavior_, not just the art and sound it shows. You can't write "fun" directly into code.
+
+> **Mechanics → Dynamics → Aesthetics.** Rules create behavior, and behavior creates feelings.
+
+## Two directions: designer and player
+
+The most useful part of MDA is that it reads in two directions.
+
+The **designer** works from left to right. We build mechanics, they produce dynamics, and we hope those dynamics lead to the aesthetics we wanted.
+
+The **player** experiences it from right to left. They feel the aesthetics first (tense, cozy, curious), then they notice the dynamics (what tends to happen), and only later, if ever, do they think about the mechanics underneath.
+
+This gap explains a lot of design mistakes. It is easy to add a feature because it sounds good as a mechanic, without asking which feeling it serves. The paper argues that keeping the player's side in mind pushes you toward <mark>experience-driven rather than feature-driven design</mark>. It also reminds you that a small change in one layer can ripple into the others.
+
+## The eight kinds of fun
+
+To replace the vague word "fun", the paper offers a vocabulary of aesthetics. It says the list includes but is not limited to these eight:
+
+| Kind of fun | What the paper calls it |
+| --- | --- |
+| **Sensation** | game as sense-pleasure |
+| **Fantasy** | game as make-believe |
+| **Narrative** | game as drama |
+| **Challenge** | game as obstacle course |
+| **Fellowship** | game as social framework |
+| **Discovery** | game as uncharted territory |
+| **Expression** | game as self-discovery |
+| **Submission** | game as pastime |
+
+Most games mix several. Here are the paper's own examples.
+
+| Game | Main kinds of fun |
+| --- | --- |
+| Charades | Fellowship, Expression, Challenge |
+| Quake | Challenge, Sensation, Competition, Fantasy |
+| The Sims | Discovery, Fantasy, Expression, Narrative |
+| Final Fantasy | Fantasy, Narrative, Expression, Discovery, Challenge, Submission |
+
+Notice that "Competition" shows up in the examples even though it isn't one of the eight, which is a good hint that the list is a starting point, not a rulebook.
+
+"Submission" may sound odd. It describes the pleasure of a game as a pastime, something you sink into to relax. Many cozy mobile games live here, and that is nothing to be embarrassed about.
+
+## A classic example: fixing Monopoly
+
+The paper walks through Monopoly, and it shows all three layers nicely.
+
+The **dynamics** problem: as the leading players get richer, they can punish everyone else more effectively, and poorer players get poorer. As the gap widens, only one or two players still care about the outcome. Dramatic tension, an **aesthetic**, disappears.
+
+The fix happens at the **mechanics** level. The authors suggest options such as helping players who are behind (bonuses or subsidies) or making things harder for rich players (taxes), or adding time pressure so the game ends before boredom sets in. Then comes playtesting and tuning. They also warn that if the new tax rules need complicated math, you might hurt the very feeling you were trying to save, because players can no longer tell who is winning.
+
+That is the MDA habit in a nutshell: <mark>describe the feeling that is missing, find the dynamic that kills it, and only then change the rules</mark>.
+
+## Applying it to our games
+
+Here is how we try to look at [Lulu's Potion Shop](/games/lulus-potion-shop/), our cozy color-sorting puzzle, through this lens. This is a way of asking questions, not a scorecard.
+
+- **Mechanics**: Each customer order is a puzzle where you pour potions from bottle to bottle until the colors are sorted. Sealed bottles and hidden colors change familiar puzzles. Around the puzzles there are regular customers, recipes, a wardrobe for Lulu and an album of illustrations.
+- **Dynamics**: Players plan a few pours ahead, get stuck, back up and try another order. A hidden color forces you to adapt a plan halfway through. Stories with the regulars unfold over 30 in-game days.
+- **Aesthetics we hope for**: some **Challenge**, but mostly **Submission**, the calm "just one more order" feeling, with **Narrative** from the regulars and a little **Discovery** when a new twist appears.
+
+Writing it down this way helps us ask sharper questions. If a new bottle type makes the puzzle harder, does it add the good kind of challenge, or does it break the relaxed mood that the rest of the game is built for? MDA doesn't answer that for us, but it makes sure we ask.
+
+## How we'll use MDA in this series
+
+MDA works like a map for the rest of the series. Each upcoming post zooms into one part of it:
+
+- The next post looks at the **core loop**, the repeating dynamics that keep players tapping.
+- Later posts cover flow and difficulty (Challenge), player motivation, meaningful choices, game feel (Sensation), rewards, onboarding, game economies and, finally, playtesting and metrics.
+
+Whenever a later topic feels abstract, we'll come back to the same question: which mechanic, producing which dynamic, leads to which feeling?
+
+## A quick MDA checklist
+
+- Write down the two or three aesthetics you want, using the eight words above rather than "fun".
+- For each feature, name the dynamic it creates and the aesthetic it serves. If you can't, question the feature.
+- When a playtest feels flat, describe the missing feeling first, then look for the dynamic that kills it.
+- Change one mechanic at a time and watch how the dynamics shift.
+- Remember the player meets your game from the aesthetics side. Judge first impressions by feelings, not feature lists.
+
+## References
+
+- Robin Hunicke, Marc LeBlanc, Robert Zubek, [MDA: A Formal Approach to Game Design and Game Research (PDF)](https://users.cs.northwestern.edu/~hunicke/MDA.pdf), 2004
+- [AAAI listing of the MDA paper](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/), AAAI Workshop Papers 2004

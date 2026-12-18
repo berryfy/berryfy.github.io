@@ -1,0 +1,109 @@
+import AiImage from "@/features/blog/components/AiImage";
+
+export const meta = {
+  title: "Apa yang membuat game seru? Mengenal kerangka MDA",
+  description:
+    "Mekanik, dinamika, estetika: pengantar kerangka MDA, delapan jenis keseruan yang dibahas di dalamnya, dan cara kami memakainya untuk melihat game kami sendiri.",
+  coverAlt: "Kontroler game hitam di samping tanda tanya biru besar",
+  coverCaption: "Kontroler hanyalah mekanik. Keseruannya ada di baliknya.",
+};
+
+"Seru nggak?" Pertanyaan ini hampir setiap hari muncul di kepala pembuat game, tapi juga paling sulit dijawab. Saat playtest berakhir dengan komentar "kurang seru", kita tahu ada yang salah, tapi tidak tahu di mana. Kontrolnya? Desain levelnya? Hadiahnya? Atau jangan-jangan game ini menjanjikan satu jenis keseruan, lalu memberikan jenis yang lain?
+
+Kami studio kecil, dan kami sendiri masih belajar desain game. Karena itu kami memulai seri sepuluh tulisan, _Belajar teori desain game untuk developer_, untuk mempelajari konsep yang sering muncul di talk dan buku desain, lalu mencobanya di game kami sendiri. Tulisan pertama membahas kerangka yang memberi kita kosakata untuk "seru": MDA.
+
+<AiImage locale="id" src="/images/blog/mda-sketch.webp" width={1774} height={887} alt="Sketsa teka-teki ramuan di buku catatan dan langkah yang sama di layar ponsel" />
+
+## MDA dalam satu kalimat
+
+MDA adalah singkatan dari **Mechanics, Dynamics, Aesthetics** (mekanik, dinamika, estetika). Kerangka ini dijelaskan oleh Robin Hunicke, Marc LeBlanc, dan Robert Zubek dalam makalah pendek tahun 2004, _MDA: A Formal Approach to Game Design and Game Research_. Sebelum ditulis menjadi makalah, materi ini sudah diajarkan selama beberapa tahun di workshop desain game di Game Developers Conference (GDC).
+
+Makalah itu membagi game menjadi tiga lapisan yang terpisah, tapi saling terhubung sebagai sebab dan akibat:
+
+- **Mekanik** adalah aturan dan komponen dasar: aksi yang bisa dilakukan pemain, serta data dan algoritma di baliknya.
+- **Dinamika** adalah apa yang terjadi ketika mekanik itu berjalan, bereaksi terhadap input pemain dan terhadap satu sama lain dari waktu ke waktu.
+- **Estetika** adalah respons emosional yang muncul pada pemain. Inilah "keseruan", tapi dijelaskan dengan lebih tepat.
+
+Ada satu gagasan dari makalah itu yang terus kami ingat: game lebih mirip artefak daripada media. Isi sebuah game adalah _perilakunya_, bukan hanya gambar dan suara yang tampil di layar. Kita tidak bisa menulis "seru" langsung ke dalam kode.
+
+> **Mechanics → Dynamics → Aesthetics.** Aturan menghasilkan perilaku, dan perilaku menghasilkan perasaan.
+
+## Dua arah: desainer dan pemain
+
+Bagian paling berguna dari MDA adalah kerangka ini bisa dibaca dari dua arah.
+
+**Desainer** bergerak dari kiri ke kanan. Kita membuat mekanik, mekanik melahirkan dinamika, lalu kita berharap dinamika itu membawa estetika yang kita inginkan.
+
+**Pemain** merasakannya dari kanan ke kiri. Mereka lebih dulu merasakan estetikanya, entah tegang, santai, atau penasaran. Lalu mereka menyadari dinamikanya, yaitu hal-hal yang sering terjadi. Baru belakangan, kalau pun sempat, mereka memikirkan mekanik di baliknya.
+
+Perbedaan ini menjelaskan banyak kesalahan desain. Gampang sekali menambahkan fitur karena kedengarannya bagus sebagai mekanik, tanpa bertanya perasaan apa yang ingin dilayani. Menurut makalah itu, memikirkan sudut pandang pemain mendorong kita ke <mark>desain yang berpusat pada pengalaman, bukan pada fitur</mark>. Kita juga jadi ingat bahwa perubahan kecil di satu lapisan bisa merembet ke lapisan lain.
+
+## Delapan jenis keseruan
+
+Untuk menggantikan kata "seru" yang samar, makalah itu menawarkan kosakata estetika. Penulisnya menegaskan daftar ini tidak terbatas pada delapan jenis berikut:
+
+| Jenis keseruan | Penjelasan di makalah |
+| --- | --- |
+| **Sensation** | game sebagai kenikmatan indra |
+| **Fantasy** | game sebagai permainan pura-pura |
+| **Narrative** | game sebagai drama |
+| **Challenge** | game sebagai lintasan rintangan |
+| **Fellowship** | game sebagai wadah sosial |
+| **Discovery** | game sebagai wilayah yang belum dijelajahi |
+| **Expression** | game sebagai cara mengenal diri |
+| **Submission** | game sebagai pengisi waktu |
+
+Kebanyakan game mencampur beberapa jenis sekaligus. Berikut contoh dari makalah itu.
+
+| Game | Keseruan utama |
+| --- | --- |
+| Tebak gaya (Charades) | Fellowship, Expression, Challenge |
+| Quake | Challenge, Sensation, kompetisi, Fantasy |
+| The Sims | Discovery, Fantasy, Expression, Narrative |
+| Final Fantasy | Fantasy, Narrative, Expression, Discovery, Challenge, Submission |
+
+Perhatikan bahwa "kompetisi" muncul di contoh padahal tidak termasuk dalam delapan jenis tadi. Ini petunjuk bahwa daftarnya adalah titik awal, bukan buku aturan.
+
+"Submission" mungkin terdengar aneh. Maksudnya adalah kesenangan bermain game sebagai pengisi waktu, sesuatu yang bisa kita nikmati sambil bersantai. Banyak game mobile yang menenangkan hidup di sini, dan itu sama sekali bukan hal yang memalukan.
+
+## Contoh klasik: memperbaiki Monopoli
+
+Makalah itu membahas Monopoli, dan contoh ini menunjukkan ketiga lapisan dengan jelas.
+
+Masalahnya ada di **dinamika**. Semakin kaya pemain yang memimpin, semakin efektif mereka menekan pemain lain, sementara pemain yang miskin makin miskin. Ketika jaraknya melebar, hanya satu atau dua pemain yang masih peduli dengan hasilnya. Ketegangan, yang termasuk **estetika**, pun hilang.
+
+Perbaikannya dilakukan di level **mekanik**. Penulis menyarankan beberapa opsi, seperti membantu pemain yang tertinggal dengan bonus atau subsidi, mengenakan pajak pada pemain kaya, atau menambah tekanan waktu supaya permainan selesai sebelum terasa membosankan. Setelah itu tinggal playtest dan penyesuaian. Mereka juga mengingatkan bahwa kalau aturan pajak baru butuh hitungan rumit, pemain jadi sulit melihat siapa yang unggul, dan perasaan yang ingin diselamatkan justru ikut rusak.
+
+Begitulah kebiasaan berpikir ala MDA: <mark>jelaskan dulu perasaan yang hilang, cari dinamika yang mematikannya, baru setelah itu ubah aturannya.</mark>
+
+## Menerapkannya di game kami
+
+Mari kita lihat [Lulu’s Potion Shop](/id/games/lulus-potion-shop/), game puzzle sortir warna buatan kami, lewat kacamata ini. Tujuannya bukan memberi nilai, tapi melatih cara bertanya.
+
+- **Mekanik**: Setiap pesanan pelanggan adalah teka-teki. Kamu menuang ramuan dari botol ke botol sampai warnanya tersusun. Botol tersegel dan warna tersembunyi membuat teka-teki yang familier terasa berbeda. Di luar teka-teki, ada pelanggan tetap, resep, lemari pakaian Lulu, dan album ilustrasi.
+- **Dinamika**: Pemain merencanakan beberapa tuangan ke depan, buntu, mundur, lalu mencoba urutan lain. Warna tersembunyi memaksa pemain mengubah rencana di tengah jalan. Cerita para pelanggan tetap terungkap selama 30 hari di dalam game.
+- **Estetika yang kami harapkan**: ada sedikit **Challenge**, tapi pusatnya adalah **Submission**, rasa santai yang membuat kita berkata "satu pesanan lagi deh", ditambah **Narrative** dari para pelanggan tetap dan sedikit **Discovery** saat muncul trik baru.
+
+Menuliskannya seperti ini membantu kami bertanya dengan lebih tajam. Kalau jenis botol baru membuat teka-teki lebih sulit, apakah itu tantangan yang menyenangkan, atau justru merusak suasana santai yang menjadi fondasi game ini? MDA tidak menjawabnya untuk kami, tapi memastikan pertanyaan itu tidak terlewat.
+
+## Cara kami memakai MDA di seri ini
+
+MDA berfungsi sebagai peta untuk seluruh seri. Setiap tulisan berikutnya akan memperbesar satu bagian dari peta itu:
+
+- Tulisan berikutnya membahas **core loop**, dinamika berulang yang membuat pemain terus mengetuk layar.
+- Setelah itu kita akan membahas flow dan tingkat kesulitan (Challenge), motivasi pemain, pilihan yang bermakna, game feel (Sensation), hadiah, onboarding, ekonomi game, dan terakhir playtest serta metrik.
+
+Setiap kali topiknya terasa abstrak, kita akan kembali ke pertanyaan yang sama: mekanik mana, yang menghasilkan dinamika apa, yang memunculkan perasaan apa?
+
+## Checklist MDA singkat
+
+- Tulis dua atau tiga estetika yang kamu inginkan, pakai delapan kata di atas, bukan sekadar "seru".
+- Untuk setiap fitur, sebutkan dinamika yang dihasilkannya dan estetika yang dilayaninya. Kalau tidak bisa, pertanyakan fitur itu.
+- Saat hasil playtest terasa datar, jelaskan dulu perasaan yang hilang, lalu cari dinamika yang mematikannya.
+- Ubah satu mekanik dalam satu waktu, lalu amati perubahan dinamikanya.
+- Ingat, pemain mengenal game kamu dari sisi estetika. Nilai kesan pertama dari perasaan, bukan dari daftar fitur.
+
+## Referensi
+
+- Robin Hunicke, Marc LeBlanc, Robert Zubek, [MDA: A Formal Approach to Game Design and Game Research (PDF)](https://users.cs.northwestern.edu/~hunicke/MDA.pdf), 2004
+- [Halaman makalah MDA di AAAI](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/), AAAI Workshop Papers 2004
