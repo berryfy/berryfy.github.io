@@ -29,6 +29,28 @@
     },
     "fetchedAt": "2026-12-18"
   },
+  "https://blog.playstation.com/2020/06/09/the-last-of-us-part-ii-accessibility-features-detailed/": {
+    "title": "The Last of Us Part II: Accessibility features detailed",
+    "description": "60+ settings make this Naughty Dog's most accessible game yet.",
+    "siteName": "PlayStation.Blog",
+    "image": {
+      "src": "/images/blog/link-cards/3e9010119156.webp",
+      "width": 720,
+      "height": 405
+    },
+    "fetchedAt": "2026-12-20"
+  },
+  "https://celiahodent.com/ux-practices-epic-games/": {
+    "title": "Developing UX Practices at Epic Games by Celia Hodent",
+    "description": "A GDC Europe '14 talk, also presented at MIGS '14 (UX Practices on Fortnite). A mix of academic theories, Ubisoft Design Academy training, and my work.",
+    "siteName": "Celia Hodent",
+    "image": {
+      "src": "/images/blog/link-cards/27f0275398d2.webp",
+      "width": 720,
+      "height": 405
+    },
+    "fetchedAt": "2026-12-20"
+  },
   "https://create.roblox.com/docs/production/game-design/core-loops": {
     "title": "Core loops | Documentation - Roblox Creator Hub",
     "description": "Core Loops",
@@ -39,6 +61,17 @@
       "height": 378
     },
     "fetchedAt": "2026-12-18"
+  },
+  "https://developer.apple.com/design/human-interface-guidelines/accessibility": {
+    "title": "Accessibility | Apple Developer Documentation",
+    "description": "Accessible user interfaces empower everyone to have a great experience with your app or game.",
+    "siteName": "Apple Developer Documentation",
+    "image": {
+      "src": "/images/blog/link-cards/e0df05749e01.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-20"
   },
   "https://doi.org/10.1007/s11031-006-9051-8": {
     "title": "The Motivational Pull of Video Games: A Self-Determination Theory Approach",
@@ -92,6 +125,13 @@
     "siteName": "flame-engine.org",
     "image": null,
     "fetchedAt": "2026-12-18"
+  },
+  "https://gameaccessibilityguidelines.com/": {
+    "title": "Game Accessibility Guidelines – A straightforward reference for inclusive game design",
+    "description": "",
+    "siteName": "gameaccessibilityguidelines.com",
+    "image": null,
+    "fetchedAt": "2026-12-20"
   },
   "https://gameaccessibilityguidelines.com/celeste-assist-mode": {
     "title": "Celeste assist mode – Game Accessibility Guidelines",
@@ -197,6 +237,24 @@
     },
     "fetchedAt": "2026-12-18"
   },
+  "https://kotaku.com/metaphor-refantazio-persona-5-menu-ui-hashino-1851667088": {
+    "title": "Metaphor: Refantazio's Gorgeous Menus Are A Pain In The Ass To Make - Kotaku",
+    "description": "A ton of work goes into making the fantasy RPG ooze style",
+    "siteName": "Kotaku",
+    "image": null,
+    "fetchedAt": "2026-12-20"
+  },
+  "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101": {
+    "title": "XBOX Accessibility Guideline 101 - Microsoft Game Dev",
+    "description": "XBOX Accessibility Guideline 101",
+    "siteName": "learn.microsoft.com",
+    "image": {
+      "src": "/images/blog/link-cards/acd36c8b33bf.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-20"
+  },
   "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/117": {
     "title": "XBOX Accessibility Guideline 117 - Microsoft Game Dev",
     "description": "XBOX Accessibility Guideline 117.",
@@ -263,6 +321,14 @@
     },
     "fetchedAt": "2026-12-18"
   },
+  "https://publications.lib.chalmers.se/records/fulltext/111921.pdf": {
+    "title": "Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games",
+    "description": "Erik Fagerholt and Magnus Lorentzon, master’s thesis, Chalmers University of Technology, 2009.",
+    "siteName": "Chalmers University of Technology",
+    "image": null,
+    "fetchedAt": "2026-12-20",
+    "manual": true
+  },
   "https://pubmed.ncbi.nlm.nih.gov/10589297/": {
     "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
     "description": "Edward L. Deci, Richard Koestner, Richard M. Ryan, Psychological Bulletin 125(6), 1999",
@@ -284,6 +350,13 @@
     "siteName": "Stardew Valley Wiki",
     "image": null,
     "fetchedAt": "2026-12-18"
+  },
+  "https://support.google.com/accessibility/android/answer/7101858": {
+    "title": "Touch target size - Android Accessibility Help",
+    "description": "Any on-screen element that someone can click, touch, or otherwise interact with should be large enough for reliable interaction. Consider making sure these elements have a width and height of at least",
+    "siteName": "support.google.com",
+    "image": null,
+    "fetchedAt": "2026-12-20"
   },
   "https://support.google.com/analytics/answer/11004084": {
     "title": "[GA4] Retention overview report - Computer - Analytics Help",
@@ -359,6 +432,17 @@
     },
     "fetchedAt": "2026-12-18"
   },
+  "https://www.famitsu.com/news/201711/13145540.html": {
+    "title": "『ペルソナ5』のカッコよすぎるUIの制作工程を紹介！ アトラスの危機から生まれ、やがて特徴となったUIができるまで【CEDEC＋KYUSHU 2017】 - ファミ通.com",
+    "description": "“CEDEC＋KYUSHU 2017”で行われたセッション“ペルソナシリーズにおけるUIクリエイティブの手法 ～ペルソナ5のUI事例～”のリポートをお届け。",
+    "siteName": "ファミ通.com",
+    "image": {
+      "src": "/images/blog/link-cards/4e7aa5b45227.webp",
+      "width": 720,
+      "height": 480
+    },
+    "fetchedAt": "2026-12-20"
+  },
   "https://www.gamedeveloper.com/design/10-years-of-behavioral-game-design-with-bungie-s-research-boss": {
     "title": "10 Years of Behavioral Game Design with Bungie's Research Boss",
     "description": "Bungie's head of user research takes another look at his decade-plus old article, which has become both influential and infamous for its suggestion that games can be better when developers take the psychology of players into account.",
@@ -369,6 +453,17 @@
       "height": 379
     },
     "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots": {
+    "title": "Game UI Database relaunches with new features, video support, and over 55,000 screenshots",
+    "description": "The database is pitched as 'the ultimate reference tool for game designers.'",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/b2bf0afd09d7.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-20"
   },
   "https://www.gamedeveloper.com/design/gdc-2012-sid-meier-on-how-to-see-games-as-sets-of-interesting-decisions": {
     "title": "GDC 2012: Sid Meier on how to see games as sets of interesting decisions",
@@ -403,6 +498,17 @@
     },
     "fetchedAt": "2026-12-18"
   },
+  "https://www.gamedeveloper.com/design/video-designing-i-dead-space-i-s-immersive-user-interface": {
+    "title": "Video: Designing Dead Space's immersive user interface",
+    "description": "Dead Space's user interface design was meant to remove a wall of safety between the player and the game, says lead UI designer Dino Ignacio.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/e3a224972b82.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-20"
+  },
   "https://www.gamedeveloper.com/game-platforms/reflections-on-difficulty-pacing-in-i-puzzledorf-i-": {
     "title": "Reflections on difficulty pacing in Puzzledorf",
     "description": "This article talks about the difficulty level of Puzzledorf, how it changes over time, and how I tried to use that both to engage and retain players to help them finish the game.",
@@ -413,6 +519,14 @@
       "height": 378
     },
     "fetchedAt": "2026-12-18"
+  },
+  "https://www.gameuidatabase.com/": {
+    "title": "Game UI Database",
+    "description": "A free reference library of video game interface screenshots and videos, created by UI artist Edd Coates.",
+    "siteName": "Game UI Database",
+    "image": null,
+    "fetchedAt": "2026-12-20",
+    "manual": true
   },
   "https://www.nngroup.com/articles/progressive-disclosure/": {
     "title": "Progressive Disclosure",
@@ -494,6 +608,13 @@
       "height": 900
     },
     "fetchedAt": "2026-12-18"
+  },
+  "https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php": {
+    "title": "How Do Users Really Hold Mobile Devices? :: UXmatters",
+    "description": "Web magazine about user experience matters, providing insights and inspiration for the user experience community",
+    "siteName": "uxmatters.com",
+    "image": null,
+    "fetchedAt": "2026-12-20"
   },
   "https://www.wired.com/2007/08/ff-halo-2/": {
     "title": "Halo 3: How Microsoft Labs Invented a New Science of Play",

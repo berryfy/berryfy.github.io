@@ -1,0 +1,153 @@
+export const meta = {
+  title: "What sets great game UI apart: screens that look good and read well",
+  description:
+    "A health bar on Dead Space's spine, Persona 5's red menus and the reach of a single thumb. A look at how game UI can be stylish and still easy to read, with real examples.",
+};
+
+The better a UI is, the less you notice it. Players glance at the screen, see how much health they have left or where to go next, and get straight back to the game. When they have to hunt for a button or stop to decipher a number, the screen turns into a wall between them and the game.
+
+Yet think of the games people praise for their UI, and plenty of them are anything but invisible. Opening the menu is a small pleasure in itself. <mark>Great game UI isn't just pretty. It stays pretty while reading clearly and feeling good under your fingers.</mark> In this post we look at games that pulled off both, and gather a few guidelines a small team can use right away. We're still learning this ourselves, so think of it as study notes.
+
+## UI and UX
+
+The two terms get mixed up a lot, but they cover different ground.
+
+| | UI (user interface) | UX (user experience) |
+| --- | --- | --- |
+| What it is | The on-screen elements players see and touch | Everything players go through while playing |
+| Examples | Health bars, minimaps, menus, buttons, icons, fonts | Not getting lost the first time, finding what you want quickly, being able to undo a mistake |
+| The question | "Can I read this screen?" | "Is this game comfortable and fun to play?" |
+
+UI is a big part of UX, but not all of it. A beautifully drawn button still makes for a poor experience if players can't tell why they'd press it. So this post starts with the screen and then moves on to the player's hands and head.
+
+## Four places for on-screen information
+
+One framework comes up often in discussions of game UI. It was proposed in "Beyond the HUD," a 2009 master's thesis that Erik Fagerholt and Magnus Lorentzon wrote at Chalmers University of Technology in Sweden together with EA DICE. They ask two questions about every UI element.
+
+- **Does it exist in the game world?** Can the characters see it?
+- **Does it sit in the game space?** Is it placed in the 3D world rather than laid over the screen?
+
+The answers give four categories.
+
+| | Placed in the game space | Laid over the screen |
+| --- | --- | --- |
+| **Part of the world** | **Diegetic**: objects in the world show the information, like a character's gear or wristwatch | **Meta**: screen effects show the character's state, like blood spreading at the edges when you're hurt |
+| **Not part of the world** | **Spatial**: placed in the space but invisible to the characters, like name tags over enemies or guide lines on the ground | **Non-diegetic**: the familiar HUD, like a health bar and score in the corner |
+
+The best-known diegetic UI belongs to _Dead Space_ (2008). Isaac's health isn't in a corner of the screen. It glows as a bar along the spine of his suit. Ammo counts appear on the weapon itself, and the inventory and map open as holograms projected by the suit. Lead UI designer Dino Ignacio explained in a 2013 GDC talk that the goal was to <mark>remove the "wall of safety" between the player and the game</mark>. The game keeps running while a menu is open, so even while you dig through your inventory you're worried about what's behind you. It was a perfect fit for a horror game.
+
+_Ghost of Tsushima_ (2020) takes a different route. Instead of drawing an arrow on screen when you set a destination, it sends a gust of wind that bends the grass and leaves in that direction. Navigation still works the same way. It just takes the form of wind in the world, so players ride with their eyes on the landscape rather than a minimap.
+
+That doesn't make diegetic UI the right answer every time. In competitive or strategy games where exact numbers matter from moment to moment, a clean number in the corner is far kinder. Even the thesis doesn't hand out a correct answer. It tells designers to know what their own game cares about. The four categories work best as a map of the options open to you.
+
+## Pretty but hard to read: Persona 5's menus
+
+Ask people about games with beautiful UI and _Persona 5_ (2016) always comes up. Menus painted only in red, black and white burst onto the screen at an angle, with letters in mismatched sizes and angles like a ransom note cut from newspapers. Every screen looks like a poster.
+
+At CEDEC+KYUSHU 2017, Atlus UI design lead Masaki Sudo shared the rules behind that look. According to Famitsu's report, the concept was "pop punk." To make the passionate red stand out, the team used almost no secondary colors outside of numbers like HP and MP. When a menu opens, a white line drawn across the middle of the screen guides the eye. Underneath the flash, the palette was restrained and the path for the eye was planned in advance.
+
+That flair came at a price. In a 2024 interview with The Verge, series director Katsura Hashino admitted that making these menus is "actually really annoying to do," because each menu runs as its own separate program with its own design. Kotaku reports that _Persona 5_'s angular text boxes were hard to read at first and only reached their final form after a lot of iteration.
+
+There are two lessons here.
+
+1. **Style grows out of the game's identity.** Tilted, torn menus suit a story about phantom thieves turning the world upside down. Put the same menus in a cozy farming game and they'd just look out of place.
+2. **Make it readable first, then add flair.** Rules about restrained color and a clear path for the eye are what kept the information intact no matter how much the menus moved.
+
+## Five ways to judge a UI
+
+Celia Hodent, who led UX at Epic Games, presented the criteria she relies on most for checking a game's usability in her 2014 talk "Developing UX Practices at Epic Games." Here are five of them, in our own words.
+
+| Criterion | In a line | Try asking |
+| --- | --- | --- |
+| Clarity | What matters is visible first and clearly | After one second of looking, can you say what matters most on this screen? |
+| Consistency | The same things always look the same and sit in the same place | Does the "OK" button move around from screen to screen? |
+| Signs and feedback | Show what players can do, and respond to what they did | Can you tell what's pressable and what isn't? Does pressing respond right away? |
+| Minimum workload | The screen remembers and calculates so players don't have to | Is there ever a moment when players need to grab a notepad? |
+| Flexibility | Players can adjust things to suit them | Can players change text size, button layout and vibration? |
+
+### Clarity: one star per screen
+
+UI that looks good usually has a clear hierarchy. The single most important piece of information is the largest and brightest, and everything else steps back. If you emphasize everything, you emphasize nothing. A simple trick works well: blur the screen or squint at it and see what jumps out first.
+
+Text needs to be bigger than you'd think. Microsoft's Xbox Accessibility Guidelines set the minimum size for body text in console games at 26 pixels on a 1080p screen, and recommend letting players scale it up to twice that size. From a couch across the room, text that looked fine on a desk monitor is usually too small.
+
+### Consistency: don't make players learn the same thing twice
+
+When a rule learned once holds across the whole game, players don't have to start over every time they open a new screen. If rare items are purple, they should be purple in the shop, on the reward screen and in the inventory. The back button should always be in the same corner. Persona 5's single red is really a story about consistency too. However much the menus tilted, red always meant the same thing.
+
+### Signs and feedback: can I press it, and did I?
+
+Anything that looks like a button should be pressable, and anything that isn't pressable shouldn't look like a button. After a press, something should change right away. We covered how to make that response feel great in our [game feel post](/blog/game-feel/). In UI, being accurate comes before feeling good. Show which slot is currently selected, and make it clear whether an item can't be bought because you're short on money or because it's still locked.
+
+### Minimum workload: let the screen do the remembering
+
+People can't hold much in their heads at once. Keep quest dialogue in a journal instead of showing it once and moving on. When players compare items, put the new one next to what they're wearing and show the difference in numbers. Then they can focus on deciding rather than calculating. It's also worth counting how many taps it takes to reach a screen. The more often a feature is used, the closer it should be.
+
+### Flexibility: offer choices instead of one right answer
+
+Every player has different eyes, hands, ears and screens. _The Last of Us Part II_ (2020) shipped with more than 60 accessibility settings, plus three presets for vision, hearing and motor accessibility that turn on the recommended settings in one go. That may be out of reach for a small game, but text size, subtitles and the option to toggle instead of holding a button are well within it. A settings screen isn't the game's back room. It's a door that lets more people in.
+
+## The screen in your hand: mobile UI
+
+In phone games, the hand holding the screen matters as much as the eyes looking at it. In 2013, UX researcher Steven Hoober made 1,333 observations of people using their phones on the street, in airports, in cafes and on trains. Among those touching the screen, 49% held the phone in one hand and tapped with their thumb, 36% cradled it in one hand and tapped with a finger of the other, and 15% held it in both hands and used both thumbs.
+
+So close to half of players may be playing with a single thumb. A few principles follow from that.
+
+- **Put frequent actions near the bottom.** The easiest area for a thumb to reach is around the lower middle of the screen. Use the top corners to show information and move frequently pressed buttons down.
+- **Make touch areas generous.** Apple recommends at least 44×44 points and Google recommends 48×48dp. Even a small icon can have a touch area that big.
+- **Remember what the finger covers.** Whatever is under the finger disappears the moment it presses. Show the result above the finger.
+- **Keep hard-to-undo buttons apart.** A frequently pressed button right next to "Buy" or "Delete" invites mistakes.
+
+## Applying this to our games
+
+All of this sounds easy on paper, so we went back to our own games and checked their screens against the criteria above.
+
+In our jigsaw puzzle [MusePiece](/games/musepiece/), the piece tray sits at the bottom of the screen so players can swipe through it with a thumb while looking at the board. When the pieces pile up, an edge filter leaves only the border pieces. That's minimum workload in action: the screen does the job of picking edge pieces out of dozens.
+
+<Gallery>
+  <Figure src="/images/games/muse-01-en.webp" alt="The piece tray at the bottom of the screen and the board above it" width={810} height={1440} caption="The tray sits within easy reach of a thumb." />
+  <Figure src="/images/games/muse-03-en.webp" alt="The tray showing only edge pieces" width={810} height={1440} caption="The edge filter leaves only the border pieces." />
+</Gallery>
+
+In our logic puzzle [Otter Logic](/games/otter-logic/), players can mark lily pads where no otter will sit with an ×. It lets them write their reasoning on the board instead of holding it in their heads. In our defense game [Get Well Soon, Zombies!](/games/zombie-care/), choosing a square for a saint first shows a circle for her attack range. It's a sign that shows the result before the player commits.
+
+<Gallery>
+  <Figure src="/images/games/otter-04-en.webp" alt="An otter puzzle with empty lily pads marked with crosses" width={640} height={1138} caption="Crosses put the player's reasoning on the board." />
+  <Figure src="/images/games/zombie-placement-en.webp" alt="An attack range circle drawn around the selected square" width={640} height={1138} caption="The range appears before the saint is placed." />
+</Gallery>
+
+We haven't solved everything. MusePiece's preview shows the whole picture for five seconds, but earning three stars means finishing without it. We'll need to watch more players to learn which is more fun, a helpful button or a rule that protects the challenge. We're going through the checklist below for our own games to find what to fix next.
+
+## Game UI checklist
+
+- **One-second test**: Show the screen for one second and ask what the most important information was.
+- **Blur test**: When the screen is blurred, does one main element stand out first?
+- **Meaning of color**: Does each color mean the same thing everywhere in the game? Is information shown by color also marked with a shape or text?
+- **Text size**: Have you read it on a real device at a real distance? Can players change it?
+- **Taps to reach**: How many taps does it take to reach the features players use most?
+- **Thumb map**: Have you held the phone in one hand and tried every button?
+- **Undo**: Can players cancel an accidental press right away?
+- **Reason for the style**: Does each decoration connect to the game's story or mood?
+
+Looking at lots of good examples helps a great deal too. The [Game UI Database](https://www.gameuidatabase.com/), created by UI artist Edd Coates, collects more than 55,000 screenshots from over 1,300 games, sorted by type such as menus, HUDs and maps. Put the kind of screen you're making side by side with how other games handled it, and the gaps in your own screen become easy to spot.
+
+UI stays with players from the moment they open a game until they close it, so even a small difference repeats hundreds of times a day. Before you make it pretty, make sure it reads. Once it reads, give it a voice that belongs to your game.
+
+We covered how to introduce your screens to first-time players in our onboarding post.
+
+<LinkCard url="/blog/onboarding/" />
+
+## References
+
+- Erik Fagerholt and Magnus Lorentzon, "Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games," master's thesis, Chalmers University of Technology, 2009: [publications.lib.chalmers.se](https://publications.lib.chalmers.se/records/fulltext/111921.pdf)
+- Game Developer, "Video: Designing Dead Space's immersive user interface" (Dino Ignacio's GDC 2013 talk), 2013: [gamedeveloper.com](https://www.gamedeveloper.com/design/video-designing-i-dead-space-i-s-immersive-user-interface)
+- Famitsu, report on the CEDEC+KYUSHU 2017 talk "ペルソナシリーズにおけるUIクリエイティブの手法" (in Japanese), 2017: [famitsu.com](https://www.famitsu.com/news/201711/13145540.html)
+- Ethan Gach, "Metaphor: Refantazio's Gorgeous Menus Are A Pain In The Ass To Make," Kotaku, 2024: [kotaku.com](https://kotaku.com/metaphor-refantazio-persona-5-menu-ui-hashino-1851667088)
+- Celia Hodent, "Developing UX Practices at Epic Games," GDC Europe 2014 talk slides: [celiahodent.com](https://celiahodent.com/ux-practices-epic-games/)
+- Microsoft, Xbox Accessibility Guideline 101, "Text display": [learn.microsoft.com](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101)
+- Matthew Gallant, "The Last of Us Part II: Accessibility Features Detailed," PlayStation Blog, 2020: [blog.playstation.com](https://blog.playstation.com/2020/06/09/the-last-of-us-part-ii-accessibility-features-detailed/)
+- Steven Hoober, "How Do Users Really Hold Mobile Devices?," UXmatters, 2013: [uxmatters.com](https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php)
+- Apple, Human Interface Guidelines, "Accessibility": [developer.apple.com](https://developer.apple.com/design/human-interface-guidelines/accessibility)
+- Google, Android Accessibility Help, "Touch target size": [support.google.com](https://support.google.com/accessibility/android/answer/7101858)
+- Chris Kerr, "Game UI Database relaunches with new features, video support, and over 55,000 screenshots," Game Developer, 2024: [gamedeveloper.com](https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots)
+- Game Accessibility Guidelines: [gameaccessibilityguidelines.com](https://gameaccessibilityguidelines.com/)

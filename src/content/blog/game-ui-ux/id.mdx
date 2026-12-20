@@ -1,0 +1,153 @@
+export const meta = {
+  title: "Apa bedanya UI game yang bagus: layar yang enak dilihat dan mudah dibaca",
+  description:
+    "Bar nyawa di punggung Dead Space, menu merah Persona 5, dan jangkauan satu ibu jari. Melihat bagaimana UI game bisa tetap keren sekaligus mudah dibaca, lengkap dengan contoh nyata.",
+};
+
+Makin bagus sebuah UI, makin jarang kamu menyadarinya. Pemain cukup melirik layar, langsung tahu sisa nyawanya atau harus ke mana berikutnya, lalu kembali bermain. Sebaliknya, begitu mereka harus mencari-cari tombol atau berhenti untuk memahami sebuah angka, layar berubah jadi tembok yang menghalangi mereka dari game.
+
+Tapi coba ingat game yang sering dipuji karena UI-nya. Banyak di antaranya justru sama sekali tidak "tak terlihat". Membuka menunya saja sudah terasa menyenangkan. <mark>UI game yang bagus bukan sekadar cantik, tapi tetap cantik sambil mudah dibaca dan enak dipakai.</mark> Di tulisan ini kita melihat game-game yang berhasil mendapatkan keduanya, lalu merangkum beberapa pegangan yang bisa langsung dipakai tim kecil. Kami sendiri masih belajar soal ini, jadi anggap saja catatan belajar.
+
+## UI dan UX
+
+Dua istilah ini sering tertukar, padahal cakupannya berbeda.
+
+| | UI (user interface) | UX (user experience) |
+| --- | --- | --- |
+| Apa itu | Elemen di layar yang dilihat dan disentuh pemain | Semua yang dialami pemain selama bermain |
+| Contoh | Bar nyawa, minimap, menu, tombol, ikon, font | Tidak bingung saat pertama kali main, cepat menemukan yang dicari, bisa membatalkan kesalahan |
+| Pertanyaannya | "Apakah layar ini mudah dibaca?" | "Apakah game ini nyaman dan seru dimainkan?" |
+
+UI adalah bagian besar dari UX, tapi bukan semuanya. Tombol yang digambar secantik apa pun tetap memberi pengalaman buruk kalau pemain tidak tahu kenapa harus menekannya. Karena itu, tulisan ini dimulai dari layar, lalu berlanjut ke tangan dan kepala pemain.
+
+## Empat tempat untuk informasi di layar
+
+Ada satu kerangka yang sering muncul saat orang membahas UI game. Kerangka ini berasal dari "Beyond the HUD", tesis magister tahun 2009 yang ditulis Erik Fagerholt dan Magnus Lorentzon di Chalmers University of Technology, Swedia, bersama EA DICE. Mereka mengajukan dua pertanyaan untuk setiap elemen UI.
+
+- **Apakah elemen itu ada di dunia game?** Bisakah karakternya melihatnya?
+- **Apakah elemen itu berada di ruang game?** Apakah ditempatkan di dunia 3D, bukan ditempel di atas layar?
+
+Dari jawabannya, muncul empat kategori.
+
+| | Berada di ruang game | Ditempel di atas layar |
+| --- | --- | --- |
+| **Bagian dari dunia** | **Diegetik**: benda di dunia game yang menampilkan informasi, seperti perlengkapan atau jam tangan karakter | **Meta**: efek layar yang menampilkan kondisi karakter, seperti noda darah yang menyebar di tepi layar saat terluka |
+| **Bukan bagian dari dunia** | **Spasial**: ada di ruang game tapi tidak terlihat oleh karakter, seperti label nama di atas musuh atau garis penunjuk jalan di tanah | **Non-diegetik**: HUD yang sudah akrab, seperti bar nyawa dan skor di pojok layar |
+
+UI diegetik yang paling terkenal ada di _Dead Space_ (2008). Nyawa Isaac tidak ditaruh di pojok layar, tapi menyala sebagai bar di sepanjang tulang punggung baju zirahnya. Sisa amunisi muncul langsung di senjata, sementara inventaris dan peta terbuka sebagai hologram yang dipancarkan baju itu. Lead UI designer Dino Ignacio menjelaskan dalam presentasi GDC 2013 bahwa tujuannya adalah <mark>menghapus "tembok pengaman" antara pemain dan game</mark>. Game tetap berjalan saat menu terbuka, jadi bahkan saat sibuk mengubek-ubek inventaris, kamu tetap waswas dengan apa yang ada di belakangmu. Pilihan yang pas sekali untuk game horor.
+
+_Ghost of Tsushima_ (2020) memilih jalan lain. Saat kamu menentukan tujuan, game ini tidak menggambar panah di layar, tapi mengirim embusan angin yang membuat rumput dan dedaunan condong ke arah itu. Fungsi navigasinya sama saja. Bedanya, petunjuk itu hadir sebagai angin di dunia game, jadi pemain berkuda sambil memandangi pemandangan, bukan minimap.
+
+Bukan berarti UI diegetik selalu jadi jawaban yang benar. Di game kompetitif atau strategi yang menuntut angka pasti dari detik ke detik, angka yang rapi di pojok layar jauh lebih ramah. Tesis itu sendiri tidak memberi satu jawaban yang benar. Pesannya, desainer perlu tahu apa yang paling penting bagi game mereka sendiri. Empat kategori tadi paling berguna sebagai peta pilihan yang kamu punya.
+
+## Cantik tapi susah dibaca: menu Persona 5
+
+Tanya orang soal game dengan UI yang indah, dan _Persona 5_ (2016) pasti disebut. Menu yang hanya memakai merah, hitam, dan putih melesat masuk ke layar dengan posisi miring, dengan huruf yang ukuran dan sudutnya tidak seragam, seperti surat ancaman dari potongan koran. Setiap layar terlihat seperti poster.
+
+Di CEDEC+KYUSHU 2017, UI design lead Atlus, Masaki Sudo, membagikan aturan di balik tampilan itu. Menurut liputan Famitsu, konsepnya adalah "pop punk". Supaya merah yang penuh semangat itu menonjol, tim hampir tidak memakai warna pendukung selain untuk angka seperti HP dan MP. Saat menu terbuka, garis putih yang ditarik melintasi tengah layar menuntun mata. Di balik tampilannya yang meriah, palet warnanya ditahan dan jalur pandang mata sudah direncanakan sejak awal.
+
+Gaya itu ada harganya. Dalam wawancara dengan The Verge pada 2024, sutradara seri Katsura Hashino mengakui bahwa membuat menu-menu ini "sebenarnya sangat merepotkan", karena setiap menu berjalan sebagai program terpisah dengan desainnya sendiri. Kotaku melaporkan bahwa kotak teks bersudut tajam di _Persona 5_ awalnya susah dibaca dan baru mencapai bentuk akhirnya setelah banyak iterasi.
+
+Ada dua pelajaran di sini.
+
+1. **Gaya tumbuh dari identitas game.** Menu yang miring dan sobek cocok untuk cerita tentang pencuri bayangan yang menjungkirbalikkan dunia. Taruh menu yang sama di game bertani yang santai, dan hasilnya cuma terlihat salah tempat.
+2. **Buat mudah dibaca dulu, baru tambahkan gaya.** Aturan soal warna yang ditahan dan jalur pandang yang jelas itulah yang menjaga informasi tetap utuh, seheboh apa pun gerakan menunya.
+
+## Lima cara menilai UI
+
+Celia Hodent, yang pernah memimpin UX di Epic Games, memaparkan kriteria yang paling sering ia andalkan untuk memeriksa kemudahan pakai sebuah game dalam presentasinya tahun 2014, "Developing UX Practices at Epic Games". Berikut lima di antaranya, dengan kata-kata kami sendiri.
+
+| Kriteria | Singkatnya | Coba tanyakan |
+| --- | --- | --- |
+| Kejelasan | Yang penting terlihat lebih dulu dan dengan jelas | Setelah melihat satu detik, bisakah kamu menyebut hal terpenting di layar ini? |
+| Konsistensi | Hal yang sama selalu terlihat sama dan ada di tempat yang sama | Apakah tombol "OK" pindah-pindah posisi di setiap layar? |
+| Tanda dan umpan balik | Tunjukkan apa yang bisa dilakukan pemain, dan tanggapi apa yang mereka lakukan | Bisakah kamu membedakan mana yang bisa ditekan dan mana yang tidak? Apakah tombol langsung merespons? |
+| Beban seminimal mungkin | Layar yang mengingat dan menghitung, bukan pemain | Pernahkah pemain perlu mengambil buku catatan? |
+| Fleksibilitas | Pemain bisa menyesuaikan sesuai kebutuhannya | Bisakah pemain mengubah ukuran teks, tata letak tombol, dan getaran? |
+
+### Kejelasan: satu bintang utama per layar
+
+UI yang enak dilihat biasanya punya hierarki yang jelas. Satu informasi terpenting dibuat paling besar dan paling terang, sementara yang lain mundur ke belakang. Kalau semuanya ditonjolkan, tidak ada yang menonjol. Ada trik sederhana yang ampuh: buramkan layar atau sipitkan mata, lalu lihat apa yang pertama kali tertangkap.
+
+Teks perlu lebih besar dari yang kamu kira. Xbox Accessibility Guidelines dari Microsoft menetapkan ukuran minimum teks isi di game konsol sebesar 26 piksel pada layar 1080p, dan menyarankan agar pemain bisa memperbesarnya sampai dua kali lipat. Dari sofa di seberang ruangan, teks yang tampak pas di monitor meja biasanya terlalu kecil.
+
+### Konsistensi: jangan buat pemain belajar hal yang sama dua kali
+
+Kalau aturan yang sudah dipelajari sekali berlaku di seluruh game, pemain tidak perlu mulai dari nol setiap kali membuka layar baru. Kalau item langka berwarna ungu, warnanya harus tetap ungu di toko, layar hadiah, dan inventaris. Tombol kembali harus selalu ada di pojok yang sama. Satu warna merah di Persona 5 sebenarnya juga cerita tentang konsistensi. Semiring apa pun menunya, merah selalu punya arti yang sama.
+
+### Tanda dan umpan balik: bisa ditekan, dan sudah tertekan?
+
+Apa pun yang terlihat seperti tombol harus bisa ditekan, dan yang tidak bisa ditekan jangan sampai terlihat seperti tombol. Setelah ditekan, harus ada yang langsung berubah. Cara membuat respons itu terasa memuaskan sudah kami bahas di [tulisan tentang game feel](/id/blog/game-feel/). Di UI, akurat lebih penting daripada sekadar terasa enak. Tunjukkan slot mana yang sedang dipilih, dan perjelas apakah sebuah item tidak bisa dibeli karena uangnya kurang atau karena masih terkunci.
+
+### Beban seminimal mungkin: biar layar yang mengingat
+
+Orang tidak bisa mengingat banyak hal sekaligus. Simpan dialog misi di jurnal, jangan cuma ditampilkan sekali lalu hilang. Saat pemain membandingkan item, taruh item baru di samping yang sedang dipakai dan tunjukkan selisihnya dalam angka. Dengan begitu mereka bisa fokus memutuskan, bukan menghitung. Jumlah ketukan untuk mencapai sebuah layar juga layak dihitung. Makin sering sebuah fitur dipakai, makin dekat seharusnya letaknya.
+
+### Fleksibilitas: beri pilihan, bukan satu jawaban benar
+
+Setiap pemain punya mata, tangan, telinga, dan layar yang berbeda. _The Last of Us Part II_ (2020) dirilis dengan lebih dari 60 pengaturan aksesibilitas, ditambah tiga preset untuk penglihatan, pendengaran, dan motorik yang langsung menyalakan pengaturan yang disarankan sekaligus. Untuk game kecil, mungkin itu terlalu jauh, tapi ukuran teks, subtitel, dan opsi untuk mengetuk sekali alih-alih menahan tombol masih sangat mungkin dibuat. Layar pengaturan bukan ruang belakang game. Layar itu adalah pintu yang membuat lebih banyak orang bisa ikut masuk.
+
+## Layar di genggaman: UI mobile
+
+Di game ponsel, tangan yang memegang layar sama pentingnya dengan mata yang melihatnya. Pada 2013, peneliti UX Steven Hoober melakukan 1.333 pengamatan terhadap orang yang memakai ponsel di jalan, bandara, kafe, dan kereta. Dari mereka yang sedang menyentuh layar, 49% memegang ponsel dengan satu tangan dan mengetuk dengan ibu jari, 36% menopangnya dengan satu tangan dan mengetuk dengan jari tangan yang lain, dan 15% memegangnya dengan dua tangan dan memakai kedua ibu jari.
+
+Artinya, hampir separuh pemain mungkin bermain hanya dengan satu ibu jari. Dari situ lahir beberapa prinsip.
+
+- **Taruh aksi yang sering dipakai di dekat bawah.** Area yang paling mudah dijangkau ibu jari ada di sekitar tengah bawah layar. Pakai pojok atas untuk menampilkan informasi, dan pindahkan tombol yang sering ditekan ke bawah.
+- **Buat area sentuh yang lega.** Apple menyarankan minimal 44×44 poin dan Google menyarankan 48×48dp. Ikon kecil pun bisa punya area sentuh sebesar itu.
+- **Ingat apa yang tertutup jari.** Apa pun yang ada di bawah jari langsung hilang dari pandangan saat ditekan. Tampilkan hasilnya di atas jari.
+- **Jauhkan tombol yang sulit dibatalkan.** Tombol yang sering ditekan tepat di samping "Beli" atau "Hapus" hanya mengundang salah pencet.
+
+## Penerapan di game kami
+
+Semua ini terdengar mudah di atas kertas, jadi kami kembali ke game kami sendiri dan memeriksa layarnya dengan kriteria di atas.
+
+Di puzzle jigsaw kami, [MusePiece](/id/games/musepiece/), baki kepingan ada di bagian bawah layar, jadi pemain bisa menggesernya dengan ibu jari sambil tetap melihat papan. Saat kepingan mulai menumpuk, filter tepi hanya menyisakan kepingan tepi. Inilah beban seminimal mungkin dalam praktik: layar yang mengerjakan tugas memilah kepingan tepi dari puluhan kepingan.
+
+<Gallery>
+  <Figure src="/images/games/muse-01-en.webp" alt="Baki kepingan di bagian bawah layar dan papan di atasnya" width={810} height={1440} caption="Baki ada di jangkauan ibu jari." />
+  <Figure src="/images/games/muse-03-en.webp" alt="Baki yang hanya menampilkan kepingan tepi" width={810} height={1440} caption="Filter tepi hanya menyisakan kepingan tepi." />
+</Gallery>
+
+Di puzzle logika kami, [Otter Logic](/id/games/otter-logic/), pemain bisa menandai daun teratai yang pasti tidak diduduki berang-berang dengan tanda ×. Dengan begitu, pemain menuliskan jalan pikirannya di papan, bukan menyimpannya di kepala. Di game tower defense kami, [Get Well Soon, Zombies!](/id/games/zombie-care/), saat memilih petak untuk seorang santa, lingkaran jangkauan serangannya muncul lebih dulu. Ini adalah tanda yang memperlihatkan hasilnya sebelum pemain memutuskan.
+
+<Gallery>
+  <Figure src="/images/games/otter-04-en.webp" alt="Puzzle berang-berang dengan daun teratai kosong yang ditandai silang" width={640} height={1138} caption="Tanda silang memindahkan jalan pikiran pemain ke papan." />
+  <Figure src="/images/games/zombie-placement-en.webp" alt="Lingkaran jangkauan serangan di sekitar petak yang dipilih" width={640} height={1138} caption="Jangkauan muncul sebelum santa ditempatkan." />
+</Gallery>
+
+Kami belum menyelesaikan semuanya. Pratinjau di MusePiece menampilkan gambar utuh selama lima detik, tapi untuk meraih tiga bintang, puzzle harus diselesaikan tanpa pratinjau. Kami masih perlu mengamati lebih banyak pemain untuk tahu mana yang lebih seru: tombol yang membantu, atau aturan yang menjaga tantangan. Kami sedang memeriksa game kami dengan daftar di bawah ini untuk mencari apa yang perlu diperbaiki berikutnya.
+
+## Daftar periksa UI game
+
+- **Tes satu detik**: Tunjukkan layar selama satu detik, lalu tanyakan informasi apa yang paling penting.
+- **Tes buram**: Saat layar diburamkan, apakah ada satu elemen utama yang langsung menonjol?
+- **Arti warna**: Apakah setiap warna punya arti yang sama di seluruh game? Apakah informasi yang ditunjukkan lewat warna juga ditandai dengan bentuk atau teks?
+- **Ukuran teks**: Sudahkah kamu membacanya di perangkat sungguhan dari jarak yang sebenarnya? Bisakah pemain mengubahnya?
+- **Jumlah ketukan**: Berapa ketukan yang dibutuhkan untuk mencapai fitur yang paling sering dipakai?
+- **Peta ibu jari**: Sudahkah kamu memegang ponsel dengan satu tangan dan mencoba semua tombol?
+- **Batalkan**: Bisakah pemain langsung membatalkan tombol yang tidak sengaja tertekan?
+- **Alasan di balik gaya**: Apakah setiap hiasan terhubung dengan cerita atau suasana game?
+
+Melihat banyak contoh yang bagus juga sangat membantu. [Game UI Database](https://www.gameuidatabase.com/), yang dibuat oleh UI artist Edd Coates, mengumpulkan lebih dari 55.000 tangkapan layar dari lebih dari 1.300 game, dikelompokkan menurut jenis seperti menu, HUD, dan peta. Jajarkan jenis layar yang sedang kamu buat dengan cara game lain menanganinya, dan kekurangan di layarmu sendiri jadi mudah terlihat.
+
+UI menemani pemain dari saat game dibuka sampai ditutup, jadi perbedaan sekecil apa pun bisa terulang ratusan kali sehari. Sebelum membuatnya cantik, pastikan mudah dibaca dulu. Setelah mudah dibaca, beri UI itu suara yang khas milik game kamu.
+
+Cara memperkenalkan layar-layar game kepada pemain baru sudah kami bahas di tulisan tentang onboarding.
+
+<LinkCard url="/id/blog/onboarding/" />
+
+## Referensi
+
+- Erik Fagerholt dan Magnus Lorentzon, "Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games", tesis magister, Chalmers University of Technology, 2009: [publications.lib.chalmers.se](https://publications.lib.chalmers.se/records/fulltext/111921.pdf)
+- Game Developer, "Video: Designing Dead Space's immersive user interface" (presentasi Dino Ignacio di GDC 2013), 2013: [gamedeveloper.com](https://www.gamedeveloper.com/design/video-designing-i-dead-space-i-s-immersive-user-interface)
+- Famitsu, liputan presentasi CEDEC+KYUSHU 2017 "ペルソナシリーズにおけるUIクリエイティブの手法" (bahasa Jepang), 2017: [famitsu.com](https://www.famitsu.com/news/201711/13145540.html)
+- Ethan Gach, "Metaphor: Refantazio's Gorgeous Menus Are A Pain In The Ass To Make", Kotaku, 2024: [kotaku.com](https://kotaku.com/metaphor-refantazio-persona-5-menu-ui-hashino-1851667088)
+- Celia Hodent, "Developing UX Practices at Epic Games", slide presentasi GDC Europe 2014: [celiahodent.com](https://celiahodent.com/ux-practices-epic-games/)
+- Microsoft, Xbox Accessibility Guideline 101, "Text display": [learn.microsoft.com](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/101)
+- Matthew Gallant, "The Last of Us Part II: Accessibility Features Detailed", PlayStation Blog, 2020: [blog.playstation.com](https://blog.playstation.com/2020/06/09/the-last-of-us-part-ii-accessibility-features-detailed/)
+- Steven Hoober, "How Do Users Really Hold Mobile Devices?", UXmatters, 2013: [uxmatters.com](https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php)
+- Apple, Human Interface Guidelines, "Accessibility": [developer.apple.com](https://developer.apple.com/design/human-interface-guidelines/accessibility)
+- Google, Android Accessibility Help, "Touch target size": [support.google.com](https://support.google.com/accessibility/android/answer/7101858)
+- Chris Kerr, "Game UI Database relaunches with new features, video support, and over 55,000 screenshots", Game Developer, 2024: [gamedeveloper.com](https://www.gamedeveloper.com/design/game-ui-database-relaunches-with-new-features-video-support-and-over-55-000-screenshots)
+- Game Accessibility Guidelines: [gameaccessibilityguidelines.com](https://gameaccessibilityguidelines.com/)

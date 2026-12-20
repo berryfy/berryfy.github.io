@@ -140,4 +140,10 @@ export const blogPosts = [
     publishedAt: "2026-11-16T20:41:00+09:00",
     tags: ["Godot", "Unity", "Flutter", "Game engine", "Solo dev"],
   },
+  {
+    slug: "game-ui-ux",
+    category: "game-design",
+    publishedAt: "2026-12-20T21:34:00+09:00",
+    tags: ["UI", "UX", "HUD", "Accessibility", "Mobile"],
+  },
 ] as const satisfies readonly BlogPost[];
