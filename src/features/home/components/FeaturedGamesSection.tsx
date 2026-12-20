@@ -27,7 +27,7 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
         >
           {copy.title}
         </h2>
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {featuredGames.map((game) => {
             const content = game.copy[locale];
             return (
@@ -45,11 +45,11 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
                     width={game.width}
                     height={game.height}
                     alt={content.imageAlt}
-                    sizes="(min-width: 1200px) 556px, (min-width: 768px) 50vw, 100vw"
+                    sizes="(min-width: 1200px) 363px, (min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
                     className="h-auto w-full transition-transform duration-500 ease-standard motion-safe:group-focus-within:scale-105 motion-safe:group-hover:scale-105 motion-reduce:transition-none"
                   />
                 </Link>
-                <div className="flex flex-1 flex-col p-6 md:p-4 lg:p-6">
+                <div className="flex flex-1 flex-col p-6 md:p-4 xl:p-6">
                   <p className="font-mono text-caption text-muted-foreground">
                     {content.category}
                   </p>

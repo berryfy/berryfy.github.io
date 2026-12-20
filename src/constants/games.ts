@@ -383,14 +383,15 @@ export const gameName = (game: FeaturedGame, locale: PublicLocale) =>
         : game.id === zombie.id
           ? zombieApp.copy[locale].name
           : game.name;
+// 출시작을 먼저, 출시 예정작은 출시가 가까운 순서로 둔다.
 export const featuredGames = [
   lulu,
-  queen,
-  vtuber,
-  otter,
   zombie,
   muse,
+  otter,
   girlsRush,
+  queen,
+  vtuber,
 ] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
 export const comingSoon = {
