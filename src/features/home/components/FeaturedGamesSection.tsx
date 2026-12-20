@@ -1,10 +1,13 @@
+import { ArrowRight } from "lucide-react";
+
+import Button from "@/components/atoms/Button";
 import { featuredGames } from "@/constants/games";
+import { localizedRoutes } from "@/constants/site";
 import FeaturedGameCard from "@/features/home/components/FeaturedGameCard";
-import FeaturedGamesGrid from "@/features/home/components/FeaturedGamesGrid";
 import { featuredGamesCopy } from "@/features/home/constants/featured-games";
 import type { PublicLocale } from "@/types/site";
 
-// 처음에는 두 줄(넓은 화면 3열 기준)만 보이고 나머지는 '더 보기'로 펼친다.
+// 홈에는 두 줄(넓은 화면 3열 기준)만 보이고 전체 목록은 게임 페이지에서 본다.
 const visibleCount = 6;
 
 const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
@@ -26,16 +29,17 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
         >
           {copy.title}
         </h2>
-        <FeaturedGamesGrid
-          moreLabel={copy.more}
-          more={featuredGames.slice(visibleCount).map((game) => (
-            <FeaturedGameCard key={game.id} game={game} locale={locale} />
-          ))}
-        >
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {featuredGames.slice(0, visibleCount).map((game) => (
             <FeaturedGameCard key={game.id} game={game} locale={locale} />
           ))}
-        </FeaturedGamesGrid>
+        </div>
+        <div className="mt-8 flex justify-center">
+          <Button href={localizedRoutes.games.paths[locale]} variant="outline">
+            {copy.more}
+            <ArrowRight aria-hidden="true" />
+          </Button>
+        </div>
       </div>
     </section>
   );

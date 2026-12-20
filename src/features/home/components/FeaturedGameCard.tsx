@@ -11,10 +11,13 @@ import type { PublicLocale } from "@/types/site";
 const FeaturedGameCard = ({
   game,
   locale,
+  headingLevel = "h3",
 }: {
   game: FeaturedGame;
   locale: PublicLocale;
+  headingLevel?: "h2" | "h3";
 }) => {
+  const Heading = headingLevel;
   const copy = featuredGamesCopy[locale];
   const content = game.copy[locale];
 
@@ -38,7 +41,7 @@ const FeaturedGameCard = ({
         <p className="font-mono text-caption text-muted-foreground">
           {content.category}
         </p>
-        <h3
+        <Heading
           lang={
             game.id === "girls-rush" ||
             game.id === "musepiece" ||
@@ -55,7 +58,7 @@ const FeaturedGameCard = ({
           >
             {gameName(game, locale)}
           </Link>
-        </h3>
+        </Heading>
         <p className="mt-4 text-body font-semibold text-pretty">
           {content.tagline}
         </p>

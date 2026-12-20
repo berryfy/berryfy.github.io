@@ -27,6 +27,7 @@ export const localizedRoutes = {
     paths: publicPaths(""),
     indexable: true,
   },
+  games: { paths: publicPaths("games/"), indexable: true },
   zombieCare: { paths: publicPaths("games/zombie-care/"), indexable: true },
   girlsRush: { paths: publicPaths("games/girls-rush/"), indexable: true },
   musePiece: { paths: publicPaths("games/musepiece/"), indexable: true },
