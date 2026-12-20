@@ -75,7 +75,7 @@ export const queen = {
       tagline: "魔王大人搬來我家了！",
       description:
         "說好要征服世界的魔王大人，先占領了我家的沙發！這款放置點擊遊戲讓你陪她壯大寵物軍團，也能享受每天換裝的樂趣。",
-      imageAlt: "魔王大人和紫色史萊姆、小龍站在月光下的陽台上",
+      imageAlt: "魔王大人在金色魔法陣前施展紫色魔法，身旁有一隻史萊姆",
     },
     id: {
       category: "Idle clicker · Android",
@@ -83,7 +83,7 @@ export const queen = {
       description:
         "Ratu Iblis datang untuk menaklukkan dunia, tapi malah menguasai sofamu. Di game idle clicker ini, kamu bisa membesarkan pasukan pet dan mendandani sang Ratu.",
       imageAlt:
-        "Ratu Iblis bersama Slime ungu dan bayi naga di balkon bermandikan cahaya bulan",
+        "Ratu Iblis merapal sihir ungu di depan lingkaran emas ditemani slime",
     },
 
     en: {
@@ -92,7 +92,7 @@ export const queen = {
       description:
         "The Demon Queen came to conquer the world and claimed your couch instead. Raise her tiny army of pets and dress her for the occasion in this idle clicker.",
       imageAlt:
-        "The Demon Queen with a purple slime and a baby dragon on a moonlit balcony",
+        "The Demon Queen casting purple magic in front of a golden circle with a slime by her side",
     },
     ko: {
       category: "방치형 클리커 · Android",
@@ -100,15 +100,14 @@ export const queen = {
       description:
         "세계를 정복하러 왔다가 우리 집 소파에 눌러앉은 마왕님. 꼬마 슬라임과 함께 마왕군을 키우고 마왕님의 일상을 꾸미는 방치형 클리커예요.",
       imageAlt:
-        "달빛이 비치는 발코니에서 보라색 슬라임, 아기 용과 함께 있는 마왕님",
+        "금빛 마법진 앞에서 보라색 마법을 펼치는 마왕님과 곁에 있는 슬라임",
     },
     ja: {
       category: "放置系クリッカー · Android",
       tagline: "うちに魔王様がやってきた。",
       description:
         "世界征服の前に、わが家のソファを占領した魔王様。小さなペットたちと魔王軍を育てながら、着せ替えも楽しめる放置系クリッカーです。",
-      imageAlt:
-        "月明かりのバルコニーで紫のスライムと小さなドラゴンに囲まれた魔王様",
+      imageAlt: "金色の魔法陣の前で紫の魔法を放つ魔王様と隣のスライム",
     },
   },
 } as const;
@@ -174,35 +173,36 @@ export const otter = {
   width: 1024,
   height: 500,
   image: (locale: PublicLocale) =>
-    `/images/games/otter-feature-${locale === "ko" || locale === "ja" ? locale : "en"}.webp`,
+    `/images/games/otter-feature-${locale === "id" ? "en" : locale.toLowerCase()}.webp`,
   copy: {
     ko: {
       category: "논리 퍼즐 · Android",
       tagline: "수달은 어느 연잎에 앉을까요?",
       description:
         "숫자가 적힌 돌과 연잎이 가득한 연못에서 수달의 자리를 찾는 논리 퍼즐이에요. 인터넷 없이도 100개 스테이지를 즐길 수 있어요.",
-      imageAlt: "숫자 2가 적힌 돌을 안고 연꽃 사이에 떠 있는 수달",
+      imageAlt: "숫자 1이 적힌 돌을 안고 수련 사이에서 웃는 새싹 수달",
     },
     en: {
       category: "Logic puzzle · Android",
       tagline: "Where should the next otter sit?",
       description:
         "Find a lily pad for each otter in 100 offline logic puzzles. Every numbered stone is a clue, and sometimes one otter is the key to two clues at once.",
-      imageAlt: "An otter floating among water lilies with a stone marked 2",
+      imageAlt:
+        "A smiling otter with a sprout on its head holding a stone marked 1 among water lilies",
     },
     ja: {
       category: "ロジックパズル · Android",
       tagline: "カワウソをどの葉っぱに座らせる？",
       description:
         "数字の石を手がかりに、カワウソの座る場所を探すロジックパズル。全100問、オフラインで遊べます。",
-      imageAlt: "「2」と書かれた石を抱えて池に浮かぶカワウソ",
+      imageAlt: "頭に芽をのせたカワウソがスイレンの間で「1」の石を抱えて笑う姿",
     },
     "zh-TW": {
       category: "邏輯解謎 · Android",
       tagline: "小水獺該坐在哪片葉子上？",
       description:
         "池塘裡的石頭藏著數字線索，等你幫小水獺找到合適的座位。100 關邏輯解謎，離線也能玩。",
-      imageAlt: "小水獺抱著寫有數字 2 的石頭，漂在開滿睡蓮的池塘裡",
+      imageAlt: "頭上長著嫩芽的小水獺在睡蓮間笑著抱住寫有數字 1 的石頭",
     },
     id: {
       category: "Teka-teki logika · Android",
@@ -210,7 +210,7 @@ export const otter = {
       description:
         "Temukan tempat duduk berang-berang di antara daun teratai dengan petunjuk angka pada batu. Ada 100 teka-teki logika yang bisa dimainkan tanpa internet.",
       imageAlt:
-        "Seekor berang-berang mengapung di antara bunga teratai sambil memeluk batu bertuliskan angka 2",
+        "Berang-berang kecil bertunas di kepala tersenyum sambil memeluk batu bernomor 1 di antara bunga teratai",
     },
   },
 } as const;
