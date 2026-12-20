@@ -3,7 +3,7 @@ export const vtuberCopy = {
     eyebrow: "신인 버튜버와 함께하는 방치형 클리커",
     title: "루나의 첫 방송에 놀러 오세요!",
     intro:
-      "작은 다락방에서 첫 방송을 켠 신인 버튜버 루나. 아직은 조용한 채팅창에 응원의 하트가 하나둘 올라와요. 루나의 첫 팬이 되어 방송이 점점 더 화려해지는 과정을 함께하세요.",
+      "작은 다락방에서 첫 방송을 켠 신인 버튜버 루나. 아직은 조용한 채팅창에 응원의 하트가 하나둘 올라와요. 루나의 첫 팬이 되어 방송이 하루하루 화려해지는 모습을 곁에서 지켜봐 주세요.",
     galleryTitle: "루나의 다락방이 무대가 되기까지",
     features: [
       {
@@ -145,7 +145,7 @@ export const vtuberCopy = {
         image: "live",
         title: "Kolom chat penuh hati",
         description:
-          "Setiap ketukan adalah bentuk dukunganmu untuk Luna. Saat kombo berlanjut dan mode Fever dimulai, suasana live pun makin meriah.",
+          "Setiap ketukan mengirim dukungan untuk Luna. Saat kombo berlanjut dan mode Fever dimulai, suasana live pun makin meriah.",
         alt: "Luna tampil di layar dengan ikon hati dan penghitung kombo",
       },
       {
