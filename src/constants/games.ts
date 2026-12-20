@@ -316,14 +316,73 @@ export const muse = {
     },
   },
 } as const;
+const rushNames = {
+  ko: "걸즈러시",
+  en: "Girls Rush",
+  ja: "ガールズラッシュ",
+  "zh-TW": "少女衝鋒",
+  id: "Girls Rush",
+} as const;
+export const girlsRush = {
+  id: "girls-rush",
+  paths: localizedRoutes.girlsRush.paths,
+  name: rushNames.en,
+  iconPath: "/images/apps/girls-rush.webp",
+  storeUrl: null,
+  trailerId: null,
+  prefix: "rush",
+  width: 1024,
+  height: 500,
+  image: (locale: PublicLocale) =>
+    `/images/games/rush-feature-${locale.toLowerCase()}.webp`,
+  copy: {
+    ko: {
+      category: "러닝 슈팅",
+      tagline: "10명 더, 아니면 두 배?",
+      description:
+        "게이트를 여덟 번 고르면 보스가 기다려요. 달리는 부대를 좌우로 이끌어 한 명이라도 더 데려가 보세요.",
+      imageAlt: "벚꽃길을 달리는 아카리와 대원들",
+    },
+    en: {
+      category: "Runner shooter",
+      tagline: "Add ten or double your squad?",
+      description:
+        "Eight gates stand between you and the boss. Steer your squad left and right and see how many runners you can bring to the final fight.",
+      imageAlt: "Akari and her squad racing past cherry blossoms",
+    },
+    ja: {
+      category: "ランシューティング",
+      tagline: "10人増やす？ それとも2倍？",
+      description:
+        "ボスまでの分かれ道は全部で8か所。左右に部隊を動かして、一人でも多くの仲間とボス戦に挑もう。",
+      imageAlt: "桜並木を駆けるアカリと仲間たち",
+    },
+    "zh-TW": {
+      category: "跑酷射擊",
+      tagline: "多 10 人，還是人數加倍？",
+      description:
+        "通過八道閘門，頭目就在前方。左右移動隊伍，看看能帶多少人一起迎戰！",
+      imageAlt: "Akari 和隊員奔馳在櫻花大道上",
+    },
+    id: {
+      category: "Game lari dan tembak",
+      tagline: "Tambah 10 atau lipat dua?",
+      description:
+        "Ada delapan gerbang sebelum kamu bertemu bos. Geser regu ke kiri atau kanan dan bawa sebanyak mungkin anggota ke pertarungan terakhir.",
+      imageAlt: "Akari dan regunya berlari di bawah bunga sakura",
+    },
+  },
+} as const;
 export const gameName = (game: FeaturedGame, locale: PublicLocale) =>
-  game.id === muse.id
-    ? museApp.copy[locale].name
-    : game.id === otter.id
-      ? otterApp.copy[locale].name
-      : game.id === zombie.id
-        ? zombieApp.copy[locale].name
-        : game.name;
+  game.id === girlsRush.id
+    ? rushNames[locale]
+    : game.id === muse.id
+      ? museApp.copy[locale].name
+      : game.id === otter.id
+        ? otterApp.copy[locale].name
+        : game.id === zombie.id
+          ? zombieApp.copy[locale].name
+          : game.name;
 export const featuredGames = [
   lulu,
   queen,
@@ -331,6 +390,7 @@ export const featuredGames = [
   otter,
   zombie,
   muse,
+  girlsRush,
 ] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
 export const comingSoon = {

@@ -103,6 +103,7 @@ const GameDetailPage = ({
           </p>
           <p
             lang={
+              game.id === "girls-rush" ||
               game.id === "musepiece" ||
               game.id === "otter-logic" ||
               game.id === "zombie-care"
@@ -166,7 +167,7 @@ const GameDetailPage = ({
           )}
           <div
             className={
-              game.id === "musepiece"
+              copy.features.length === 8
                 ? "mt-12 grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8"
                 : "mt-12 grid gap-12 md:grid-cols-3 md:gap-8"
             }

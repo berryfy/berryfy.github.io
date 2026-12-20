@@ -28,6 +28,7 @@ export const localizedRoutes = {
     indexable: true,
   },
   zombieCare: { paths: publicPaths("games/zombie-care/"), indexable: true },
+  girlsRush: { paths: publicPaths("games/girls-rush/"), indexable: true },
   musePiece: { paths: publicPaths("games/musepiece/"), indexable: true },
   otterLogic: { paths: publicPaths("games/otter-logic/"), indexable: true },
   vtuberIdol: { paths: publicPaths("games/vtuber-idol/"), indexable: true },
@@ -334,6 +335,9 @@ export const siteConfig = {
   defaultLocale: "en" satisfies SiteLocale,
   routes: {
     home: localizedRoutes.home.paths.en,
+    girlsRush: localizedRoutes.girlsRush.paths.en,
+    girlsRushKo: localizedRoutes.girlsRush.paths.ko,
+    girlsRushJa: localizedRoutes.girlsRush.paths.ja,
     myDemonQueen: localizedRoutes.myDemonQueen.paths.en,
     myDemonQueenKo: localizedRoutes.myDemonQueen.paths.ko,
     myDemonQueenJa: localizedRoutes.myDemonQueen.paths.ja,

@@ -55,6 +55,7 @@ const FeaturedGamesSection = ({ locale }: { locale: PublicLocale }) => {
                   </p>
                   <h3
                     lang={
+                      game.id === "girls-rush" ||
                       game.id === "musepiece" ||
                       game.id === "otter-logic" ||
                       game.id === "zombie-care"

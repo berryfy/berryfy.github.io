@@ -1,3 +1,4 @@
+import { rushCopy } from "./girls-rush";
 import { zombieCopy } from "./zombie";
 import { museCopy } from "./musepiece";
 import { otterCopy } from "./otter";
@@ -395,6 +396,7 @@ const queenCopy = {
   },
 } as const;
 const details = {
+  "girls-rush": rushCopy,
   "my-demon-queen": queenCopy,
   "lulus-potion-shop": gameDetailCopy,
   "vtuber-idol": vtuberCopy,
@@ -403,4 +405,11 @@ const details = {
   "zombie-care": zombieCopy,
 } as const;
 export const getGameCopy = (game: FeaturedGame, locale: PublicLocale) =>
-  details[game.id][locale];
+  game.id === "girls-rush"
+    ? {
+        ...rushCopy[locale],
+        eyebrow: game.copy[locale].category,
+        title: game.copy[locale].tagline,
+        intro: game.copy[locale].description,
+      }
+    : details[game.id][locale];
