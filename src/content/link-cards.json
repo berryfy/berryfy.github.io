@@ -141,6 +141,13 @@
     "fetchedAt": "2026-12-18",
     "manual": true
   },
+  "https://gameaccessibilityguidelines.com/celeste-assist-mode/": {
+    "title": "Celeste assist mode – Game Accessibility Guidelines",
+    "description": "Image credit: Matthew Rowland",
+    "siteName": "gameaccessibilityguidelines.com",
+    "image": null,
+    "fetchedAt": "2026-12-20"
+  },
   "https://gdcvault.com/play/1015756/Interesting": {
     "title": "Interesting Decisions",
     "description": "Long, long ago at a GDC far, far away, I introduced the idea that a useful way of looking at gameplay is as",
@@ -443,6 +450,17 @@
     },
     "fetchedAt": "2026-12-20"
   },
+  "https://www.gamedeveloper.com/design/-i-into-the-breach-i-dev-on-ui-design-sacrifice-cool-ideas-for-the-sake-of-clarity-every-time-": {
+    "title": "Into the Breach dev on UI design: 'Sacrifice cool ideas for the sake of clarity every time'",
+    "description": "\"As a game design principle, we would sacrifice cool ideas for the sake of clarity every time,\" says Into the Breach dev Justin Ma. \"If it can be shown in a clear way, [then] yes, we can have that.\"",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/509e095282d3.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-20"
+  },
   "https://www.gamedeveloper.com/design/10-years-of-behavioral-game-design-with-bungie-s-research-boss": {
     "title": "10 Years of Behavioral Game Design with Bungie's Research Boss",
     "description": "Bungie's head of user research takes another look at his decade-plus old article, which has become both influential and infamous for its suggestion that games can be better when developers take the psychology of players into account.",
@@ -497,6 +515,17 @@
       "height": 380
     },
     "fetchedAt": "2026-12-18"
+  },
+  "https://www.gamedeveloper.com/design/respawn-played-with-muted-mics-to-get-i-apex-legends-i-smart-comms-system-just-right": {
+    "title": "Respawn played with muted mics to get Apex Legends' smart comms system just right",
+    "description": "Apex Legends' smart comms ping system allows rapid and precise communication without the use of a microphone or text chat. Here's how playtesting helped make that system possible.",
+    "siteName": "Game Developer",
+    "image": {
+      "src": "/images/blog/link-cards/a4f8de77f9f8.webp",
+      "width": 720,
+      "height": 378
+    },
+    "fetchedAt": "2026-12-20"
   },
   "https://www.gamedeveloper.com/design/video-designing-i-dead-space-i-s-immersive-user-interface": {
     "title": "Video: Designing Dead Space's immersive user interface",
