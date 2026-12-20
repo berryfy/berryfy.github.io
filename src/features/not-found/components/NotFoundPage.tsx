@@ -3,7 +3,13 @@ import { ArrowLeft } from "lucide-react";
 import Button from "@/components/atoms/Button";
 import SiteFooter from "@/components/widgets/SiteFooter";
 import SiteHeader from "@/components/widgets/SiteHeader";
-import { homeLocalePaths, mainContentId, siteConfig } from "@/constants/site";
+import {
+  homeLocalePaths,
+  mainContentId,
+  siteConfig,
+  siteNavigation,
+  siteNavigationLabels,
+} from "@/constants/site";
 import { notFoundCopy } from "@/features/not-found/constants/not-found-copy";
 
 // 전역 404. 홈 첫 화면과 같은 큰 영어 제목 + 짧은 설명 + 홈으로 가는 행동 하나.
@@ -13,6 +19,8 @@ const NotFoundPage = () => (
       homeHref={notFoundCopy.homePath}
       locale={siteConfig.defaultLocale}
       languagePaths={homeLocalePaths}
+      navigation={siteNavigation(siteConfig.defaultLocale)}
+      navigationLabel={siteNavigationLabels[siteConfig.defaultLocale]}
     />
 
     <main

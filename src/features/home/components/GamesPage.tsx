@@ -5,6 +5,8 @@ import {
   homeLocalePaths,
   localizedRoutes,
   mainContentId,
+  siteNavigation,
+  siteNavigationLabels,
 } from "@/constants/site";
 import FeaturedGameCard from "@/features/home/components/FeaturedGameCard";
 import { featuredGamesCopy } from "@/features/home/constants/featured-games";
@@ -20,6 +22,8 @@ const GamesPage = ({ locale }: { locale: PublicLocale }) => {
         locale={locale}
         homeHref={homeLocalePaths[locale]}
         languagePaths={localizedRoutes.games.paths}
+        navigation={siteNavigation(locale)}
+        navigationLabel={siteNavigationLabels[locale]}
       />
       <main id={mainContentId} className="flex-1">
         <section className="mx-auto max-w-page px-4 pt-16 pb-20 sm:px-8 sm:pt-24 sm:pb-28">

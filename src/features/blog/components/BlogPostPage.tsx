@@ -5,7 +5,12 @@ import Badge from "@/components/atoms/Badge";
 import Button from "@/components/atoms/Button";
 import SiteFooter from "@/components/widgets/SiteFooter";
 import SiteHeader from "@/components/widgets/SiteHeader";
-import { homeLocalePaths, mainContentId } from "@/constants/site";
+import {
+  homeLocalePaths,
+  mainContentId,
+  siteNavigation,
+  siteNavigationLabels,
+} from "@/constants/site";
 import PostEyebrow from "@/features/blog/components/PostEyebrow";
 import PostHero from "@/features/blog/components/PostHero";
 import PostMeta from "@/features/blog/components/PostMeta";
@@ -69,6 +74,8 @@ const BlogPostPage = async ({
         locale={locale}
         homeHref={homeLocalePaths[locale]}
         languagePaths={paths}
+        navigation={siteNavigation(locale)}
+        navigationLabel={siteNavigationLabels[locale]}
       />
       <main id={mainContentId} className="flex-1">
         {post.cover && (

@@ -537,6 +537,65 @@ export const menuLabels: Record<PublicLocale, { open: string; close: string }> =
 // 푸터 문의 영역 id. 헤더의 "문의" 메뉴가 여기로 이동한다.
 export const footerContactId = "contact";
 
+// 홈이 아닌 공개 페이지 헤더의 공통 메뉴. 홈은 섹션 메뉴를 따로 쓴다.
+const siteNavigationText = {
+  "zh-TW": {
+    label: "主選單",
+    home: "首頁",
+    games: "遊戲",
+    blog: "部落格",
+    contact: "聯絡我們",
+  },
+  id: {
+    label: "Menu utama",
+    home: "Beranda",
+    games: "Game",
+    blog: "Blog",
+    contact: "Kontak",
+  },
+  en: {
+    label: "Main menu",
+    home: "Home",
+    games: "Games",
+    blog: "Blog",
+    contact: "Contact",
+  },
+  ko: {
+    label: "주요 메뉴",
+    home: "홈",
+    games: "게임",
+    blog: "블로그",
+    contact: "문의",
+  },
+  ja: {
+    label: "メインメニュー",
+    home: "ホーム",
+    games: "ゲーム",
+    blog: "ブログ",
+    contact: "お問い合わせ",
+  },
+} as const satisfies Record<
+  PublicLocale,
+  Record<"label" | "home" | "games" | "blog" | "contact", string>
+>;
+
+export const siteNavigationLabels = Object.fromEntries(
+  Object.entries(siteNavigationText).map(([locale, text]) => [
+    locale,
+    text.label,
+  ]),
+) as Record<PublicLocale, string>;
+
+export const siteNavigation = (locale: PublicLocale) => {
+  const text = siteNavigationText[locale];
+  return [
+    { label: text.home, href: localizedRoutes.home.paths[locale] },
+    { label: text.games, href: localizedRoutes.games.paths[locale] },
+    { label: text.blog, href: localizedRoutes.blog.paths[locale] },
+    { label: text.contact, href: `#${footerContactId}` },
+  ];
+};
+
 // 모든 페이지의 본문 `<main>`에 붙이는 id. 건너뛰기 링크가 여기로 이동한다.
 export const mainContentId = "main";
 

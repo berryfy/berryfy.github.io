@@ -1,6 +1,11 @@
 import SiteFooter from "@/components/widgets/SiteFooter";
 import SiteHeader from "@/components/widgets/SiteHeader";
-import { homeLocalePaths, mainContentId } from "@/constants/site";
+import {
+  homeLocalePaths,
+  mainContentId,
+  siteNavigation,
+  siteNavigationLabels,
+} from "@/constants/site";
 import CategoryNav from "@/features/blog/components/CategoryNav";
 import PostCard from "@/features/blog/components/PostCard";
 import { blogCopy, blogEyebrow } from "@/features/blog/constants/copy";
@@ -44,6 +49,8 @@ const BlogIndexPage = async ({
         locale={locale}
         homeHref={homeLocalePaths[locale]}
         languagePaths={paths}
+        navigation={siteNavigation(locale)}
+        navigationLabel={siteNavigationLabels[locale]}
       />
       <main id={mainContentId} className="flex-1">
         <section className="mx-auto max-w-page px-4 pt-16 pb-10 sm:px-8 sm:pt-24 sm:pb-12">

@@ -6,7 +6,13 @@ import SiteHeader from "@/components/widgets/SiteHeader";
 import SiteFooter from "@/components/widgets/SiteFooter";
 import { gameName, comingSoon, type FeaturedGame } from "@/constants/games";
 import { gameSearchInfo } from "@/features/game-detail/utils/metadata";
-import { homeLocalePaths, mainContentId, siteConfig } from "@/constants/site";
+import {
+  homeLocalePaths,
+  mainContentId,
+  siteConfig,
+  siteNavigation,
+  siteNavigationLabels,
+} from "@/constants/site";
 import GameTrailer from "@/features/game-detail/components/GameTrailer";
 import GameImageMotion from "@/features/game-detail/components/GameImageMotion";
 import QueenWardrobe from "@/features/game-detail/components/QueenWardrobe";
@@ -87,6 +93,8 @@ const GameDetailPage = ({
         locale={locale}
         homeHref={homeLocalePaths[locale]}
         languagePaths={game.paths}
+        navigation={siteNavigation(locale)}
+        navigationLabel={siteNavigationLabels[locale]}
       />
       <main id={mainContentId}>
         <section className="mx-auto max-w-page px-4 pt-12 pb-20 sm:px-8 sm:pt-20 sm:pb-28">
