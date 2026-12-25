@@ -72,6 +72,44 @@ export const zombieApp = {
   },
 } as const satisfies PublishedApp;
 
+export const queenApp = {
+  packageName: "com.berryfy.mydemonqueen",
+  group: "game",
+  iconPath: "/images/apps/my-demon-queen.webp",
+  storeUrl: `${googlePlayBaseUrl}com.berryfy.mydemonqueen`,
+  copy: {
+    "zh-TW": {
+      name: "我家的魔王大人－放置點擊養成",
+      category: "放置點擊",
+      description: "點擊魔王大人收集魔力，培育寵物軍團，和牠們一起打倒敵人。",
+    },
+    id: {
+      name: "Ratu Iblisku - Idle Clicker",
+      category: "Idle clicker",
+      description:
+        "Ketuk Ratu Iblis untuk mengumpulkan mana, latih pasukan peliharaanmu, lalu lawan musuh bersama mereka.",
+    },
+    en: {
+      name: "My Demon Queen: Idle Clicker",
+      category: "Idle clicker",
+      description:
+        "Tap the Demon Queen to gather mana, raise a team of pets and fight alongside them.",
+    },
+    ko: {
+      name: "우리 집 마왕님 - 방치형 클리커",
+      category: "방치형 클리커",
+      description:
+        "마왕님을 탭해 모은 마력으로 펫을 키우고 함께 적을 물리쳐요.",
+    },
+    ja: {
+      name: "うちの魔王様 放置クリッカー",
+      category: "放置クリッカー",
+      description:
+        "魔王様をタップして魔力を集め、育てたペットと一緒に敵を倒そう。",
+    },
+  },
+} as const;
+
 export const museApp = {
   packageName: "com.berryfy.musepiece",
   group: "game",
@@ -433,6 +471,7 @@ export const publishedApps = [
     },
   },
   museApp,
+  queenApp,
   {
     packageName: "com.berryfy.easy_dots",
     group: "tool",

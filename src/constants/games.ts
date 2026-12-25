@@ -1,4 +1,4 @@
-import { museApp, otterApp, zombieApp } from "./apps";
+import { museApp, queenApp, otterApp, zombieApp } from "./apps";
 import type { PublicLocale } from "@/types/site";
 import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
@@ -59,7 +59,7 @@ export const lulu = {
 
 export const queen = {
   id: "my-demon-queen",
-  iconPath: "/images/apps/my-demon-queen.webp",
+  iconPath: queenApp.iconPath,
   paths: localizedRoutes.myDemonQueen.paths,
   name: "My Demon Queen",
   prefix: "queen",
@@ -67,7 +67,7 @@ export const queen = {
     `/images/games/queen-feature-${locale.toLowerCase()}.webp`,
   width: 1024,
   height: 500,
-  storeUrl: null,
+  storeUrl: queenApp.storeUrl,
   trailerId: null,
   copy: {
     "zh-TW": {
@@ -389,8 +389,8 @@ export const featuredGames = [
   zombie,
   muse,
   otter,
-  girlsRush,
   queen,
+  girlsRush,
   vtuber,
 ] as const;
 export type FeaturedGame = (typeof featuredGames)[number];
