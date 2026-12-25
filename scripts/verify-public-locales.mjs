@@ -8,13 +8,10 @@ const sitemap = read("sitemap.xml");
 for (const alias of ["berryfy-sitemap.xml", "sitemap.txt"]) {
   assert(!existsSync(resolve(root, alias)), "Unexpected sitemap: " + alias);
 }
-const pages = [
-  "",
-  "more-apps/",
-  ...readdirSync(resolve(root, "games"), { withFileTypes: true })
-    .filter((entry) => entry.isDirectory())
-    .map((entry) => "games/" + entry.name + "/"),
-];
+const gameDetails = readdirSync(resolve(root, "games"), { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .map((entry) => "games/" + entry.name + "/");
+const pages = ["", "more-apps/", "games/", ...gameDetails];
 const origin = "https://berryfy.github.io/";
 const codes = new Set(["en", "ko", "ja", "zh-TW", "id"]);
 for (const [, code] of sitemap.matchAll(/hreflang="([^"]+)"/g)) {
@@ -65,7 +62,7 @@ for (const page of pages) {
         match[1].replaceAll("&amp;", "&"),
       );
       assert.equal(links.length, new Set(links).size, path + " unique games");
-      for (const detail of pages.filter((item) => item.startsWith("games/"))) {
+      for (const detail of gameDetails) {
         assert(
           links.includes("/" + pathFor(code, detail)),
           path + " Play " + detail,
@@ -132,7 +129,7 @@ for (const path of readdirSync(root, { recursive: true })) {
   assert(title && !titles.has(title), path + " unique title");
   titles.add(title);
   assert.match(head, /<meta name="description" content="[^"]+"/, path);
-  if (path.includes("games/")) {
+  if (gameDetails.some((detail) => path.endsWith(detail + "index.html"))) {
     const json = read(path).match(
       /<script type="application\/ld\+json">([^<]+)<\/script>/,
     );
