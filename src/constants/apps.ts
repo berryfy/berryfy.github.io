@@ -72,6 +72,44 @@ export const zombieApp = {
   },
 } as const satisfies PublishedApp;
 
+export const rushApp = {
+  packageName: "com.berryfy.girlsrush",
+  group: "game",
+  iconPath: "/images/apps/girls-rush.webp",
+  storeUrl: `${googlePlayBaseUrl}com.berryfy.girlsrush`,
+  copy: {
+    ko: {
+      name: "걸즈러시",
+      category: "러닝 슈팅",
+      description:
+        "게이트를 골라 대원을 늘리고 몰려오는 적을 뚫고 보스에 도전하세요.",
+    },
+    en: {
+      name: "Girls Rush",
+      category: "Runner shooter",
+      description:
+        "Pick gates to grow your squad and shoot your way through waves of enemies to reach the boss.",
+    },
+    ja: {
+      name: "ガールズラッシュ",
+      category: "ランシューティング",
+      description:
+        "ゲートを選んで仲間を増やし、押し寄せる敵を撃ち抜いてボスに挑もう。",
+    },
+    "zh-TW": {
+      name: "少女衝鋒",
+      category: "跑酷射擊",
+      description: "選擇閘門壯大隊伍，擊退一波波敵人，挑戰頭目。",
+    },
+    id: {
+      name: "Girls Rush",
+      category: "Game lari dan tembak",
+      description:
+        "Pilih gerbang untuk menambah anggota regu, tembak musuh yang berdatangan, lalu hadapi bos.",
+    },
+  },
+} as const;
+
 export const queenApp = {
   packageName: "com.berryfy.mydemonqueen",
   group: "game",
@@ -472,6 +510,7 @@ export const publishedApps = [
   },
   museApp,
   queenApp,
+  rushApp,
   {
     packageName: "com.berryfy.easy_dots",
     group: "tool",

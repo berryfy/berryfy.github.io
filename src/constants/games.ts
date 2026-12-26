@@ -1,4 +1,4 @@
-import { museApp, queenApp, otterApp, zombieApp } from "./apps";
+import { museApp, queenApp, rushApp, otterApp, zombieApp } from "./apps";
 import type { PublicLocale } from "@/types/site";
 import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
@@ -316,19 +316,12 @@ export const muse = {
     },
   },
 } as const;
-const rushNames = {
-  ko: "걸즈러시",
-  en: "Girls Rush",
-  ja: "ガールズラッシュ",
-  "zh-TW": "少女衝鋒",
-  id: "Girls Rush",
-} as const;
 export const girlsRush = {
   id: "girls-rush",
   paths: localizedRoutes.girlsRush.paths,
-  name: rushNames.en,
-  iconPath: "/images/apps/girls-rush.webp",
-  storeUrl: null,
+  name: rushApp.copy.en.name,
+  iconPath: rushApp.iconPath,
+  storeUrl: rushApp.storeUrl,
   trailerId: null,
   prefix: "rush",
   width: 1024,
@@ -375,7 +368,7 @@ export const girlsRush = {
 } as const;
 export const gameName = (game: FeaturedGame, locale: PublicLocale) =>
   game.id === girlsRush.id
-    ? rushNames[locale]
+    ? rushApp.copy[locale].name
     : game.id === muse.id
       ? museApp.copy[locale].name
       : game.id === otter.id

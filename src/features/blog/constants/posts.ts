@@ -54,6 +54,7 @@ export const blogPosts = [
     slug: "meaningful-choices",
     category: "game-design",
     publishedAt: "2026-11-07T11:08:00+09:00",
+    updatedAt: "2026-12-26T10:19:17+09:00",
     tags: ["Decisions", "Game design", "Trade-offs", "Balance"],
     series: series(5),
     cover: {
