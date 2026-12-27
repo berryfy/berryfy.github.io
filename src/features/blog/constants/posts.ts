@@ -21,6 +21,7 @@ export const blogPosts = [
     slug: "core-loop",
     category: "game-design",
     publishedAt: "2026-11-02T21:17:00+09:00",
+    updatedAt: "2026-12-27T14:51:37+09:00",
     tags: ["Core loop", "Game design", "Retention", "Stardew Valley"],
     series: series(2),
     cover: {

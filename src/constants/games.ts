@@ -1,4 +1,11 @@
-import { museApp, queenApp, rushApp, otterApp, zombieApp } from "./apps";
+import {
+  museApp,
+  queenApp,
+  rushApp,
+  vtuberApp,
+  otterApp,
+  zombieApp,
+} from "./apps";
 import type { PublicLocale } from "@/types/site";
 import { gameLocalePaths, localizedRoutes } from "@/constants/site";
 
@@ -114,7 +121,7 @@ export const queen = {
 
 export const vtuber = {
   id: "vtuber-idol",
-  iconPath: "/images/apps/vtuber-idol.webp",
+  iconPath: vtuberApp.iconPath,
   paths: localizedRoutes.vtuberIdol.paths,
   name: "VTuber Idol",
   prefix: "vtuber",
@@ -122,7 +129,7 @@ export const vtuber = {
     `/images/games/vtuber-feature-${locale.toLowerCase()}.webp`,
   width: 1024,
   height: 500,
-  storeUrl: null,
+  storeUrl: vtuberApp.storeUrl,
   trailerId: null,
   copy: {
     ko: {

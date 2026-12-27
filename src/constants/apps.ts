@@ -72,6 +72,44 @@ export const zombieApp = {
   },
 } as const satisfies PublishedApp;
 
+export const vtuberApp = {
+  packageName: "com.berryfy.vtuberidol",
+  group: "game",
+  iconPath: "/images/apps/vtuber-idol.webp",
+  storeUrl: `${googlePlayBaseUrl}com.berryfy.vtuberidol`,
+  copy: {
+    ko: {
+      name: "VTuber Idol: Idle Clicker",
+      category: "버튜버 키우기",
+      description:
+        "루나에게 응원의 하트를 보내고 방송 수익으로 다락방을 꾸며 보세요.",
+    },
+    en: {
+      name: "VTuber Idol: Idle Clicker",
+      category: "Idle clicker",
+      description:
+        "Send hearts to cheer Luna on and use her streaming earnings to decorate the attic.",
+    },
+    ja: {
+      name: "VTuber Idol: Idle Clicker",
+      category: "VTuber育成ゲーム",
+      description:
+        "ハートを送ってルナを応援し、配信の収益で屋根裏部屋を飾ろう。",
+    },
+    "zh-TW": {
+      name: "VTuber Idol: Idle Clicker",
+      category: "VTuber 養成遊戲",
+      description: "送出愛心為露娜加油，用直播收入布置小閣樓。",
+    },
+    id: {
+      name: "VTuber Idol: Idle Clicker",
+      category: "Simulasi VTuber",
+      description:
+        "Kirim hati untuk menyemangati Luna dan gunakan penghasilan dari siaran untuk menghias lotengnya.",
+    },
+  },
+} as const;
+
 export const rushApp = {
   packageName: "com.berryfy.girlsrush",
   group: "game",
@@ -511,6 +549,7 @@ export const publishedApps = [
   museApp,
   queenApp,
   rushApp,
+  vtuberApp,
   {
     packageName: "com.berryfy.easy_dots",
     group: "tool",
